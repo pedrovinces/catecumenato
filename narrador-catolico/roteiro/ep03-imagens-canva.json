@@ -29,7 +29,7 @@
     "s20-cama": "MAHcNV1hk5k",
     "s21-confessionario": "MAHcNaKiWfQ",
     "s22-peso": "MAHcNZ5Z0Os",
-    "s23-abraco": "MAHcNeXEla8",
+    "s23-abraco": "MAHcPav0DZk",
     "s24-frango": "MAHcNa3KOC4",
     "s26-fila": "MAHcNfXbKoM",
     "s27-padre-peito": "MAHcNeLuYmM"
@@ -55,9 +55,15 @@
     "s20-cama": 95,
     "s21-confessionario": 96,
     "s22-peso": 97,
-    "s23-abraco": 98,
     "s24-frango": 99,
     "s26-fila": 100,
     "s27-padre-peito": 101
+  },
+  "refeitas": {
+    "s23-abraco": {
+      "design": "DAHcNlTXDPI",
+      "pagina": 20,
+      "motivo": "a primeira versão (MAHcNeXEla8) deu três braços ao Lucas"
+    }
   }
 }

@@ -1,7 +1,7 @@
 {
  "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
  "estilo": "High-end 3D animated feature film. Smooth, natural, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
- "negativo": "blur, distortion, low quality, morphing face, changing identity, extra fingers, deformed hands, flicker, text, subtitles, watermark, scene cut, camera shake",
+ "negativo": "blur, distortion, low quality, morphing face, changing identity, extra fingers, deformed hands, flicker, text, subtitles, watermark, scene cut, camera shake, extra arms, extra limbs, third arm, duplicated hands",
  "nota": "Durações pelos tempos reais da narração (1,3x), com folga; s24 cobre os planos 24 e 25; s27 fecha as partes 1 e 2.",
  "clipes": [
   {
@@ -67,7 +67,7 @@
   {
    "id": "s23-abraco",
    "duracao": 4,
-   "prompt": "In the warm kitchen the teenage boy hugs his mother tightly, a floor cloth in one hand; she hugs him back, surprised and moved, and pats his back. Gentle emotional moment. Slow push-in."
+   "prompt": "In the warm kitchen the teenage boy and his mother stand side by side in a hug: his arm rests around her shoulders and his other arm hangs relaxed at his side holding the checkered cloth; her arm wraps around his waist. She leans her head on his shoulder, moved, with a small teary smile; he smiles softly and gently squeezes her shoulder. Each of them has exactly two arms, and the arms keep the same positions. Gentle emotional moment. Slow push-in."
   },
   {
    "id": "s24-frango",
