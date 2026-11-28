@@ -102,8 +102,12 @@ crista de 20 para 17 dB e médio agudo empurrado). Não aplicar a voz de locutor
 forte de 1,5 a 3 kHz na narração. O script fica no repositório só como registro do teste.
 - Mudança de som: sempre mandar um trecho de antes e depois para o autor ouvir ANTES de renderizar ou enviar ao
   Drive (pedido do autor, 28/11).
-- Realce por IA (Resemble Enhance, modelo aberto no Hugging Face) em teste: roda na CPU (~5x o tempo do áudio) e
-  mantém a duração exata se os blocos forem juntados sem o realinhamento do pacote.
+- Realce por IA (escolha do autor em 28/11, depois de ouvir 3 versões): `python3 -I scripts/voz_ia.py <cod>`.
+  Pega a gravação original do celular com os MESMOS cortes de pausa da narração aprovada, passa pelo Resemble
+  Enhance (modelo aberto do Hugging Face, cache em ~/.cache/narrador-catolico/) e iguala o timbre ao da narração
+  aprovada; o mixar.py continua com a cadeia "estudio". Roda na CPU (~5x o tempo do áudio); a duração sai idêntica.
+  Fluxo: voz_ia.py → `bash scripts/final.sh <cod> --so-audio --sem-drive` → mandar a versão leve para o autor
+  aprovar → só então `python3 -I scripts/drive_sync.py <cod> --video`. Instalação das dependências no topo do script.
 - Para refazer só o som de um vídeo pronto, sem renderizar a imagem: `bash scripts/final.sh <cod> --so-audio`.
 
 ## Conferência de imagens e clipes (lição do ep. 3, parte 1)

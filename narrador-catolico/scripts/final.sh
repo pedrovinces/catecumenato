@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Episódio completo: tempos → linha do tempo → mixagem → inventário de clipes → vídeo → MP4 final.
-# Uso: bash scripts/final.sh ep01 [--ressincronizar] [--sem=cenaX] [--so-audio]
+# Uso: bash scripts/final.sh ep01 [--ressincronizar] [--sem=cenaX] [--so-audio] [--sem-drive]
 set -euo pipefail
 cd "$(dirname "$0")/.."
 COD="${1:-ep01}"; shift || true
@@ -42,4 +42,8 @@ echo "versão leve: out/${SLUG}-leve.mp4"
 # capa do vídeo (Reels 1080x1920 e os recortes 4x5 e 3x4 da grade), refeita a cada render com os dados de "capa" do roteiro
 npx tsx scripts/capa.ts "$COD" || echo "aviso: a capa não foi gerada; rode: npx tsx scripts/capa.ts $COD"
 # entrega automática no Drive (pedido do autor): a versão nova substitui a anterior; sem credencial, só avisa
+if [[ " $* " == *" --sem-drive "* ]]; then
+  echo "--sem-drive: nada enviado; depois da aprovação do autor: python3 -I scripts/drive_sync.py $COD --video --legenda --capa"
+else
 python3 -I scripts/drive_sync.py "$COD" --video --legenda --capa || echo "aviso: o envio ao Drive falhou; rode: python3 -I scripts/drive_sync.py $COD --video --legenda --capa"
+fi
