@@ -93,21 +93,18 @@ Português; sem travessões; sem as palavras proibidas listadas nas preferência
 "E foi assim que eu aprendi. E agora você também." é sempre a última frase; qualquer chamada para o próximo
 episódio vem antes dele.
 
-## Voz de locutor (padrão desde 28/11, pedido do autor: "como locutor da Globo, de rádio")
+## Voz: o padrão continua o de antes (voz_estudio.py + cadeia "estudio" do mixar.py)
 
-A gravação do celular tem grave de proximidade enorme (100 a 250 Hz ~30 dB acima de 1 kHz). A cadeia antiga
-(voz_estudio.py com EQ casada no ep. 1) cortava o corpo e deixava o agudo quase plano: estrondo embaixo e chiado
-em cima. Agora, depois de sincronizar e acelerar como sempre (voz_estudio.py → sincronizar → refinar_tempos →
-acelerar.py), rodar `python3 -I scripts/voz_locutor.py <cod>`:
-- refaz os mesmos cortes de pausa da narração atual e confere o número de amostras (se não bater, não mexe em nada);
-- EQ casada com uma curva de locutor (corpo em 125 a 250 Hz, médio sem lama, presença em 2 a 4 kHz, agudo
-  descendo como voz natural; nunca reforça abaixo de 90 Hz nem acima de 12 kHz), de-esser dinâmico, nivelador,
-  expansor de pausas (24 dB, 1:3) e compressor 3:1;
-- acelera com o mesmo atempo (o rubberband foi testado e ficou pior nesta voz) e troca no roteiro
-  `audio.narracao`/`original` pela versão locutor, com `"voz": "locutor"` (o mixar.py então só põe passa-altas e
-  limitador). A versão anterior fica em `narracao_estudio`/`original_estudio`.
-- Os tempos não mudam; para refazer só o som de um vídeo pronto: `bash scripts/final.sh <cod> --so-audio`
-  (reaproveita o vídeo mudo, refaz mix, versão leve e envio ao Drive).
+Teste de 28/11, a pedido do autor ("como locutor da Globo, de rádio"): `scripts/voz_locutor.py` (EQ de locutor com
++7 a +11 dB em 1,6 a 2,5 kHz, compressão de rádio, expansor). Mesmos tempos, notas DNSMOS iguais ou melhores, mas o
+autor ouviu o antes e depois e REPROVOU: "o antes está melhor; o depois tá parecendo estourado" (voz espremida:
+crista de 20 para 17 dB e médio agudo empurrado). Não aplicar a voz de locutor nem compressão pesada ou reforço
+forte de 1,5 a 3 kHz na narração. O script fica no repositório só como registro do teste.
+- Mudança de som: sempre mandar um trecho de antes e depois para o autor ouvir ANTES de renderizar ou enviar ao
+  Drive (pedido do autor, 28/11).
+- Realce por IA (Resemble Enhance, modelo aberto no Hugging Face) em teste: roda na CPU (~5x o tempo do áudio) e
+  mantém a duração exata se os blocos forem juntados sem o realinhamento do pacote.
+- Para refazer só o som de um vídeo pronto, sem renderizar a imagem: `bash scripts/final.sh <cod> --so-audio`.
 
 ## Conferência de imagens e clipes (lição do ep. 3, parte 1)
 
