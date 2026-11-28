@@ -120,14 +120,14 @@
     "concluido": "2026-11-28 13:39:04"
   },
   "s23-abraco": {
-    "request_id": "01a2225a-dd38-79e3-916f-ba4d500ced9c",
+    "request_id": "01a223fd-53e7-7dc0-a1a1-38aa9f4d8d07",
     "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
     "duracao": 4,
-    "prompt": "In the warm kitchen the teenage boy hugs his mother tightly, a floor cloth in one hand; she hugs him back, surprised and moved, and pats his back. Gentle emotional moment. Slow push-in.",
-    "enviado": "2026-11-28 13:31:49",
-    "url": "https://v3b.fal.media/files/b/0ab448ed/ldrFOs7ZrNjlhl-F-xMZY_MSbA7tbz.mp4",
+    "prompt": "In the warm kitchen the teenage boy and his mother stand side by side in a hug: his arm rests around her shoulders and his other arm hangs relaxed at his side holding the checkered cloth; her arm wraps around his waist. She leans her head on his shoulder, moved, with a small teary smile; he smiles softly and gently squeezes her shoulder. Each of them has exactly two arms, and the arms keep the same positions. Gentle emotional moment. Slow push-in.",
+    "enviado": "2026-11-28 21:08:54",
+    "url": "https://v3b.fal.media/files/b/0ab45393/JD3pzFtlELBqbCJtcjIKC_8r9ausPU.mp4",
     "arquivo": "assets/video/ep03/s23-abraco.mp4",
-    "concluido": "2026-11-28 13:39:05"
+    "concluido": "2026-11-28 21:12:37"
   },
   "s24-frango": {
     "request_id": "01a2225a-de3a-73d3-9aff-2084470cd66d",

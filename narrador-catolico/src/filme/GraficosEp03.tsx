@@ -326,7 +326,8 @@ const Desculpa: React.FC = () => {
   const { f, ev, pal } = useCena();
   const fim = pal("e come o frango") - 3;
   if (f >= fim) return null;
-  return <Balao texto="DESCULPA, MÃE." cx={372} y={740} alvo={[430, 540]} d={f - (ev("desculpa") ?? Infinity)} op={saindo(f, fim)} tam={46} />;
+  // s23 v2 (abraço refeito): duas linhas no vão entre a mão da mãe (esq.) e a do Lucas (dir.), rabicho na boca dele
+  return <Balao texto={"DESCULPA,\nMÃE."} cx={390} y={700} alvo={[415, 525]} d={f - (ev("desculpa") ?? Infinity)} op={saindo(f, fim)} tam={46} />;
 };
 
 const SerpenteNanica: React.FC = () => {
