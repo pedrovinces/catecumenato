@@ -93,6 +93,18 @@ Português; sem travessões; sem as palavras proibidas listadas nas preferência
 "E foi assim que eu aprendi. E agora você também." é sempre a última frase; qualquer chamada para o próximo
 episódio vem antes dele.
 
+## Conferência de imagens e clipes (lição do ep. 3, parte 1)
+
+O abraço do Lucas com a mãe saiu com três braços e passou despercebido até o autor ver. Por isso:
+- Em toda imagem do Canva, antes de gerar o clipe, contar braços e mãos de cada personagem (ampliar a imagem
+  em resolução cheia; a miniatura não basta). O mesmo vale para os quadros dos clipes do fal.ai: tirar de 4 a 8
+  quadros por clipe e contar de novo, sobretudo onde há abraço, mãos se tocando ou objeto na mão.
+- Pedido com contato físico e objeto na mão (abraço segurando um pano, por exemplo): dizer onde fica cada braço
+  ("o braço esquerdo dele sobre os ombros dela; o direito caído, segurando o pano"). Sem isso o modelo tende a
+  inventar um braço para dar conta de tudo.
+- O negativo dos clipes do ep. 3 já inclui "extra arms, extra limbs, third arm, duplicated hands"; usar o mesmo
+  nos próximos episódios.
+
 ## Storyboards
 
 - Ep. 3 e 4 (em produção): `docs/ep03-04-storyboard.html`. Os quadros são montados com os recortes do elenco.
