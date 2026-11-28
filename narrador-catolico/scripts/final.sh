@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Episódio completo: tempos → linha do tempo → mixagem → inventário de clipes → vídeo → MP4 final.
-# Uso: bash scripts/final.sh ep01 [--ressincronizar] [--sem=cenaX]
+# Uso: bash scripts/final.sh ep01 [--ressincronizar] [--sem=cenaX] [--so-audio]
 set -euo pipefail
 cd "$(dirname "$0")/.."
 COD="${1:-ep01}"; shift || true
@@ -27,7 +27,12 @@ case "$TRILHA" in
 esac
 python3 -I scripts/mixar.py "$COD"
 python3 -I scripts/listar_clipes.py
-npx remotion render src/index.ts "$COD" "out/${COD}-video-mudo.mp4" --muted --crf=18 --concurrency=3 --log=error
+# --so-audio: só a trilha sonora mudou (ex.: voz reprocessada com os mesmos tempos); reaproveita o vídeo mudo
+if [[ " $* " == *" --so-audio "* ]] && [ -f "out/${COD}-video-mudo.mp4" ]; then
+  echo "--so-audio: reaproveitando out/${COD}-video-mudo.mp4"
+else
+  npx remotion render src/index.ts "$COD" "out/${COD}-video-mudo.mp4" --muted --crf=18 --concurrency=3 --log=error
+fi
 SLUG=$(python3 -I -c "import json,sys;print(json.load(open(sys.argv[1]))['slug'])" "$ROT")
 ffmpeg -v error -y -i "out/${COD}-video-mudo.mp4" -i "out/${COD}-mix.wav" -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -ar 48000 -shortest -movflags +faststart "out/${SLUG}.mp4"
 echo "pronto: out/${SLUG}.mp4"

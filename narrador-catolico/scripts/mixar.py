@@ -51,6 +51,12 @@ VOZ_FILTROS_ESTUDIO = (
     "acompressor=threshold=-24dB:ratio=2.5:attack=8:release=160:makeup=1.5,"
     "acompressor=threshold=-14dB:ratio=6:attack=1:release=60:knee=3"
 )
+# voz de locutor já pronta (scripts/voz_locutor.py: EQ de rádio, de-esser, nivelador, expansor e compressor):
+# aqui só o passa-altas e um limitador de segurança; mais compressão em cima achataria a voz
+VOZ_FILTROS_LOCUTOR = (
+    "highpass=f=70:poles=2,"
+    "alimiter=limit=0.95:attack=2:release=50:level=false"
+)
 SFX_MUSICAIS = {"vinheta-final": 6.0, "vinheta-final-cantada": 6.0, "vinheta-narrador": 14.0, "vinheta-amen": 14.0, "licenciado-turn-down-for-what": 14.0}  # a vinheta toca depois da última fala
 
 
@@ -118,8 +124,10 @@ def main():
          if isinstance(d, dict) and "cenas" in d and "slug" in d),
         {},
     )
-    estudio = roteiro.get("audio", {}).get("voz") == "estudio"
-    print("cadeia de voz:", "estúdio (voz pré-tratada)" if estudio else "padrão")
+    modo_voz = roteiro.get("audio", {}).get("voz")
+    estudio = modo_voz in ("estudio", "locutor")
+    cadeia_pre = VOZ_FILTROS_LOCUTOR if modo_voz == "locutor" else VOZ_FILTROS_ESTUDIO
+    print("cadeia de voz:", {"locutor": "locutor (voz pronta de scripts/voz_locutor.py)", "estudio": "estúdio (voz pré-tratada)"}.get(modo_voz, "padrão"))
     taxa_bruta, bruta = wavfile.read(RAIZ / "assets" / linha["narracao"]["arquivo"])
     bruta = bruta.astype(np.float64) / (32768.0 if bruta.dtype == np.int16 else 1.0)
     pre_ganho = -20.0 - pyln.Meter(taxa_bruta).integrated_loudness(bruta)
@@ -128,7 +136,7 @@ def main():
         subprocess.run(
             [
                 "ffmpeg", "-v", "error", "-y", "-i", str(RAIZ / "assets" / linha["narracao"]["arquivo"]),
-                "-af", f"volume={pre_ganho:.2f}dB," + VOZ_FILTROS_ESTUDIO if estudio
+                "-af", f"volume={pre_ganho:.2f}dB," + cadeia_pre if estudio
                 else VOZ_FILTROS.replace("highpass=f=85:poles=2,highpass", f"volume={pre_ganho:.2f}dB,highpass=f=85:poles=2,highpass", 1),
                 "-ar", str(SR), "-ac", "1", "-c:a", "pcm_s16le", str(tratada),
             ],
