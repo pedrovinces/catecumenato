@@ -8,6 +8,7 @@ Uso:
   python3 -I scripts/drive_sync.py ep04 --audio          # assets/audio/ep04/*.m4a (gravações originais) → "Áudio bruto"
   python3 -I scripts/drive_sync.py ep04 --storyboard     # PDFs do storyboard → pasta do episódio
   python3 -I scripts/drive_sync.py ep04 --legenda        # legenda do Instagram (docs/<cod>-legenda-instagram.md) → .txt na pasta
+  python3 -I scripts/drive_sync.py ep04 --capa           # capas (out/<slug>-capa.png, -capa-4x5.jpg, -capa-3x4.jpg) → pasta do vídeo
   python3 -I scripts/drive_sync.py ep04 --tudo
 
 - Destinos em roteiro/drive-pastas.json. As subpastas são achadas pelo nome ou criadas.
@@ -15,6 +16,8 @@ Uso:
   então no Drive fica sempre apenas a última versão.
 - Vídeo final: nome "<rotulo> - <título> - vídeo final.mp4". Uma cópia antiga com o nome do arquivo de saída
   (<slug>.mp4, como as que o autor subiu à mão) vai para a lixeira do Drive depois que a versão nova sobe.
+- Capas (geradas por scripts/capa.ts): "<rotulo> - Capa (Reels 1080x1920).png", "... - Capa (grade 4x5).jpg" e
+  "... - Capa (grade 3x4).jpg", na pasta do vídeo.
 - Sem credencial do Drive nesta sessão (DRIVE_PONTE), avisa e sai sem erro: o render não falha por isso.
 """
 import hashlib
@@ -81,6 +84,21 @@ def sincronizar(s: Sessao, arquivos: list[tuple[pathlib.Path, str]], pasta: str,
     return enviados, iguais
 
 
+def roteiro(cod: str) -> dict:
+    """O roteiro do episódio é o JSON que tem "cenas" e "slug" (os outros <cod>-*.json são planos, clipes, tempos)."""
+    for p in sorted((RAIZ / "roteiro").glob(f"{cod}-*.json")):
+        try:
+            d = json.loads(p.read_text(encoding="utf-8"))
+        except ValueError:
+            continue
+        if isinstance(d, dict) and "cenas" in d and "slug" in d:
+            return d
+    sys.exit(f"roteiro de {cod} não encontrado")
+
+
+CAPAS = (("-capa.png", "Capa (Reels 1080x1920).png"), ("-capa-4x5.jpg", "Capa (grade 4x5).jpg"), ("-capa-3x4.jpg", "Capa (grade 3x4).jpg"))
+
+
 def main():
     args = sys.argv[1:]
     if not args or args[0].startswith("--"):
@@ -99,8 +117,7 @@ def main():
         return
 
     if tudo or "--video" in opcoes:
-        rot = next(json.loads(p.read_text(encoding="utf-8")) for p in sorted((RAIZ / "roteiro").glob(f"{cod}-*.json"))
-                   if '"slug"' in p.read_text(encoding="utf-8")[:4000] and '"cenas"' in p.read_text(encoding="utf-8"))
+        rot = roteiro(cod)
         video = RAIZ / "out" / f"{rot['slug']}.mp4"
         if video.exists():
             nome = f"{m['rotulo']} - {rot['titulo']} - vídeo final.mp4"
@@ -132,6 +149,16 @@ def main():
                     txt.parent.mkdir(exist_ok=True)
                     txt.write_text(texto, encoding="utf-8")
                     sincronizar(s, [(txt, f"{m['rotulo']} - Legenda do Instagram.txt")], m["pasta"], "legenda")
+
+    if tudo or "--capa" in opcoes:
+        slug = roteiro(cod)["slug"]
+        arqs = [(RAIZ / "out" / f"{slug}{suf}", f"{m['rotulo']} - {nome}") for suf, nome in CAPAS]
+        faltam = [a.name for a, _ in arqs if not a.exists()]
+        if faltam:
+            print(f"capa: faltam {', '.join(faltam)} (rode: npx tsx scripts/capa.ts {cod})")
+        arqs = [(a, n) for a, n in arqs if a.exists()]
+        if arqs:
+            sincronizar(s, arqs, m["pasta"], "capa")
 
     if tudo or "--storyboard" in opcoes:
         arqs = [(RAIZ / k, v) for k, v in m.get("storyboard", {}).items() if (RAIZ / k).exists()]

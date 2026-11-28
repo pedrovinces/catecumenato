@@ -23,6 +23,10 @@ que compara o MD5 e só envia o que mudou; destinos em `roteiro/drive-pastas.jso
   `--legenda` gera o .txt e envia para a pasta do vídeo como `<rotulo> - Legenda do Instagram.txt`; recusa o envio se
   a última linha não tiver 5 hashtags. O `final.sh` já chama `--video --legenda`; se a legenda mudar sem render, rodar
   `--legenda`.
+- Capa do vídeo (pedido do autor, 28/11): todo vídeo tem capa no Drive. O `final.sh` roda `npx tsx scripts/capa.ts <cod>`
+  depois do vídeo e envia com `--capa`: `<rotulo> - Capa (Reels 1080x1920).png`, `<rotulo> - Capa (grade 4x5).jpg` e
+  `<rotulo> - Capa (grade 3x4).jpg`, na pasta do vídeo, substituindo as anteriores. Os dados vêm de `"capa"` no roteiro
+  (titulo, episodio, imagem, enquadre, cores); mudou a capa sem render, rodar `capa.ts` e depois `--capa`.
 - Storyboard: depois de gerar os PDFs, rodar `--storyboard`. Narração com rubricas (documento Google): atualizar
   pelo conector sempre que o texto mudar.
 - Episódio novo: criar a pasta (`drive_enviar.py pasta "Episódio NN - Tema"`) e acrescentar a entrada no mapa.
@@ -56,6 +60,8 @@ Organização (seguir o padrão que o autor criou):
   nos nomes de arquivo, `Ep. 03 (Parte 2) - ...`.
 - Dentro de cada pasta (do episódio, ou de cada parte):
   - `Ep. NN - <Título> - vídeo final.mp4`: o arquivo final na mais alta qualidade (a renderização original de `out/`).
+  - `Ep. NN - <Título> - versão leve (celular).mp4`, `Ep. NN - Legenda do Instagram.txt` e as três capas
+    (`Ep. NN - Capa (Reels 1080x1920).png`, `(grade 4x5).jpg`, `(grade 3x4).jpg`).
   - `Ep. NN - Storyboard (celular).pdf` e `Ep. NN - Storyboard (A4).pdf`: o storyboard com tudo.
   - `Ep. NN - Narração com rubricas`: documento Google com o texto da narração, rubricas e pausas.
   - Subpastas com os arquivos brutos (pedido do autor): `Imagens (Canva)` (PNGs de cena em resolução cheia e

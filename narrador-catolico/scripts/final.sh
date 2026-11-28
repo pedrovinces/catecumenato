@@ -34,5 +34,7 @@ echo "pronto: out/${SLUG}.mp4"
 # versão leve para o celular (720p), sempre refeita a partir da final
 ffmpeg -v error -y -i "out/${SLUG}.mp4" -c:v libx264 -preset medium -crf 26 -vf scale=720:1280 -c:a aac -b:a 128k -movflags +faststart "out/${SLUG}-leve.mp4"
 echo "versão leve: out/${SLUG}-leve.mp4"
+# capa do vídeo (Reels 1080x1920 e os recortes 4x5 e 3x4 da grade), refeita a cada render com os dados de "capa" do roteiro
+npx tsx scripts/capa.ts "$COD" || echo "aviso: a capa não foi gerada; rode: npx tsx scripts/capa.ts $COD"
 # entrega automática no Drive (pedido do autor): a versão nova substitui a anterior; sem credencial, só avisa
-python3 -I scripts/drive_sync.py "$COD" --video --legenda || echo "aviso: o envio ao Drive falhou; rode: python3 -I scripts/drive_sync.py $COD --video"
+python3 -I scripts/drive_sync.py "$COD" --video --legenda --capa || echo "aviso: o envio ao Drive falhou; rode: python3 -I scripts/drive_sync.py $COD --video --legenda --capa"
