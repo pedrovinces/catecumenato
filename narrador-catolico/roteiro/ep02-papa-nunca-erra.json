@@ -15,11 +15,13 @@
     "cores": []
   },
   "audio": {
-    "narracao": "audio/ep02/narracao-v3-1.2x.wav",
-    "original": "audio/ep02/narracao-v3.wav",
+    "narracao": "audio/ep02/narracao-ia-1.2x.wav",
+    "original": "audio/ep02/narracao-ia.wav",
     "guia": "audio/ep02/narracao-guia-v2.wav",
     "trilha": "audio/ep02/fundo.wav",
-    "voz": "estudio"
+    "voz": "estudio",
+    "narracao_anterior": "audio/ep02/narracao-v3-1.2x.wav",
+    "original_anterior": "audio/ep02/narracao-v3.wav"
   },
   "legenda": {
     "destaque": "exata",
