@@ -66,7 +66,7 @@ export const Roteiro = z.object({
     guia: z.string().optional(),
     trilha: z.string().optional(),
     original: z.string().optional(), // narração em 1x (scripts/acelerar.py parte dela)
-    voz: z.enum(["padrao", "estudio"]).optional(), // "estudio": voz já tratada por scripts/voz_estudio.py
+    voz: z.enum(["padrao", "estudio", "locutor"]).optional(), // "estudio": voz_estudio.py; "locutor": voz_locutor.py (voz pronta)
   }),
   legenda: z
     .object({
