@@ -29,6 +29,13 @@ que compara o MD5 e só envia o que mudou; destinos em `roteiro/drive-pastas.jso
 - Sem DRIVE_PONTE na sessão, o script só avisa. Gravações até ~2,9 MB vão pelo conector; o resto, dizer ao autor no
   fim da tarefa o que ficou pendente e por quê.
 
+### Canal do YouTube
+
+Pasta `Canal do YouTube` na raiz do projeto (id `1cRrX-EaSDwGxi8pxYVhgrn7rU7f60ThO`): capa 2560 × 1440, imagem de perfil
+800 × 800, marca-d'água 150 × 150 e a descrição com as palavras-chave. Fontes em `src/marca/CanalYoutube.tsx` e
+`docs/youtube-canal.md`; cópias em `marca/youtube/`. Sem personagens nem elenco nessas peças (pedido do autor).
+Mudou alguma? Renderizar de novo e reenviar com o mesmo nome (substitui).
+
 ### Organização
 
 Sempre que um vídeo e o seu storyboard ficarem prontos, enviar para a pasta do projeto no Drive:

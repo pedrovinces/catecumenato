@@ -6,6 +6,7 @@ import { resolverPlanos } from "./filme/planos";
 import { Capa, type PropsCapa } from "./filme/Capa";
 import { PranchaMarca } from "./marca/PranchaMarca";
 import { MarcaAvatar, MarcaEmpilhada, MarcaHorizontal, MarcaPerfil, MarcaSimbolo } from "./marca/Exportar";
+import { AvatarYoutube, BannerYoutube, MarcaDagua } from "./marca/CanalYoutube";
 import clipes from "./clipes-disponiveis.json";
 import { EPISODIOS } from "./episodios";
 import { resolverLinha, FPS, LARGURA, ALTURA } from "./lib/linha-do-tempo";
@@ -60,6 +61,9 @@ export const Raiz: React.FC = () => (
     <Still id="MarcaHorizontal" component={MarcaHorizontal} width={2400} height={800} defaultProps={{ claro: false }} />
     <Still id="MarcaEmpilhada" component={MarcaEmpilhada} width={1600} height={1600} defaultProps={{ claro: false }} />
     <Still id="MarcaSimbolo" component={MarcaSimbolo} width={1024} height={1024} defaultProps={{ cor: "#E9B949" }} />
+    <Still id="BannerYoutube" component={BannerYoutube} width={2560} height={1440} />
+    <Still id="AvatarYoutube" component={AvatarYoutube} width={800} height={800} />
+    <Still id="MarcaDagua" component={MarcaDagua} width={600} height={600} />
     <Still id="Logos" component={PranchaLogos} width={1080} height={1920} />
     <Still id="Estilo" component={QuadrosEstilo} width={1080} height={1920} defaultProps={{ quadro: 1 } as PropsEstilo} />
     <Still id="TestePadre" component={TestePadre} width={1080} height={1920} />
