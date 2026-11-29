@@ -1,4 +1,4 @@
-# Ep. 04 · Natal · "O motivo de tudo isso" · roteiro de narração (RASCUNHO 1)
+# Ep. 04 · Natal · "O motivo de tudo isso" · roteiro de narração (RASCUNHO 2)
 
 No repositório este episódio usa o código ep05; para o autor e no Drive ele é o Ep. 04.
 
@@ -8,12 +8,15 @@ veio a passeio, e a cruz não foi acidente de percurso; e a união hipostática,
 Chamado final pedido pelo autor, antes do bordão: lembrar o verdadeiro motivo de tudo isso diante do presépio e da
 família no Natal.
 
-Personagens (a confirmar): o casal homenageado (ESPOSA e MARIDO; nomes a definir), donos da casa onde a história
-acontece. O bordão final fica com o casal junto (mão no peito, depois os dois apontam), como homenagem.
+Personagens: a história se passa na casa do Lucas, com a mãe dele. O casal (esposa D e marido G, em
+roteiro/elenco-casal.json) entra como coadjuvante, no papel dos padrinhos do Lucas, sem nome na narração (pedido do
+autor, 29/11: personagens periféricos, como a Tia ou a mãe do Lucas). Eles aparecem chegando para a ceia e, no fim,
+em volta do presépio com a família. Continuidade: no batismo do Lucas (ep. 3, parte 1) já havia padrinhos ao fundo.
+Bordão final: o Lucas ou o Padre (a definir).
 
 Na tela (planejado):
-- Abertura: sala de Natal do casal, pisca-pisca, panetone, sorteio do amigo secreto; a caixa "PRESÉPIO" esquecida
-  no fundo do armário (zoom). Balão: "E O ANIVERSARIANTE?".
+- Abertura: a sala da casa do Lucas no Natal, pisca-pisca, panetone; os padrinhos chegam à porta com presentes do
+  amigo secreto; a caixa "PRESÉPIO" esquecida no fundo do armário (zoom). Balão: "E O ANIVERSARIANTE?".
 - "A passeio": placa de estrada "ACIDENTE DE PERCURSO?" que ganha um X vermelho. Carimbos JO 10,18 e JO 12,27.
 - CATECISMO 607 em destaque: "sua Paixão redentora é a razão de ser de sua Encarnação".
 - A missão em dois passos: 1 PREGAR O REINO (MC 1,15 · CATECISMO 541) · 2 SALVAR PELA PAIXÃO, com uma porta
@@ -23,7 +26,8 @@ Na tela (planejado):
   CONCÍLIO DE CALCEDÔNIA, 451 · CATECISMO 467.
 - Passagem da manjedoura para a cruz (a sombra da manjedoura vira a cruz), com CATECISMO 544 ("desde a manjedoura
   até a cruz").
-- Fechamento: o casal tira o presépio da caixa e põe o Menino no centro; a família reunida em volta.
+- Fechamento: o Lucas e a mãe tiram o presépio da caixa e põem o Menino no centro; os padrinhos e a família em
+  volta.
 
 Conferido no Catecismo da Igreja Católica enviado pelo autor (PDF, edição em português):
 - 456: o Credo: "por nós, homens, e para nossa salvação, desceu dos céus e se encarnou".
@@ -50,8 +54,8 @@ Ritmo natural, como nos episódios anteriores (depois eu acelero).
 
 [ABERTURA]
 (tom: contando um causo, divertido)
-Véspera de Natal na casa da [ESPOSA] e do [MARIDO]. [pausa]
-Panetone na mesa, [pausa] pisca-pisca piscando, [pausa] amigo secreto sorteado… [pausa]
+Véspera de Natal na casa do Lucas. [pausa]
+Panetone na mesa, [pausa] pisca-pisca piscando, [pausa] os padrinhos chegando para o amigo secreto… [pausa]
 (seco) e o aniversariante guardado numa caixa, [pausa] no fundo do armário. [pausa]
 (cúmplice) Pois é. [pausa] O presépio. [pausa]
 (curioso) Você sabe por que o Verbo se fez carne e habitou entre nós?
@@ -85,7 +89,7 @@ Da manjedoura até a cruz, [pausa] é o mesmo Jesus.
 
 [FECHAMENTO]
 (tom: conclusão, sorriso na voz)
-Na casa da [ESPOSA] e do [MARIDO], [pausa] o presépio saiu da caixa [pausa] e o Menino ganhou o lugar do meio. [pausa]
+Na casa do Lucas, [pausa] o presépio saiu da caixa [pausa] e o Menino ganhou o lugar do meio. [pausa]
 Moral da história: [pausa] aquele menino nasceu com a cruz no horizonte, [pausa] (caloroso) para abrir o Céu para você. [pausa]
 Da próxima vez que você olhar para um presépio, [pausa] ou se reunir com a sua família no Natal, [pausa]
 lembre o verdadeiro motivo de tudo isso. [pausa longa]
@@ -94,5 +98,5 @@ lembre o verdadeiro motivo de tudo isso. [pausa longa]
 
 Duração estimada: cerca de 1:45 com o logo (perto de 330 palavras, no ritmo dos episódios anteriores).
 
-Decisões pendentes do autor: abordagem (missão + união hipostática, como aqui, ou um dos dois sozinho); casal
-como protagonista e nomes; par de personagens do casal (sugestão: esposa D + marido G, em roteiro/elenco-casal.json).
+Decisões pendentes do autor: abordagem (missão + união hipostática, como aqui, ou um dos dois sozinho); posição do
+chamado final (aqui, antes do bordão); papel do casal (aqui, padrinhos do Lucas); quem diz o bordão (Lucas ou Padre).
