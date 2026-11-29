@@ -101,7 +101,16 @@
     "teatro-formacao": {
       "media": "MAHcVR-q9G4",
       "pagina": 34,
-      "nota": "Patrícia (passador) e Leonardo (microfone) em frente ao palco do teatro da paróquia; telão em branco para o texto entrar no Remotion; braços e mãos conferidos"
+      "nota": "Patrícia (passador) e Leonardo (microfone) em frente ao palco do teatro da paróquia; telão em branco para o texto entrar no Remotion; braços e mãos conferidos · SUBSTITUÍDA pela v2 (o teatro não batia com a foto: saiu com parede de tijolo)"
+    },
+    "teatro-formacao-v2": {
+      "media": "MAHcVd0pfxo",
+      "pagina": 35,
+      "nota": "teatro igual ao da foto (teto, telão de moldura preta, cortinas cinza, pedestal de microfone, Nossa Senhora com anjinhos, piano, paredes terracota); Leonardo de óculos; braços e mãos conferidos"
     }
+  },
+  "cenario_teatro": {
+    "media": "MAHcVb-CGK4",
+    "nota": "recorte da foto da formação enviada pelo autor, com palestrante e plateia desfocados e o slide apagado; a foto original fica fora do git e do Canva"
   }
 }
