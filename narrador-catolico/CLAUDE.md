@@ -108,7 +108,8 @@ forte de 1,5 a 3 kHz na narração. O script fica no repositório só como regis
   aprovada; o mixar.py continua com a cadeia "estudio". Roda na CPU (~5x o tempo do áudio); a duração sai idêntica.
   Fluxo: voz_ia.py → `bash scripts/final.sh <cod> --so-audio --sem-drive` → mandar a versão leve para o autor
   aprovar → só então `python3 -I scripts/drive_sync.py <cod> --video`. Instalação das dependências no topo do script.
-  Aprovado e entregue em 29/11 no ep. 2 e nas duas partes do ep. 3 (vídeos final e leve no Drive).
+  Em uso no ep. 2 (aprovado e entregue em 29/11). No ep. 3 (partes 1 e 2) o autor reviu e pediu a narração
+  anterior: voltou para narracao-1.3x.wav no mesmo dia. Não presumir que a IA serve para todo episódio: ouvir antes.
 - Para refazer só o som de um vídeo pronto, sem renderizar a imagem: `bash scripts/final.sh <cod> --so-audio`.
 
 ## Skills de vídeo e design instaladas (29/11): HyperFrames, Remotion, Impeccable, Taste Skill
