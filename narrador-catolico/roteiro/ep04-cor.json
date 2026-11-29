@@ -1,8 +1,8 @@
 {
  "_comentario": "Mede a cor de cada plano (clipe do fal.ai ou imagem do Canva) e calcula a correção que o leva à média do episódio.",
  "grade": {
-  "contrast": 1.06,
-  "vibrance": 0.12
+  "contrast": 1.0,
+  "vibrance": 0.0
  },
  "mediana": {
   "y": 0.27007995034283516,
@@ -162,7 +162,7 @@
   "s15-tribunal": {
    "exposure": -0.055,
    "temperature": 0.12,
-   "saturation": 1.1,
+   "saturation": 1.04,
    "grupo": 5,
    "medido": {
     "y": 0.2494,
@@ -184,7 +184,7 @@
   "s17-fila-enorme": {
    "exposure": -0.148,
    "temperature": 0.055,
-   "saturation": 1.047,
+   "saturation": 1.04,
    "grupo": 6,
    "medido": {
     "y": 0.4336,
@@ -272,7 +272,7 @@
   "s27-fatima-ouvido": {
    "exposure": -0.142,
    "temperature": 0.12,
-   "saturation": 1.086,
+   "saturation": 1.04,
    "grupo": 10,
    "medido": {
     "y": 0.3072,
@@ -294,7 +294,7 @@
   "s29-escadaria": {
    "exposure": -0.2,
    "temperature": 0.12,
-   "saturation": 1.049,
+   "saturation": 1.04,
    "grupo": 11,
    "medido": {
     "y": 0.4476,
