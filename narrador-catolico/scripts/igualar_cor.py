@@ -9,8 +9,8 @@ quadros amostrados a 2 por segundo. Só se igualam planos do MESMO cenário: pla
 <cod>-planos.json) cuja paleta (histograma de matiz x saturação) se parece (interseção >= 0,6) formam um grupo, e
 cada um vai para a mediana do grupo. Plano de cenário único não muda: o clima de cada lugar é escolha (noite azul no
 quarto, dourado no Éden, pergaminho) e fica. A "cena" do roteiro não serve para isso, porque mistura lugares.
-Correção parcial (70% do caminho) e limitada (±0,2 stop, temperatura ±0,12, saturação 0,9 a 1,1; grupo = paleta parecida com a média do grupo e brilho a menos de 0,6 stop). Por cima, o
-Filme aplica a todos a mesma graduação leve (GRADE abaixo, também gravada no JSON).
+Correção parcial (70% do caminho) e limitada (±0,2 stop, temperatura ±0,12, saturação final 0,9 a 1,04 do original, medida; grupo = paleta parecida com a média do grupo e brilho a menos de 0,6 stop). Não há graduação
+global por cima (GRADE neutra, gravada no JSON): o autor achou o padre saturado com contraste e vibrance.
 Saída: roteiro/<cod>-cor.json e cópias corrigidas em assets/cor/<cod>/ (clipe .mp4 ou imagem .png, fora do git),
 que o Filme usa com a opção "acabamento". A correção é feita aqui com filtros do ffmpeg (exposure, colortemperature,
 eq, vibrance) e não com o colorCorrection() do @remotion/effects: sem placa de vídeo, o WebGL do Chromium roda em
@@ -28,8 +28,8 @@ import numpy as np
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 
 
-def quadros(caminho: pathlib.Path, video: bool) -> np.ndarray:
-    filtro = "fps=2,scale=160:-2" if video else "scale=160:-2"
+def quadros(caminho: pathlib.Path, video: bool, extra: str = "") -> np.ndarray:
+    filtro = ("fps=2,scale=160:-2" if video else "scale=160:-2") + (f",{extra}" if extra and extra != "null" else "")
     bruto = subprocess.run(["ffmpeg", "-v", "error", "-i", str(caminho), "-vf", filtro, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
                            capture_output=True, check=True).stdout
     sonda = subprocess.run(["ffmpeg", "-v", "error", "-i", str(caminho), "-vf", filtro, "-frames:v", "1", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
@@ -57,6 +57,11 @@ def filtro_ffmpeg(a: dict) -> str:
     if GRADE["vibrance"]:
         partes.append(f"vibrance=intensity={GRADE['vibrance']}")
     return ",".join(partes) or "null"
+
+
+def origem_plano(cod: str, pid: str) -> tuple[pathlib.Path, bool]:
+    v = RAIZ / "assets" / "video" / cod / f"{pid}.mp4"
+    return (v, True) if v.exists() else (RAIZ / "assets" / "img" / cod / f"{pid}.png", False)
 
 
 def gerar_copia(cod: str, pid: str, a: dict) -> None:
@@ -138,9 +143,21 @@ def main():
         exp = float(np.clip(0.7 * np.log2(ref["y"] / max(m["y"], 1e-3)), -0.2, 0.2))
         temp = float(np.clip(0.7 * (ref["calor"] - m["calor"]) * 2.5, -0.12, 0.12))
         sat = float(np.clip(1 + 0.7 * (ref["sat"] / max(m["sat"], 1e-3) - 1), 0.9, 1.04))
-        cor[pid] = {"exposure": round(exp, 3), "temperature": round(temp, 3), "saturation": round(sat, 3),
-                    "grupo": g, "medido": {k: round(m[k], 4) for k in ("y", "calor", "sat")}}
-        print(f"grupo {g:2d} {pid:26s} Y {m['y']:.3f} calor {m['calor']:+.3f} sat {m['sat']:.3f} → exp {exp:+.2f} temp {temp:+.2f} sat ×{sat:.2f}")
+        # O colortemperature também satura (esquentar 0,12 somava até +15%): a saturação do eq é calibrada medindo o
+        # resultado real nos quadros amostrados, para o plano final ficar em sat × o original (nunca acima de +4%).
+        a = {"exposure": round(exp, 3), "temperature": round(temp, 3), "saturation": round(sat, 3)}
+        alvo, final = m["sat"] * sat, m["sat"]
+        if filtro_ffmpeg(a) != "null":
+            fonte, video = origem_plano(cod, pid)
+            for _ in range(4):
+                final = medir(quadros(fonte, video, filtro_ffmpeg(a)))["sat"]
+                if abs(final / alvo - 1) < 0.01:
+                    break
+                a["saturation"] = round(float(np.clip(a["saturation"] * alvo / max(final, 1e-3), 0.6, 1.1)), 3)
+        cor[pid] = {**a, "satAlvo": round(sat, 3), "grupo": g, "medido": {k: round(m[k], 4) for k in ("y", "calor", "sat")},
+                    "satFinal": round(final, 4)}
+        print(f"grupo {g:2d} {pid:26s} Y {m['y']:.3f} calor {m['calor']:+.3f} sat {m['sat']:.3f} → exp {exp:+.2f} temp {temp:+.2f}"
+              f" sat ×{sat:.2f} (eq {a['saturation']:.3f}; medido {final / m['sat']:.3f})")
     for pid, a in cor.items():
         gerar_copia(cod, pid, a)
     print(f"cópias corrigidas: assets/cor/{cod}/ ({len(cor)} arquivos)")
