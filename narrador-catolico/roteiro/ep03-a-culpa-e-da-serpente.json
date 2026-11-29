@@ -16,13 +16,11 @@
     "cores": []
   },
   "audio": {
-    "narracao": "audio/ep03/narracao-ia-1.3x.wav",
-    "original": "audio/ep03/narracao-ia.wav",
+    "narracao": "audio/ep03/narracao-1.3x.wav",
+    "original": "audio/ep03/narracao.wav",
     "guia": "audio/ep03/narracao-guia.wav",
     "trilha": "audio/ep03/fundo.wav",
-    "voz": "estudio",
-    "narracao_anterior": "audio/ep03/narracao-1.3x.wav",
-    "original_anterior": "audio/ep03/narracao.wav"
+    "voz": "estudio"
   },
   "legenda": {
     "destaque": "exata",
