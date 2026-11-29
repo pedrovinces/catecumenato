@@ -477,7 +477,7 @@
           "evento": "continua"
         },
         {
-          "palavra": "também",
+          "palavra": "E agora",
           "evento": "congela",
           "duracao": 7.5,
           "semLimite": true

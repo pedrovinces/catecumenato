@@ -1,8 +1,8 @@
 {
  "_comentario": "Mede a cor de cada plano (clipe do fal.ai ou imagem do Canva) e calcula a correção que o leva à média do episódio.",
  "grade": {
-  "contrast": 1.06,
-  "vibrance": 0.12
+  "contrast": 1.0,
+  "vibrance": 0.0
  },
  "mediana": {
   "y": 0.30858744323046117,
@@ -97,7 +97,7 @@
   "s03-copo": {
    "exposure": 0.036,
    "temperature": 0.078,
-   "saturation": 1.056,
+   "saturation": 1.04,
    "grupo": 0,
    "medido": {
     "y": 0.338,
@@ -141,7 +141,7 @@
   "s08-biblia": {
    "exposure": 0.154,
    "temperature": 0.047,
-   "saturation": 1.093,
+   "saturation": 1.04,
    "grupo": 3,
    "medido": {
     "y": 0.2445,
@@ -163,7 +163,7 @@
   "s10-serpente-ombro": {
    "exposure": 0.047,
    "temperature": 0.013,
-   "saturation": 1.047,
+   "saturation": 1.04,
    "grupo": 4,
    "medido": {
     "y": 0.1981,
@@ -317,7 +317,7 @@
   "s26-fila": {
    "exposure": -0.003,
    "temperature": 0.12,
-   "saturation": 1.09,
+   "saturation": 1.04,
    "grupo": 16,
    "medido": {
     "y": 0.3788,

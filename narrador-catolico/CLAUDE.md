@@ -92,6 +92,8 @@ Como enviar: `python3 -I scripts/drive_enviar.py` (upload retomável, sem limite
 Português; sem travessões; sem as palavras proibidas listadas nas preferências do autor. O bordão
 "E foi assim que eu aprendi. E agora você também." é sempre a última frase; qualquer chamada para o próximo
 episódio vem antes dele.
+O congelamento final começa em "E agora" (não em "também"): quando o narrador diz "você", a imagem já está
+parada (pedido do autor, 29/11, nos ep. 2 e 3).
 
 ## Voz: o padrão continua o de antes (voz_estudio.py + cadeia "estudio" do mixar.py)
 

@@ -19,6 +19,7 @@ na medida de "calor"; o ajuste de -0,2 a +0,2 vira 6500 K ∓ ~1800 K.
 """
 import json
 import pathlib
+import shutil
 import subprocess
 import sys
 
@@ -38,25 +39,40 @@ def quadros(caminho: pathlib.Path, video: bool) -> np.ndarray:
     return np.frombuffer(bruto, np.uint8).reshape(-1, h, w, 3).astype(np.float64) / 255.0
 
 
-GRADE = {"contrast": 1.06, "vibrance": 0.12}
+# Sem contraste nem vibrance globais: em plano escuro, contrast 1,03 subia a saturação em 7% e vibrance 0,12 em mais 10%
+# (o autor achou o padre do ep03 "muito saturado"). Cada filtro entra apenas quando o plano precisa dele; o plano
+# que já está na média do episódio fica idêntico ao original (cópia direta, sem recodificar).
+GRADE = {"contrast": 1.0, "vibrance": 0.0}
 
 
 def filtro_ffmpeg(a: dict) -> str:
-    kelvin = int(np.clip(6500 - a["temperature"] / 2.5 / 0.044 * 1000, 4500, 8500))
-    return (f"exposure=exposure={a['exposure']:.3f},colortemperature=temperature={kelvin}:pl=1,"
-            f"eq=contrast={GRADE['contrast']}:saturation={a['saturation']:.3f},vibrance=intensity={GRADE['vibrance']}")
+    partes = []
+    if abs(a["exposure"]) >= 0.005:
+        partes.append(f"exposure=exposure={a['exposure']:.3f}")
+    if abs(a["temperature"]) >= 0.005:
+        kelvin = int(np.clip(6500 - a["temperature"] / 2.5 / 0.044 * 1000, 4500, 8500))
+        partes.append(f"colortemperature=temperature={kelvin}:pl=1")
+    if abs(GRADE["contrast"] - 1) >= 0.005 or abs(a["saturation"] - 1) >= 0.005:
+        partes.append(f"eq=contrast={GRADE['contrast']}:saturation={a['saturation']:.3f}")
+    if GRADE["vibrance"]:
+        partes.append(f"vibrance=intensity={GRADE['vibrance']}")
+    return ",".join(partes) or "null"
 
 
 def gerar_copia(cod: str, pid: str, a: dict) -> None:
     pasta = RAIZ / "assets" / "cor" / cod
     pasta.mkdir(parents=True, exist_ok=True)
     v = RAIZ / "assets" / "video" / cod / f"{pid}.mp4"
-    if v.exists():
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(v), "-vf", filtro_ffmpeg(a), "-an", "-c:v", "libx264", "-crf", "14",
-                        "-preset", "medium", "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(pasta / f"{pid}.mp4")], check=True)
+    filtro = filtro_ffmpeg(a)
+    origem = v if v.exists() else RAIZ / "assets" / "img" / cod / f"{pid}.png"
+    destino = pasta / origem.name
+    if filtro == "null":
+        shutil.copyfile(origem, destino)
+    elif v.exists():
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(v), "-vf", filtro, "-an", "-c:v", "libx264", "-crf", "14",
+                        "-preset", "medium", "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(destino)], check=True)
     else:
-        i = RAIZ / "assets" / "img" / cod / f"{pid}.png"
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(i), "-vf", filtro_ffmpeg(a), str(pasta / f"{pid}.png")], check=True)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(origem), "-vf", filtro, str(destino)], check=True)
 
 
 def paleta(px: np.ndarray) -> np.ndarray:
@@ -121,7 +137,7 @@ def main():
         ref = med_grupo[g] if len(grupos[g]) > 1 else m
         exp = float(np.clip(0.7 * np.log2(ref["y"] / max(m["y"], 1e-3)), -0.2, 0.2))
         temp = float(np.clip(0.7 * (ref["calor"] - m["calor"]) * 2.5, -0.12, 0.12))
-        sat = float(np.clip(1 + 0.7 * (ref["sat"] / max(m["sat"], 1e-3) - 1), 0.9, 1.1))
+        sat = float(np.clip(1 + 0.7 * (ref["sat"] / max(m["sat"], 1e-3) - 1), 0.9, 1.04))
         cor[pid] = {"exposure": round(exp, 3), "temperature": round(temp, 3), "saturation": round(sat, 3),
                     "grupo": g, "medido": {k: round(m[k], 4) for k in ("y", "calor", "sat")}}
         print(f"grupo {g:2d} {pid:26s} Y {m['y']:.3f} calor {m['calor']:+.3f} sat {m['sat']:.3f} → exp {exp:+.2f} temp {temp:+.2f} sat ×{sat:.2f}")

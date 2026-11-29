@@ -1,8 +1,8 @@
 {
  "_comentario": "Mede a cor de cada plano (clipe do fal.ai ou imagem do Canva) e calcula a correção que o leva à média do episódio.",
  "grade": {
-  "contrast": 1.06,
-  "vibrance": 0.12
+  "contrast": 1.0,
+  "vibrance": 0.0
  },
  "mediana": {
   "y": 0.42552229379113726,
@@ -254,7 +254,7 @@
   "s17-pedro-rocha": {
    "exposure": -0.078,
    "temperature": 0.12,
-   "saturation": 1.1,
+   "saturation": 1.04,
    "grupo": 13,
    "medido": {
     "y": 0.466,
@@ -320,7 +320,7 @@
   "s21a-padre-digitando": {
    "exposure": 0.091,
    "temperature": 0.061,
-   "saturation": 1.069,
+   "saturation": 1.04,
    "grupo": 18,
    "medido": {
     "y": 0.2687,
