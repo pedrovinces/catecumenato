@@ -1,4 +1,4 @@
-# Ep. 04 · Natal · "O motivo de tudo isso" · roteiro de narração (RASCUNHO 4)
+# Ep. 04 · Natal · "O motivo de tudo isso" · roteiro de narração (RASCUNHO 5)
 
 No repositório este episódio usa o código ep05; para o autor e no Drive ele é o Ep. 04.
 
@@ -42,6 +42,12 @@ Na tela (planejado):
   dedo levantado e a boca aberta, sem piada.
 - Bordão: o Lucas, mão no peito e depois apontando (conferir o congelamento com scripts/conferir_congela.py).
 
+Humor (rascunho 5, autor: "e o humor?"): a graça fica nas pessoas e nos mal-entendidos, nunca na cruz, na Paixão ou
+no dogma. Piadas visuais, sem custo de narração: no "silêncio na mesa", o tio congelado com a colher de pavê a
+meio caminho da boca; na "visita de fim de ano", corte para o tio, ofendido, abraçado à travessa (balão "EU, HEIN?");
+em "união hipostática", o tio com o dedo levantado (balão "HIPO... O QUÊ?"); em "durou até servirem o pavê", o tio
+de volta, travessa erguida, e a família revirando os olhos. Piada recorrente: o pavê (abertura, missão, fecho).
+
 Cuidado de conteúdo: a união hipostática sem analogias (água com vinho, duas peças coladas e parecidas descrevem
 heresias condenadas nos n. 466 e 467); fica a fórmula da Igreja e a imagem do Menino ao lado do crucifixo.
 
@@ -74,29 +80,33 @@ Ceia de Natal na casa do Lucas. [pausa]
 Pisca-pisca piscando, [pausa] (irônico) o tio do pavê fazendo a piada inédita de todo ano… [pausa]
 quando o Lucas olha para o presépio e solta: [pausa]
 (desconfiado) "Se Jesus é Deus, [pausa] pra que virar bebê?" [pausa]
-(seco) Silêncio na mesa. [pausa]
-(cúmplice) Até que a madrinha dele, a Patrícia, largou o garfo. [pausa]
+(seco) Silêncio na mesa. [pausa] Até o tio largou o pavê. [pausa]
+(cúmplice) Aí a madrinha dele, a Patrícia, largou o garfo. [pausa]
 (leve) Detalhe: [pausa] ela e o Leonardo, o padrinho, coordenam o catecumenato da paróquia, [pausa]
-a preparação de adultos para o Batismo. [pausa] Explicar a fé é com eles mesmos.
+a preparação de adultos para o Batismo. [pausa]
+(cúmplice) O Lucas escolheu a pior mesa para fazer essa pergunta. [pausa] (sorrindo) Ou a melhor.
 
 [1. NÃO VEIO A PASSEIO]
 (tom: caloroso e firme)
 Primeiro: [pausa] Jesus não veio a passeio. [pausa]
-Veio com uma missão: [pausa] pregar e nos apresentar o Reino dos Céus, [pausa]
+(cúmplice) Não foi visita de fim de ano, [pausa] que chega, come o pavê e vai embora. [pausa]
+(firme) Veio com uma missão: [pausa] pregar e nos apresentar o Reino dos Céus, [pausa]
 e nos salvar pela sua Paixão, [pausa] abrindo para nós as portas do Céu. [pausa]
 (firme) E a cruz NÃO foi acidente de percurso. [pausa]
 Ele mesmo disse: [pausa] (devagar) "Ninguém me tira a vida, [pausa] mas eu a dou livremente." [pausa]
 (sério) O Catecismo diz com todas as letras: [pausa] a Paixão é a razão de ser da Encarnação.
 
 [2. OS QUATRO MOTIVOS · NO TEATRO DA PARÓQUIA]
-(tom: didático, enumerando)
-Na formação, eles resumem como o Catecismo, em quatro motivos: [pausa] para nos salvar, reconciliando-nos com Deus; [pausa]
+(tom: leve, depois didático, enumerando)
+(cúmplice) No catecumenato, [pausa] tem até slide. [pausa]
+(didático) São os quatro motivos que o Catecismo dá: [pausa] para nos salvar, reconciliando-nos com Deus; [pausa]
 para conhecermos o amor de Deus; [pausa] para ser o nosso modelo de santidade; [pausa]
 e para nos fazer participantes da natureza divina.
 
 [3. POR QUE BEBÊ]
 (tom: maravilhado, mais pausado)
-Aí o Leonardo pegou o Menino do presépio [pausa] e pôs ao lado do crucifixo da sala. [pausa]
+Aí o Leonardo pegou o Menino, [pausa] que esperava a meia-noite guardado na gaveta, [pausa]
+e pôs ao lado do crucifixo da sala. [pausa]
 (firme) Esse bebê é verdadeiro Deus e verdadeiro homem: [pausa] uma única Pessoa, com duas naturezas. [pausa]
 A Igreja chama isso de união hipostática. [pausa] (sorrindo) Palavra difícil, [pausa] verdade simples. [pausa]
 (sério) Deus se fez homem de verdade [pausa] para dar a vida por nós. [pausa]
@@ -105,14 +115,15 @@ Da manjedoura até a cruz, [pausa] é o mesmo Jesus.
 [FECHAMENTO]
 (tom: conclusão, sorriso na voz)
 À meia-noite, [pausa] quem pôs o Menino na manjedoura foi o Lucas. [pausa]
-(sorrindo) E o tio do pavê, [pausa] pela primeira vez, [pausa] ficou sem piada. [pausa]
+(sorrindo) E o tio do pavê, [pausa] pela primeira vez em trinta Natais, [pausa] ficou sem piada. [pausa]
+(cúmplice) Durou até servirem o pavê. [pausa]
 Moral da história: [pausa] aquele menino nasceu com a cruz no horizonte, [pausa] (caloroso) para abrir o Céu para você. [pausa]
 Da próxima vez que você olhar para um presépio, [pausa] ou se reunir com a sua família no Natal, [pausa]
 lembre o verdadeiro motivo de tudo isso. [pausa longa]
 (sorrindo) E foi assim que eu aprendi. [pausa] E agora você também.
 ```
 
-Duração estimada: cerca de 1:45 com o logo (perto de 320 palavras, no ritmo dos episódios anteriores).
+Duração estimada: cerca de 2:00 com o logo (perto de 360 palavras, no ritmo dos episódios anteriores).
 
 Decididas pelo autor (29/11): o tio do pavê fica, ironizado; missão e união hipostática juntas; o Leonardo de óculos
 na cena do teatro.
