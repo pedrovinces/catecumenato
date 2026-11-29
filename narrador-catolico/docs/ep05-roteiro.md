@@ -1,4 +1,4 @@
-# Ep. 04 · Natal · "O motivo de tudo isso" · roteiro de narração (RASCUNHO 3)
+# Ep. 04 · Natal · "O motivo de tudo isso" · roteiro de narração (RASCUNHO 4)
 
 No repositório este episódio usa o código ep05; para o autor e no Drive ele é o Ep. 04.
 
@@ -14,19 +14,26 @@ alcance). Tudo narrado; falas de personagens aparecem em balões na tela.
 Personagens:
 - Lucas (o mesmo dos ep. 3): faz a pergunta que abre o episódio e diz o bordão no fim (aprendeu na ceia).
 - A mãe do Lucas: dona da casa, ao fundo.
-- Os padrinhos do Lucas: o casal (esposa D e marido G, em roteiro/elenco-casal.json), coadjuvantes que interagem:
-  a madrinha responde à pergunta; o padrinho pega o Menino do presépio e põe ao lado do crucifixo. Sem nome na
-  narração. Continuidade: no batismo do Lucas (ep. 3, parte 1) já havia padrinhos ao fundo.
+- Os padrinhos do Lucas, Patrícia e Leonardo (o casal; esposa D e marido G, em roteiro/elenco-casal.json),
+  coadjuvantes que interagem: a Patrícia responde à pergunta; o Leonardo pega o Menino do presépio e põe ao lado
+  do crucifixo. Uma cena deles no catecumenato (pedido do autor): os dois em frente ao palco do teatro da paróquia,
+  ela com o passador de slides, ele com o microfone; é ali que aparecem os quatro motivos, no telão. Continuidade: no batismo do Lucas (ep. 3, parte 1) já havia padrinhos ao fundo.
 - O tio do pavê: personagem novo, de uma cena; faz a piada de todo ano e, no fim, fica sem piada.
 
 Na tela (planejado):
 - Abertura: mesa da ceia, pisca-pisca, panetone; o tio do pavê com a travessa (balão "É PAVÊ OU PACOMÊ?"); o
   presépio numa estante, ainda sem o Menino. O Lucas aponta o presépio: balão "SE JESUS É DEUS, PRA QUE VIRAR BEBÊ?".
 - "Silêncio na mesa": congelamento curto com record scratch (efeito da série), todos parados com o garfo no ar.
-- A madrinha larga o garfo e responde; os gráficos entram como cartelas: placa "A PASSEIO?" com X vermelho;
+- Corte para o teatro da paróquia (cenário descrito a partir da foto do autor, que NÃO vai para o Canva porque tem
+  muita gente): poltronas vermelhas, paredes cor de tijolo, teto branco com painel perfurado, telão no palco, imagem
+  de Nossa Senhora da Conceição à direita, piano de cauda preto, cortinas cinza. Os padrinhos de camiseta vermelha
+  lisa, em frente ao palco, de frente para a plateia (de costas, desfocada). No telão: "POR QUE O VERBO SE FEZ
+  CARNE?" e, adiante, os quatro motivos (o telão sai em branco na imagem; o texto entra pelo Remotion).
+- De volta à ceia, a Patrícia responde; os gráficos entram como cartelas: placa "A PASSEIO?" com X vermelho;
   JO 10,18; CATECISMO 607; a missão em dois passos, 1 PREGAR O REINO (MC 1,15 · CATECISMO 541) e 2 SALVAR PELA
-  PAIXÃO, com uma porta dourada que se abre (CATECISMO 1026); os quatro motivos numerados (CATECISMO 457 a 460).
-- O padrinho pega o Menino do presépio e o põe ao lado do crucifixo da sala; quadro "1 PESSOA · 2 NATUREZAS
+  PAIXÃO, com uma porta dourada que se abre (CATECISMO 1026); os quatro motivos numerados no telão do teatro
+  (CATECISMO 457 a 460).
+- O Leonardo pega o Menino do presépio e o põe ao lado do crucifixo da sala; quadro "1 PESSOA · 2 NATUREZAS
   (DIVINA E HUMANA)" com CONCÍLIO DE CALCEDÔNIA, 451 · CATECISMO 467; a sombra da manjedoura vira a cruz, com
   CATECISMO 544 ("desde a manjedoura até a cruz").
 - Fechamento: meia-noite; o Lucas põe o Menino na manjedoura; a família e os padrinhos em volta; o tio do pavê com o
@@ -37,6 +44,7 @@ Cuidado de conteúdo: a união hipostática sem analogias (água com vinho, duas
 heresias condenadas nos n. 466 e 467); fica a fórmula da Igreja e a imagem do Menino ao lado do crucifixo.
 
 Conferido no Catecismo da Igreja Católica enviado pelo autor (PDF, edição em português):
+- 1232 e 1247: o "catecumenato dos adultos"; "O catecumenato (preparação para o Batismo)".
 - 456: o Credo: "por nós, homens, e para nossa salvação, desceu dos céus e se encarnou".
 - 457 a 460: "O Verbo se fez carne" para nos salvar, reconciliando-nos com Deus (457); para conhecermos o amor de
   Deus (458, cita Jo 3,16); para ser nosso modelo de santidade (459); para nos tornar "participantes da natureza
@@ -65,7 +73,9 @@ Pisca-pisca piscando, [pausa] o tio do pavê fazendo a piada de todo ano… [pau
 quando o Lucas olha para o presépio e solta: [pausa]
 (desconfiado) "Se Jesus é Deus, [pausa] pra que virar bebê?" [pausa]
 (seco) Silêncio na mesa. [pausa]
-(cúmplice) Até que a madrinha dele largou o garfo.
+(cúmplice) Até que a madrinha dele, a Patrícia, largou o garfo. [pausa]
+(leve) Detalhe: [pausa] ela e o Leonardo, o padrinho, coordenam o catecumenato da paróquia, [pausa]
+a preparação de adultos para o Batismo. [pausa] Explicar a fé é com eles mesmos.
 
 [1. NÃO VEIO A PASSEIO]
 (tom: caloroso e firme)
@@ -76,15 +86,15 @@ e nos salvar pela sua Paixão, [pausa] abrindo para nós as portas do Céu. [pau
 Ele mesmo disse: [pausa] (devagar) "Ninguém me tira a vida, [pausa] mas eu a dou livremente." [pausa]
 (sério) O Catecismo diz com todas as letras: [pausa] a Paixão é a razão de ser da Encarnação.
 
-[2. OS QUATRO MOTIVOS]
+[2. OS QUATRO MOTIVOS · NO TEATRO DA PARÓQUIA]
 (tom: didático, enumerando)
-E resume em quatro motivos: [pausa] para nos salvar, reconciliando-nos com Deus; [pausa]
+Na formação, eles resumem como o Catecismo, em quatro motivos: [pausa] para nos salvar, reconciliando-nos com Deus; [pausa]
 para conhecermos o amor de Deus; [pausa] para ser o nosso modelo de santidade; [pausa]
 e para nos fazer participantes da natureza divina.
 
 [3. POR QUE BEBÊ]
 (tom: maravilhado, mais pausado)
-Aí o padrinho pegou o Menino do presépio [pausa] e pôs ao lado do crucifixo da sala. [pausa]
+Aí o Leonardo pegou o Menino do presépio [pausa] e pôs ao lado do crucifixo da sala. [pausa]
 (firme) Esse bebê é verdadeiro Deus e verdadeiro homem: [pausa] uma única Pessoa, com duas naturezas. [pausa]
 A Igreja chama isso de união hipostática. [pausa] (sorrindo) Palavra difícil, [pausa] verdade simples. [pausa]
 (sério) Deus se fez homem de verdade [pausa] para dar a vida por nós. [pausa]
@@ -102,5 +112,5 @@ lembre o verdadeiro motivo de tudo isso. [pausa longa]
 
 Duração estimada: cerca de 1:45 com o logo (perto de 320 palavras, no ritmo dos episódios anteriores).
 
-Decisões pendentes do autor: a situação (ceia, como aqui, ou outra cena do dia a dia); o tio do pavê fica ou sai;
-abordagem (missão + união hipostática, como aqui, ou um dos dois sozinho).
+Decisões pendentes do autor: o tio do pavê fica ou sai; abordagem (missão + união hipostática, como aqui, ou um dos
+dois sozinho); óculos no Leonardo na cena do teatro (na foto da formação ele está de óculos).

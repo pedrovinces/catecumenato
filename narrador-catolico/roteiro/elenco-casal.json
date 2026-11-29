@@ -1,5 +1,5 @@
 {
-  "_comentario": "Casal inspirado em amigos do autor. Papel: personagens PERIFÉRICOS que interagem, como a Tia ou a mãe do Lucas (autor, 29/11: 'não pode ser homenageado assim', 'queria que eles interagissem'); sem nome na narração; no ep. de Natal, padrinhos do Lucas na ceia. Situações do dia a dia, não atividade pastoral (pelo alcance). A foto original e os recortes NÃO entram no git (pessoas reais); a pessoa do meio da foto ficou de fora e não foi enviada ao Canva.",
+  "_comentario": "Casal inspirado em amigos do autor. Papel: personagens PERIFÉRICOS que interagem, como a Tia ou a mãe do Lucas (autor, 29/11: 'não pode ser homenageado assim', 'queria que eles interagissem'); com nome na narração (Patrícia e Leonardo, dados pelo autor); no ep. de Natal, padrinhos do Lucas na ceia. Situações do dia a dia, não atividade pastoral (pelo alcance). A foto original e os recortes NÃO entram no git (pessoas reais); a pessoa do meio da foto ficou de fora e não foi enviada ao Canva.",
   "estilo_referencia": {
     "padre": "MAHcKjAu0Zw"
   },
@@ -91,5 +91,10 @@
       "pagina": 33,
       "nota": "referência dos dois no mesmo quadro (ela à esquerda, ele à direita, braço dele por trás dela); braços e mãos conferidos em resolução cheia"
     }
+  },
+  "nomes": {
+    "esposa": "Patrícia",
+    "marido": "Leonardo",
+    "papel": "padrinhos do Lucas; coordenam o catecumenato da paróquia (cena no teatro paroquial)"
   }
 }
