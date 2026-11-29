@@ -89,7 +89,7 @@ Como enviar: `python3 -I scripts/drive_enviar.py` (upload retomável, sem limite
 
 ## Preferências de texto do autor
 
-Português; sem travessões; sem as palavras proibidas listadas nas preferências do autor. O bordão
+Português SEMPRE, inclusive nas respostas no chat (o autor cobrou em 29/11 respostas em inglês); sem travessões; sem as palavras proibidas listadas nas preferências do autor. O bordão
 "E foi assim que eu aprendi. E agora você também." é sempre a última frase; qualquer chamada para o próximo
 episódio vem antes dele.
 O congelamento final começa em "E agora" (não em "também"): quando o narrador diz "você", a imagem já está
@@ -178,6 +178,12 @@ O abraço do Lucas com a mãe saiu com três braços e passou despercebido até 
   inventar um braço para dar conta de tudo.
 - O negativo dos clipes do ep. 3 já inclui "extra arms, extra limbs, third arm, duplicated hands"; usar o mesmo
   nos próximos episódios.
+
+## Fonte oficial do Catecismo
+
+O autor enviou o Catecismo oficial em PDF (29/11). Fica fora do git; para conferir, extrair o texto com
+`pdftotext -layout <pdf> cic.txt` e procurar o parágrafo por `^NNN.` (ex.: `457.O Verbo se fez carne...`).
+O vatican.va está bloqueado pela rede deste ambiente. Nunca citar número do Catecismo sem ler o texto.
 
 ## Storyboards
 
