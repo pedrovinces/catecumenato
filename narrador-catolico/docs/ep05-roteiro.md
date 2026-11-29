@@ -17,8 +17,10 @@ Personagens:
 - Os padrinhos do Lucas, Patrícia e Leonardo (o casal; esposa D e marido G, em roteiro/elenco-casal.json),
   coadjuvantes que interagem: a Patrícia responde à pergunta; o Leonardo pega o Menino do presépio e põe ao lado
   do crucifixo. Uma cena deles no catecumenato (pedido do autor): os dois em frente ao palco do teatro da paróquia,
-  ela com o passador de slides, ele com o microfone; é ali que aparecem os quatro motivos, no telão. Continuidade: no batismo do Lucas (ep. 3, parte 1) já havia padrinhos ao fundo.
-- O tio do pavê: personagem novo, de uma cena; faz a piada de todo ano e, no fim, fica sem piada.
+  ela com o passador de slides, ele com o microfone e de óculos (como na foto da formação); é ali que aparecem os
+  quatro motivos, no telão. O teatro é o da foto do autor (recorte com as pessoas desfocadas, no Canva). Continuidade: no batismo do Lucas (ep. 3, parte 1) já havia padrinhos ao fundo.
+- O tio do pavê: personagem novo, de uma cena; a narração ironiza a piadinha de tiozão ("é pavê ou pacomê?") e, no
+  fim, ele fica sem piada (autor: "fica, ironizando como piadinha de tiozão").
 
 Na tela (planejado):
 - Abertura: mesa da ceia, pisca-pisca, panetone; o tio do pavê com a travessa (balão "É PAVÊ OU PACOMÊ?"); o
@@ -69,7 +71,7 @@ Ritmo natural, como nos episódios anteriores (depois eu acelero).
 [ABERTURA]
 (tom: contando um causo, divertido)
 Ceia de Natal na casa do Lucas. [pausa]
-Pisca-pisca piscando, [pausa] o tio do pavê fazendo a piada de todo ano… [pausa]
+Pisca-pisca piscando, [pausa] (irônico) o tio do pavê fazendo a piada inédita de todo ano… [pausa]
 quando o Lucas olha para o presépio e solta: [pausa]
 (desconfiado) "Se Jesus é Deus, [pausa] pra que virar bebê?" [pausa]
 (seco) Silêncio na mesa. [pausa]
@@ -112,5 +114,5 @@ lembre o verdadeiro motivo de tudo isso. [pausa longa]
 
 Duração estimada: cerca de 1:45 com o logo (perto de 320 palavras, no ritmo dos episódios anteriores).
 
-Decisões pendentes do autor: o tio do pavê fica ou sai; abordagem (missão + união hipostática, como aqui, ou um dos
-dois sozinho); óculos no Leonardo na cena do teatro (na foto da formação ele está de óculos).
+Decididas pelo autor (29/11): o tio do pavê fica, ironizado; missão e união hipostática juntas; o Leonardo de óculos
+na cena do teatro.
