@@ -20,6 +20,9 @@ const OURO = "#EBCB86";
 const OURO_FORTE = "#F2C14E";
 const FUNDO = "rgba(18,13,10,0.78)";
 const SOMBRA = "0 4px 22px rgba(0,0,0,0.6), 0 2px 3px rgba(0,0,0,0.55)";
+// revisão de design (29/11): contorno escuro por baixo da letra (paint-order), ~3 px visíveis, para a serifa creme
+// não sumir em fundo claro (pergaminho, avental, batina branca); mais leve que o contorno da legenda
+const CONTORNO_SERIFA: React.CSSProperties = { WebkitTextStroke: "6px rgba(18,13,10,0.72)", paintOrder: "stroke fill" };
 const LARGURA = AREA.direita - AREA.esquerda;
 
 const corDaCena = (cor: NomeCor) => (cor === "branco" || cor === "sepia" || cor === "escuro" ? OURO_FORTE : DESTAQUE.clara[cor]);
@@ -57,14 +60,14 @@ const TituloSerifa: React.FC<{ texto: string; cor: NomeCor; max: number; destaqu
           // {trecho} em destaque, em qualquer ponto da linha
           const pedacos = l.split(/(\{[^}]*\})/).filter(Boolean);
           return (
-            <div key={i} style={{ fontFamily: SERIFA, fontWeight: 700, fontSize: tamanho, letterSpacing: "0.06em", lineHeight: 1.14, color: CREME, textShadow: SOMBRA, whiteSpace: "nowrap" }}>
+            <div key={i} style={{ fontFamily: SERIFA, fontWeight: 700, fontSize: tamanho, letterSpacing: "0.06em", lineHeight: 1.14, color: CREME, textShadow: SOMBRA, whiteSpace: "nowrap", ...CONTORNO_SERIFA }}>
               {pedacos.map((p, j) => (p.startsWith("{") ? <span key={j} style={{ color: destaque }}>{p.slice(1, -1)}</span> : <span key={j}>{p}</span>))}
             </div>
           );
         }
         const partes = destaqueTudo ? [["", l]] : k >= 0 ? [[l.slice(0, k), l.slice(k)]] : [[l, ""]];
         return (
-          <div key={i} style={{ fontFamily: SERIFA, fontWeight: 700, fontSize: tamanho, letterSpacing: "0.06em", lineHeight: 1.14, color: CREME, textShadow: SOMBRA, whiteSpace: "nowrap" }}>
+          <div key={i} style={{ fontFamily: SERIFA, fontWeight: 700, fontSize: tamanho, letterSpacing: "0.06em", lineHeight: 1.14, color: CREME, textShadow: SOMBRA, whiteSpace: "nowrap", ...CONTORNO_SERIFA }}>
             {partes[0][0]}
             {partes[0][1] && <span style={{ color: destaque }}>{partes[0][1]}</span>}
           </div>
@@ -118,10 +121,11 @@ const Carimbo: React.FC<{ texto: string }> = ({ texto }) => (
   </div>
 );
 
-/** Rótulo do bloco litúrgico (cor e tempo), discreto no topo da área segura. */
+/** Rótulo do bloco litúrgico (cor e tempo). Revisão de design (29/11): saiu do alto da área segura, onde ficam os
+ *  rostos nos planos fechados, para logo acima da faixa da legenda; 34 px (era 28). */
 const RotuloBloco: React.FC<{ cor: string; tempo: string; opacidade: number }> = ({ cor, tempo, opacidade }) => (
-  <div style={{ position: "absolute", left: AREA.esquerda, width: LARGURA, top: AREA.topo + 8, display: "flex", justifyContent: "center", opacity: opacidade }}>
-    <div style={{ fontFamily: SERIFA, fontWeight: 600, fontSize: 28, letterSpacing: "0.24em", color: OURO, backgroundColor: FUNDO, border: `2px solid #A8832E`, padding: "8px 18px 8px 26px", whiteSpace: "nowrap" }}>
+  <div style={{ position: "absolute", left: AREA.esquerda, width: LARGURA, top: AREA.legendaTopo - 74, display: "flex", justifyContent: "center", opacity: opacidade }}>
+    <div style={{ fontFamily: SERIFA, fontWeight: 600, fontSize: 34, letterSpacing: "0.2em", color: OURO, backgroundColor: FUNDO, border: `2px solid #A8832E`, padding: "8px 18px 8px 26px", whiteSpace: "nowrap" }}>
       {tempo ? `${cor} · ${tempo}` : cor}
     </div>
   </div>

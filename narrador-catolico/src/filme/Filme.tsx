@@ -65,8 +65,17 @@ const LegendaFilme: React.FC<{ linha: Linha }> = ({ linha }) => {
   const grupo = linha.legendas.find((g) => f >= g.inicio && f < g.fim);
   if (!grupo) return null;
   const norm = (s: string) => s.normalize("NFD").replace(/[^A-Za-z]/g, "").toUpperCase();
+  // revisão de design (29/11): a legenda some quando >= 60% das suas palavras já estão escritas na tela
+  // (título, subtítulo, carimbo ou letreiro), para o espectador não ler a mesma coisa duas vezes
+  const palavrasGrupo = grupo.palavras.map((p) => norm(p.texto)).filter((w) => w.length >= 2);
   const repetido = linha.cenas.some((c) =>
-    c.textos.some((t) => t.posicao === "letreiro" && f >= c.inicio + t.inicio && f < c.inicio + t.fim && norm(t.conteudo) === norm(grupo.palavras.map((p) => p.texto).join(""))),
+    c.textos.some((t) => {
+      if (f < c.inicio + t.inicio || f >= c.inicio + t.fim) return false;
+      if (t.posicao === "letreiro" && norm(t.conteudo) === norm(grupo.palavras.map((p) => p.texto).join(""))) return true;
+      const naTela = new Set(t.conteudo.replace(/[{}=]/g, " ").split(/\s+/).map(norm).filter(Boolean));
+      const iguais = palavrasGrupo.filter((w) => naTela.has(w)).length;
+      return palavrasGrupo.length > 0 && iguais / palavrasGrupo.length >= 0.6;
+    }),
   );
   if (repetido) return null;
   let ativa = -1;

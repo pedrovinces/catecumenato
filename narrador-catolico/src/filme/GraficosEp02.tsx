@@ -97,7 +97,7 @@ export const ChatGrupo: React.FC = () => {
         <div style={{ width: 38, height: 38, borderRadius: 19, backgroundColor: "#F2C14E", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 22 }}>🙏</div>
         <div>
           <div style={{ fontFamily: LEGENDA, fontWeight: 800, fontSize: 19, color: "#FFFFFF" }}>Família ❤️</div>
-          <div style={{ fontFamily: LEGENDA, fontWeight: 500, fontSize: 13, color: "#CFE9E4" }}>Fátima está digitando...</div>
+          <div style={{ fontFamily: LEGENDA, fontWeight: 800, fontSize: 13, color: "#CFE9E4" }}>Fátima está digitando...</div>
         </div>
       </div>
       <div style={{ display: "flex", flexDirection: "column", gap: 14, padding: "26px 14px" }}>
@@ -116,7 +116,7 @@ export const ChatGrupo: React.FC = () => {
                 return <rect key={i} x={i * 5} y={13 - h / 2} width={3} height={h} rx={1.5} fill="#8696A0" />;
               })}
             </svg>
-            <div style={{ fontFamily: LEGENDA, fontWeight: 700, fontSize: 15, color: "#667781" }}>3:07</div>
+            <div style={{ fontFamily: LEGENDA, fontWeight: 800, fontSize: 15, color: "#667781" }}>3:07</div>
           </div>
         </Bolha>
       </div>
@@ -206,7 +206,7 @@ const Cadeados: React.FC = () => {
   const saida = interpolate(f, [cena.duracao - 8, cena.duracao], [1, 0], clamp);
   return (
     <>
-      <div style={{ position: "absolute", left: AREA.esquerda - 30, width: LARGURA + 60, top: 720, display: "flex", justifyContent: "center", gap: 26, opacity: Math.min(entrada, saida, pausaBola) }}>
+      <div style={{ position: "absolute", left: AREA.esquerda - 30, width: LARGURA + 60, top: 720, display: "flex", justifyContent: "center", gap: 20, opacity: Math.min(entrada, saida, pausaBola) }}>
         {[1, 2, 3].map((k) => {
           const e = ev(`cadeado${k}`) ?? Infinity;
           const abre = interpolate(f, [e + 2, e + 8], [0, 1], { ...clamp, easing: Easing.out(Easing.back(2)) });
@@ -216,12 +216,12 @@ const Cadeados: React.FC = () => {
           const tremor = k === 3 && f >= faltou && f < faltou + 12 ? Math.sin((f - faltou) * 2.6) * 9 * (1 - (f - faltou) / 12) : 0;
           const brilho = aberto > 0.5 ? `0 0 28px rgba(242,193,78,${0.55 * aberto})` : "none";
           return (
-            <div key={k} style={{ width: 236, display: "flex", flexDirection: "column", alignItems: "center", gap: 10 }}>
+            <div key={k} style={{ width: 262, display: "flex", flexDirection: "column", alignItems: "center", gap: 10 }}>
               <div style={{ width: 150, height: 150, borderRadius: 75, backgroundColor: FUNDO, border: `3px solid ${vermelho > 0.5 ? "#E06A5A" : OURO}`, boxShadow: brilho, display: "flex", alignItems: "center", justifyContent: "center", position: "relative" }}>
                 <div style={{ position: "absolute", top: -14, left: -6, width: 44, height: 44, borderRadius: 22, backgroundColor: aberto > 0.5 ? OURO_FORTE : "#6E5A3A", color: "#1A1208", fontFamily: SERIFA, fontWeight: 700, fontSize: 26, display: "flex", alignItems: "center", justifyContent: "center" }}>{k}</div>
                 <Cadeado aberto={aberto} vermelho={vermelho} tremor={tremor} />
               </div>
-              <div style={{ fontFamily: LEGENDA, fontWeight: 800, fontSize: 24, lineHeight: 1.15, letterSpacing: "0.02em", textAlign: "center", whiteSpace: "pre-line", color: f >= e ? CREME : "rgba(246,235,211,0.35)", textShadow: SOMBRA, backgroundColor: f >= e ? "rgba(18,13,10,0.55)" : "transparent", padding: "4px 10px", borderRadius: 8 }}>
+              <div style={{ fontFamily: LEGENDA, fontWeight: 800, fontSize: 28, lineHeight: 1.15, letterSpacing: "0", textAlign: "center", whiteSpace: "pre-line", color: f >= e ? CREME : "rgba(246,235,211,0.35)", textShadow: SOMBRA, backgroundColor: f >= e ? "rgba(18,13,10,0.55)" : "transparent", padding: "4px 10px", borderRadius: 8 }}>
                 {rotulos[k - 1]}
               </div>
             </div>
@@ -273,14 +273,14 @@ const Atualizacao: React.FC = () => {
             <div style={{ width: 70, height: 70, borderRadius: 18, background: "linear-gradient(160deg, #4C8DF6, #1F5FD0)", display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", fontSize: 44, fontFamily: LEGENDA, fontWeight: 800 }}>↻</div>
             <div>
               <div style={{ fontFamily: LEGENDA, fontWeight: 800, fontSize: 34, color: "#1C1C1E" }}>Atualização disponível</div>
-              <div style={{ fontFamily: LEGENDA, fontWeight: 500, fontSize: 26, color: "#5E5E63" }}>Doutrina 2.0 · dogmas novos</div>
+              <div style={{ fontFamily: LEGENDA, fontWeight: 800, fontSize: 26, color: "#5E5E63" }}>Doutrina 2.0 · dogmas novos</div>
             </div>
           </div>
           <div style={{ marginTop: 28, height: 16, borderRadius: 8, backgroundColor: "#DADADF", overflow: "hidden" }}>
             <div style={{ width: `${barra}%`, height: "100%", backgroundColor: neg >= 0 ? "#C8302B" : "#2F6FE4" }} />
           </div>
           <div style={{ marginTop: 26, display: "flex", gap: 16, justifyContent: "flex-end" }}>
-            <div style={{ fontFamily: LEGENDA, fontWeight: 700, fontSize: 26, color: "#2F6FE4", padding: "12px 20px" }}>Mais tarde</div>
+            <div style={{ fontFamily: LEGENDA, fontWeight: 800, fontSize: 26, color: "#2F6FE4", padding: "12px 20px" }}>Mais tarde</div>
             <div style={{ fontFamily: LEGENDA, fontWeight: 800, fontSize: 26, color: "#fff", backgroundColor: "#2F6FE4", borderRadius: 14, padding: "12px 24px" }}>Instalar</div>
           </div>
         </div>
@@ -336,9 +336,9 @@ const Placar: React.FC = () => {
     );
   };
   return (
-    <div style={{ position: "absolute", left: AREA.esquerda - 30, width: LARGURA + 60, top: 960, opacity: op }}>
+    <div style={{ position: "absolute", left: AREA.esquerda, width: LARGURA, top: 960, opacity: op }}>
       <div style={{ backgroundColor: "rgba(10,8,6,0.88)", border: `3px solid ${OURO}`, borderRadius: 20, padding: "18px 26px 22px", boxShadow: "0 18px 40px rgba(0,0,0,0.5)", transform: `scale(${pop(d, 0, 8)})` }}>
-        <div style={{ fontFamily: SERIFA, fontWeight: 700, fontSize: 26, letterSpacing: "0.3em", color: OURO, textAlign: "center", marginBottom: 12 }}>PLACAR</div>
+        <div style={{ fontFamily: SERIFA, fontWeight: 700, fontSize: 34, letterSpacing: "0.24em", color: OURO, textAlign: "center", marginBottom: 12 }}>PLACAR</div>
         <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
           {linha("COPAS DO MUNDO\nDO BRASIL".split("\n").join(" "), "5", 4)}
           {linha("DEFINIÇÕES EX CATHEDRA DESDE 1870", "1", 14)}

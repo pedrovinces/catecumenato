@@ -199,9 +199,10 @@ const Cartoes: React.FC = () => {
       {icone}
       <div style={{ fontFamily: SERIFA, fontWeight: 700, fontSize: 46, letterSpacing: "0.05em", color: aceso > 0.5 ? OURO_FORTE : CREME }}>{titulo}</div>
       <div style={{ fontFamily: LEGENDA, fontWeight: 800, fontSize: 31, lineHeight: 1.2, color: CREME, textAlign: "center" }}>{sub}</div>
-      <div style={{ marginTop: "auto", fontFamily: SERIFA, fontWeight: 700, fontSize: 24, letterSpacing: "0.12em", color: OURO }}>{ref}</div>
+      <div style={{ marginTop: "auto", fontFamily: SERIFA, fontWeight: 700, fontSize: 30, letterSpacing: "0.1em", color: OURO }}>{ref}</div>
       {selo && f >= js && (
-        <div style={{ position: "absolute", left: 0, right: 0, top: 300, display: "flex", justifyContent: "center" }}>
+        // revisão de design (29/11): carimbo no canto de cima do cartão, sem cobrir o texto
+        <div style={{ position: "absolute", right: -30, top: -62, display: "flex", justifyContent: "flex-end" }}>
           <CarimboVermelho texto="JÁ SERVE" d={f - js} tam={44} giro={-10} />
         </div>
       )}
@@ -340,11 +341,12 @@ const AtoCartao: React.FC = () => {
   return (
     <>
       <Desfoque de={a - 4} ate={cena.duracao} />
-      <div style={{ position: "absolute", left: 110, width: 860, top: 330, opacity: saindo(f, cena.duracao), transform: `scale(${pop(f, a, 10)})` }}>
+      <div style={{ position: "absolute", left: 120, width: 840, top: 330, opacity: saindo(f, cena.duracao), transform: `scale(${pop(f, a, 10)})` }}>
         <div style={{ position: "relative", borderRadius: 18, padding: "38px 46px 34px", background: "radial-gradient(ellipse at 50% 40%, #F7ECCF 0%, #EAD7A8 70%, #D9BE82 100%)", boxShadow: "0 26px 60px rgba(0,0,0,0.6), inset 0 0 40px rgba(120,80,20,0.35)", border: "3px solid #B08A48" }}>
           <div style={{ fontFamily: SERIFA, fontWeight: 700, fontSize: 52, letterSpacing: "0.08em", color: "#5A3410", textAlign: "center", marginBottom: 18 }}>ATO DE CONTRIÇÃO</div>
           <div style={{ fontFamily: LEGENDA, fontWeight: 800, fontSize: 33, lineHeight: 1.38, color: "#2E1C08", textAlign: "left" }}>{ATO}</div>
-          <div style={{ marginTop: 16, fontFamily: SERIFA, fontWeight: 700, fontSize: 22, letterSpacing: "0.1em", color: "#7A5A2A" }}>FÓRMULA DIVULGADA PELA CNBB</div>
+          <div style={{ marginTop: 16, fontFamily: SERIFA, fontWeight: 700, fontSize: 28, letterSpacing: "0.08em", color: "#7A5A2A", whiteSpace: "nowrap" }}>FÓRMULA DIVULGADA PELA CNBB</div>
+          <div style={{ marginTop: 4, fontFamily: LEGENDA, fontWeight: 800, fontSize: 26, color: "#7A5A2A", textAlign: "right" }}>@narradorcatolico</div>
           {/* cantoneiras de captura de tela: aparecem no "print" */}
           {f >= sv && (
             <svg width="100%" height="100%" viewBox="0 0 100 100" preserveAspectRatio="none" style={{ position: "absolute", inset: -14, width: "calc(100% + 28px)", height: "calc(100% + 28px)", overflow: "visible", opacity: interpolate(f - sv, [0, 3, 18, 26], [0, 1, 1, 0], clamp) }}>
