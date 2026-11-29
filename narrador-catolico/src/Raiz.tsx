@@ -33,7 +33,7 @@ export const Raiz: React.FC = () => (
             const ep = EPISODIOS[props.codigo];
             const linha = resolverLinha(ep.roteiro, ep.tempos);
             const planos = resolverPlanos(ep.planos, linha, (clipes as Record<string, Record<string, number>>)[props.codigo] ?? {});
-            return { durationInFrames: linha.duracao, props: { ...props, linha, planos } };
+            return { durationInFrames: linha.duracao, props: { ...props, linha, planos, cor: ep.cor as PropsFilme["cor"] } };
           }}
         />
       ))}

@@ -1,7 +1,9 @@
 // Episódio no estilo filme de animação: clipes animados (ou imagens com câmera) cortados na fala,
 // sobreposições em serifa, congelamento em sépia e legenda karaokê centralizada.
 import React from "react";
-import { AbsoluteFill, Audio, Freeze, Sequence, staticFile, useCurrentFrame } from "remotion";
+import { lightLeak } from "@remotion/effects/light-leak";
+import { CameraMotionBlur } from "@remotion/motion-blur";
+import { AbsoluteFill, Audio, Freeze, interpolate, Sequence, Solid, staticFile, useCurrentFrame } from "remotion";
 import type { Janela, Linha } from "../lib/linha-do-tempo";
 import { carregarFontes, LEGENDA } from "../lib/fontes";
 import { AREA } from "../components/motor/area";
@@ -20,6 +22,25 @@ export type PropsFilme = {
   planos?: PlanoQ[];
   audio?: boolean; // narração e efeitos na prévia (o mix final é feito no ffmpeg)
   legenda?: boolean;
+  /** Teste de acabamento (skills do Remotion): cor igualada por cenário + graduação (cópias de assets/cor/), clarão de
+   *  luz nas trocas de cena (lightLeak, WebGL: render com --gl=angle) e desfoque de movimento nos gráficos. Desligado
+   *  por padrão. */
+  acabamento?: boolean;
+  cor?: { planos?: Record<string, unknown> }; // roteiro/<cod>-cor.json: com ele, o acabamento usa as cópias de assets/cor/
+};
+
+/** Clarão de luz dourado (lightLeak do @remotion/effects) sobre a troca de cena; dura `dur` quadros. */
+const ClaraoLuz: React.FC<{ dur: number; seed: number; largura: number; altura: number }> = ({ dur, seed, largura, altura }) => {
+  const f = useCurrentFrame();
+  return (
+    <Solid
+      width={largura}
+      height={altura}
+      color="#000000" // fundo preto: no modo "screen" o preto some e fica só o clarão
+      style={{ mixBlendMode: "screen", opacity: 0.45 }}
+      effects={[lightLeak({ seed, hueShift: 0, progress: interpolate(f, [0, dur - 1], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) })]}
+    />
+  );
 };
 
 /** [CONGELA]: a imagem para em sépia com granulação e vinheta; as sobreposições seguem em cor. */
@@ -92,26 +113,40 @@ const LegendaFilme: React.FC<{ linha: Linha }> = ({ linha }) => {
   );
 };
 
-export const Filme: React.FC<PropsFilme> = ({ codigo, linha, planos, audio = true, legenda = true }) => {
+export const Filme: React.FC<PropsFilme> = ({ codigo, linha, planos, audio = true, legenda = true, acabamento = false, cor }) => {
   if (!linha || !planos) return null;
   const q = (s: number) => Math.round(s * linha.fps);
   const janelas: Janela[] = linha.cenas.flatMap((c) => c.congelas.map((j) => ({ inicio: c.inicio + j.inicio, fim: c.inicio + j.fim })));
+  const sobreposicoes = linha.cenas.map((c) => (
+    <Sequence key={c.id} from={c.inicio} durationInFrames={c.duracao} name={`sobreposições ${c.id}`}>
+      <ProvedorCena cena={c} linha={linha}>
+        <Sobreposicoes planos={planos} janelas={janelas} codigo={codigo} />
+      </ProvedorCena>
+    </Sequence>
+  ));
   return (
     <AbsoluteFill style={{ backgroundColor: "#000" }}>
       <CongelaFilme janelas={janelas}>
         {planos.map((p) => (
           <Sequence key={p.chave} from={p.inicio - p.fusao} durationInFrames={p.fim - p.inicio + p.fusao} name={p.chave}>
-            <Plano p={p} codigo={codigo} />
+            <Plano p={p} codigo={codigo} acabamento={acabamento ? { cor: Boolean(cor?.planos?.[p.id]) } : undefined} />
           </Sequence>
         ))}
       </CongelaFilme>
-      {linha.cenas.map((c) => (
-        <Sequence key={c.id} from={c.inicio} durationInFrames={c.duracao} name={`sobreposições ${c.id}`}>
-          <ProvedorCena cena={c} linha={linha}>
-            <Sobreposicoes planos={planos} janelas={janelas} codigo={codigo} />
-          </ProvedorCena>
-        </Sequence>
-      ))}
+      {acabamento &&
+        linha.cenas.slice(1).map((c, i) => (
+          <Sequence key={`clarao-${c.id}`} from={Math.max(0, c.inicio - 14)} durationInFrames={28} name={`clarão ${c.id}`}>
+            <ClaraoLuz dur={28} seed={i + 3} largura={1080} altura={1920} />
+          </Sequence>
+        ))}
+      {acabamento ? (
+        // CameraMotionBlur sobrepõe amostras do próprio quadro; o HtmlInCanvasMotionBlur não desenha neste Chromium
+        <CameraMotionBlur samples={6} shutterAngle={180}>
+          {sobreposicoes}
+        </CameraMotionBlur>
+      ) : (
+        sobreposicoes
+      )}
       {legenda && <LegendaFilme linha={linha} />}
       {audio &&
         linha.sfx

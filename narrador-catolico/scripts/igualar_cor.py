@@ -1,0 +1,131 @@
+#!/usr/bin/env python3
+"""Mede a cor de cada plano (clipe do fal.ai ou imagem do Canva) e calcula a correção que o leva à média do episódio.
+
+Uso: python3 -I scripts/igualar_cor.py <cod>   → roteiro/<cod>-cor.json
+
+Os clipes do Kling saem cada um com exposição, temperatura e saturação um pouco diferentes; isso denuncia que são
+pedaços gerados em separado. Para cada plano: luminância média (Y), calor (R-B relativo) e saturação média, em
+quadros amostrados a 2 por segundo. Só se igualam planos do MESMO cenário: planos seguidos (na ordem do
+<cod>-planos.json) cuja paleta (histograma de matiz x saturação) se parece (interseção >= 0,6) formam um grupo, e
+cada um vai para a mediana do grupo. Plano de cenário único não muda: o clima de cada lugar é escolha (noite azul no
+quarto, dourado no Éden, pergaminho) e fica. A "cena" do roteiro não serve para isso, porque mistura lugares.
+Correção parcial (70% do caminho) e limitada (±0,3 stop, temperatura ±0,2, saturação 0,88 a 1,12). Por cima, o
+Filme aplica a todos a mesma graduação leve (GRADE abaixo, também gravada no JSON).
+Saída: roteiro/<cod>-cor.json e cópias corrigidas em assets/cor/<cod>/ (clipe .mp4 ou imagem .png, fora do git),
+que o Filme usa com a opção "acabamento". A correção é feita aqui com filtros do ffmpeg (exposure, colortemperature,
+eq, vibrance) e não com o colorCorrection() do @remotion/effects: sem placa de vídeo, o WebGL do Chromium roda em
+software e deixou planos pretos no teste de 29/11. Calibração da temperatura: cada 1000 K a menos esquenta ~0,044
+na medida de "calor"; o ajuste de -0,2 a +0,2 vira 6500 K ∓ ~1800 K.
+"""
+import json
+import pathlib
+import subprocess
+import sys
+
+import numpy as np
+
+RAIZ = pathlib.Path(__file__).resolve().parent.parent
+
+
+def quadros(caminho: pathlib.Path, video: bool) -> np.ndarray:
+    filtro = "fps=2,scale=160:-2" if video else "scale=160:-2"
+    bruto = subprocess.run(["ffmpeg", "-v", "error", "-i", str(caminho), "-vf", filtro, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+                           capture_output=True, check=True).stdout
+    sonda = subprocess.run(["ffmpeg", "-v", "error", "-i", str(caminho), "-vf", filtro, "-frames:v", "1", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+                           capture_output=True, check=True).stdout
+    w = 160
+    h = len(sonda) // (w * 3)
+    return np.frombuffer(bruto, np.uint8).reshape(-1, h, w, 3).astype(np.float64) / 255.0
+
+
+GRADE = {"contrast": 1.06, "vibrance": 0.12}
+
+
+def filtro_ffmpeg(a: dict) -> str:
+    kelvin = int(np.clip(6500 - a["temperature"] / 2.5 / 0.044 * 1000, 4500, 8500))
+    return (f"exposure=exposure={a['exposure']:.3f},colortemperature=temperature={kelvin}:pl=1,"
+            f"eq=contrast={GRADE['contrast']}:saturation={a['saturation']:.3f},vibrance=intensity={GRADE['vibrance']}")
+
+
+def gerar_copia(cod: str, pid: str, a: dict) -> None:
+    pasta = RAIZ / "assets" / "cor" / cod
+    pasta.mkdir(parents=True, exist_ok=True)
+    v = RAIZ / "assets" / "video" / cod / f"{pid}.mp4"
+    if v.exists():
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(v), "-vf", filtro_ffmpeg(a), "-an", "-c:v", "libx264", "-crf", "14",
+                        "-preset", "medium", "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(pasta / f"{pid}.mp4")], check=True)
+    else:
+        i = RAIZ / "assets" / "img" / cod / f"{pid}.png"
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(i), "-vf", filtro_ffmpeg(a), str(pasta / f"{pid}.png")], check=True)
+
+
+def paleta(px: np.ndarray) -> np.ndarray:
+    """Histograma 12 matizes x 3 faixas de saturação, normalizado (pixels muito escuros não contam)."""
+    mx, mn = px.max(-1), px.min(-1)
+    d = mx - mn
+    r, g, b = px[..., 0], px[..., 1], px[..., 2]
+    h = np.where(d < 1e-6, 0, np.where(mx == r, ((g - b) / np.maximum(d, 1e-6)) % 6,
+                 np.where(mx == g, (b - r) / np.maximum(d, 1e-6) + 2, (r - g) / np.maximum(d, 1e-6) + 4))) / 6
+    s = np.where(mx > 1e-3, d / np.maximum(mx, 1e-3), 0)
+    ok = mx > 0.08
+    hist, _, _ = np.histogram2d(h[ok], s[ok], bins=[12, 3], range=[[0, 1], [0, 1]])
+    return (hist / max(hist.sum(), 1)).ravel()
+
+
+def medir(px: np.ndarray) -> dict:
+    r, g, b = px[..., 0], px[..., 1], px[..., 2]
+    y = 0.2126 * r + 0.7152 * g + 0.0722 * b
+    mx, mn = px.max(-1), px.min(-1)
+    sat = np.where(mx > 1e-3, (mx - mn) / np.maximum(mx, 1e-3), 0)
+    return {"y": float(y.mean()), "calor": float(((r - b) / (r + g + b + 1e-3)).mean()), "sat": float(sat.mean()), "paleta": paleta(px)}
+
+
+def main():
+    cod = sys.argv[1]
+    planos = json.loads((RAIZ / "roteiro" / f"{cod}-planos.json").read_text(encoding="utf-8"))
+    planos = planos["planos"] if isinstance(planos, dict) else planos
+    medidas, ordem = {}, []
+    for p in planos:
+        pid = p["id"]
+        if pid not in ordem:
+            ordem.append(pid)
+        if pid in medidas:
+            continue
+        v = RAIZ / "assets" / "video" / cod / f"{pid}.mp4"
+        i = RAIZ / "assets" / "img" / cod / f"{pid}.png"
+        if v.exists():
+            medidas[pid] = medir(quadros(v, True))
+        elif i.exists():
+            medidas[pid] = medir(quadros(i, False))
+    med = {k: float(np.median([m[k] for m in medidas.values()])) for k in ("y", "calor", "sat")}
+    ordem = [pid for pid in ordem if pid in medidas]
+    grupo_de, grupos = {}, []
+    for i, pid in enumerate(ordem):
+        if i and np.minimum(medidas[ordem[i - 1]]["paleta"], medidas[pid]["paleta"]).sum() >= 0.6:
+            grupos[-1].append(pid)
+        else:
+            grupos.append([pid])
+        grupo_de[pid] = len(grupos) - 1
+    med_grupo = [{k: float(np.median([medidas[q][k] for q in g])) for k in ("y", "calor", "sat")} for g in grupos]
+    cor = {}
+    for pid in ordem:
+        m = medidas[pid]
+        g = grupo_de[pid]
+        ref = med_grupo[g] if len(grupos[g]) > 1 else m
+        exp = float(np.clip(0.7 * np.log2(ref["y"] / max(m["y"], 1e-3)), -0.3, 0.3))
+        temp = float(np.clip(0.7 * (ref["calor"] - m["calor"]) * 2.5, -0.2, 0.2))
+        sat = float(np.clip(1 + 0.7 * (ref["sat"] / max(m["sat"], 1e-3) - 1), 0.88, 1.12))
+        cor[pid] = {"exposure": round(exp, 3), "temperature": round(temp, 3), "saturation": round(sat, 3),
+                    "grupo": g, "medido": {k: round(m[k], 4) for k in ("y", "calor", "sat")}}
+        print(f"grupo {g:2d} {pid:26s} Y {m['y']:.3f} calor {m['calor']:+.3f} sat {m['sat']:.3f} → exp {exp:+.2f} temp {temp:+.2f} sat ×{sat:.2f}")
+    for pid, a in cor.items():
+        gerar_copia(cod, pid, a)
+    print(f"cópias corrigidas: assets/cor/{cod}/ ({len(cor)} arquivos)")
+    saida = RAIZ / "roteiro" / f"{cod}-cor.json"
+    saida.write_text(json.dumps({"_comentario": __doc__.strip().splitlines()[0], "grade": GRADE, "mediana": med, "grupos": grupos, "planos": cor},
+                                ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"mediana do episódio: Y {med['y']:.3f} calor {med['calor']:+.3f} sat {med['sat']:.3f} → {saida.relative_to(RAIZ)}")
+
+
+if __name__ == "__main__":
+    main()

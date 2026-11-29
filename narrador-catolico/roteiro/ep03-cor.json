@@ -1,0 +1,338 @@
+{
+ "_comentario": "Mede a cor de cada plano (clipe do fal.ai ou imagem do Canva) e calcula a correção que o leva à média do episódio.",
+ "grade": {
+  "contrast": 1.06,
+  "vibrance": 0.12
+ },
+ "mediana": {
+  "y": 0.30858744323046117,
+  "calor": 0.2754103300453849,
+  "sat": 0.6620465368635547
+ },
+ "grupos": [
+  [
+   "s01-mae-chamando",
+   "s02-jantar",
+   "s03-copo"
+  ],
+  [
+   "s04-porta"
+  ],
+  [
+   "s06-quarto"
+  ],
+  [
+   "s07-anjo",
+   "s08-biblia"
+  ],
+  [
+   "s09-serpente-biblia",
+   "s10-serpente-ombro"
+  ],
+  [
+   "s11-eden"
+  ],
+  [
+   "s12-roteiro"
+  ],
+  [
+   "s13-arvore"
+  ],
+  [
+   "s14-batismo"
+  ],
+  [
+   "s15-ombros"
+  ],
+  [
+   "s16-paulo"
+  ],
+  [
+   "s17-anjo-serpente"
+  ],
+  [
+   "s18-louca"
+  ],
+  [
+   "s20-cama"
+  ],
+  [
+   "s21-confessionario"
+  ],
+  [
+   "s22-peso"
+  ],
+  [
+   "s23-abraco",
+   "s24-frango",
+   "s26-fila",
+   "s27-padre-peito"
+  ]
+ ],
+ "planos": {
+  "s01-mae-chamando": {
+   "exposure": -0.033,
+   "temperature": -0.052,
+   "saturation": 0.97,
+   "grupo": 0,
+   "medido": {
+    "y": 0.3618,
+    "calor": 0.469,
+    "sat": 0.7657
+   }
+  },
+  "s02-jantar": {
+   "exposure": 0.0,
+   "temperature": 0.0,
+   "saturation": 1.0,
+   "grupo": 0,
+   "medido": {
+    "y": 0.3501,
+    "calor": 0.4394,
+    "sat": 0.7334
+   }
+  },
+  "s03-copo": {
+   "exposure": 0.036,
+   "temperature": 0.078,
+   "saturation": 1.056,
+   "grupo": 0,
+   "medido": {
+    "y": 0.338,
+    "calor": 0.3947,
+    "sat": 0.6788
+   }
+  },
+  "s04-porta": {
+   "exposure": 0.0,
+   "temperature": 0.0,
+   "saturation": 1.0,
+   "grupo": 1,
+   "medido": {
+    "y": 0.3344,
+    "calor": 0.1974,
+    "sat": 0.4369
+   }
+  },
+  "s06-quarto": {
+   "exposure": 0.0,
+   "temperature": 0.0,
+   "saturation": 1.0,
+   "grupo": 2,
+   "medido": {
+    "y": 0.159,
+    "calor": -0.3293,
+    "sat": 0.6682
+   }
+  },
+  "s07-anjo": {
+   "exposure": -0.133,
+   "temperature": -0.047,
+   "saturation": 0.926,
+   "grupo": 3,
+   "medido": {
+    "y": 0.3248,
+    "calor": 0.0254,
+    "sat": 0.5163
+   }
+  },
+  "s08-biblia": {
+   "exposure": 0.154,
+   "temperature": 0.047,
+   "saturation": 1.093,
+   "grupo": 3,
+   "medido": {
+    "y": 0.2445,
+    "calor": -0.0284,
+    "sat": 0.4076
+   }
+  },
+  "s09-serpente-biblia": {
+   "exposure": -0.045,
+   "temperature": -0.013,
+   "saturation": 0.959,
+   "grupo": 4,
+   "medido": {
+    "y": 0.2171,
+    "calor": -0.1983,
+    "sat": 0.7513
+   }
+  },
+  "s10-serpente-ombro": {
+   "exposure": 0.047,
+   "temperature": 0.013,
+   "saturation": 1.047,
+   "grupo": 4,
+   "medido": {
+    "y": 0.1981,
+    "calor": -0.2137,
+    "sat": 0.663
+   }
+  },
+  "s11-eden": {
+   "exposure": 0.0,
+   "temperature": 0.0,
+   "saturation": 1.0,
+   "grupo": 5,
+   "medido": {
+    "y": 0.3696,
+    "calor": 0.4257,
+    "sat": 0.8065
+   }
+  },
+  "s12-roteiro": {
+   "exposure": 0.0,
+   "temperature": 0.0,
+   "saturation": 1.0,
+   "grupo": 6,
+   "medido": {
+    "y": 0.2642,
+    "calor": 0.3864,
+    "sat": 0.8233
+   }
+  },
+  "s13-arvore": {
+   "exposure": 0.0,
+   "temperature": 0.0,
+   "saturation": 1.0,
+   "grupo": 7,
+   "medido": {
+    "y": 0.4757,
+    "calor": 0.2571,
+    "sat": 0.5548
+   }
+  },
+  "s14-batismo": {
+   "exposure": 0.0,
+   "temperature": 0.0,
+   "saturation": 1.0,
+   "grupo": 8,
+   "medido": {
+    "y": 0.4868,
+    "calor": 0.2472,
+    "sat": 0.5049
+   }
+  },
+  "s15-ombros": {
+   "exposure": 0.0,
+   "temperature": 0.0,
+   "saturation": 1.0,
+   "grupo": 9,
+   "medido": {
+    "y": 0.2281,
+    "calor": 0.0775,
+    "sat": 0.5419
+   }
+  },
+  "s16-paulo": {
+   "exposure": 0.0,
+   "temperature": 0.0,
+   "saturation": 1.0,
+   "grupo": 10,
+   "medido": {
+    "y": 0.1697,
+    "calor": 0.341,
+    "sat": 0.6452
+   }
+  },
+  "s17-anjo-serpente": {
+   "exposure": 0.0,
+   "temperature": 0.0,
+   "saturation": 1.0,
+   "grupo": 11,
+   "medido": {
+    "y": 0.373,
+    "calor": -0.0528,
+    "sat": 0.6038
+   }
+  },
+  "s18-louca": {
+   "exposure": 0.0,
+   "temperature": 0.0,
+   "saturation": 1.0,
+   "grupo": 12,
+   "medido": {
+    "y": 0.507,
+    "calor": 0.1756,
+    "sat": 0.3735
+   }
+  },
+  "s20-cama": {
+   "exposure": 0.0,
+   "temperature": 0.0,
+   "saturation": 1.0,
+   "grupo": 13,
+   "medido": {
+    "y": 0.1343,
+    "calor": -0.21,
+    "sat": 0.508
+   }
+  },
+  "s21-confessionario": {
+   "exposure": 0.0,
+   "temperature": 0.0,
+   "saturation": 1.0,
+   "grupo": 14,
+   "medido": {
+    "y": 0.1791,
+    "calor": 0.4764,
+    "sat": 0.7926
+   }
+  },
+  "s22-peso": {
+   "exposure": 0.0,
+   "temperature": 0.0,
+   "saturation": 1.0,
+   "grupo": 15,
+   "medido": {
+    "y": 0.2791,
+    "calor": 0.366,
+    "sat": 0.6857
+   }
+  },
+  "s23-abraco": {
+   "exposure": 0.138,
+   "temperature": -0.004,
+   "saturation": 1.005,
+   "grupo": 16,
+   "medido": {
+    "y": 0.2923,
+    "calor": 0.3739,
+    "sat": 0.6611
+   }
+  },
+  "s24-frango": {
+   "exposure": -0.121,
+   "temperature": -0.066,
+   "saturation": 0.961,
+   "grupo": 16,
+   "medido": {
+    "y": 0.3777,
+    "calor": 0.409,
+    "sat": 0.7053
+   }
+  },
+  "s26-fila": {
+   "exposure": -0.124,
+   "temperature": 0.136,
+   "saturation": 1.095,
+   "grupo": 16,
+   "medido": {
+    "y": 0.3788,
+    "calor": 0.2937,
+    "sat": 0.5858
+   }
+  },
+  "s27-padre-peito": {
+   "exposure": 0.3,
+   "temperature": 0.004,
+   "saturation": 0.995,
+   "grupo": 16,
+   "medido": {
+    "y": 0.2329,
+    "calor": 0.3691,
+    "sat": 0.6699
+   }
+  }
+ }
+}

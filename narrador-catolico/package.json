@@ -22,9 +22,13 @@
   "dependencies": {
     "@remotion/bundler": "4.0.546",
     "@remotion/cli": "4.0.546",
+    "@remotion/effects": "4.0.546",
     "@remotion/fonts": "4.0.546",
     "@remotion/layout-utils": "4.0.546",
+    "@remotion/media": "4.0.546",
+    "@remotion/motion-blur": "4.0.546",
     "@remotion/renderer": "4.0.546",
+    "@remotion/transitions": "4.0.546",
     "delaunator": "^5.0.1",
     "react": "19.2.0",
     "react-dom": "19.2.0",
