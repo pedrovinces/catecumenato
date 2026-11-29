@@ -110,6 +110,14 @@ forte de 1,5 a 3 kHz na narração. O script fica no repositório só como regis
   aprovar → só então `python3 -I scripts/drive_sync.py <cod> --video`. Instalação das dependências no topo do script.
 - Para refazer só o som de um vídeo pronto, sem renderizar a imagem: `bash scripts/final.sh <cod> --so-audio`.
 
+## Motion graphics com HyperFrames (instalado em 29/11)
+
+Skills oficiais da HeyGen em `../.claude/skills/` (entrada: `/hyperframes`; detalhes e versão em
+`../.claude/skills/HYPERFRAMES-ORIGEM.md`). Renderizar sempre localmente. `cloud render`, `share`, `publish`,
+`auth login` e relatos de feedback só com pedido explícito do autor (enviam o projeto ou dados para a HeyGen).
+Telemetria desligada em `../.claude/settings.json`. Os episódios continuam montados no Remotion; o HyperFrames entra
+para peças de motion (vinhetas, cartelas, sobreposições) que depois são encaixadas no vídeo.
+
 ## Conferência de imagens e clipes (lição do ep. 3, parte 1)
 
 O abraço do Lucas com a mãe saiu com três braços e passou despercebido até o autor ver. Por isso:
