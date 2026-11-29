@@ -51,5 +51,16 @@
    "narracao-bruta.m4a": "Ep. 03 (Parte 2) - Narração (gravação original).m4a"
   },
   "legenda": "docs/ep04-legenda-instagram.md"
+ },
+ "ep05": {
+  "rotulo": "Ep. 04",
+  "pasta": "1kj8sp6kT_-o0glhNFa8yZlvl80lyYyYQ",
+  "pasta_storyboard": "1kj8sp6kT_-o0glhNFa8yZlvl80lyYyYQ",
+  "storyboard": {
+   "docs/ep05-storyboard-celular.pdf": "Ep. 04 - Storyboard (celular).pdf",
+   "docs/ep05-storyboard.pdf": "Ep. 04 - Storyboard (A4).pdf"
+  },
+  "audio": {},
+  "legenda": "docs/ep05-legenda-instagram.md"
  }
 }
