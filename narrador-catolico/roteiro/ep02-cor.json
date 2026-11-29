@@ -25,15 +25,21 @@
    "s06-papa-praca"
   ],
   [
-   "s07-concilio",
-   "s08b-cofre-3chaves",
+   "s07-concilio"
+  ],
+  [
+   "s08b-cofre-3chaves"
+  ],
+  [
    "s09-papa-catedra"
   ],
   [
    "s10b-papa-futebol"
   ],
   [
-   "s11m-martelo",
+   "s11m-martelo"
+  ],
+  [
    "s12-papa-evangelhos"
   ],
   [
@@ -115,8 +121,8 @@
   },
   "s05-papa-oculos": {
    "exposure": 0.0,
-   "temperature": -0.192,
-   "saturation": 0.88,
+   "temperature": -0.12,
+   "saturation": 0.9,
    "grupo": 3,
    "medido": {
     "y": 0.5988,
@@ -138,7 +144,7 @@
   "s07-concilio": {
    "exposure": 0.0,
    "temperature": 0.0,
-   "saturation": 1.006,
+   "saturation": 1.0,
    "grupo": 4,
    "medido": {
     "y": 0.2829,
@@ -147,10 +153,10 @@
    }
   },
   "s08b-cofre-3chaves": {
-   "exposure": 0.3,
-   "temperature": 0.059,
+   "exposure": 0.0,
+   "temperature": 0.0,
    "saturation": 1.0,
-   "grupo": 4,
+   "grupo": 5,
    "medido": {
     "y": 0.1744,
     "calor": 0.3152,
@@ -158,10 +164,10 @@
    }
   },
   "s09-papa-catedra": {
-   "exposure": -0.3,
-   "temperature": -0.052,
-   "saturation": 0.999,
-   "grupo": 4,
+   "exposure": 0.0,
+   "temperature": 0.0,
+   "saturation": 1.0,
+   "grupo": 6,
    "medido": {
     "y": 0.5052,
     "calor": 0.3789,
@@ -172,7 +178,7 @@
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
-   "grupo": 5,
+   "grupo": 7,
    "medido": {
     "y": 0.6959,
     "calor": 0.1351,
@@ -180,10 +186,10 @@
    }
   },
   "s11m-martelo": {
-   "exposure": 0.245,
-   "temperature": -0.163,
-   "saturation": 0.894,
-   "grupo": 6,
+   "exposure": 0.0,
+   "temperature": 0.0,
+   "saturation": 1.0,
+   "grupo": 8,
    "medido": {
     "y": 0.3449,
     "calor": 0.4305,
@@ -191,10 +197,10 @@
    }
   },
   "s12-papa-evangelhos": {
-   "exposure": -0.197,
-   "temperature": 0.163,
-   "saturation": 1.12,
-   "grupo": 6,
+   "exposure": 0.0,
+   "temperature": 0.0,
+   "saturation": 1.0,
+   "grupo": 9,
    "medido": {
     "y": 0.5339,
     "calor": 0.2442,
@@ -205,7 +211,7 @@
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
-   "grupo": 7,
+   "grupo": 10,
    "medido": {
     "y": 0.2999,
     "calor": 0.5047,
@@ -216,7 +222,7 @@
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
-   "grupo": 8,
+   "grupo": 11,
    "medido": {
     "y": 0.6342,
     "calor": 0.1105,
@@ -227,7 +233,7 @@
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
-   "grupo": 9,
+   "grupo": 12,
    "medido": {
     "y": 0.384,
     "calor": 0.0989,
@@ -238,7 +244,7 @@
    "exposure": 0.0,
    "temperature": -0.061,
    "saturation": 0.949,
-   "grupo": 10,
+   "grupo": 13,
    "medido": {
     "y": 0.4315,
     "calor": 0.3489,
@@ -247,9 +253,9 @@
   },
   "s17-pedro-rocha": {
    "exposure": -0.078,
-   "temperature": 0.16,
-   "saturation": 1.12,
-   "grupo": 10,
+   "temperature": 0.12,
+   "saturation": 1.1,
+   "grupo": 13,
    "medido": {
     "y": 0.466,
     "calor": 0.2226,
@@ -260,7 +266,7 @@
    "exposure": 0.014,
    "temperature": 0.0,
    "saturation": 1.0,
-   "grupo": 10,
+   "grupo": 13,
    "medido": {
     "y": 0.4255,
     "calor": 0.3139,
@@ -271,7 +277,7 @@
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
-   "grupo": 11,
+   "grupo": 14,
    "medido": {
     "y": 0.2453,
     "calor": 0.5252,
@@ -282,7 +288,7 @@
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
-   "grupo": 12,
+   "grupo": 15,
    "medido": {
     "y": 0.4981,
     "calor": 0.2497,
@@ -293,7 +299,7 @@
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
-   "grupo": 13,
+   "grupo": 16,
    "medido": {
     "y": 0.5098,
     "calor": 0.2683,
@@ -304,7 +310,7 @@
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
-   "grupo": 14,
+   "grupo": 17,
    "medido": {
     "y": 0.3298,
     "calor": 0.4307,
@@ -315,7 +321,7 @@
    "exposure": 0.091,
    "temperature": 0.061,
    "saturation": 1.069,
-   "grupo": 15,
+   "grupo": 18,
    "medido": {
     "y": 0.2687,
     "calor": 0.2832,
@@ -323,10 +329,10 @@
    }
   },
   "s21b-tia-sem-graca": {
-   "exposure": -0.265,
+   "exposure": -0.2,
    "temperature": 0.0,
    "saturation": 0.993,
-   "grupo": 15,
+   "grupo": 18,
    "medido": {
     "y": 0.3825,
     "calor": 0.3183,
@@ -337,7 +343,7 @@
    "exposure": 0.0,
    "temperature": -0.004,
    "saturation": 1.0,
-   "grupo": 15,
+   "grupo": 18,
    "medido": {
     "y": 0.2941,
     "calor": 0.3204,

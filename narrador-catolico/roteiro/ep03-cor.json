@@ -65,7 +65,9 @@
   [
    "s23-abraco",
    "s24-frango",
-   "s26-fila",
+   "s26-fila"
+  ],
+  [
    "s27-padre-peito"
   ]
  ],
@@ -291,9 +293,9 @@
    }
   },
   "s23-abraco": {
-   "exposure": 0.138,
-   "temperature": -0.004,
-   "saturation": 1.005,
+   "exposure": 0.2,
+   "temperature": 0.0,
+   "saturation": 1.0,
    "grupo": 16,
    "medido": {
     "y": 0.2923,
@@ -302,9 +304,9 @@
    }
   },
   "s24-frango": {
-   "exposure": -0.121,
-   "temperature": -0.066,
-   "saturation": 0.961,
+   "exposure": 0.0,
+   "temperature": -0.061,
+   "saturation": 0.956,
    "grupo": 16,
    "medido": {
     "y": 0.3777,
@@ -313,9 +315,9 @@
    }
   },
   "s26-fila": {
-   "exposure": -0.124,
-   "temperature": 0.136,
-   "saturation": 1.095,
+   "exposure": -0.003,
+   "temperature": 0.12,
+   "saturation": 1.09,
    "grupo": 16,
    "medido": {
     "y": 0.3788,
@@ -324,10 +326,10 @@
    }
   },
   "s27-padre-peito": {
-   "exposure": 0.3,
-   "temperature": 0.004,
-   "saturation": 0.995,
-   "grupo": 16,
+   "exposure": 0.0,
+   "temperature": 0.0,
+   "saturation": 1.0,
+   "grupo": 17,
    "medido": {
     "y": 0.2329,
     "calor": 0.3691,

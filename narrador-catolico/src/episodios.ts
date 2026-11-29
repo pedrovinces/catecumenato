@@ -5,6 +5,7 @@ import planos01 from "../roteiro/ep01-planos.json";
 import roteiro02 from "../roteiro/ep02-papa-nunca-erra.json";
 import tempos02 from "../roteiro/ep02-timestamps.json";
 import planos02 from "../roteiro/ep02-planos.json";
+import cor02 from "../roteiro/ep02-cor.json";
 import roteiro03 from "../roteiro/ep03-a-culpa-e-da-serpente.json";
 import tempos03 from "../roteiro/ep03-timestamps.json";
 import planos03 from "../roteiro/ep03-planos.json";
@@ -12,10 +13,11 @@ import cor03 from "../roteiro/ep03-cor.json"; // scripts/igualar_cor.py (opção
 import roteiro04 from "../roteiro/ep04-como-se-confessar.json";
 import tempos04 from "../roteiro/ep04-timestamps.json";
 import planos04 from "../roteiro/ep04-planos.json";
+import cor04 from "../roteiro/ep04-cor.json";
 
 export const EPISODIOS: Record<string, { roteiro: unknown; tempos: unknown; planos?: unknown; cor?: unknown }> = {
   ep01: { roteiro: roteiro01, tempos: tempos01, planos: planos01 },
-  ep02: { roteiro: roteiro02, tempos: tempos02, planos: planos02 },
+  ep02: { roteiro: roteiro02, tempos: tempos02, planos: planos02, cor: cor02 },
   ep03: { roteiro: roteiro03, tempos: tempos03, planos: planos03, cor: cor03 },
-  ep04: { roteiro: roteiro04, tempos: tempos04, planos: planos04 },
+  ep04: { roteiro: roteiro04, tempos: tempos04, planos: planos04, cor: cor04 },
 };

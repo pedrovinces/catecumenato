@@ -9,7 +9,7 @@ quadros amostrados a 2 por segundo. Só se igualam planos do MESMO cenário: pla
 <cod>-planos.json) cuja paleta (histograma de matiz x saturação) se parece (interseção >= 0,6) formam um grupo, e
 cada um vai para a mediana do grupo. Plano de cenário único não muda: o clima de cada lugar é escolha (noite azul no
 quarto, dourado no Éden, pergaminho) e fica. A "cena" do roteiro não serve para isso, porque mistura lugares.
-Correção parcial (70% do caminho) e limitada (±0,3 stop, temperatura ±0,2, saturação 0,88 a 1,12). Por cima, o
+Correção parcial (70% do caminho) e limitada (±0,2 stop, temperatura ±0,12, saturação 0,9 a 1,1; grupo = paleta parecida com a média do grupo e brilho a menos de 0,6 stop). Por cima, o
 Filme aplica a todos a mesma graduação leve (GRADE abaixo, também gravada no JSON).
 Saída: roteiro/<cod>-cor.json e cópias corrigidas em assets/cor/<cod>/ (clipe .mp4 ou imagem .png, fora do git),
 que o Filme usa com a opção "acabamento". A correção é feita aqui com filtros do ffmpeg (exposure, colortemperature,
@@ -101,10 +101,17 @@ def main():
     ordem = [pid for pid in ordem if pid in medidas]
     grupo_de, grupos = {}, []
     for i, pid in enumerate(ordem):
-        if i and np.minimum(medidas[ordem[i - 1]]["paleta"], medidas[pid]["paleta"]).sum() >= 0.6:
-            grupos[-1].append(pid)
-        else:
-            grupos.append([pid])
+        # mesmo cenário: paleta parecida com a MÉDIA do grupo (não só com o plano anterior, para o grupo não "derivar"
+        # por lugares diferentes) e brilho parecido (menos de ~0,6 stop da mediana do grupo)
+        if i and grupos:
+            g = grupos[-1]
+            media = np.mean([medidas[q]["paleta"] for q in g], axis=0)
+            y_g = float(np.median([medidas[q]["y"] for q in g]))
+            if np.minimum(media, medidas[pid]["paleta"]).sum() >= 0.6 and abs(np.log2(medidas[pid]["y"] / max(y_g, 1e-3))) < 0.6:
+                g.append(pid)
+                grupo_de[pid] = len(grupos) - 1
+                continue
+        grupos.append([pid])
         grupo_de[pid] = len(grupos) - 1
     med_grupo = [{k: float(np.median([medidas[q][k] for q in g])) for k in ("y", "calor", "sat")} for g in grupos]
     cor = {}
@@ -112,9 +119,9 @@ def main():
         m = medidas[pid]
         g = grupo_de[pid]
         ref = med_grupo[g] if len(grupos[g]) > 1 else m
-        exp = float(np.clip(0.7 * np.log2(ref["y"] / max(m["y"], 1e-3)), -0.3, 0.3))
-        temp = float(np.clip(0.7 * (ref["calor"] - m["calor"]) * 2.5, -0.2, 0.2))
-        sat = float(np.clip(1 + 0.7 * (ref["sat"] / max(m["sat"], 1e-3) - 1), 0.88, 1.12))
+        exp = float(np.clip(0.7 * np.log2(ref["y"] / max(m["y"], 1e-3)), -0.2, 0.2))
+        temp = float(np.clip(0.7 * (ref["calor"] - m["calor"]) * 2.5, -0.12, 0.12))
+        sat = float(np.clip(1 + 0.7 * (ref["sat"] / max(m["sat"], 1e-3) - 1), 0.9, 1.1))
         cor[pid] = {"exposure": round(exp, 3), "temperature": round(temp, 3), "saturation": round(sat, 3),
                     "grupo": g, "medido": {k: round(m[k], 4) for k in ("y", "calor", "sat")}}
         print(f"grupo {g:2d} {pid:26s} Y {m['y']:.3f} calor {m['calor']:+.3f} sat {m['sat']:.3f} → exp {exp:+.2f} temp {temp:+.2f} sat ×{sat:.2f}")

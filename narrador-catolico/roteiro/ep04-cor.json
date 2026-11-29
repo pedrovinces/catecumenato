@@ -1,0 +1,328 @@
+{
+ "_comentario": "Mede a cor de cada plano (clipe do fal.ai ou imagem do Canva) e calcula a correção que o leva à média do episódio.",
+ "grade": {
+  "contrast": 1.06,
+  "vibrance": 0.12
+ },
+ "mediana": {
+  "y": 0.27007995034283516,
+  "calor": 0.4158856295130965,
+  "sat": 0.7118803887121554
+ },
+ "grupos": [
+  [
+   "s01-porta-igreja",
+   "s02-fila"
+  ],
+  [
+   "s03-branco"
+  ],
+  [
+   "s05-escrivaninha"
+  ],
+  [
+   "s06-espelho"
+  ],
+  [
+   "s08-frango",
+   "s09-banco-igreja"
+  ],
+  [
+   "s13-confessionario",
+   "s14-cavalete",
+   "s15-tribunal",
+   "s16-jesus-ombro"
+  ],
+  [
+   "s17-fila-enorme",
+   "s18-agenda"
+  ],
+  [
+   "s19-padre",
+   "s20-contricao"
+  ],
+  [
+   "s22-absolvicao",
+   "s23-cenaculo"
+  ],
+  [
+   "s25-ordenacao"
+  ],
+  [
+   "s26-absolvicao-mao",
+   "s27-fatima-ouvido",
+   "s28-penitencia"
+  ],
+  [
+   "s29-escadaria",
+   "s30-mais-frango",
+   "s32-lucas-bordao"
+  ]
+ ],
+ "planos": {
+  "s01-porta-igreja": {
+   "exposure": 0.047,
+   "temperature": -0.071,
+   "saturation": 0.985,
+   "grupo": 0,
+   "medido": {
+    "y": 0.3324,
+    "calor": 0.3998,
+    "sat": 0.6347
+   }
+  },
+  "s02-fila": {
+   "exposure": -0.045,
+   "temperature": 0.071,
+   "saturation": 1.016,
+   "grupo": 0,
+   "medido": {
+    "y": 0.3643,
+    "calor": 0.318,
+    "sat": 0.6075
+   }
+  },
+  "s03-branco": {
+   "exposure": 0.0,
+   "temperature": 0.0,
+   "saturation": 1.0,
+   "grupo": 1,
+   "medido": {
+    "y": 0.1438,
+    "calor": 0.5713,
+    "sat": 0.8158
+   }
+  },
+  "s05-escrivaninha": {
+   "exposure": 0.0,
+   "temperature": 0.0,
+   "saturation": 1.0,
+   "grupo": 2,
+   "medido": {
+    "y": 0.2731,
+    "calor": 0.0305,
+    "sat": 0.6583
+   }
+  },
+  "s06-espelho": {
+   "exposure": 0.0,
+   "temperature": 0.0,
+   "saturation": 1.0,
+   "grupo": 3,
+   "medido": {
+    "y": 0.2117,
+    "calor": 0.3285,
+    "sat": 0.613
+   }
+  },
+  "s08-frango": {
+   "exposure": -0.166,
+   "temperature": 0.028,
+   "saturation": 1.005,
+   "grupo": 4,
+   "medido": {
+    "y": 0.3531,
+    "calor": 0.4128,
+    "sat": 0.7084
+   }
+  },
+  "s09-banco-igreja": {
+   "exposure": 0.199,
+   "temperature": -0.028,
+   "saturation": 0.995,
+   "grupo": 4,
+   "medido": {
+    "y": 0.2458,
+    "calor": 0.445,
+    "sat": 0.7181
+   }
+  },
+  "s13-confessionario": {
+   "exposure": 0.2,
+   "temperature": -0.12,
+   "saturation": 0.917,
+   "grupo": 5,
+   "medido": {
+    "y": 0.1592,
+    "calor": 0.5507,
+    "sat": 0.8352
+   }
+  },
+  "s14-cavalete": {
+   "exposure": 0.048,
+   "temperature": -0.009,
+   "saturation": 1.02,
+   "grupo": 5,
+   "medido": {
+    "y": 0.2251,
+    "calor": 0.4842,
+    "sat": 0.7153
+   }
+  },
+  "s15-tribunal": {
+   "exposure": -0.055,
+   "temperature": 0.12,
+   "saturation": 1.1,
+   "grupo": 5,
+   "medido": {
+    "y": 0.2494,
+    "calor": 0.3347,
+    "sat": 0.595
+   }
+  },
+  "s16-jesus-ombro": {
+   "exposure": -0.046,
+   "temperature": 0.009,
+   "saturation": 0.981,
+   "grupo": 5,
+   "medido": {
+    "y": 0.2471,
+    "calor": 0.4734,
+    "sat": 0.7568
+   }
+  },
+  "s17-fila-enorme": {
+   "exposure": -0.148,
+   "temperature": 0.055,
+   "saturation": 1.047,
+   "grupo": 6,
+   "medido": {
+    "y": 0.4336,
+    "calor": 0.2642,
+    "sat": 0.5402
+   }
+  },
+  "s18-agenda": {
+   "exposure": 0.173,
+   "temperature": -0.055,
+   "saturation": 0.959,
+   "grupo": 6,
+   "medido": {
+    "y": 0.3156,
+    "calor": 0.3267,
+    "sat": 0.6127
+   }
+  },
+  "s19-padre": {
+   "exposure": -0.038,
+   "temperature": 0.048,
+   "saturation": 1.017,
+   "grupo": 7,
+   "medido": {
+    "y": 0.1732,
+    "calor": 0.4919,
+    "sat": 0.7917
+   }
+  },
+  "s20-contricao": {
+   "exposure": 0.04,
+   "temperature": -0.048,
+   "saturation": 0.984,
+   "grupo": 7,
+   "medido": {
+    "y": 0.1604,
+    "calor": 0.5465,
+    "sat": 0.8291
+   }
+  },
+  "s22-absolvicao": {
+   "exposure": 0.108,
+   "temperature": 0.061,
+   "saturation": 1.04,
+   "grupo": 8,
+   "medido": {
+    "y": 0.2536,
+    "calor": 0.4379,
+    "sat": 0.7417
+   }
+  },
+  "s23-cenaculo": {
+   "exposure": -0.097,
+   "temperature": -0.061,
+   "saturation": 0.964,
+   "grupo": 8,
+   "medido": {
+    "y": 0.3106,
+    "calor": 0.5074,
+    "sat": 0.8255
+   }
+  },
+  "s25-ordenacao": {
+   "exposure": 0.0,
+   "temperature": 0.0,
+   "saturation": 1.0,
+   "grupo": 9,
+   "medido": {
+    "y": 0.5869,
+    "calor": 0.2477,
+    "sat": 0.5078
+   }
+  },
+  "s26-absolvicao-mao": {
+   "exposure": 0.0,
+   "temperature": -0.015,
+   "saturation": 0.971,
+   "grupo": 10,
+   "medido": {
+    "y": 0.2671,
+    "calor": 0.4596,
+    "sat": 0.7563
+   }
+  },
+  "s27-fatima-ouvido": {
+   "exposure": -0.142,
+   "temperature": 0.12,
+   "saturation": 1.086,
+   "grupo": 10,
+   "medido": {
+    "y": 0.3072,
+    "calor": 0.303,
+    "sat": 0.6457
+   }
+  },
+  "s28-penitencia": {
+   "exposure": 0.041,
+   "temperature": 0.0,
+   "saturation": 1.0,
+   "grupo": 10,
+   "medido": {
+    "y": 0.2564,
+    "calor": 0.4511,
+    "sat": 0.7249
+   }
+  },
+  "s29-escadaria": {
+   "exposure": -0.2,
+   "temperature": 0.12,
+   "saturation": 1.049,
+   "grupo": 11,
+   "medido": {
+    "y": 0.4476,
+    "calor": 0.2801,
+    "sat": 0.5868
+   }
+  },
+  "s30-mais-frango": {
+   "exposure": 0.0,
+   "temperature": -0.12,
+   "saturation": 0.911,
+   "grupo": 11,
+   "medido": {
+    "y": 0.3338,
+    "calor": 0.419,
+    "sat": 0.7195
+   }
+  },
+  "s32-lucas-bordao": {
+   "exposure": 0.169,
+   "temperature": 0.0,
+   "saturation": 1.0,
+   "grupo": 11,
+   "medido": {
+    "y": 0.2824,
+    "calor": 0.3503,
+    "sat": 0.628
+   }
+  }
+ }
+}
