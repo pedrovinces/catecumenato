@@ -28,8 +28,11 @@ import numpy as np
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 
 
-def quadros(caminho: pathlib.Path, video: bool, extra: str = "") -> np.ndarray:
-    filtro = ("fps=2,scale=160:-2" if video else "scale=160:-2") + (f",{extra}" if extra and extra != "null" else "")
+def quadros(caminho: pathlib.Path, video: bool) -> np.ndarray:
+    return quadros_com(caminho, "fps=2,scale=160:-2" if video else "scale=160:-2")
+
+
+def quadros_com(caminho: pathlib.Path, filtro: str) -> np.ndarray:
     bruto = subprocess.run(["ffmpeg", "-v", "error", "-i", str(caminho), "-vf", filtro, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
                            capture_output=True, check=True).stdout
     sonda = subprocess.run(["ffmpeg", "-v", "error", "-i", str(caminho), "-vf", filtro, "-frames:v", "1", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
@@ -145,15 +148,28 @@ def main():
         sat = float(np.clip(1 + 0.7 * (ref["sat"] / max(m["sat"], 1e-3) - 1), 0.9, 1.04))
         # O colortemperature também satura (esquentar 0,12 somava até +15%): a saturação do eq é calibrada medindo o
         # resultado real nos quadros amostrados, para o plano final ficar em sat × o original (nunca acima de +4%).
+        # Mede em resolução cheia e já em yuv420p (como a cópia final sai): reduzir antes, ou ignorar a subamostragem de
+        # cor, errava em até 7 pontos. A resposta ao eq é íngreme (a média de saturação pesa os pixels escuros) e
+        # sempre crescente, então a busca é por bisseção, não por razão (que oscilava e não convergia).
         a = {"exposure": round(exp, 3), "temperature": round(temp, 3), "saturation": round(sat, 3)}
         alvo, final = m["sat"] * sat, m["sat"]
         if filtro_ffmpeg(a) != "null":
             fonte, video = origem_plano(cod, pid)
-            for _ in range(4):
-                final = medir(quadros(fonte, video, filtro_ffmpeg(a)))["sat"]
-                if abs(final / alvo - 1) < 0.01:
-                    break
-                a["saturation"] = round(float(np.clip(a["saturation"] * alvo / max(final, 1e-3), 0.6, 1.1)), 3)
+
+            def apos(eq: float) -> float:
+                f = filtro_ffmpeg({**a, "saturation": eq})
+                cadeia = (f"fps=2,{f},format=yuv420p,scale=160:-2" if video else f"{f},scale=160:-2").replace("null,", "")
+                return medir(quadros_com(fonte, cadeia))["sat"]
+
+            lo, hi = 0.6, 1.1
+            for _ in range(8):
+                meio = (lo + hi) / 2
+                if apos(meio) > alvo:
+                    hi = meio
+                else:
+                    lo = meio
+            a["saturation"] = round(lo, 3)  # o lado de baixo: nunca acima do alvo
+            final = apos(lo)
         cor[pid] = {**a, "satAlvo": round(sat, 3), "grupo": g, "medido": {k: round(m[k], 4) for k in ("y", "calor", "sat")},
                     "satFinal": round(final, 4)}
         print(f"grupo {g:2d} {pid:26s} Y {m['y']:.3f} calor {m['calor']:+.3f} sat {m['sat']:.3f} → exp {exp:+.2f} temp {temp:+.2f}"
