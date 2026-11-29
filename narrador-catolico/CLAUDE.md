@@ -150,9 +150,15 @@ para peças de motion (vinhetas, cartelas, sobreposições) que depois são enca
 ## Fecho padrão de TODOS os episódios (aprovado pelo autor em 29/11: "quero essa vinheta a todos")
 
 Vale para todo episódio novo; nos já feitos, aplicado nos ep. 2 e 3 (partes 1 e 2). O ep. 1 já foi publicado.
-- Corte: o congelamento final começa SEMPRE em "E agora" (gatilho `{"palavra": "E agora", "evento": "congela",
-  "duracao": 7.5, "semLimite": true}` na cena "fecho"). Quando o narrador diz "você", a imagem já está parada.
-  O record scratch e a descida da trilha vão junto com o congelamento.
+- Corte: o congelamento final entra em "E agora" (gatilho `{"palavra": "E agora", "evento": "congela",
+  "duracao": 7.5, "semLimite": true, "deslocamento": N}` na cena "fecho"). Quando o narrador diz "você", a imagem já
+  está parada. O record scratch e a descida da trilha vão junto com o congelamento.
+- E nunca no meio do gesto (autor, 29/11: "está congelando antes dele apontar"; a mão do Lucas congelou borrada). O
+  gesto do bordão (mão no peito, depois apontar) tem de estar assentado no quadro congelado. Conferir SEMPRE com
+  `python3 -I scripts/conferir_congela.py <cod>` depois da linha do tempo: ele mede o movimento do clipe no quadro do
+  congelamento e sugere o `deslocamento` do congela (quadros depois de "E", caindo 6 quadros antes de "você") e o
+  `trecho` do último plano (segundos pulados do clipe, para o gesto assentar a tempo). Valores em 29/11: ep02 +5 e
+  1,25 s; ep03 +10 e 1,4 s; ep04 +12 e 1,76 s.
 - Cartão: o antigo do Remotion (src/marca/Revelacao.tsx), com a logo desenhada em linha, entrando com a assinatura
   `{"palavra": "E agora você também", "ancora": "fim", "posicao": "assinatura"}`.
 - Som: sfx `vinheta-amen-realce` (Amém + UM sino, G7, no realce da auréola, 2,62 s depois do Amém), gatilho
