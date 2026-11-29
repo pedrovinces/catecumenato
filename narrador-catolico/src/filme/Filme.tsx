@@ -27,6 +27,7 @@ export type PropsFilme = {
    *  por padrão. */
   acabamento?: boolean;
   cor?: { planos?: Record<string, unknown> }; // roteiro/<cod>-cor.json: com ele, o acabamento usa as cópias de assets/cor/
+  vinhetaExterna?: boolean; // roteiro com "encerramento": "vinheta": sem o cartão final antigo (a vinheta entra no final.sh)
 };
 
 /** Clarão de luz dourado (lightLeak do @remotion/effects) sobre a troca de cena; dura `dur` quadros. */
@@ -122,14 +123,14 @@ const LegendaFilme: React.FC<{ linha: Linha }> = ({ linha }) => {
   );
 };
 
-export const Filme: React.FC<PropsFilme> = ({ codigo, linha, planos, audio = true, legenda = true, acabamento = false, cor }) => {
+export const Filme: React.FC<PropsFilme> = ({ codigo, linha, planos, audio = true, legenda = true, acabamento = false, cor, vinhetaExterna = false }) => {
   if (!linha || !planos) return null;
   const q = (s: number) => Math.round(s * linha.fps);
   const janelas: Janela[] = linha.cenas.flatMap((c) => c.congelas.map((j) => ({ inicio: c.inicio + j.inicio, fim: c.inicio + j.fim })));
   const sobreposicoes = linha.cenas.map((c) => (
     <Sequence key={c.id} from={c.inicio} durationInFrames={c.duracao} name={`sobreposições ${c.id}`}>
       <ProvedorCena cena={c} linha={linha}>
-        <Sobreposicoes planos={planos} janelas={janelas} codigo={codigo} />
+        <Sobreposicoes planos={planos} janelas={janelas} codigo={codigo} vinhetaExterna={vinhetaExterna} />
       </ProvedorCena>
     </Sequence>
   ));

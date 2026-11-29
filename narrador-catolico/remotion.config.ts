@@ -12,6 +12,8 @@ const chromium = [
 ].find((c) => c && fs.existsSync(c));
 if (chromium) Config.setBrowserExecutable(chromium);
 
+// WebGL para o lightLeak do acabamento (sem placa de vídeo: ANGLE em software; testado em 29/11)
+Config.setChromiumOpenGlRenderer("angle");
 Config.setVideoImageFormat("jpeg");
 Config.setJpegQuality(92);
 Config.setOverwriteOutput(true);

@@ -1,0 +1,348 @@
+{
+ "_comentario": "Mede a cor de cada plano (clipe do fal.ai ou imagem do Canva) e calcula a correção que o leva à média do episódio.",
+ "grade": {
+  "contrast": 1.06,
+  "vibrance": 0.12
+ },
+ "mediana": {
+  "y": 0.42552229379113726,
+  "calor": 0.29025263301871923,
+  "sat": 0.6019606562400401
+ },
+ "grupos": [
+  [
+   "s01-celular"
+  ],
+  [
+   "s02-tia-digitando"
+  ],
+  [
+   "s03-padre-lendo"
+  ],
+  [
+   "s04-papa-aviao",
+   "s05-papa-oculos",
+   "s06-papa-praca"
+  ],
+  [
+   "s07-concilio",
+   "s08b-cofre-3chaves",
+   "s09-papa-catedra"
+  ],
+  [
+   "s10b-papa-futebol"
+  ],
+  [
+   "s11m-martelo",
+   "s12-papa-evangelhos"
+  ],
+  [
+   "s14-cofre-luz"
+  ],
+  [
+   "s15-assuncao"
+  ],
+  [
+   "s16-torcedor"
+  ],
+  [
+   "s16b-jesus-apostolos",
+   "s17-pedro-rocha",
+   "s18-chaves-pedro"
+  ],
+  [
+   "s19-ceia-longa"
+  ],
+  [
+   "s19b-apascenta"
+  ],
+  [
+   "s19c-convosco"
+  ],
+  [
+   "s20-tia-longa"
+  ],
+  [
+   "s21a-padre-digitando",
+   "s21b-tia-sem-graca",
+   "s23a-padre-peito"
+  ]
+ ],
+ "planos": {
+  "s01-celular": {
+   "exposure": 0.0,
+   "temperature": 0.0,
+   "saturation": 1.0,
+   "grupo": 0,
+   "medido": {
+    "y": 0.4953,
+    "calor": 0.2352,
+    "sat": 0.4763
+   }
+  },
+  "s02-tia-digitando": {
+   "exposure": 0.0,
+   "temperature": 0.0,
+   "saturation": 1.0,
+   "grupo": 1,
+   "medido": {
+    "y": 0.4094,
+    "calor": 0.3173,
+    "sat": 0.6099
+   }
+  },
+  "s03-padre-lendo": {
+   "exposure": 0.0,
+   "temperature": 0.0,
+   "saturation": 1.0,
+   "grupo": 2,
+   "medido": {
+    "y": 0.2721,
+    "calor": 0.2903,
+    "sat": 0.5727
+   }
+  },
+  "s04-papa-aviao": {
+   "exposure": 0.087,
+   "temperature": 0.0,
+   "saturation": 1.0,
+   "grupo": 3,
+   "medido": {
+    "y": 0.5497,
+    "calor": 0.1561,
+    "sat": 0.3528
+   }
+  },
+  "s05-papa-oculos": {
+   "exposure": 0.0,
+   "temperature": -0.192,
+   "saturation": 0.88,
+   "grupo": 3,
+   "medido": {
+    "y": 0.5988,
+    "calor": 0.2658,
+    "sat": 0.4706
+   }
+  },
+  "s06-papa-praca": {
+   "exposure": -0.011,
+   "temperature": 0.056,
+   "saturation": 1.023,
+   "grupo": 3,
+   "medido": {
+    "y": 0.6052,
+    "calor": 0.1242,
+    "sat": 0.3416
+   }
+  },
+  "s07-concilio": {
+   "exposure": 0.0,
+   "temperature": 0.0,
+   "saturation": 1.006,
+   "grupo": 4,
+   "medido": {
+    "y": 0.2829,
+    "calor": 0.349,
+    "sat": 0.6184
+   }
+  },
+  "s08b-cofre-3chaves": {
+   "exposure": 0.3,
+   "temperature": 0.059,
+   "saturation": 1.0,
+   "grupo": 4,
+   "medido": {
+    "y": 0.1744,
+    "calor": 0.3152,
+    "sat": 0.624
+   }
+  },
+  "s09-papa-catedra": {
+   "exposure": -0.3,
+   "temperature": -0.052,
+   "saturation": 0.999,
+   "grupo": 4,
+   "medido": {
+    "y": 0.5052,
+    "calor": 0.3789,
+    "sat": 0.6246
+   }
+  },
+  "s10b-papa-futebol": {
+   "exposure": 0.0,
+   "temperature": 0.0,
+   "saturation": 1.0,
+   "grupo": 5,
+   "medido": {
+    "y": 0.6959,
+    "calor": 0.1351,
+    "sat": 0.3603
+   }
+  },
+  "s11m-martelo": {
+   "exposure": 0.245,
+   "temperature": -0.163,
+   "saturation": 0.894,
+   "grupo": 6,
+   "medido": {
+    "y": 0.3449,
+    "calor": 0.4305,
+    "sat": 0.6765
+   }
+  },
+  "s12-papa-evangelhos": {
+   "exposure": -0.197,
+   "temperature": 0.163,
+   "saturation": 1.12,
+   "grupo": 6,
+   "medido": {
+    "y": 0.5339,
+    "calor": 0.2442,
+    "sat": 0.4723
+   }
+  },
+  "s14-cofre-luz": {
+   "exposure": 0.0,
+   "temperature": 0.0,
+   "saturation": 1.0,
+   "grupo": 7,
+   "medido": {
+    "y": 0.2999,
+    "calor": 0.5047,
+    "sat": 0.8404
+   }
+  },
+  "s15-assuncao": {
+   "exposure": 0.0,
+   "temperature": 0.0,
+   "saturation": 1.0,
+   "grupo": 8,
+   "medido": {
+    "y": 0.6342,
+    "calor": 0.1105,
+    "sat": 0.389
+   }
+  },
+  "s16-torcedor": {
+   "exposure": 0.0,
+   "temperature": 0.0,
+   "saturation": 1.0,
+   "grupo": 9,
+   "medido": {
+    "y": 0.384,
+    "calor": 0.0989,
+    "sat": 0.6627
+   }
+  },
+  "s16b-jesus-apostolos": {
+   "exposure": 0.0,
+   "temperature": -0.061,
+   "saturation": 0.949,
+   "grupo": 10,
+   "medido": {
+    "y": 0.4315,
+    "calor": 0.3489,
+    "sat": 0.6496
+   }
+  },
+  "s17-pedro-rocha": {
+   "exposure": -0.078,
+   "temperature": 0.16,
+   "saturation": 1.12,
+   "grupo": 10,
+   "medido": {
+    "y": 0.466,
+    "calor": 0.2226,
+    "sat": 0.4811
+   }
+  },
+  "s18-chaves-pedro": {
+   "exposure": 0.014,
+   "temperature": 0.0,
+   "saturation": 1.0,
+   "grupo": 10,
+   "medido": {
+    "y": 0.4255,
+    "calor": 0.3139,
+    "sat": 0.602
+   }
+  },
+  "s19-ceia-longa": {
+   "exposure": 0.0,
+   "temperature": 0.0,
+   "saturation": 1.0,
+   "grupo": 11,
+   "medido": {
+    "y": 0.2453,
+    "calor": 0.5252,
+    "sat": 0.8375
+   }
+  },
+  "s19b-apascenta": {
+   "exposure": 0.0,
+   "temperature": 0.0,
+   "saturation": 1.0,
+   "grupo": 12,
+   "medido": {
+    "y": 0.4981,
+    "calor": 0.2497,
+    "sat": 0.4897
+   }
+  },
+  "s19c-convosco": {
+   "exposure": 0.0,
+   "temperature": 0.0,
+   "saturation": 1.0,
+   "grupo": 13,
+   "medido": {
+    "y": 0.5098,
+    "calor": 0.2683,
+    "sat": 0.5255
+   }
+  },
+  "s20-tia-longa": {
+   "exposure": 0.0,
+   "temperature": 0.0,
+   "saturation": 1.0,
+   "grupo": 14,
+   "medido": {
+    "y": 0.3298,
+    "calor": 0.4307,
+    "sat": 0.7096
+   }
+  },
+  "s21a-padre-digitando": {
+   "exposure": 0.091,
+   "temperature": 0.061,
+   "saturation": 1.069,
+   "grupo": 15,
+   "medido": {
+    "y": 0.2687,
+    "calor": 0.2832,
+    "sat": 0.5533
+   }
+  },
+  "s21b-tia-sem-graca": {
+   "exposure": -0.265,
+   "temperature": 0.0,
+   "saturation": 0.993,
+   "grupo": 15,
+   "medido": {
+    "y": 0.3825,
+    "calor": 0.3183,
+    "sat": 0.6139
+   }
+  },
+  "s23a-padre-peito": {
+   "exposure": 0.0,
+   "temperature": -0.004,
+   "saturation": 1.0,
+   "grupo": 15,
+   "medido": {
+    "y": 0.2941,
+    "calor": 0.3204,
+    "sat": 0.6078
+   }
+  }
+ }
+}

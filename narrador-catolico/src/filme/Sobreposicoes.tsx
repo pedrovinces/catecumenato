@@ -133,7 +133,7 @@ const RotuloBloco: React.FC<{ cor: string; tempo: string; opacidade: number }> =
 
 const Y_TITULO = (temSelo: boolean) => (temSelo ? AREA.topo + 92 : AREA.topo + 40);
 
-const TextoFilme: React.FC<{ t: TextoQ; f: number; cor: NomeCor; temSelo: boolean }> = ({ t, f, cor, temSelo }) => {
+const TextoFilme: React.FC<{ t: TextoQ; f: number; cor: NomeCor; temSelo: boolean; vinhetaExterna?: boolean }> = ({ t, f, cor, temSelo, vinhetaExterna }) => {
   if (f < t.inicio || f >= t.fim) return null;
   const a = animar(t, f);
   const base: React.CSSProperties = { position: "absolute", left: AREA.esquerda, width: LARGURA, opacity: a.opacidade, transform: `translateX(${a.dx}px) scale(${a.escala})` };
@@ -173,6 +173,9 @@ const TextoFilme: React.FC<{ t: TextoQ; f: number; cor: NomeCor; temSelo: boolea
       </div>
     );
   if (t.posicao === "assinatura") {
+    // "encerramento": "vinheta" no roteiro: a vinheta do HyperFrames (motion/vinheta-encerramento) entra por cima
+    // no final.sh (scripts/aplicar_vinheta.py), no mesmo quadro; aqui não se desenha o cartão antigo
+    if (vinhetaExterna) return null;
     // cartão final: revelação animada da marca, sincronizada com a vinheta (começa junto com ela)
     return <RevelacaoMarca d={f - t.inicio} chamada={t.conteudo} />;
   }
@@ -339,7 +342,7 @@ const RotuloGraca: React.FC<{ d: number }> = ({ d }) => {
 /** Face branca da caixa no clipe p20 (parada durante o trecho): área do rótulo e inclinação da borda de cima. */
 export const CAIXA_GRACA = { x: 640, y: 1000, l: 356, a: 232, giro: -0.8 };
 
-export const Sobreposicoes: React.FC<{ planos: PlanoQ[]; janelas: Janela[]; codigo?: string }> = ({ planos, janelas, codigo }) => {
+export const Sobreposicoes: React.FC<{ planos: PlanoQ[]; janelas: Janela[]; codigo?: string; vinhetaExterna?: boolean }> = ({ planos, janelas, codigo, vinhetaExterna }) => {
   const { cena, f, ev, pal } = useCena();
   const fAbs = cena.inicio + f;
   const temSelo = !!cena.selo;
@@ -410,7 +413,7 @@ export const Sobreposicoes: React.FC<{ planos: PlanoQ[]; janelas: Janela[]; codi
       {codigo === "ep03" && <GraficosEp03 />}
       {codigo === "ep04" && <GraficosEp04 />}
       {cena.textos.map((t, i) => (
-        <TextoFilme key={i} t={t} f={f} cor={cena.cor} temSelo={temSelo} />
+        <TextoFilme key={i} t={t} f={f} cor={cena.cor} temSelo={temSelo} vinhetaExterna={vinhetaExterna} />
       ))}
     </AbsoluteFill>
   );

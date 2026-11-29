@@ -57,7 +57,7 @@ VOZ_FILTROS_LOCUTOR = (
     "highpass=f=70:poles=2,"
     "alimiter=limit=0.95:attack=2:release=50:level=false"
 )
-SFX_MUSICAIS = {"vinheta-final": 6.0, "vinheta-final-cantada": 6.0, "vinheta-narrador": 14.0, "vinheta-amen": 14.0, "licenciado-turn-down-for-what": 14.0}  # a vinheta toca depois da última fala
+SFX_MUSICAIS = {"vinheta-final": 6.0, "vinheta-final-cantada": 6.0, "vinheta-narrador": 14.0, "vinheta-amen": 14.0, "vinheta-amen-realce": 14.0, "licenciado-turn-down-for-what": 14.0}  # a vinheta toca depois da última fala
 
 
 def ler(caminho) -> np.ndarray:

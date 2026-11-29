@@ -33,7 +33,12 @@ export const Raiz: React.FC = () => (
             const ep = EPISODIOS[props.codigo];
             const linha = resolverLinha(ep.roteiro, ep.tempos);
             const planos = resolverPlanos(ep.planos, linha, (clipes as Record<string, Record<string, number>>)[props.codigo] ?? {});
-            return { durationInFrames: linha.duracao, props: { ...props, linha, planos, cor: ep.cor as PropsFilme["cor"] } };
+            const encerramento = (ep.roteiro as { encerramento?: string }).encerramento;
+            // acabamento (cor, clarão, desfoque) aprovado em 29/11: ligado nos episódios com roteiro/<cod>-cor.json
+            return {
+              durationInFrames: linha.duracao,
+              props: { ...props, linha, planos, cor: ep.cor as PropsFilme["cor"], acabamento: props.acabamento ?? Boolean(ep.cor), vinhetaExterna: encerramento === "vinheta" },
+            };
           }}
         />
       ))}
