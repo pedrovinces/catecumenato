@@ -1,25 +1,95 @@
 {
   "_comentario": "Casal homenageado (amigos do autor), personagens para um próximo episódio; roteiro ainda a definir. A foto original e os recortes NÃO entram no git (pessoas reais); a pessoa do meio da foto ficou de fora por pedido do autor e não foi enviada ao Canva.",
-  "estilo_referencia": {"padre": "MAHcKjAu0Zw"},
-  "recortes_da_foto_no_canva": {"esposa": "MAHcTr6Q4G0", "marido": "MAHcTl941bw"},
+  "estilo_referencia": {
+    "padre": "MAHcKjAu0Zw"
+  },
+  "recortes_da_foto_no_canva": {
+    "esposa": "MAHcTr6Q4G0",
+    "marido": "MAHcTl941bw"
+  },
   "design_exportacao": "DAHcNlTXDPI",
   "opcoes": {
     "esposa": {
-      "A": {"media": "MAHcTtjm-Yc", "pagina": 21, "nota": "mais perto da foto"},
-      "B": {"media": "MAHcTpTYwqU", "pagina": 22, "nota": "quase igual à A"},
-      "C": {"media": "MAHcTlenMLU", "pagina": 25, "nota": "intermediária, no nível de estilo do Padre"},
-      "D": {"media": "MAHcTtQKVZE", "pagina": 26, "nota": "estilo da série (olhos grandes, como Lucas e a mãe)"}
+      "A": {
+        "media": "MAHcTtjm-Yc",
+        "pagina": 21,
+        "nota": "mais perto da foto"
+      },
+      "B": {
+        "media": "MAHcTpTYwqU",
+        "pagina": 22,
+        "nota": "quase igual à A"
+      },
+      "C": {
+        "media": "MAHcTlenMLU",
+        "pagina": 25,
+        "nota": "intermediária, no nível de estilo do Padre"
+      },
+      "D": {
+        "media": "MAHcTtQKVZE",
+        "pagina": 26,
+        "nota": "estilo da série (olhos grandes, como Lucas e a mãe)"
+      }
     },
     "marido": {
-      "A": {"media": "MAHcTv-BR5s", "pagina": 23, "nota": "mais perto da foto"},
-      "B": {"media": "MAHcTnBi4bw", "pagina": 24, "nota": "quase igual à A"},
-      "C": {"media": "MAHcTirj2VI", "pagina": 27, "nota": "realista demais"},
-      "D": {"media": "MAHcTlovTlY", "pagina": 28, "nota": "intermediária, no nível de estilo do Padre"},
-      "E": {"media": "MAHcTip5C_I", "pagina": 29, "nota": "DESCARTADA: herdou bigode e cavanhaque do Padre"},
-      "F": {"media": "MAHcTk5hz7s", "pagina": 30, "nota": "DESCARTADA: herdou cavanhaque do Padre"},
-      "G": {"media": "MAHcTn7aMy0", "pagina": 31, "nota": "estilo da série; cabelo mais cheio e queixo mais longo que o real"},
-      "H": {"media": "MAHcTgZxwEQ", "pagina": 32, "nota": "intermediária"}
+      "A": {
+        "media": "MAHcTv-BR5s",
+        "pagina": 23,
+        "nota": "mais perto da foto"
+      },
+      "B": {
+        "media": "MAHcTnBi4bw",
+        "pagina": 24,
+        "nota": "quase igual à A"
+      },
+      "C": {
+        "media": "MAHcTirj2VI",
+        "pagina": 27,
+        "nota": "realista demais"
+      },
+      "D": {
+        "media": "MAHcTlovTlY",
+        "pagina": 28,
+        "nota": "intermediária, no nível de estilo do Padre"
+      },
+      "E": {
+        "media": "MAHcTip5C_I",
+        "pagina": 29,
+        "nota": "DESCARTADA: herdou bigode e cavanhaque do Padre"
+      },
+      "F": {
+        "media": "MAHcTk5hz7s",
+        "pagina": 30,
+        "nota": "DESCARTADA: herdou cavanhaque do Padre"
+      },
+      "G": {
+        "media": "MAHcTn7aMy0",
+        "pagina": 31,
+        "nota": "estilo da série; cabelo mais cheio e queixo mais longo que o real"
+      },
+      "H": {
+        "media": "MAHcTgZxwEQ",
+        "pagina": 32,
+        "nota": "intermediária"
+      }
     }
   },
-  "licao": "Com o Padre como referência de estilo, o modelo copia a barba dele para personagens barbeados; para o marido, usar a esposa D como referência de estilo e escrever 'sem bigode, sem cavanhaque, sem barba'."
+  "licao": "Com o Padre como referência de estilo, o modelo copia a barba dele para personagens barbeados; para o marido, usar a esposa D como referência de estilo e escrever 'sem bigode, sem cavanhaque, sem barba'.",
+  "escolhidos": {
+    "esposa": {
+      "opcao": "D",
+      "media": "MAHcTtQKVZE"
+    },
+    "marido": {
+      "opcao": "G",
+      "media": "MAHcTn7aMy0"
+    },
+    "quando": "29/11, escolha do autor",
+    "nota": "marido G como está (o ajuste do cabelo, mais ralo e com entradas, fica disponível se o autor pedir)",
+    "casal_junto": {
+      "media": "MAHcVD4pdhI",
+      "pagina": 33,
+      "nota": "referência dos dois no mesmo quadro (ela à esquerda, ele à direita, braço dele por trás dela); braços e mãos conferidos em resolução cheia"
+    }
+  }
 }
