@@ -143,6 +143,9 @@ para peças de motion (vinhetas, cartelas, sobreposições) que depois são enca
   autor preferiu o cartão antigo do Remotion, com a logo desenhada em linha (ver "Fecho padrão" abaixo). O projeto
   fica guardado; a opção `encerramento: "vinheta"` no roteiro ainda a liga.
 - Scripts úteis: scripts/quadros-graficos.ts (muitos quadros com um empacotamento), final.sh --so-audio --sem-drive.
+- Disco: cada render ou still do Remotion deixa em /tmp/remotion-webpack-bundle-* uma cópia dos assets (~1 GB).
+  Em 29/11 foram 67 e o disco encheu (a capa do ep. 3 parte 2 falhou com ENOSPC). O final.sh agora apaga as de mais
+  de 1 h no começo; depois de muitos quadros-graficos.ts ou renders avulsos, apagar à mão.
 
 ## Fecho padrão de TODOS os episódios (aprovado pelo autor em 29/11: "quero essa vinheta a todos")
 

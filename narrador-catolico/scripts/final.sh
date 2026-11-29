@@ -3,6 +3,9 @@
 # Uso: bash scripts/final.sh ep01 [--ressincronizar] [--sem=cenaX] [--so-audio] [--sem-drive]
 set -euo pipefail
 cd "$(dirname "$0")/.."
+# cada render ou still deixa em /tmp uma cópia de todos os assets (~1 GB); 67 delas encheram o disco em 29/11.
+# Apaga as que têm mais de 1 h (nunca a de um render em andamento).
+find /tmp -maxdepth 1 -name "remotion-webpack-bundle-*" -mmin +60 -exec rm -rf {} + 2>/dev/null || true
 COD="${1:-ep01}"; shift || true
 # o roteiro é o JSON do episódio que tem "cenas" (há outros ep01-*.json: planos, clipes, imagens, tempos)
 ROT=$(python3 -I -c "
