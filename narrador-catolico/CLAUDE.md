@@ -121,6 +121,23 @@ Impeccable (`/impeccable`) e Taste Skill (`design-taste-frontend`); origem, vers
 Telemetria desligada em `../.claude/settings.json`. Os episódios continuam montados no Remotion; o HyperFrames entra
 para peças de motion (vinhetas, cartelas, sobreposições) que depois são encaixadas no vídeo.
 
+## Testes de acabamento, design e vinheta (29/11)
+
+- A, acabamento (Remotion): opção `acabamento` do Filme, desligada por padrão. Cor igualada por cenário + graduação
+  leve (`python3 -I scripts/igualar_cor.py <cod>` gera roteiro/<cod>-cor.json e as cópias em assets/cor/<cod>/; o
+  episódio precisa do import `cor` em src/episodios.ts), clarão de luz dourado nas trocas de cena e desfoque de
+  movimento nos gráficos. Render: `--gl=angle --props='{"acabamento":true}'`. O colorCorrection do @remotion/effects
+  e o HtmlInCanvasMotionBlur NÃO servem aqui (sem placa de vídeo: planos pretos / gráficos sumindo). APROVADO pelo
+  autor ("gostei do resultado do A"); falta decidir se entra só nos próximos episódios ou também nos publicados.
+- B, revisão de design (Impeccable): correções já no código (commit "Teste B"): legenda não repete texto escrito na
+  tela, contorno nos títulos em serifa, rótulo do bloco acima da legenda, cartões/Ato/placar dentro da área segura e
+  legíveis. Valem nos próximos renders. Aguardando o autor. Pendências apontadas e não feitas: carimbos e HUD que caem
+  em rostos (precisa marcar rostos por plano), tokens de cor/raio/sombra unificados num arquivo só, legenda ainda com
+  cara de "CapCut", episódios de Confissão sem o roxo litúrgico.
+- C, vinheta de encerramento (HyperFrames): motion/vinheta-encerramento/ (ver o CLAUDE.md de lá). Render MOV com
+  transparência para pôr sobre o último plano no lugar do cartão atual. Aguardando o autor.
+- Scripts úteis: scripts/quadros-graficos.ts (muitos quadros com um empacotamento), final.sh --so-audio --sem-drive.
+
 ## Conferência de imagens e clipes (lição do ep. 3, parte 1)
 
 O abraço do Lucas com a mãe saiu com três braços e passou despercebido até o autor ver. Por isso:
