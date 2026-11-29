@@ -75,266 +75,314 @@
   "s01-mae-chamando": {
    "exposure": -0.033,
    "temperature": -0.052,
-   "saturation": 0.97,
+   "saturation": 0.959,
+   "satAlvo": 0.97,
    "grupo": 0,
    "medido": {
     "y": 0.3618,
     "calor": 0.469,
     "sat": 0.7657
-   }
+   },
+   "satFinal": 0.7391
   },
   "s02-jantar": {
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
+   "satAlvo": 1.0,
    "grupo": 0,
    "medido": {
     "y": 0.3501,
     "calor": 0.4394,
     "sat": 0.7334
-   }
+   },
+   "satFinal": 0.7334
   },
   "s03-copo": {
    "exposure": 0.036,
    "temperature": 0.078,
-   "saturation": 1.04,
+   "saturation": 0.98,
+   "satAlvo": 1.04,
    "grupo": 0,
    "medido": {
     "y": 0.338,
     "calor": 0.3947,
     "sat": 0.6788
-   }
+   },
+   "satFinal": 0.7123
   },
   "s04-porta": {
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
+   "satAlvo": 1.0,
    "grupo": 1,
    "medido": {
     "y": 0.3344,
     "calor": 0.1974,
     "sat": 0.4369
-   }
+   },
+   "satFinal": 0.4369
   },
   "s06-quarto": {
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
+   "satAlvo": 1.0,
    "grupo": 2,
    "medido": {
     "y": 0.159,
     "calor": -0.3293,
     "sat": 0.6682
-   }
+   },
+   "satFinal": 0.6682
   },
   "s07-anjo": {
    "exposure": -0.133,
    "temperature": -0.047,
-   "saturation": 0.926,
+   "saturation": 0.908,
+   "satAlvo": 0.926,
    "grupo": 3,
    "medido": {
     "y": 0.3248,
     "calor": 0.0254,
     "sat": 0.5163
-   }
+   },
+   "satFinal": 0.478
   },
   "s08-biblia": {
    "exposure": 0.154,
    "temperature": 0.047,
-   "saturation": 1.04,
+   "saturation": 1.1,
+   "satAlvo": 1.04,
    "grupo": 3,
    "medido": {
     "y": 0.2445,
     "calor": -0.0284,
     "sat": 0.4076
-   }
+   },
+   "satFinal": 0.4107
   },
   "s09-serpente-biblia": {
    "exposure": -0.045,
    "temperature": -0.013,
-   "saturation": 0.959,
+   "saturation": 0.877,
+   "satAlvo": 0.959,
    "grupo": 4,
    "medido": {
     "y": 0.2171,
     "calor": -0.1983,
     "sat": 0.7513
-   }
+   },
+   "satFinal": 0.7287
   },
   "s10-serpente-ombro": {
    "exposure": 0.047,
    "temperature": 0.013,
-   "saturation": 1.04,
+   "saturation": 1.099,
+   "satAlvo": 1.04,
    "grupo": 4,
    "medido": {
     "y": 0.1981,
     "calor": -0.2137,
     "sat": 0.663
-   }
+   },
+   "satFinal": 0.6852
   },
   "s11-eden": {
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
+   "satAlvo": 1.0,
    "grupo": 5,
    "medido": {
     "y": 0.3696,
     "calor": 0.4257,
     "sat": 0.8065
-   }
+   },
+   "satFinal": 0.8065
   },
   "s12-roteiro": {
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
+   "satAlvo": 1.0,
    "grupo": 6,
    "medido": {
     "y": 0.2642,
     "calor": 0.3864,
     "sat": 0.8233
-   }
+   },
+   "satFinal": 0.8233
   },
   "s13-arvore": {
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
+   "satAlvo": 1.0,
    "grupo": 7,
    "medido": {
     "y": 0.4757,
     "calor": 0.2571,
     "sat": 0.5548
-   }
+   },
+   "satFinal": 0.5548
   },
   "s14-batismo": {
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
+   "satAlvo": 1.0,
    "grupo": 8,
    "medido": {
     "y": 0.4868,
     "calor": 0.2472,
     "sat": 0.5049
-   }
+   },
+   "satFinal": 0.5049
   },
   "s15-ombros": {
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
+   "satAlvo": 1.0,
    "grupo": 9,
    "medido": {
     "y": 0.2281,
     "calor": 0.0775,
     "sat": 0.5419
-   }
+   },
+   "satFinal": 0.5419
   },
   "s16-paulo": {
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
+   "satAlvo": 1.0,
    "grupo": 10,
    "medido": {
     "y": 0.1697,
     "calor": 0.341,
     "sat": 0.6452
-   }
+   },
+   "satFinal": 0.6452
   },
   "s17-anjo-serpente": {
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
+   "satAlvo": 1.0,
    "grupo": 11,
    "medido": {
     "y": 0.373,
     "calor": -0.0528,
     "sat": 0.6038
-   }
+   },
+   "satFinal": 0.6038
   },
   "s18-louca": {
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
+   "satAlvo": 1.0,
    "grupo": 12,
    "medido": {
     "y": 0.507,
     "calor": 0.1756,
     "sat": 0.3735
-   }
+   },
+   "satFinal": 0.3735
   },
   "s20-cama": {
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
+   "satAlvo": 1.0,
    "grupo": 13,
    "medido": {
     "y": 0.1343,
     "calor": -0.21,
     "sat": 0.508
-   }
+   },
+   "satFinal": 0.508
   },
   "s21-confessionario": {
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
+   "satAlvo": 1.0,
    "grupo": 14,
    "medido": {
     "y": 0.1791,
     "calor": 0.4764,
     "sat": 0.7926
-   }
+   },
+   "satFinal": 0.7926
   },
   "s22-peso": {
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
+   "satAlvo": 1.0,
    "grupo": 15,
    "medido": {
     "y": 0.2791,
     "calor": 0.366,
     "sat": 0.6857
-   }
+   },
+   "satFinal": 0.6857
   },
   "s23-abraco": {
    "exposure": 0.2,
    "temperature": 0.0,
-   "saturation": 1.0,
+   "saturation": 0.997,
+   "satAlvo": 1.0,
    "grupo": 16,
    "medido": {
     "y": 0.2923,
     "calor": 0.3739,
     "sat": 0.6611
-   }
+   },
+   "satFinal": 0.6799
   },
   "s24-frango": {
    "exposure": 0.0,
    "temperature": -0.061,
-   "saturation": 0.956,
+   "saturation": 0.934,
+   "satAlvo": 0.956,
    "grupo": 16,
    "medido": {
     "y": 0.3777,
     "calor": 0.409,
     "sat": 0.7053
-   }
+   },
+   "satFinal": 0.6788
   },
   "s26-fila": {
    "exposure": -0.003,
    "temperature": 0.12,
-   "saturation": 1.04,
+   "saturation": 0.923,
+   "satAlvo": 1.04,
    "grupo": 16,
    "medido": {
     "y": 0.3788,
     "calor": 0.2937,
     "sat": 0.5858
-   }
+   },
+   "satFinal": 0.6126
   },
   "s27-padre-peito": {
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
+   "satAlvo": 1.0,
    "grupo": 17,
    "medido": {
     "y": 0.2329,
     "calor": 0.3691,
     "sat": 0.6699
-   }
+   },
+   "satFinal": 0.6699
   }
  }
 }

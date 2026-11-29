@@ -79,276 +79,326 @@
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
+   "satAlvo": 1.0,
    "grupo": 0,
    "medido": {
     "y": 0.4953,
     "calor": 0.2352,
     "sat": 0.4763
-   }
+   },
+   "satFinal": 0.4763
   },
   "s02-tia-digitando": {
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
+   "satAlvo": 1.0,
    "grupo": 1,
    "medido": {
     "y": 0.4094,
     "calor": 0.3173,
     "sat": 0.6099
-   }
+   },
+   "satFinal": 0.6099
   },
   "s03-padre-lendo": {
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
+   "satAlvo": 1.0,
    "grupo": 2,
    "medido": {
     "y": 0.2721,
     "calor": 0.2903,
     "sat": 0.5727
-   }
+   },
+   "satFinal": 0.5727
   },
   "s04-papa-aviao": {
    "exposure": 0.087,
    "temperature": 0.0,
-   "saturation": 1.0,
+   "saturation": 1.028,
+   "satAlvo": 1.0,
    "grupo": 3,
    "medido": {
     "y": 0.5497,
     "calor": 0.1561,
     "sat": 0.3528
-   }
+   },
+   "satFinal": 0.3555
   },
   "s05-papa-oculos": {
    "exposure": 0.0,
    "temperature": -0.12,
-   "saturation": 0.9,
+   "saturation": 0.986,
+   "satAlvo": 0.9,
    "grupo": 3,
    "medido": {
     "y": 0.5988,
     "calor": 0.2658,
     "sat": 0.4706
-   }
+   },
+   "satFinal": 0.4218
   },
   "s06-papa-praca": {
    "exposure": -0.011,
    "temperature": 0.056,
-   "saturation": 1.023,
+   "saturation": 0.895,
+   "satAlvo": 1.023,
    "grupo": 3,
    "medido": {
     "y": 0.6052,
     "calor": 0.1242,
     "sat": 0.3416
-   }
+   },
+   "satFinal": 0.3499
   },
   "s07-concilio": {
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
+   "satAlvo": 1.0,
    "grupo": 4,
    "medido": {
     "y": 0.2829,
     "calor": 0.349,
     "sat": 0.6184
-   }
+   },
+   "satFinal": 0.6184
   },
   "s08b-cofre-3chaves": {
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
+   "satAlvo": 1.0,
    "grupo": 5,
    "medido": {
     "y": 0.1744,
     "calor": 0.3152,
     "sat": 0.624
-   }
+   },
+   "satFinal": 0.624
   },
   "s09-papa-catedra": {
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
+   "satAlvo": 1.0,
    "grupo": 6,
    "medido": {
     "y": 0.5052,
     "calor": 0.3789,
     "sat": 0.6246
-   }
+   },
+   "satFinal": 0.6246
   },
   "s10b-papa-futebol": {
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
+   "satAlvo": 1.0,
    "grupo": 7,
    "medido": {
     "y": 0.6959,
     "calor": 0.1351,
     "sat": 0.3603
-   }
+   },
+   "satFinal": 0.3603
   },
   "s11m-martelo": {
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
+   "satAlvo": 1.0,
    "grupo": 8,
    "medido": {
     "y": 0.3449,
     "calor": 0.4305,
     "sat": 0.6765
-   }
+   },
+   "satFinal": 0.6765
   },
   "s12-papa-evangelhos": {
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
+   "satAlvo": 1.0,
    "grupo": 9,
    "medido": {
     "y": 0.5339,
     "calor": 0.2442,
     "sat": 0.4723
-   }
+   },
+   "satFinal": 0.4723
   },
   "s14-cofre-luz": {
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
+   "satAlvo": 1.0,
    "grupo": 10,
    "medido": {
     "y": 0.2999,
     "calor": 0.5047,
     "sat": 0.8404
-   }
+   },
+   "satFinal": 0.8404
   },
   "s15-assuncao": {
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
+   "satAlvo": 1.0,
    "grupo": 11,
    "medido": {
     "y": 0.6342,
     "calor": 0.1105,
     "sat": 0.389
-   }
+   },
+   "satFinal": 0.389
   },
   "s16-torcedor": {
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
+   "satAlvo": 1.0,
    "grupo": 12,
    "medido": {
     "y": 0.384,
     "calor": 0.0989,
     "sat": 0.6627
-   }
+   },
+   "satFinal": 0.6627
   },
   "s16b-jesus-apostolos": {
    "exposure": 0.0,
    "temperature": -0.061,
-   "saturation": 0.949,
+   "saturation": 0.939,
+   "satAlvo": 0.949,
    "grupo": 13,
    "medido": {
     "y": 0.4315,
     "calor": 0.3489,
     "sat": 0.6496
-   }
+   },
+   "satFinal": 0.6218
   },
   "s17-pedro-rocha": {
    "exposure": -0.078,
    "temperature": 0.12,
-   "saturation": 1.04,
+   "saturation": 0.876,
+   "satAlvo": 1.04,
    "grupo": 13,
    "medido": {
     "y": 0.466,
     "calor": 0.2226,
     "sat": 0.4811
-   }
+   },
+   "satFinal": 0.4904
   },
   "s18-chaves-pedro": {
    "exposure": 0.014,
    "temperature": 0.0,
-   "saturation": 1.0,
+   "saturation": 0.999,
+   "satAlvo": 1.0,
    "grupo": 13,
    "medido": {
     "y": 0.4255,
     "calor": 0.3139,
     "sat": 0.602
-   }
+   },
+   "satFinal": 0.611
   },
   "s19-ceia-longa": {
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
+   "satAlvo": 1.0,
    "grupo": 14,
    "medido": {
     "y": 0.2453,
     "calor": 0.5252,
     "sat": 0.8375
-   }
+   },
+   "satFinal": 0.8375
   },
   "s19b-apascenta": {
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
+   "satAlvo": 1.0,
    "grupo": 15,
    "medido": {
     "y": 0.4981,
     "calor": 0.2497,
     "sat": 0.4897
-   }
+   },
+   "satFinal": 0.4897
   },
   "s19c-convosco": {
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
+   "satAlvo": 1.0,
    "grupo": 16,
    "medido": {
     "y": 0.5098,
     "calor": 0.2683,
     "sat": 0.5255
-   }
+   },
+   "satFinal": 0.5255
   },
   "s20-tia-longa": {
    "exposure": 0.0,
    "temperature": 0.0,
    "saturation": 1.0,
+   "satAlvo": 1.0,
    "grupo": 17,
    "medido": {
     "y": 0.3298,
     "calor": 0.4307,
     "sat": 0.7096
-   }
+   },
+   "satFinal": 0.7096
   },
   "s21a-padre-digitando": {
    "exposure": 0.091,
    "temperature": 0.061,
-   "saturation": 1.04,
+   "saturation": 0.959,
+   "satAlvo": 1.04,
    "grupo": 18,
    "medido": {
     "y": 0.2687,
     "calor": 0.2832,
     "sat": 0.5533
-   }
+   },
+   "satFinal": 0.5666
   },
   "s21b-tia-sem-graca": {
    "exposure": -0.2,
    "temperature": 0.0,
    "saturation": 0.993,
+   "satAlvo": 0.993,
    "grupo": 18,
    "medido": {
     "y": 0.3825,
     "calor": 0.3183,
     "sat": 0.6139
-   }
+   },
+   "satFinal": 0.6069
   },
   "s23a-padre-peito": {
    "exposure": 0.0,
    "temperature": -0.004,
    "saturation": 1.0,
+   "satAlvo": 1.0,
    "grupo": 18,
    "medido": {
     "y": 0.2941,
     "calor": 0.3204,
     "sat": 0.6078
-   }
+   },
+   "satFinal": 0.6078
   }
  }
 }
