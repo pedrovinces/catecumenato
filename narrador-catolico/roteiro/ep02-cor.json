@@ -117,7 +117,7 @@
   "s04-papa-aviao": {
    "exposure": 0.087,
    "temperature": 0.0,
-   "saturation": 1.028,
+   "saturation": 1.004,
    "satAlvo": 1.0,
    "grupo": 3,
    "medido": {
@@ -125,12 +125,12 @@
     "calor": 0.1561,
     "sat": 0.3528
    },
-   "satFinal": 0.3555
+   "satFinal": 0.3482
   },
   "s05-papa-oculos": {
    "exposure": 0.0,
    "temperature": -0.12,
-   "saturation": 0.986,
+   "saturation": 1.004,
    "satAlvo": 0.9,
    "grupo": 3,
    "medido": {
@@ -138,12 +138,12 @@
     "calor": 0.2658,
     "sat": 0.4706
    },
-   "satFinal": 0.4218
+   "satFinal": 0.4204
   },
   "s06-papa-praca": {
    "exposure": -0.011,
    "temperature": 0.056,
-   "saturation": 0.895,
+   "saturation": 0.881,
    "satAlvo": 1.023,
    "grupo": 3,
    "medido": {
@@ -151,7 +151,7 @@
     "calor": 0.1242,
     "sat": 0.3416
    },
-   "satFinal": 0.3499
+   "satFinal": 0.3488
   },
   "s07-concilio": {
    "exposure": 0.0,
@@ -273,7 +273,7 @@
   "s16b-jesus-apostolos": {
    "exposure": 0.0,
    "temperature": -0.061,
-   "saturation": 0.939,
+   "saturation": 0.928,
    "satAlvo": 0.949,
    "grupo": 13,
    "medido": {
@@ -281,12 +281,12 @@
     "calor": 0.3489,
     "sat": 0.6496
    },
-   "satFinal": 0.6218
+   "satFinal": 0.6154
   },
   "s17-pedro-rocha": {
    "exposure": -0.078,
    "temperature": 0.12,
-   "saturation": 0.876,
+   "saturation": 0.858,
    "satAlvo": 1.04,
    "grupo": 13,
    "medido": {
@@ -294,12 +294,12 @@
     "calor": 0.2226,
     "sat": 0.4811
    },
-   "satFinal": 0.4904
+   "satFinal": 0.5001
   },
   "s18-chaves-pedro": {
    "exposure": 0.014,
    "temperature": 0.0,
-   "saturation": 0.999,
+   "saturation": 0.983,
    "satAlvo": 1.0,
    "grupo": 13,
    "medido": {
@@ -307,7 +307,7 @@
     "calor": 0.3139,
     "sat": 0.602
    },
-   "satFinal": 0.611
+   "satFinal": 0.5977
   },
   "s19-ceia-longa": {
    "exposure": 0.0,
@@ -364,7 +364,7 @@
   "s21a-padre-digitando": {
    "exposure": 0.091,
    "temperature": 0.061,
-   "saturation": 0.959,
+   "saturation": 0.928,
    "satAlvo": 1.04,
    "grupo": 18,
    "medido": {
@@ -372,12 +372,12 @@
     "calor": 0.2832,
     "sat": 0.5533
    },
-   "satFinal": 0.5666
+   "satFinal": 0.575
   },
   "s21b-tia-sem-graca": {
    "exposure": -0.2,
    "temperature": 0.0,
-   "saturation": 0.993,
+   "saturation": 0.983,
    "satAlvo": 0.993,
    "grupo": 18,
    "medido": {
@@ -385,7 +385,7 @@
     "calor": 0.3183,
     "sat": 0.6139
    },
-   "satFinal": 0.6069
+   "satFinal": 0.6083
   },
   "s23a-padre-peito": {
    "exposure": 0.0,

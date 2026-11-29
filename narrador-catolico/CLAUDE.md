@@ -129,16 +129,34 @@ para peças de motion (vinhetas, cartelas, sobreposições) que depois são enca
   leve (`python3 -I scripts/igualar_cor.py <cod>` gera roteiro/<cod>-cor.json e as cópias em assets/cor/<cod>/; o
   episódio precisa do import `cor` em src/episodios.ts), clarão de luz dourado nas trocas de cena e desfoque de
   movimento nos gráficos. Render: `--gl=angle --props='{"acabamento":true}'`. O colorCorrection do @remotion/effects
-  e o HtmlInCanvasMotionBlur NÃO servem aqui (sem placa de vídeo: planos pretos / gráficos sumindo). APROVADO pelo
-  autor ("gostei do resultado do A"); falta decidir se entra só nos próximos episódios ou também nos publicados.
+  e o HtmlInCanvasMotionBlur NÃO servem aqui (sem placa de vídeo: planos pretos / gráficos sumindo). APROVADO e
+  aplicado nos ep. 2 e 3 (partes 1 e 2); liga sozinho quando o episódio tem `cor` em src/episodios.ts. O ep. 1,
+  publicado, fica como está. Sem graduação global: o autor achou o padre "muito saturado" com contraste 1,06 e
+  vibrance 0,12. Cada plano recebe só a correção que o leva ao seu cenário, e a saturação final é medida (resolução
+  cheia, yuv420p, bisseção) para nunca passar de +4% do original; plano já na média sai idêntico ao original.
 - B, revisão de design (Impeccable): correções já no código (commit "Teste B"): legenda não repete texto escrito na
   tela, contorno nos títulos em serifa, rótulo do bloco acima da legenda, cartões/Ato/placar dentro da área segura e
-  legíveis. Valem nos próximos renders. Aguardando o autor. Pendências apontadas e não feitas: carimbos e HUD que caem
+  legíveis. APROVADO ("gostei de todos") e aplicado nos ep. 2 e 3. Pendências apontadas e não feitas: carimbos e HUD que caem
   em rostos (precisa marcar rostos por plano), tokens de cor/raio/sombra unificados num arquivo só, legenda ainda com
   cara de "CapCut", episódios de Confissão sem o roxo litúrgico.
-- C, vinheta de encerramento (HyperFrames): motion/vinheta-encerramento/ (ver o CLAUDE.md de lá). Render MOV com
-  transparência para pôr sobre o último plano no lugar do cartão atual. Aguardando o autor.
+- C, vinheta de encerramento (HyperFrames): motion/vinheta-encerramento/ (ver o CLAUDE.md de lá). NÃO usada: o
+  autor preferiu o cartão antigo do Remotion, com a logo desenhada em linha (ver "Fecho padrão" abaixo). O projeto
+  fica guardado; a opção `encerramento: "vinheta"` no roteiro ainda a liga.
 - Scripts úteis: scripts/quadros-graficos.ts (muitos quadros com um empacotamento), final.sh --so-audio --sem-drive.
+
+## Fecho padrão de TODOS os episódios (aprovado pelo autor em 29/11: "quero essa vinheta a todos")
+
+Vale para todo episódio novo; nos já feitos, aplicado nos ep. 2 e 3 (partes 1 e 2). O ep. 1 já foi publicado.
+- Corte: o congelamento final começa SEMPRE em "E agora" (gatilho `{"palavra": "E agora", "evento": "congela",
+  "duracao": 7.5, "semLimite": true}` na cena "fecho"). Quando o narrador diz "você", a imagem já está parada.
+  O record scratch e a descida da trilha vão junto com o congelamento.
+- Cartão: o antigo do Remotion (src/marca/Revelacao.tsx), com a logo desenhada em linha, entrando com a assinatura
+  `{"palavra": "E agora você também", "ancora": "fim", "posicao": "assinatura"}`.
+- Som: sfx `vinheta-amen-realce` (Amém + UM sino, G7, no realce da auréola, 2,62 s depois do Amém), gatilho
+  "E agora você também", ancora fim, deslocamento 3; ganho em SFX_MUSICAIS do mixar.py. O sino soa até o último
+  quadro e some sozinho (scripts/sino_realce.py; o arquivo tem 5,2 s, do Amém ao fim do vídeo). Por isso a cena
+  "fecho" fica com `cauda: 5.3`: mudar a cauda muda o fim do vídeo e o sino volta a ser cortado ou a sobrar.
+- Antes de qualquer mudança de som ou de cartão: mostrar a prévia ao autor (com som) antes de renderizar e subir.
 
 ## Conferência de imagens e clipes (lição do ep. 3, parte 1)
 
