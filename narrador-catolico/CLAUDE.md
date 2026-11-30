@@ -197,8 +197,11 @@ O vatican.va está bloqueado pela rede deste ambiente. Nunca citar número do Ca
   (`scripts/slides_telao.py`).
 - Cenas de formação no teatro (Ep. 4): na hora dos clipes, a Patrícia e o Leonardo DANDO PALESTRA (pedido do autor,
   30/11). Câmera parada no clipe (o slide é colado no telão quadro a quadro; movimento de câmera só no Remotion,
-  depois da colagem), ninguém na frente do telão, e conferir se as letras da logo da camisa tremem; se tremerem,
-  reaplicar a logo quadro a quadro seguindo o tecido. Rascunho em `roteiro/ep05-clipes.json`.
+  depois da colagem), ninguém na frente do telão. O Kling aproxima um pouco mesmo com "static camera"; o slide é
+  colado acompanhando o telão quadro a quadro (`scripts/slide_no_clipe.py`). Logo da camisa: vai na imagem de
+  partida e o vídeo a carrega. No teste de 30/11 ela se deformou um pouco na camisa do Leonardo; foram oferecidas a
+  colagem quadro a quadro e gestos mais contidos, e o autor decidiu deixar como está ("repensei, deixa como está").
+  Pedidos em `roteiro/ep05-clipes.json`.
 - Ep. 1: `docs/ep01-storyboard.html`. Os quadros são frames reais do vídeo final.
 - PDF de celular: páginas de 412 × 915, um plano por página e nenhum cartão partido.
 - Todo HTML de storyboard começa com `<meta charset="utf-8">`. Sem isso, o PDF sai com os acentos trocados.
