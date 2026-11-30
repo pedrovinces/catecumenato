@@ -18,6 +18,7 @@ export const PlanoJ = z.object({
   camera: z.object({ de: Ponto, para: Ponto }).optional(),
   fusao: z.number().int().nonnegative().optional(), // quadros de fusão com o plano anterior
   anexo: z.string().optional(), // sobreposição presa à imagem (placa, graca, baloes)
+  revelar: z.object({ base: z.string().min(1), ate: z.number().positive().max(1).default(0.92) }).optional(), // a imagem aparece de baixo para cima sobre `base`, como água penetrando o papel
   tremor: z.object({ em: z.number().int().nonnegative(), quadros: z.number().int().positive().default(10), px: z.number().positive().default(14) }).optional(), // tranco de câmera (pancada), em quadros desde o corte
 });
 export const PlanosJ = z.object({ planos: z.array(PlanoJ).min(1) });
@@ -35,6 +36,7 @@ export type PlanoQ = {
   camera: { de: PontoT; para: PontoT };
   anexo?: string;
   tremor?: { em: number; quadros: number; px: number };
+  revelar?: { base: string; ate: number };
 };
 
 const FUSAO_ENTRE_CENAS = 6;
@@ -72,6 +74,7 @@ export const resolverPlanos = (bruto: unknown, linha: Linha, clipes: Record<stri
           : { de: PARADA, para: { z: 1.08, x: 0, y: 0 } }, // imagem parada: aproximação lenta
       anexo: p.anexo,
       tremor: p.tremor,
+      revelar: p.revelar,
     });
   });
   res.sort((a, b) => a.inicio - b.inicio);

@@ -2,6 +2,7 @@
 import React from "react";
 import { AbsoluteFill, Freeze, Img, interpolate, OffthreadVideo, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { cameraNoQuadro, type PlanoQ } from "./planos";
+import { RevelaAgua } from "./RevelaAgua";
 
 const COBRIR: React.CSSProperties = { width: "100%", height: "100%", objectFit: "cover" };
 
@@ -34,7 +35,13 @@ export const Plano: React.FC<{ p: PlanoQ; codigo: string; acabamento?: Acabament
   return (
     <AbsoluteFill style={{ opacity: opacidade, overflow: "hidden", transform: tranco }}>
       <AbsoluteFill style={{ transform: cameraNoQuadro(p, fAbs), transformOrigin: "50% 50%" }}>
-        {p.video ? <Clipe p={p} codigo={codigo} quadros={quadros} acabamento={acabamento} /> : <Img src={img} style={COBRIR} />}
+        {p.video ? (
+          <Clipe p={p} codigo={codigo} quadros={quadros} acabamento={acabamento} />
+        ) : p.revelar ? (
+          <RevelaAgua chave={p.chave} imagem={img} base={staticFile(`img/${codigo}/${p.revelar.base}.png`)} quadros={quadros} ate={p.revelar.ate} />
+        ) : (
+          <Img src={img} style={COBRIR} />
+        )}
       </AbsoluteFill>
     </AbsoluteFill>
   );
