@@ -27,8 +27,12 @@ export const Plano: React.FC<{ p: PlanoQ; codigo: string; acabamento?: Acabament
   const fAbs = p.inicio - p.fusao + f;
   const opacidade = p.fusao ? interpolate(f, [0, p.fusao], [0, 1], { extrapolateRight: "clamp" }) : 1;
   const img = staticFile(`${pasta("img", codigo, acabamento)}/${p.id}.png`);
+  // tranco de câmera numa pancada (porta batendo): oscilação que morre em `quadros`; só o enquadramento treme
+  const k = p.tremor ? f - p.fusao - p.tremor.em : -1;
+  const forca = p.tremor && k >= 0 && k < p.tremor.quadros ? p.tremor.px * (1 - k / p.tremor.quadros) : 0;
+  const tranco = forca ? `translate(${(Math.sin(k * 2.1) * forca).toFixed(2)}px, ${(Math.cos(k * 2.7) * forca * 0.8).toFixed(2)}px) scale(1.03)` : undefined;
   return (
-    <AbsoluteFill style={{ opacity: opacidade, overflow: "hidden" }}>
+    <AbsoluteFill style={{ opacity: opacidade, overflow: "hidden", transform: tranco }}>
       <AbsoluteFill style={{ transform: cameraNoQuadro(p, fAbs), transformOrigin: "50% 50%" }}>
         {p.video ? <Clipe p={p} codigo={codigo} quadros={quadros} acabamento={acabamento} /> : <Img src={img} style={COBRIR} />}
       </AbsoluteFill>

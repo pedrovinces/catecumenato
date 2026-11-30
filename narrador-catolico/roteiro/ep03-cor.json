@@ -118,11 +118,11 @@
    "satAlvo": 1.0,
    "grupo": 1,
    "medido": {
-    "y": 0.3344,
-    "calor": 0.1974,
-    "sat": 0.4369
+    "y": 0.3375,
+    "calor": 0.2013,
+    "sat": 0.447
    },
-   "satFinal": 0.4369
+   "satFinal": 0.447
   },
   "s06-quarto": {
    "exposure": 0.0,

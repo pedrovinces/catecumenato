@@ -50,6 +50,7 @@
     "s01-mae-chamando": 5.042,
     "s02-jantar": 6.042,
     "s03-copo": 4.042,
+    "s04-porta": 4.042,
     "s07-anjo": 4.042,
     "s08-biblia": 3.042,
     "s09-serpente-biblia": 3.042,
@@ -81,5 +82,8 @@
     "s29-escadaria": 3.042,
     "s30-mais-frango": 7.042,
     "s32-lucas-bordao": 5.042
+  },
+  "ep05": {
+    "t3-patricia-chora": 5.042
   }
 }
