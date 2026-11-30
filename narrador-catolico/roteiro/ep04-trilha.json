@@ -1,0 +1,207 @@
+{
+ "_comentario": "Mapa da trilha contínua e da sonoplastia do Ep. 03 · Parte 2 (scripts/trilha_ia.py e scripts/foley_ia.py). Cada bloco começa na frase indicada e vai até o próximo. niveis: dB relativos entre as cenas (o mixar.py põe o conjunto em audio.trilhaNivel).",
+ "base": [
+  "orchestral score for an animated family movie, small chamber orchestra, warm storytelling underscore"
+ ],
+ "negativos": [
+  "vocals",
+  "singing",
+  "lyrics",
+  "rap",
+  "heavy drums",
+  "electric guitar",
+  "EDM",
+  "loud",
+  "silence",
+  "ending early",
+  "long pauses"
+ ],
+ "niveis": {
+  "abertura": -13,
+  "exame": -13,
+  "arrependimento": -15,
+  "na-hora": -13,
+  "ato": -16,
+  "absolvicao": -15,
+  "fecho": -14
+ },
+ "blocos": [
+  {
+   "cena": "abertura",
+   "estilos": [
+    "playful callback, light nervous suspense",
+    "ticking pizzicato, a teenager anxiously waiting in line"
+   ]
+  },
+  {
+   "cena": "abertura",
+   "frase": "chegou a vez dele",
+   "estilos": [
+    "tension building to a sudden stop",
+    "a comic blank moment, music drops out"
+   ]
+  },
+  {
+   "cena": "abertura",
+   "frase": "Todo mundo já travou",
+   "estilos": [
+    "warm and reassuring",
+    "gentle smile, encouraging"
+   ]
+  },
+  {
+   "cena": "exame",
+   "estilos": [
+    "curious and orderly, gentle clarinet staccato",
+    "thinking through a checklist"
+   ]
+  },
+  {
+   "cena": "exame",
+   "frase": "O frango manda",
+   "estilos": [
+    "small playful comic button"
+   ]
+  },
+  {
+   "cena": "arrependimento",
+   "estilos": [
+    "sincere and tender, soft cellos",
+    "heartfelt regret"
+   ]
+  },
+  {
+   "cena": "arrependimento",
+   "frase": "Se a contrição nasce",
+   "estilos": [
+    "warm and noble, love"
+   ]
+  },
+  {
+   "cena": "arrependimento",
+   "frase": "Se ela nasce do medo",
+   "estilos": [
+    "slightly tense, then relieved and light",
+    "it is enough"
+   ]
+  },
+  {
+   "cena": "na-hora",
+   "estilos": [
+    "practical brisk walking tempo, light strings",
+    "step by step"
+   ]
+  },
+  {
+   "cena": "na-hora",
+   "frase": "Ali você não é",
+   "estilos": [
+    "mock-serious courtroom pomp, comic brass fanfare"
+   ]
+  },
+  {
+   "cena": "na-hora",
+   "frase": "E o Juiz está",
+   "estilos": [
+    "warm and kind, gentle strings"
+   ]
+  },
+  {
+   "cena": "na-hora",
+   "frase": "Também não é hora",
+   "estilos": [
+    "brisk and practical, a little hurried"
+   ]
+  },
+  {
+   "cena": "na-hora",
+   "frase": "Fica tranquilo",
+   "estilos": [
+    "light comic reassurance, playful woodwinds"
+   ]
+  },
+  {
+   "cena": "ato",
+   "estilos": [
+    "reverent and prayerful, soft church organ and wordless choir hum"
+   ]
+  },
+  {
+   "cena": "absolvicao",
+   "estilos": [
+    "questioning, gentle suspense"
+   ]
+  },
+  {
+   "cena": "absolvicao",
+   "frase": "Ressuscitado",
+   "estilos": [
+    "sacred and luminous, soft choir and strings, majestic but quiet"
+   ]
+  },
+  {
+   "cena": "absolvicao",
+   "frase": "Essa missão passou",
+   "estilos": [
+    "noble processional, gentle brass and strings"
+   ]
+  },
+  {
+   "cena": "absolvicao",
+   "frase": "Quem perdoa é Deus",
+   "estilos": [
+    "warm grace, tender swelling strings"
+   ]
+  },
+  {
+   "cena": "absolvicao",
+   "frase": "E o que foi dito",
+   "estilos": [
+    "hushed and secret, soft and mysterious"
+   ]
+  },
+  {
+   "cena": "absolvicao",
+   "frase": "Depois, é cumprir",
+   "estilos": [
+    "hopeful, moving forward"
+   ]
+  },
+  {
+   "cena": "fecho",
+   "estilos": [
+    "light and joyful, a boy walking out free, full and lively"
+   ]
+  },
+  {
+   "cena": "fecho",
+   "frase": "repetiu o frango",
+   "estilos": [
+    "playful happy comic button"
+   ]
+  },
+  {
+   "cena": "fecho",
+   "frase": "Moral da história",
+   "estilos": [
+    "warm resolution, gentle and confident"
+   ]
+  },
+  {
+   "cena": "fecho",
+   "frase": "E foi assim",
+   "estilos": [
+    "warm gentle closing, the music keeps playing softly until the very last second"
+   ]
+  }
+ ],
+ "foley": {
+  "abertura": "inside a quiet church: soft footsteps on stone, a nervous boy shuffling in line, a wooden confessional door creaking open, rustle of a paper in his hand",
+  "exame": "quiet bedroom at night: pencil writing on paper, turning notebook pages, then a family kitchen with a roast chicken on a plate",
+  "arrependimento": "quiet church: hands clasped in prayer, soft rustle of clothes, a wooden kneeler creaking, distant candle crackle",
+  "na-hora": "wooden confessional booth: soft whispering cloth sounds, a courtroom with a wooden gavel tap, a priest closing a small book, quiet church ambience",
+  "ato": "quiet church confessional: soft breathing, rustle of paper, candles crackling",
+  "absolvicao": "a priest raising his hand, candlelit upper room with soft wind breath, a bishop's robes rustling in a cathedral, quiet church ambience",
+  "fecho": "church door opening to the outside, birds and a light breeze, a boy jumping down steps, then a family kitchen at dinner: plates and cutlery"
+ }
+}

@@ -19,8 +19,9 @@
     "narracao": "audio/ep04/narracao-1.3x.wav",
     "original": "audio/ep04/narracao.wav",
     "guia": "audio/ep04/narracao-guia.wav",
-    "trilha": "audio/ep04/fundo.wav",
-    "voz": "estudio"
+    "trilha": "trilha/ep04-cenas.wav",
+    "voz": "estudio",
+    "trilhaNivel": -8
   },
   "legenda": {
     "destaque": "exata",
@@ -112,6 +113,11 @@
           "gatilho": "Mas calma",
           "volume": -12,
           "deslocamento": 28
+        },
+        {
+          "arquivo": "foley-ep04-abertura",
+          "inicio": 0,
+          "volume": -4
         }
       ],
       "selo": {
@@ -191,6 +197,11 @@
           "arquivo": "plim",
           "gatilho": "lembranças",
           "volume": -3
+        },
+        {
+          "arquivo": "foley-ep04-exame",
+          "inicio": 0,
+          "volume": -4
         }
       ]
     },
@@ -263,6 +274,11 @@
         {
           "arquivo": "thud-livro",
           "gatilho": "e já serve",
+          "volume": -4
+        },
+        {
+          "arquivo": "foley-ep04-arrependimento",
+          "inicio": 0,
           "volume": -4
         }
       ]
@@ -381,6 +397,11 @@
           "arquivo": "plim",
           "gatilho": "o padre já ouviu",
           "volume": -8
+        },
+        {
+          "arquivo": "foley-ep04-na-hora",
+          "inicio": 0,
+          "volume": -4
         }
       ]
     },
@@ -417,6 +438,11 @@
         {
           "arquivo": "plim",
           "gatilho": "Printe a tela",
+          "volume": -4
+        },
+        {
+          "arquivo": "foley-ep04-ato",
+          "inicio": 0,
           "volume": -4
         }
       ]
@@ -540,6 +566,11 @@
           "arquivo": "cadeado-fecha",
           "gatilho": "o padre jamais conta",
           "volume": -2
+        },
+        {
+          "arquivo": "foley-ep04-absolvicao",
+          "inicio": 0,
+          "volume": -4
         }
       ]
     },
@@ -601,6 +632,11 @@
           "volume": 0,
           "ancora": "fim",
           "deslocamento": 3
+        },
+        {
+          "arquivo": "foley-ep04-fecho",
+          "inicio": 0,
+          "volume": -4
         }
       ]
     }
