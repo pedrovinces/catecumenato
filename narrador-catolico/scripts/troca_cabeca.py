@@ -1,6 +1,6 @@
 """Ep. 04 (Natal), 30/11: o autor achou a Patrícia magra demais, mas reprovou o rosto engordado pela IA ("o rosto antes estava bom"). A IA gera o corpo mais cheio no mesmo enquadramento e este script devolve a cabeça aprovada por cima.
 
-Uso: python3 -I scripts/troca_cabeca.py <retrato aprovado.png> <corpo novo.png> <saída.png>
+Uso: python3 -I scripts/troca_cabeca.py <retrato aprovado.png> <corpo novo.png> <saída.png> [linha inicial da busca da gola, abaixo da boca; padrão 1000]
 
 Transplanta a cabeça (rosto, cabelo, brincos, pescoço) do retrato aprovado para um corpo novo, no mesmo enquadramento."""
 import sys
@@ -10,6 +10,7 @@ from scipy import ndimage
 import colorsys
 
 cab_png, corpo_png, saida = sys.argv[1:4]
+INI = int(sys.argv[4]) if len(sys.argv) > 4 else 1000
 D = np.asarray(Image.open(cab_png).convert("RGB")).astype(float) / 255
 B = np.asarray(Image.open(corpo_png).convert("RGB")).astype(float) / 255
 H, W, _ = D.shape
@@ -40,8 +41,8 @@ rB = ndimage.binary_opening(rB, iterations=3)
 # linha da camisa de D por coluna: primeiro vermelho abaixo da boca
 ycut = np.full(W, H, int)
 for x in range(W):
-    ys = np.where(rD[1000:, x])[0]
-    if len(ys): ycut[x] = 1000 + ys[0]
+    ys = np.where(rD[INI:, x])[0]
+    if len(ys): ycut[x] = INI + ys[0]
 ycut = ndimage.median_filter(ycut, 15)
 yy = np.arange(H)[:, None]
 acima = yy < (ycut[None, :] - 8)   # 8 px acima da gola de D: a emenda cai na pele do pescoço
@@ -55,8 +56,8 @@ if n:
 # camisa do corpo novo = tudo abaixo da primeira linha vermelha de cada coluna (pega também o brilho da borda do ombro)
 yB = np.full(W, H, int)
 for x in range(W):
-    ys = np.where(rB[900:, x])[0]
-    if len(ys): yB[x] = 900 + ys[0]
+    ys = np.where(rB[INI - 100:, x])[0]
+    if len(ys): yB[x] = INI - 100 + ys[0]
 yB = ndimage.median_filter(yB, 9)
 rBl = yy >= (yB[None, :] - 6)
 # acima da gola: D, a não ser onde D é fundo e o corpo novo tem camisa (ombro mais largo)
