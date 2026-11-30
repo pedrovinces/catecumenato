@@ -249,11 +249,12 @@ O vatican.va está bloqueado pela rede deste ambiente. Nunca citar número do Ca
 - Ep. 4 MONTADO sobre a voz-guia (30/11, pedido do autor: "ir montando tudo e depois só encaixar a narração"): roteiro
   `roteiro/ep05-o-motivo-de-tudo-isso.json`, planos `roteiro/ep05-planos.json`, grafismos `src/filme/GraficosEp05.tsx`;
   prévia "Ep. 04 - Prévia montada (voz-guia, sem a narração real).mp4" no Drive. Quando a gravação chegar:
-  `assets/audio/ep05/narracao-bruta.m4a` → `--audio` no Drive → narracao.wav → acelerar (1,3x, como no ep. 3) →
-  `bash scripts/final.sh ep05 --ressincronizar --sem-drive` → `conferir_congela.py ep05` (ajustar deslocamento e trecho
-  do bordão) → trilha contínua e sonoplastia no padrão novo (ElevenLabs + MMAudio, presas aos tempos REAIS) → prévia
-  com som para o autor → só então `drive_sync.py ep05 --video --legenda --capa`. Na prévia da guia a trilha é o tapete
-  antigo (fundo.py), provisório.
+  `assets/audio/ep05/narracao-bruta.m4a` → `--audio` no Drive → voz_estudio.py → sincronizar/refinar/acelerar (1,3x,
+  como no ep. 3) → `voz_chatter.py ep05` (Chatterbox HD, padrão desde 30/11) → `bash scripts/final.sh ep05
+  --ressincronizar --sem-drive` → `conferir_congela.py ep05` (ajustar deslocamento e trecho do bordão) →
+  `roteiro/ep05-trilha.json` + `trilha_ia.py ep05` + `foley_ia.py ep05` (presos aos tempos REAIS) → prévia com som
+  para o autor → só então `drive_sync.py ep05 --video --legenda --capa`. Na prévia da guia a trilha é o tapete antigo
+  (fundo.py), provisório.
 - Ep. 1: `docs/ep01-storyboard.html`. Os quadros são frames reais do vídeo final.
 - PDF de celular: páginas de 412 × 915, um plano por página e nenhum cartão partido.
 - Todo HTML de storyboard começa com `<meta charset="utf-8">`. Sem isso, o PDF sai com os acentos trocados.
