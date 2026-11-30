@@ -18,6 +18,7 @@ export const PlanoJ = z.object({
   camera: z.object({ de: Ponto, para: Ponto }).optional(),
   fusao: z.number().int().nonnegative().optional(), // quadros de fusão com o plano anterior
   anexo: z.string().optional(), // sobreposição presa à imagem (placa, graca, baloes)
+  tremor: z.object({ em: z.number().int().nonnegative(), quadros: z.number().int().positive().default(10), px: z.number().positive().default(14) }).optional(), // tranco de câmera (pancada), em quadros desde o corte
 });
 export const PlanosJ = z.object({ planos: z.array(PlanoJ).min(1) });
 
@@ -33,6 +34,7 @@ export type PlanoQ = {
   video: { duracao: number } | null; // segundos do clipe, se existe
   camera: { de: PontoT; para: PontoT };
   anexo?: string;
+  tremor?: { em: number; quadros: number; px: number };
 };
 
 const FUSAO_ENTRE_CENAS = 6;
@@ -69,6 +71,7 @@ export const resolverPlanos = (bruto: unknown, linha: Linha, clipes: Record<stri
           ? { de: PARADA, para: PARADA } // o clipe já tem movimento próprio
           : { de: PARADA, para: { z: 1.08, x: 0, y: 0 } }, // imagem parada: aproximação lenta
       anexo: p.anexo,
+      tremor: p.tremor,
     });
   });
   res.sort((a, b) => a.inicio - b.inicio);

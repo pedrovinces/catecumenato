@@ -115,7 +115,7 @@ const Chamados: React.FC = () => {
 // ───────────────────────── 2. abertura: "chamou a mãe de chata" (s03)
 const Chata: React.FC = () => {
   const { f, ev, pal } = useCena();
-  const fim = pal("e saiu batendo") - 2; // corte para a porta
+  const fim = pal("e saiu batendo") - 8; // corte para a porta (o mesmo deslocamento do plano s04 em ep03-planos.json)
   if (f >= fim) return null;
   return <Balao texto="VOCÊ É CHATA!" cx={384} y={862} alvo={[548, 520]} d={f - (ev("chata") ?? Infinity)} op={saindo(f, fim)} tam={52} treme={3} />;
 };
