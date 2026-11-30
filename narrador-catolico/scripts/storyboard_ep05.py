@@ -13,7 +13,7 @@ from PIL import Image
 
 RAIZ = pathlib.Path("/home/user/catecumenato/narrador-catolico")
 S = pathlib.Path(sys.argv[1])  # scratchpad/ep05
-IMG = S / "canva"
+IMG = S / "final"  # canva + logo nas camisas (estampa_logo.py) + slides no telão (slides_telao.py)
 CASAL = S.parent / "casal" / "canva"
 
 css = (RAIZ / "docs/ep03-04-storyboard.html").read_text(encoding="utf-8")
@@ -48,10 +48,10 @@ elenco = [
      "O mesmo dos ep. 3. Faz a pergunta que abre o episódio (“Se Jesus é Deus, pra que virar bebê?”), põe o Menino na manjedoura à meia-noite e diz o bordão.", "REFERÊNCIA PRONTA"),
     ("A mãe do Lucas", RAIZ / "assets/img/ep03/s01-mae-chamando.png", (0.15, 0.0, 0.95, 0.5),
      "A dona da casa, ao fundo da ceia. Sem avental na noite de Natal.", "REFERÊNCIA PRONTA"),
-    ("Patrícia, a madrinha", CASAL / "esposa-D.png", (0.1, 0.02, 0.9, 0.5),
+    ("Patrícia, a madrinha", IMG / "esposa-D.png", (0.1, 0.02, 0.9, 0.5),
      "Coordena o catecumenato da paróquia com o marido. Larga o garfo e responde à pergunta do Lucas. Na formação, segura o passador de slides.", "NOVA · ESCOLHIDA (D)"),
-    ("Leonardo, o padrinho", CASAL / "marido-G.png", (0.1, 0.02, 0.9, 0.5),
-     "Coordena o catecumenato com a Patrícia. Pega o Menino do presépio e o põe ao lado do crucifixo. De óculos na formação, sem óculos em casa.", "NOVO · ESCOLHIDO (G)"),
+    ("Leonardo, o padrinho", IMG / "marido-G.png", (0.1, 0.02, 0.9, 0.5),
+     "Coordena o catecumenato com a Patrícia. Pega o Menino do presépio e o põe ao lado do crucifixo. De óculos na formação, sem óculos em casa. Os dois com a logo do Catecumenato na camisa.", "NOVO · ESCOLHIDO (G)"),
     ("O tio do pavê", IMG / "tio-ref.png", (0.1, 0.02, 0.9, 0.5),
      "Gorro de Papai Noel, bigode grisalho, polo verde. Faz a piada “inédita” de todo ano e, no fim, fica sem piada.", "NOVO"),
     ("Jesus", IMG / "s07-jesus-prega.png", (0.15, 0.05, 0.85, 0.42),
@@ -79,9 +79,9 @@ P = [
  ("s05-patricia-garfo", "Abertura", "Aí a madrinha dele, a Patrícia, largou o garfo.",
   "A MADRINHA, <b>PATRÍCIA</b>", "",
   "Patrícia larga o garfo e levanta o dedo, sorriso de quem vai explicar.", "O garfo cai no prato; o dedo sobe.", "Tilintar do garfo no prato.", "clipe", ""),
- ("s06-teatro", "Abertura", "Detalhe: ela e o Leonardo, o padrinho, coordenam o catecumenato da paróquia, a preparação de adultos para o Batismo.",
-  "COORDENAM O <b>CATECUMENATO</b>", '<div class="rot" style="top:4%">CATECUMENATO</div><div class="car" style="top:60%">CATECISMO 1247</div>',
-  "Corte para o teatro da paróquia (igual à foto): os dois em frente ao palco. Leonardo de óculos.", "Leonardo explica com o microfone; Patrícia troca o slide.", "Ambiente de auditório, eco leve.", "clipe", ""),
+ ("t1-teatro-aberto-abertura", "Abertura", "Detalhe: ela e o Leonardo, o padrinho, coordenam o catecumenato da paróquia, a preparação de adultos para o Batismo.",
+  "COORDENAM O <b>CATECUMENATO</b>", '<div class="car" style="top:57%">CATECISMO 1247</div>',
+  "Corte para o teatro da paróquia (igual à foto). No telão, o slide da formação: \u201cPor que o Verbo se fez carne?\u201d, com rodapé da Paróquia São Judas Tadeu e a logo do Catecumenato. A logo também na camisa dos dois.", "Leonardo explica com o microfone; Patrícia troca o slide.", "Ambiente de auditório, eco leve.", "clipe", ""),
  ("s01-ceia", "Abertura", "O Lucas escolheu a pior mesa para fazer essa pergunta. Ou a melhor.",
   "A PIOR MESA. <b>OU A MELHOR.</b>", "",
   "De volta à ceia: a mesa inteira olhando o Lucas, que se encolhe na cadeira.", "Zoom rápido no Lucas, efeito cômico.", "“Glup” discreto.", "imagem", ""),
@@ -103,9 +103,18 @@ P = [
  ("s09-jesus-cruz", "1. Não veio a passeio", "O Catecismo diz com todas as letras: a Paixão é a razão de ser da Encarnação.",
   "A RAZÃO DE SER DA <b>ENCARNAÇÃO</b>", '<div class="tit">A PAIXÃO É A <b>RAZÃO DE SER</b> DA ENCARNAÇÃO</div><div class="car" style="top:40%">CATECISMO 607</div>',
   "Título em serifa sobre a imagem escurecida.", "Imagem parada, leve aproximação.", "Silêncio da trilha por um instante.", "grafico", "escuro"),
- ("s10-teatro-telao", "2. Os quatro motivos (no teatro)", "No catecumenato, tem até slide. São os quatro motivos que o Catecismo dá: para nos salvar, reconciliando-nos com Deus; para conhecermos o amor de Deus; para ser o nosso modelo de santidade; e para nos fazer participantes da natureza divina.",
-  "<b>QUATRO MOTIVOS</b>", '<div class="tela" style="top:16.5%;left:33%;right:22%;height:19%;font-size:6.5px;justify-content:flex-start;padding-top:3px"><span>1 <b>SALVAR</b></span><span>2 <b>AMOR</b> DE DEUS</span><span>3 <b>MODELO</b> DE SANTIDADE</span><span>4 NATUREZA <b>DIVINA</b></span></div><div class="car" style="top:52%">CATECISMO 457 A 460</div>',
-  "“Tem até slide”: os quatro motivos entram um a um no telão do teatro (texto pelo Remotion).", "Leonardo aponta o telão; Patrícia avança o slide a cada motivo.", "Um clique de passador a cada item.", "clipe", ""),
+ ("t2-teatro-telao-motivos", "2. Os quatro motivos (no teatro)", "No catecumenato, tem até slide. São os quatro motivos que o Catecismo dá: para nos salvar, reconciliando-nos com Deus; para conhecermos o amor de Deus; para ser o nosso modelo de santidade; e para nos fazer participantes da natureza divina.",
+  "<b>QUATRO MOTIVOS</b>", "",
+  "\u201cTem até slide\u201d: os quatro motivos no telão, no fundo, sem passar na frente de ninguém (no vídeo, entram um a um).", "Leonardo fala ao microfone; Patrícia avança o slide a cada motivo.", "Um clique de passador a cada item.", "clipe", ""),
+ ("t2-teatro-telao-credo", "2b. Antes do presépio", "Mas não pense que Jesus começou a existir no presépio. Dizer que o Filho foi criado é heresia antiga, e a Igreja respondeu lá em Niceia: gerado, não criado, consubstancial ao Pai.",
+  "GERADO, <b>NÃO CRIADO</b>", '<div class="car verm" style="top:4%">HERESIA DE ÁRIO, 325</div>',
+  "Slide do Credo no telão: \u201cGerado, não criado, consubstancial ao Pai\u201d (Niceia, 325 · Catecismo 465).", "Patrícia aponta o telão; Leonardo fala ao microfone.", "Trilha some; um acorde grave.", "clipe", ""),
+ ("t1-teatro-aberto-credo2", "2b. Antes do presépio", "\u201cNo princípio era o Verbo, e o Verbo estava junto de Deus, e o Verbo era Deus. Ele estava no princípio junto de Deus.\u201d",
+  "NO PRINCÍPIO <b>ERA O VERBO</b>", '<div class="car" style="top:57%">JO 1,1-2</div>',
+  "Plano aberto do teatro, o slide do Credo ao fundo; o versículo em serifa, palavra por palavra, enquanto a narração lê.", "Câmera recua devagar pela plateia.", "Coro suave, sustentado.", "clipe", ""),
+ ("natividade", "2b. Antes do presépio", "E no Natal, \u201co Verbo se fez carne e habitou entre nós.\u201d",
+  "O VERBO SE FEZ <b>CARNE</b>", '<div class="car" style="top:5%">JO 1,14 · CATECISMO 423</div>',
+  "A gruta de Belém: Maria, José e o Menino na manjedoura, a estrela lá fora.", "Luz dourada cresce a partir do Menino.", "Sininhos e coro, bem baixo.", "clipe", ""),
  ("s11-leonardo-menino", "3. Por que bebê", "Aí o Leonardo pegou o Menino, que esperava a meia-noite guardado na gaveta, e pôs ao lado do crucifixo da sala.",
   "O MENINO <b>AO LADO DA CRUZ</b>", "",
   "De volta à ceia: Leonardo com o Menino nas mãos, o crucifixo na parede.", "Ele leva o Menino até o crucifixo.", "Gaveta rangendo; trilha volta, suave.", "clipe", ""),
@@ -142,7 +151,7 @@ def palavras(t):
     return len(re.sub(r"\([^)]*\)", "", t).split())
 
 total = sum(palavras(p[2]) for p in P)
-FALA, CAUDA = 115.0, 5.3
+FALA, CAUDA = 137.0, 5.3
 t = 0.0
 tempos = []
 for p in P:
@@ -155,7 +164,7 @@ DUR = t
 def mmss(x):
     return f"{int(x // 60)}:{int(round(x % 60)):02d}"
 
-cores = {"Abertura": "#7A2E22", "1. Não veio a passeio": "#6B5418", "2. Os quatro motivos (no teatro)": "#3E2A5C",
+cores = {"Abertura": "#7A2E22", "1. Não veio a passeio": "#6B5418", "2. Os quatro motivos (no teatro)": "#3E2A5C", "2b. Antes do presépio": "#4A2A6B",
          "3. Por que bebê": "#1E4E6B", "Fechamento": "#1E6B3A", "Bordão e logo": "#5C3A1A"}
 blocos = []
 for (img, bl, *_), (ini, d) in zip(P, tempos):
@@ -247,7 +256,7 @@ pagina = f"""<meta charset="utf-8">
       <li>Montagem no mesmo motor dos episódios anteriores: legenda karaokê, carimbos, sépia, slides no telão, fecho padrão com o congelamento conferido; prévia para você aprovar.</li>
     </ol>
   </section>
-  <p class="fontes">Fontes do conteúdo, conferidas no Catecismo oficial enviado pelo autor: n. 456 (o Credo), 457 a 460 (os quatro motivos da Encarnação), 464 (verdadeiro Deus e verdadeiro homem), 466 e 467 (Éfeso, 431; Calcedônia, 451: duas naturezas em uma pessoa e uma hipóstase), 468, 541 (Mc 1,15: o Reino dos céus inaugurado na terra), 544 (desde a manjedoura até a cruz), 607 (a Paixão é a razão de ser da Encarnação; cita Jo 12,27), 609 (cita Jo 10,18), 1026 (Jesus nos abriu o Céu), 1232 e 1247 (o catecumenato, preparação para o Batismo). Jo 1,14: “o Verbo se fez carne e habitou entre nós”.</p>
+  <p class="fontes">Fontes do conteúdo, conferidas no Catecismo oficial enviado pelo autor: n. 456 (o Credo), 457 a 460 (os quatro motivos da Encarnação), 464 (verdadeiro Deus e verdadeiro homem), 466 e 467 (Éfeso, 431; Calcedônia, 451: duas naturezas em uma pessoa e uma hipóstase), 468, 541 (Mc 1,15: o Reino dos céus inaugurado na terra), 544 (desde a manjedoura até a cruz), 607 (a Paixão é a razão de ser da Encarnação; cita Jo 12,27), 609 (cita Jo 10,18), 1026 (Jesus nos abriu o Céu), 242 e 465 (Niceia, 325: gerado, não criado, consubstancial ao Pai; condenação de Ário), 291 e 423 (Jo 1,1-3 e Jo 1,14), 1232 e 1247 (o catecumenato, preparação para o Batismo). Jo 1,14: “o Verbo se fez carne e habitou entre nós”.</p>
 </div>
 """
 (RAIZ / "docs/ep05-storyboard.html").write_text(pagina, encoding="utf-8")

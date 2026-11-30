@@ -1,4 +1,4 @@
-# Ep. 04 · Natal · "O motivo de tudo isso" · roteiro de narração (RASCUNHO 5)
+# Ep. 04 · Natal · "O motivo de tudo isso" · roteiro de narração (RASCUNHO 6)
 
 No repositório este episódio usa o código ep05; para o autor e no Drive ele é o Ep. 04.
 
@@ -35,6 +35,9 @@ Na tela (planejado):
   JO 10,18; CATECISMO 607; a missão em dois passos, 1 PREGAR O REINO (MC 1,15 · CATECISMO 541) e 2 SALVAR PELA
   PAIXÃO, com uma porta dourada que se abre (CATECISMO 1026); os quatro motivos numerados no telão do teatro
   (CATECISMO 457 a 460).
+- Trecho novo (pedido do autor, 30/11): no teatro, slide "Gerado, não criado, consubstancial ao Pai" (Niceia, 325 ·
+  Catecismo 465) enquanto o narrador lê Jo 1,1-2; em "o Verbo se fez carne e habitou entre nós" (Jo 1,14), a gruta
+  de Belém com Maria, José e o Menino.
 - O Leonardo pega o Menino do presépio e o põe ao lado do crucifixo da sala; quadro "1 PESSOA · 2 NATUREZAS
   (DIVINA E HUMANA)" com CONCÍLIO DE CALCEDÔNIA, 451 · CATECISMO 467; a sombra da manjedoura vira a cruz, com
   CATECISMO 544 ("desde a manjedoura até a cruz").
@@ -53,6 +56,10 @@ heresias condenadas nos n. 466 e 467); fica a fórmula da Igreja e a imagem do M
 
 Conferido no Catecismo da Igreja Católica enviado pelo autor (PDF, edição em português):
 - 1232 e 1247: o "catecumenato dos adultos"; "O catecumenato (preparação para o Batismo)".
+- 465: Niceia (325): o Filho é "gerado, não criado, consubstancial (homousios) ao Pai"; condenou Ário, que afirmava que
+  "o Filho de Deus veio do nada". 242: Constantinopla (381) conservou a fórmula no Credo.
+- 291: "No princípio era o Verbo... e o Verbo era Deus" (Jo 1,1-3). 423: "o Verbo se fez carne e habitou entre nós"
+  (Jo 1,14). A leitura completa de Jo 1,1-2 na narração segue a redação enviada pelo autor; as traduções variam pouco.
 - 456: o Credo: "por nós, homens, e para nossa salvação, desceu dos céus e se encarnou".
 - 457 a 460: "O Verbo se fez carne" para nos salvar, reconciliando-nos com Deus (457); para conhecermos o amor de
   Deus (458, cita Jo 3,16); para ser nosso modelo de santidade (459); para nos tornar "participantes da natureza
@@ -103,6 +110,15 @@ Ele mesmo disse: [pausa] (devagar) "Ninguém me tira a vida, [pausa] mas eu a do
 para conhecermos o amor de Deus; [pausa] para ser o nosso modelo de santidade; [pausa]
 e para nos fazer participantes da natureza divina.
 
+[2B. ANTES DO PRESÉPIO · NO TEATRO]
+(tom: firme, depois solene)
+(firme) Mas não pense que Jesus começou a existir no presépio. [pausa]
+Dizer que o Filho foi criado é heresia antiga, [pausa] e a Igreja respondeu lá em Niceia: [pausa]
+(devagar) gerado, não criado, [pausa] consubstancial ao Pai. [pausa]
+(solene, mais lento) "No princípio era o Verbo, [pausa] e o Verbo estava junto de Deus, [pausa] e o Verbo era Deus. [pausa]
+Ele estava no princípio junto de Deus." [pausa longa]
+(caloroso) E no Natal, [pausa] "o Verbo se fez carne [pausa] e habitou entre nós."
+
 [3. POR QUE BEBÊ]
 (tom: maravilhado, mais pausado)
 Aí o Leonardo pegou o Menino, [pausa] que esperava a meia-noite guardado na gaveta, [pausa]
@@ -123,7 +139,12 @@ lembre o verdadeiro motivo de tudo isso. [pausa longa]
 (sorrindo) E foi assim que eu aprendi. [pausa] E agora você também.
 ```
 
-Duração estimada: cerca de 2:00 com o logo (perto de 360 palavras, no ritmo dos episódios anteriores).
+Duração estimada: cerca de 2:20 com o logo (perto de 430 palavras, no ritmo dos episódios anteriores).
+
+Slides e camisas (30/11): os slides da formação ficam DENTRO do telão, nunca por cima de quem está no palco, no visual
+dos slides reais das formações, com rodapé da Paróquia São Judas Tadeu (selo com o machado) e a logo do Catecumenato
+(scripts/slides_telao.py). A logo do Catecumenato vai estampada, centrada, na camisa vermelha da Patrícia e do
+Leonardo em todas as cenas (scripts/estampa_logo.py, posições em roteiro/ep05-estampa.json).
 
 Decididas pelo autor (29/11): o tio do pavê fica, ironizado; missão e união hipostática juntas; o Leonardo de óculos
 na cena do teatro.

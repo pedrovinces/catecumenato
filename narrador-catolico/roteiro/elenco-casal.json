@@ -128,12 +128,15 @@
     "s12-menino-crucifixo": "MAHcVX1bUmI",
     "s13-manjedoura-cruz": "MAHcVVQF_0Q",
     "s14-meia-noite": "MAHcVfrG7yY",
-    "s15-tio-sem-piada": "MAHcVYjAz1Q",
+    "s15-tio-sem-piada": "MAHcZkGLUXw",
     "s17-lucas-bordao": "MAHcVXVfm2c",
-    "_nota": "páginas 36 a 55 do design DAHcNlTXDPI (s06 na 35); s14 refeita com o tio de polo verde (página 55); humor do rascunho 5 nas páginas 51 a 54",
+    "_nota": "páginas 36 a 59 do design DAHcNlTXDPI; s15 refeita (página 59, sem mancha no queixo da Patrícia); teatro com o telão livre nas páginas 56 e 57, Natividade na 58. A logo das camisas e os slides do telão entram depois, por scripts/estampa_logo.py e scripts/slides_telao.py (o Canva guarda as imagens sem eles).",
     "s04-silencio": "MAHcVct4CtI",
     "s07b-tio-ofendido": "MAHcVYkSdQw",
     "s12b-tio-confuso": "MAHcVQnK3y0",
-    "s16-tio-volta": "MAHcVRwR_mA"
+    "s16-tio-volta": "MAHcVRwR_mA",
+    "t1-teatro-aberto": "MAHcZXiCghw",
+    "t2-teatro-telao": "MAHcZT9SoEk",
+    "natividade": "MAHcZQ98VWM"
   }
 }

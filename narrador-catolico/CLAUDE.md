@@ -190,6 +190,11 @@ O vatican.va está bloqueado pela rede deste ambiente. Nunca citar número do Ca
 - Ep. 3 e 4 (em produção): `docs/ep03-04-storyboard.html`. Os quadros são montados com os recortes do elenco.
 - Ep. 4 (Natal, código ep05): `docs/ep05-storyboard.html`, gerado por `scripts/storyboard_ep05.py` com as imagens de cena
   reais (ids em roteiro/elenco-casal.json). Pasta no Drive: `Episódio 04 - Natal` (id `1kj8sp6kT_-o0glhNFa8yZlvl80lyYyYQ`).
+- Logo do Catecumenato (pedido do autor, 30/11): está em `../img/logo-catecumenato.jpg` (raiz do repositório). Vai
+  estampada, CENTRADA, na camisa vermelha da Patrícia e do Leonardo (`scripts/estampa_logo.py`, posições em
+  `roteiro/ep05-estampa.json`; a IA não desenha logo com letra certa, então ela entra depois). Os slides das formações
+  ficam dentro do telão, nunca na frente de quem está no palco, com rodapé da Paróquia São Judas Tadeu e a logo
+  (`scripts/slides_telao.py`).
 - Ep. 1: `docs/ep01-storyboard.html`. Os quadros são frames reais do vídeo final.
 - PDF de celular: páginas de 412 × 915, um plano por página e nenhum cartão partido.
 - Todo HTML de storyboard começa com `<meta charset="utf-8">`. Sem isso, o PDF sai com os acentos trocados.
