@@ -4,146 +4,209 @@
     "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
     "duracao": 8,
     "prompt": "A parish catechesis talk, medium shot on the stage, a tender comic moment. The man with dark-rimmed glasses keeps talking calmly into the microphone, looking at the audience, and without looking at her stretches his free arm sideways to offer the small box of tissues; the woman, deeply moved, cries with a trembling smile, takes a tissue from the box, dabs her eyes and sniffles, her other hand on her chest. Static locked-off camera, no zoom. The projection screen stays plain white and fully visible; nobody raises a hand in front of it.",
-    "enviado": "2026-11-30 19:46:28"
+    "enviado": "2026-11-30 19:46:28",
+    "url": "https://v3b.fal.media/files/b/0ab49549/SI9f1GRJPs9M23nWzWVWt_43QOozad.mp4",
+    "arquivo": "assets/video/ep05/t3-patricia-chora.mp4",
+    "concluido": "2026-11-30 19:57:43"
   },
   "s01-ceia": {
     "request_id": "01a22dfe-847e-7770-82a2-77572fb9e084",
     "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
     "duracao": 12,
     "prompt": "Christmas Eve dinner at a cozy family table. Everyone smiles and raises their glasses for a toast: the teenage boy with headphones around his neck grins, the mother with her hair in a bun laughs, the curly-haired woman in the red shirt and the tall man in the red T-shirt clink their glasses, and the uncle in the Santa hat lifts his wine glass and laughs. Then they lower the glasses and keep chatting and laughing with each other. Each person holds only one glass and keeps two arms. Fairy lights twinkle on the walls and the Christmas tree; candle flames flicker. Static camera.",
-    "enviado": "2026-11-30 19:46:24"
+    "enviado": "2026-11-30 19:46:24",
+    "url": "https://v3b.fal.media/files/b/0ab49535/LoGE4fOm9DZIvtEX5Co0k_QLSrRra5.mp4",
+    "arquivo": "assets/video/ep05/s01-ceia.mp4",
+    "concluido": "2026-11-30 19:52:57"
   },
   "s02-tio-pave": {
     "request_id": "01a22dfe-85a8-70f0-ad68-57bbc9f6ccc9",
     "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
     "duracao": 6,
     "prompt": "The uncle in the Santa hat proudly lifts the glass dish of pavê a little higher with both hands, wiggles his eyebrows and laughs at his own joke with a cheeky grin; behind him the teenage boy rolls his eyes up to the ceiling and the mother slowly puts her hand on her forehead. Christmas lights twinkle. Static camera with a slight push-in.",
-    "enviado": "2026-11-30 19:46:24"
+    "enviado": "2026-11-30 19:46:24",
+    "url": "https://v3b.fal.media/files/b/0ab49527/gYYOjZSpPEcNieZart9YH_CmIZPVdo.mp4",
+    "arquivo": "assets/video/ep05/s02-tio-pave.mp4",
+    "concluido": "2026-11-30 19:52:59"
   },
   "s03-lucas-presepio": {
     "request_id": "01a22dfe-86b4-7332-9df0-ca9568d5d6bb",
     "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
     "duracao": 8,
     "prompt": "The teenage boy in the gray hoodie, sitting at the Christmas table, keeps pointing at the nativity scene with a skeptical raised eyebrow, then turns his head toward the camera and asks a question with an honest, puzzled face, shrugging slightly. The manger in the nativity scene stays empty. Christmas lights twinkle. Static camera.",
-    "enviado": "2026-11-30 19:46:25"
+    "enviado": "2026-11-30 19:46:25",
+    "url": "https://v3b.fal.media/files/b/0ab49532/NEu5DnGsiVQb2c-d_yKjm_49g5T17a.mp4",
+    "arquivo": "assets/video/ep05/s03-lucas-presepio.mp4",
+    "concluido": "2026-11-30 19:53:00"
   },
   "s05-patricia-garfo": {
     "request_id": "01a22dfe-87d8-7683-a998-3f2e71fee010",
     "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
     "duracao": 5,
     "prompt": "At the Christmas table, the curly-haired woman in the red shirt raises her index finger a little higher with a confident, warm smile, as if about to explain something important, and nods once; her other hand rests on the table beside the plate with the fork. Fairy lights twinkle behind her. Static camera with a slight push-in.",
-    "enviado": "2026-11-30 19:46:25"
+    "enviado": "2026-11-30 19:46:25",
+    "url": "https://v3b.fal.media/files/b/0ab49522/Cj7noGNswy35NO-M0a6FZ_PD1ykO0V.mp4",
+    "arquivo": "assets/video/ep05/s05-patricia-garfo.mp4",
+    "concluido": "2026-11-30 19:53:02"
   },
   "t1-teatro-aberto": {
     "request_id": "01a22dfe-88ed-7381-8101-c04fbfac9df8",
     "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
     "duracao": 9,
     "prompt": "A parish catechesis talk on a theater stage. The man with dark-rimmed glasses speaks into the handheld microphone with a warm, lively expression, nodding and gesturing toward the projection screen with his free hand; the woman on the other side of the screen smiles at the audience, nods along and clicks the small slide remote in her hand. A few people in the audience shift slightly in their seats. Static locked-off camera, no zoom. Both stay beside the screen; nobody walks in front of it. The projection screen stays plain white.",
-    "enviado": "2026-11-30 19:46:25"
+    "enviado": "2026-11-30 19:46:25",
+    "url": "https://v3b.fal.media/files/b/0ab4952c/BAv1c2MdnwoEusANtXT7l_vDXYDIzP.mp4",
+    "arquivo": "assets/video/ep05/t1-teatro-aberto.mp4",
+    "concluido": "2026-11-30 19:53:04"
   },
   "s07-jesus-prega": {
     "request_id": "01a22dfe-89e2-70c2-bd14-4b24284d0da8",
     "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
     "duracao": 9,
     "prompt": "Jesus, in a white tunic and beige mantle, preaches on a green hillside above the Sea of Galilee at sunset; he opens his arms a little wider toward the crowd with a warm, serene smile and speaks gently. The people sitting in front of him listen attentively, some nodding; a soft breeze moves the grass, his hair and his mantle; the sun glitters on the water. Reverent and peaceful. Static camera with a very slow push-in.",
-    "enviado": "2026-11-30 19:46:25"
+    "enviado": "2026-11-30 19:46:25",
+    "url": "https://v3b.fal.media/files/b/0ab4952b/gWuPpWxdQFJ_k38Elsmjh_Qpn92mn4.mp4",
+    "arquivo": "assets/video/ep05/s07-jesus-prega.mp4",
+    "concluido": "2026-11-30 19:53:06"
   },
   "s07b-tio-ofendido": {
     "request_id": "01a22dfe-8b15-7e80-b3c9-0ae504bb222e",
     "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
     "duracao": 7,
     "prompt": "The offended uncle in the Santa hat hugs the glass dish of pavê tighter against his chest with both arms, lifts his chin, purses his lips under the mustache and turns his face away with a dramatic huff, then glances back sideways, still sulking. Christmas lights twinkle. Static camera.",
-    "enviado": "2026-11-30 19:46:26"
+    "enviado": "2026-11-30 19:46:26",
+    "url": "https://v3b.fal.media/files/b/0ab4952b/RkKEjGrxalbv3C6JNWn2q_BkFevkbh.mp4",
+    "arquivo": "assets/video/ep05/s07b-tio-ofendido.mp4",
+    "concluido": "2026-11-30 19:53:08"
   },
   "s08-porta-ceu": {
     "request_id": "01a22dfe-8c26-79f3-ad13-899af7b6754c",
     "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
     "duracao": 6,
     "prompt": "A grand golden ornate door standing among glowing clouds slowly swings open; brilliant warm golden light pours out from inside and floods the frame, sparkles drift in the air, the clouds move gently. No people. Static camera with a slow push-in toward the opening door.",
-    "enviado": "2026-11-30 19:46:26"
+    "enviado": "2026-11-30 19:46:26",
+    "url": "https://v3b.fal.media/files/b/0ab49529/6NUYg1deWl9GZw7BhWjkC_AzQuc35s.mp4",
+    "arquivo": "assets/video/ep05/s08-porta-ceu.mp4",
+    "concluido": "2026-11-30 19:53:09"
   },
   "s09-jesus-cruz": {
     "request_id": "01a22dfe-8d39-7593-b290-fe550579bdec",
     "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
     "duracao": 10,
     "prompt": "Jesus carries the heavy wooden cross on his shoulder along a stone street of old Jerusalem at golden hour, walking forward with firm, steady steps and a serene, resolute face; his tunic and mantle move with each step, dust floats in the warm light, people in the background watch. No blood, no wounds. The camera moves slowly with him.",
-    "enviado": "2026-11-30 19:46:26"
+    "enviado": "2026-11-30 19:46:26",
+    "url": "https://v3b.fal.media/files/b/0ab49535/9WeK6QjUYbB3M0ZFV6eR4_K2WObCZl.mp4",
+    "arquivo": "assets/video/ep05/s09-jesus-cruz.mp4",
+    "concluido": "2026-11-30 19:53:11"
   },
   "t2-teatro-telao": {
     "request_id": "01a22dfe-8e68-7a11-b618-bb87016ec700",
     "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
     "duracao": 15,
     "prompt": "A parish catechesis talk, medium shot on the stage. The man with dark-rimmed glasses talks into the microphone, explaining with friendly, animated facial expressions and small nods; the woman turns toward the projection screen above them, points up at it with her open hand, then looks back at the audience smiling and clicks the small slide remote in her hand, again every few seconds, nodding each time. Static locked-off camera, no zoom. The projection screen stays plain white and fully visible; nobody raises a hand in front of it.",
-    "enviado": "2026-11-30 19:46:27"
+    "enviado": "2026-11-30 19:46:27",
+    "url": "https://v3b.fal.media/files/b/0ab49538/avbtpXzxZopGaeL6lChTw_BrJglSTk.mp4",
+    "arquivo": "assets/video/ep05/t2-teatro-telao.mp4",
+    "concluido": "2026-11-30 19:53:29"
   },
   "t2-teatro-telao-credo": {
     "request_id": "01a22dfe-8f7c-7601-b5b9-c9ba4912ad81",
     "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
     "duracao": 14,
     "prompt": "A parish catechesis talk, medium shot on the stage, a solemn moment. The man with dark-rimmed glasses lowers his voice, speaks into the microphone with a serious, convinced expression and raises his free index finger for emphasis; the woman points firmly up at the projection screen and nods slowly. Static locked-off camera, no zoom. The projection screen stays plain white and fully visible.",
-    "enviado": "2026-11-30 19:46:27"
+    "enviado": "2026-11-30 19:46:27",
+    "url": "https://v3b.fal.media/files/b/0ab49550/dGi770Si6t7Aq5e_TzFGB_0l9I8LkD.mp4",
+    "arquivo": "assets/video/ep05/t2-teatro-telao-credo.mp4",
+    "concluido": "2026-11-30 19:57:37"
   },
   "t1-teatro-aberto-credo2": {
     "request_id": "01a22dfe-908e-78c0-ac9a-d18f5e2789fa",
     "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
     "duracao": 11,
     "prompt": "A parish catechesis talk on a theater stage, a quiet reverent moment. The man with dark-rimmed glasses holds the microphone near his chest and listens; the woman beside the screen speaks softly to the audience with a gentle smile, hands calmly together. The audience listens attentively, almost still. Static locked-off camera, no zoom. Both stay beside the screen; nobody walks in front of it. The projection screen stays plain white.",
-    "enviado": "2026-11-30 19:46:27"
+    "enviado": "2026-11-30 19:46:27",
+    "url": "https://v3b.fal.media/files/b/0ab4954f/uV9kFPZMBKQKICVS0h-Pt_YX1RL2Oz.mp4",
+    "arquivo": "assets/video/ep05/t1-teatro-aberto-credo2.mp4",
+    "concluido": "2026-11-30 19:57:38"
   },
   "natividade": {
     "request_id": "01a22dfe-91a8-7602-97c1-ce93e0d9c196",
     "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
     "duracao": 6,
     "prompt": "In the cave of Bethlehem at night, the Virgin Mary kneels by the manger and gazes tenderly at the newborn Baby Jesus wrapped in white cloth; Saint Joseph, standing behind her with his hands joined, smiles softly; a warm golden glow grows gently from the Baby and lights their faces; the ox and the donkey breathe calmly; the star outside the cave shines and twinkles. Reverent and peaceful. Static camera with a slow push-in.",
-    "enviado": "2026-11-30 19:46:27"
+    "enviado": "2026-11-30 19:46:27",
+    "url": "https://v3b.fal.media/files/b/0ab49545/d_ClPt__bBNf079cTezGo_bVdApxGr.mp4",
+    "arquivo": "assets/video/ep05/natividade.mp4",
+    "concluido": "2026-11-30 19:57:40"
   },
   "s11-leonardo-menino": {
     "request_id": "01a22dfe-940f-76c0-b59e-1d83ab4c2784",
     "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
     "duracao": 10,
     "prompt": "In the Christmas living room, the tall man in the red T-shirt holds the small figurine of the Baby Jesus in its little manger with both hands, looks down at it tenderly, then turns toward the crucifix on the wall and lifts the figurine a little toward it, and looks back at the camera with a gentle, meaningful smile. He keeps two arms and two hands on the figurine. Christmas lights twinkle. Static camera.",
-    "enviado": "2026-11-30 19:46:28"
+    "enviado": "2026-11-30 19:46:28",
+    "url": "https://v3b.fal.media/files/b/0ab49552/UgwOifwH4ZGu6I7oHxK-U_MH5ytvPa.mp4",
+    "arquivo": "assets/video/ep05/s11-leonardo-menino.mp4",
+    "concluido": "2026-11-30 19:57:44"
   },
   "s12b-tio-confuso": {
     "request_id": "01a22dfe-954c-7111-9706-3bc1ad3adbe3",
     "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
     "duracao": 6,
     "prompt": "The uncle in the Santa hat scratches his head under the hat with a confused grimace, his eyes rolling and crossing for a moment as he tries to understand a difficult word, his mouth twisting under the mustache; his other hand holds the spoon still above the empty plate. Static camera.",
-    "enviado": "2026-11-30 19:46:28"
+    "enviado": "2026-11-30 19:46:28",
+    "url": "https://v3b.fal.media/files/b/0ab49548/cRIzzaTKPudJ-0TDuOCbj_9E4q76zZ.mp4",
+    "arquivo": "assets/video/ep05/s12b-tio-confuso.mp4",
+    "concluido": "2026-11-30 19:57:46"
   },
   "s13-manjedoura-cruz": {
     "request_id": "01a22dfe-9667-77c0-8755-95d1850c7231",
     "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
     "duracao": 10,
     "prompt": "In a dark stone cave, an empty wooden manger filled with straw. A warm beam of light slowly grows brighter, and the shadow of a cross on the stone wall behind the manger becomes sharper and more defined; golden dust floats in the light. No people. Static camera with a very slow push-in.",
-    "enviado": "2026-11-30 19:46:29"
+    "enviado": "2026-11-30 19:46:29",
+    "url": "https://v3b.fal.media/files/b/0ab4955a/9ysuzabrvNrXjq55v0I6n_sV8gugH4.mp4",
+    "arquivo": "assets/video/ep05/s13-manjedoura-cruz.mp4",
+    "concluido": "2026-11-30 19:59:09"
   },
   "s14-meia-noite": {
     "request_id": "01a22dfe-9792-7143-9a08-232c1cd79867",
     "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
     "duracao": 6,
     "prompt": "Midnight by the family nativity scene: the teenage boy in the gray hoodie, kneeling, gently places the Baby Jesus figurine into the empty manger of the nativity set on the sideboard, then pulls his hands back and smiles; behind him the family watches with tender smiles: the mother with joined hands sighs, the curly-haired woman in red is moved, the tall man in red smiles, and the uncle in the Santa hat smiles warmly. Christmas lights twinkle. Static camera.",
-    "enviado": "2026-11-30 19:46:29"
+    "enviado": "2026-11-30 19:46:29",
+    "url": "https://v3b.fal.media/files/b/0ab49552/IjfkrDvfg5Pmcl0AC-Z7d_dyduZdmS.mp4",
+    "arquivo": "assets/video/ep05/s14-meia-noite.mp4",
+    "concluido": "2026-11-30 19:59:10"
   },
   "s15-tio-sem-piada": {
     "request_id": "01a22dfe-98dc-7a00-ab9c-3089847036b9",
     "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
     "duracao": 7,
     "prompt": "At the Christmas table, the uncle in the Santa hat opens his mouth and raises his index finger to make a joke, holds it for a beat, then gives up, lowers the finger and closes his mouth with a puzzled, speechless look, still holding his fork in the other hand; behind him the curly-haired woman with her hand on his shoulder laughs, and the tall man in red laughs too. Static camera.",
-    "enviado": "2026-11-30 19:46:29"
+    "enviado": "2026-11-30 19:46:29",
+    "url": "https://v3b.fal.media/files/b/0ab49554/1hwrphK8Kb8JHUqRgygQu_VYsahT8t.mp4",
+    "arquivo": "assets/video/ep05/s15-tio-sem-piada.mp4",
+    "concluido": "2026-11-30 19:59:12"
   },
   "s16-tio-volta": {
     "request_id": "01a22dfe-9a55-7b00-99be-07b92a40e663",
     "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
     "duracao": 4,
     "prompt": "The uncle in the Santa hat lifts the glass dish of pavê high above his head in triumph, laughing proudly; at the table the teenage boy and the curly-haired woman laugh with their hands on their foreheads, and the man in red laughs looking up. Christmas lights twinkle. Static camera.",
-    "enviado": "2026-11-30 19:46:30"
+    "enviado": "2026-11-30 19:46:30",
+    "url": "https://v3b.fal.media/files/b/0ab49552/cgUxYs61P696g6GL7MYP-_JuNQOWnW.mp4",
+    "arquivo": "assets/video/ep05/s16-tio-volta.mp4",
+    "concluido": "2026-11-30 19:59:13"
   },
   "s17-lucas-bordao": {
     "request_id": "01a22dfe-9b72-7a00-a3f8-78a02f3be34d",
     "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
     "duracao": 6,
     "prompt": "The teenage boy in the gray hoodie smiles warmly with his right hand resting on his chest for a moment, then raises his other hand and points straight at the camera with a confident, friendly grin, and holds the pointing pose. Christmas lights twinkle behind him. Static camera.",
-    "enviado": "2026-11-30 19:46:30"
+    "enviado": "2026-11-30 19:46:30",
+    "url": "https://v3b.fal.media/files/b/0ab4955e/DaYE4lHxnR0Zlzkr0SRxU_451gM9VB.mp4",
+    "arquivo": "assets/video/ep05/s17-lucas-bordao.mp4",
+    "concluido": "2026-11-30 19:59:48"
   }
 }

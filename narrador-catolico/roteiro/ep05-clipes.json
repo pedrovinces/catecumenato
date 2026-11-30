@@ -111,5 +111,16 @@
       "duracao": 6,
       "prompt": "The teenage boy in the gray hoodie smiles warmly with his right hand resting on his chest for a moment, then raises his other hand and points straight at the camera with a confident, friendly grin, and holds the pointing pose. Christmas lights twinkle behind him. Static camera."
     }
-  ]
+  ],
+  "conferencia": {
+    "_quando": "30/11, 21 clipes gerados (US$ 18,92), conferidos de 4 a 8 quadros cada, com ampliação onde há mãos, copos e contato. Nenhum braço ou mão a mais.",
+    "t1-teatro-aberto": "alguns da plateia viram o rosto para trás entre 1,5 e 3,2 s; usar de 3,3 s em diante (sobram 5,7 s para os 6,2 s estimados, com a desaceleração do Plano.tsx cobre)",
+    "s07b-tio-ofendido": "o tio dá as costas de birra entre 3,6 e 6,3 s e volta emburrado; serve à piada; de costas o cabelo aparece mais escuro",
+    "s11-leonardo-menino": "as letras da logo na camisa se deformam ('INATCA') quando ele vira; o autor decidiu deixar a logo como o Kling carrega",
+    "s15-tio-sem-piada": "a Patrícia e o Leonardo saem do quadro a partir de 4,2 s e o tio fica sozinho; usar de 0 a 4,2 s (casal rindo) ou o fim inteiro como piada (todos saem antes da piada); refazer custa cerca de US$ 1",
+    "s17-lucas-bordao": "mão no peito até 2,8 s; o apontar assenta em 4,3 s e fica parado até o fim; conferir_congela.py decide o trecho",
+    "s03-lucas-presepio": "a manjedoura do presépio continua vazia (gancho da meia-noite)",
+    "telao": "slides colados quadro a quadro em assets/video/ep05/telao/ (scripts/slide_no_clipe.py); câmera parada nos cinco, desvio máximo de 1 px; slide sempre atrás das mãos",
+    "previa": "Ep. 04 - Prévia dos clipes (sem narração).mp4 na pasta do episódio no Drive"
+  }
 }

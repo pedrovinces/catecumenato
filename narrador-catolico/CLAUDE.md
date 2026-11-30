@@ -206,7 +206,9 @@ O vatican.va está bloqueado pela rede deste ambiente. Nunca citar número do Ca
   insiste em engordar o rosto, então o corpo novo é gerado e a cabeça aprovada volta por `scripts/troca_cabeca.py`);
   Leonardo um pouco mais moreno e um pouco mais forte, "mas não muito" (a IA exagerou; o corpo é alargado 9% por
   `scripts/alargar_corpo.py` e a pele por `scripts/pele_morena.py`, rosto intacto); ele meia cabeça mais alto que ela.
-  Retratos atuais e ids das cenas refeitas em `roteiro/elenco-casal.json` ("ajuste_30_11"). Ao refazer cenas com eles,
+  Retratos atuais e ids das cenas refeitas em `roteiro/elenco-casal.json` ("ajuste_30_11"). Clipes do Ep. 4 (30/11): os 21 gerados com
+  cerca de 50% de folga sobre o tempo estimado (o autor grava a narração depois); trechos a evitar e observações em
+  `roteiro/ep05-clipes.json` ("conferencia"); versões com o slide no telão em `assets/video/ep05/telao/`. Ao refazer cenas com eles,
   conferir se a IA mudou outros personagens ou o rosto deles; corrigir com `scripts/rosto_original.py` ou colando a
   região da versão anterior (mesmo enquadramento).
 - Ep. 1: `docs/ep01-storyboard.html`. Os quadros são frames reais do vídeo final.
