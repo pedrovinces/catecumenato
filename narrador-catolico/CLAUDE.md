@@ -121,6 +121,8 @@ O autor achou o tapete (-18/-24 dB) baixo demais, "inaudível em algumas cenas",
 
 Depois de ouvir seis opções lado a lado (atual, ambiência de sala, VEED Clean Audio, Chatterbox HD, ElevenLabs Voice
 Changer e OmniVoice do VoiceStudio), o autor escolheu o Chatterbox HD e pediu para todos os episódios desde o ep. 2.
+  Exceção: no ep. 2 ele ouviu e NÃO gostou ("deixa como estava"): o ep. 2 continua com a narração de realce por IA
+  (narracao-ia), com a trilha por cena e a sonoplastia novas. Ep. 3 (partes 1 e 2) e os novos: Chatterbox.
 - `python3 -I scripts/voz_chatter.py <cod>` e depois `bash scripts/final.sh <cod> --so-audio`. O modelo regrava a
   narração aprovada (audio.original) em 48 kHz seguindo a interpretação e o tempo do autor, com o timbre da referência
   fixa `assets/voz/referencia-narrador.mp3` (14 s do ep. 3; a mesma para todos os episódios). Trechos de 12 a 25 s
