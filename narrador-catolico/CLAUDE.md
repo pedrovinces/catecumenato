@@ -111,8 +111,26 @@ O autor achou o tapete (-18/-24 dB) baixo demais, "inaudível em algumas cenas",
   resultado é por conta e risco do cliente. Antes de publicar, conferir os termos da ElevenLabs.
 - Efeitos visuais novos nos planos: `tremor` (tranco de câmera numa pancada) e `revelar` (a imagem surge sobre um
   papel vazio como umidade subindo em manchas, `src/filme/RevelaAgua.tsx`; usado na árvore genealógica).
+- Scripts (aplicados aos ep. 2 e 3, partes 1 e 2): `scripts/trilha_ia.py <cod>` gera a trilha a partir de
+  `roteiro/<cod>-trilha.json` (climas presos a frases da narração, níveis por cena, descrições da sonoplastia) e
+  `scripts/foley_ia.py <cod>` gera a sonoplastia a partir de `out/<cod>-video-mudo.mp4`. Conferir a trilha bruta:
+  o modelo às vezes para antes do fim ou abre buracos de silêncio (no ep. 3 parte 2 foram precisas 3 versões).
+  trilhaNivel em uso: ep02 -8, ep03 -6, ep04 -8 (todos ficam entre -11 e -17 dB da voz por cena).
 
-## Voz: o padrão continua o de antes (voz_estudio.py + cadeia "estudio" do mixar.py)
+## Narração: Chatterbox HD com a voz do autor (escolha do autor em 30/11, "ficou perfeito")
+
+Depois de ouvir seis opções lado a lado (atual, ambiência de sala, VEED Clean Audio, Chatterbox HD, ElevenLabs Voice
+Changer e OmniVoice do VoiceStudio), o autor escolheu o Chatterbox HD e pediu para todos os episódios desde o ep. 2.
+- `python3 -I scripts/voz_chatter.py <cod>` e depois `bash scripts/final.sh <cod> --so-audio`. O modelo regrava a
+  narração aprovada (audio.original) em 48 kHz seguindo a interpretação e o tempo do autor, com o timbre da referência
+  fixa `assets/voz/referencia-narrador.mp3` (14 s do ep. 3; a mesma para todos os episódios). Trechos de 12 a 25 s
+  cortados nas pausas, recolocados na posição original: a duração sai idêntica e legendas e cortes continuam valendo.
+- Episódio novo: gravação → voz_estudio.py → sincronizar/refinar/acelerar como sempre → voz_chatter.py → final.sh.
+- A Resemble AI põe uma marca d'água inaudível no áudio gerado. Custo: US$ 0,02 por minuto.
+- O OmniVoice (VoiceStudio, instalado em /home/user/vs-env) lê o texto com a voz clonada, mas perde a interpretação
+  do autor, leva ~15 min na CPU para 20 s e tem pesos com licença não comercial: não usar em episódio publicado.
+
+## Voz: tratamento da gravação (voz_estudio.py + cadeia "estudio" do mixar.py), antes do Chatterbox
 
 Teste de 28/11, a pedido do autor ("como locutor da Globo, de rádio"): `scripts/voz_locutor.py` (EQ de locutor com
 +7 a +11 dB em 1,6 a 2,5 kHz, compressão de rádio, expansor). Mesmos tempos, notas DNSMOS iguais ou melhores, mas o

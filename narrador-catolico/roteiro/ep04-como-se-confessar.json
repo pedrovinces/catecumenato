@@ -16,12 +16,14 @@
     "cores": []
   },
   "audio": {
-    "narracao": "audio/ep04/narracao-1.3x.wav",
-    "original": "audio/ep04/narracao.wav",
+    "narracao": "audio/ep04/narracao-chatter-1.3x.wav",
+    "original": "audio/ep04/narracao-chatter.wav",
     "guia": "audio/ep04/narracao-guia.wav",
     "trilha": "trilha/ep04-cenas.wav",
     "voz": "estudio",
-    "trilhaNivel": -8
+    "trilhaNivel": -8,
+    "original_anterior": "audio/ep04/narracao.wav",
+    "narracao_anterior": "audio/ep04/narracao-1.3x.wav"
   },
   "legenda": {
     "destaque": "exata",
