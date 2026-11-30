@@ -559,17 +559,27 @@ def porta_batendo():
 
 
 def agua_copo():
-    d = 1.4
+    """Copo derrubado na mesa (ep. 3, pedido do autor em 30/11): UM tilintar de vidro, limpo, e a água
+    derramando e escorrendo logo depois, com umas gotas no fim. Toca no corte do plano s03 (o copo já cai ali)."""
+    d = 1.9
     t = t_(d)
-    tilin = sum(a * np.sin(2 * np.pi * f * t) * np.exp(-t / dec) for f, a, dec in ((2350, 0.5, 0.25), (3720, 0.3, 0.18), (5100, 0.2, 0.1)))
-    respingo = filtro(ruido(d), "bandpass", [600, 7000]) * np.exp(-((t - 0.25) / 0.16) ** 2) * 0.55
+    # tilintar único: parciais inarmônicas de copo de vidro, com ataque seco
+    tilin = sum(a * np.sin(2 * np.pi * f * t + RNG.uniform(0, 6.28)) * np.exp(-t / dec)
+                for f, a, dec in ((2630, 1.0, 0.42), (4180, 0.45, 0.28), (6310, 0.25, 0.15), (9050, 0.1, 0.07)))
+    clique = filtro(ruido(d), "highpass", 4000) * np.exp(-t / 0.003) * 0.6
+    # água derramando: ruído em faixa média com "borbulhas" (amplitude modulada por ruído lento)
+    bolhas = np.abs(filtro(ruido(d), "lowpass", 22, 2))
+    bolhas = 0.5 + bolhas / (np.max(bolhas) + 1e-9)
+    env = np.clip((t - 0.04) / 0.08, 0, 1) * np.exp(-np.clip(t - 0.12, 0, None) / 0.55)
+    agua = filtro(ruido(d), "bandpass", [350, 3200]) * bolhas * env * 0.38
+    escorre = filtro(ruido(d), "bandpass", [1500, 6000]) * np.clip((t - 0.15) / 0.2, 0, 1) * np.exp(-np.clip(t - 0.35, 0, None) / 0.5) * 0.12
     gotas = np.zeros_like(t)
-    for k in range(9):
-        i = int((0.35 + 0.08 * k + RNG.uniform(0, 0.05)) * SR)
-        g = t_(0.04)
-        b = np.sin(2 * np.pi * RNG.uniform(900, 1800) * g) * np.exp(-g / 0.012) * 0.25
+    for k in range(6):
+        i = int((0.75 + 0.15 * k + RNG.uniform(0, 0.06)) * SR)
+        g = t_(0.035)
+        b = np.sin(2 * np.pi * RNG.uniform(1100, 1900) * g) * np.exp(-g / 0.01) * 0.12 * (0.85 ** k)
         gotas[i : i + len(b)] += b[: max(0, len(gotas) - i)]
-    return sala(tilin * np.minimum(1, t / 0.001) + respingo + gotas, 0.4, 0.15)
+    return sala((tilin + clique) * np.minimum(1, t / 0.0008) * 0.55 + agua + escorre + gotas, 0.35, 0.12)
 
 
 def sibilo():

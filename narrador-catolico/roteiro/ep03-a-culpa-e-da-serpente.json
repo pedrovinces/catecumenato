@@ -119,8 +119,9 @@
         },
         {
           "arquivo": "agua-copo",
-          "gatilho": "derrubou o copo",
-          "volume": -2
+          "gatilho": "Levantou",
+          "deslocamento": -2,
+          "volume": 6
         },
         {
           "arquivo": "clack",
