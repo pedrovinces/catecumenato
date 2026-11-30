@@ -2,34 +2,114 @@
   "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
   "estilo": "High-end 3D animated feature film. Smooth, natural, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits, shirt print and setting as the image. One continuous shot, no cuts, no text.",
   "negativo": "blur, distortion, low quality, morphing face, changing identity, extra fingers, deformed hands, flicker, text, subtitles, watermark, scene cut, camera shake, extra arms, extra limbs, third arm, duplicated hands, warped shirt logo, person walking in front of the screen, camera movement, zoom",
-  "nota": "RASCUNHO (30/11). Ep. 04 (Natal), código ep05. Pedido do autor: \"quando for gerar os vídeos, quero vídeo deles dando palestra\": nas cenas do teatro, a Patrícia e o Leonardo falam e gesticulam como numa formação de verdade. Cuidados: (1) câmera PARADA no clipe, porque o slide é colado no telão em cada quadro (scripts/slides_telao.py; no vídeo, pelo Remotion) e o telão tem de ficar no mesmo lugar; o movimento de câmera, quando houver, é feito no Remotion depois da colagem; (2) ninguém passa na frente do telão; (3) a imagem de partida já vai com a logo na camisa (scripts/estampa_logo.py), e cada clipe é conferido quadro a quadro: se as letras da logo tremerem, a logo é reaplicada quadro a quadro seguindo o tecido vermelho; (4) eles falam sem som, a voz é a do narrador. Durações definitivas saem dos tempos da narração gravada; os outros clipes do episódio entram depois da gravação.",
+  "nota": "Ep. 04 (Natal), código ep05. Pedido do autor (30/11): 'pode fazer o vídeo todo, considerando uma folga por conta da narração'; a narração será gravada depois. Por isso cada clipe tem cerca de 50% a mais de duração que o tempo estimado do plano no storyboard (FALA 144 s), arredondado para cima (Kling aceita de 3 a 15 s); planos que voltam (ceia, Jesus pregando) usam trechos diferentes do mesmo clipe. Cenas do teatro: Patrícia e Leonardo dando palestra, câmera PARADA (o slide é colado no telão quadro a quadro por scripts/slide_no_clipe.py), ninguém na frente do telão; a imagem de partida já leva a logo na camisa (o autor decidiu deixar a logo como o Kling a carregar). Imagens de partida: as cenas refeitas em 30/11 (Patrícia mais cheinha, Leonardo mais moreno), em assets/img/ep05/.",
   "clipes": [
     {
-      "id": "t1-teatro-aberto",
+      "id": "s01-ceia",
+      "duracao": 12,
+      "prompt": "Christmas Eve dinner at a cozy family table. Everyone smiles and raises their glasses for a toast: the teenage boy with headphones around his neck grins, the mother with her hair in a bun laughs, the curly-haired woman in the red shirt and the tall man in the red T-shirt clink their glasses, and the uncle in the Santa hat lifts his wine glass and laughs. Then they lower the glasses and keep chatting and laughing with each other. Each person holds only one glass and keeps two arms. Fairy lights twinkle on the walls and the Christmas tree; candle flames flicker. Static camera."
+    },
+    {
+      "id": "s02-tio-pave",
       "duracao": 6,
+      "prompt": "The uncle in the Santa hat proudly lifts the glass dish of pavê a little higher with both hands, wiggles his eyebrows and laughs at his own joke with a cheeky grin; behind him the teenage boy rolls his eyes up to the ceiling and the mother slowly puts her hand on her forehead. Christmas lights twinkle. Static camera with a slight push-in."
+    },
+    {
+      "id": "s03-lucas-presepio",
+      "duracao": 8,
+      "prompt": "The teenage boy in the gray hoodie, sitting at the Christmas table, keeps pointing at the nativity scene with a skeptical raised eyebrow, then turns his head toward the camera and asks a question with an honest, puzzled face, shrugging slightly. The manger in the nativity scene stays empty. Christmas lights twinkle. Static camera."
+    },
+    {
+      "id": "s05-patricia-garfo",
+      "duracao": 5,
+      "prompt": "At the Christmas table, the curly-haired woman in the red shirt raises her index finger a little higher with a confident, warm smile, as if about to explain something important, and nods once; her other hand rests on the table beside the plate with the fork. Fairy lights twinkle behind her. Static camera with a slight push-in."
+    },
+    {
+      "id": "t1-teatro-aberto",
+      "duracao": 9,
       "prompt": "A parish catechesis talk on a theater stage. The man with dark-rimmed glasses speaks into the handheld microphone with a warm, lively expression, nodding and gesturing toward the projection screen with his free hand; the woman on the other side of the screen smiles at the audience, nods along and clicks the small slide remote in her hand. A few people in the audience shift slightly in their seats. Static locked-off camera, no zoom. Both stay beside the screen; nobody walks in front of it. The projection screen stays plain white."
     },
     {
-      "id": "t2-teatro-telao",
+      "id": "s07-jesus-prega",
+      "duracao": 9,
+      "prompt": "Jesus, in a white tunic and beige mantle, preaches on a green hillside above the Sea of Galilee at sunset; he opens his arms a little wider toward the crowd with a warm, serene smile and speaks gently. The people sitting in front of him listen attentively, some nodding; a soft breeze moves the grass, his hair and his mantle; the sun glitters on the water. Reverent and peaceful. Static camera with a very slow push-in."
+    },
+    {
+      "id": "s07b-tio-ofendido",
+      "duracao": 7,
+      "prompt": "The offended uncle in the Santa hat hugs the glass dish of pavê tighter against his chest with both arms, lifts his chin, purses his lips under the mustache and turns his face away with a dramatic huff, then glances back sideways, still sulking. Christmas lights twinkle. Static camera."
+    },
+    {
+      "id": "s08-porta-ceu",
       "duracao": 6,
-      "prompt": "A parish catechesis talk, medium shot on the stage. The man with dark-rimmed glasses talks into the microphone, explaining with friendly, animated facial expressions and small nods; the woman turns toward the projection screen above them, points up at it with her open hand, then looks back at the audience smiling and clicks the slide remote. Static locked-off camera, no zoom. The projection screen stays plain white and fully visible; nobody raises a hand in front of it."
+      "prompt": "A grand golden ornate door standing among glowing clouds slowly swings open; brilliant warm golden light pours out from inside and floods the frame, sparkles drift in the air, the clouds move gently. No people. Static camera with a slow push-in toward the opening door."
+    },
+    {
+      "id": "s09-jesus-cruz",
+      "duracao": 10,
+      "prompt": "Jesus carries the heavy wooden cross on his shoulder along a stone street of old Jerusalem at golden hour, walking forward with firm, steady steps and a serene, resolute face; his tunic and mantle move with each step, dust floats in the warm light, people in the background watch. No blood, no wounds. The camera moves slowly with him."
+    },
+    {
+      "id": "t2-teatro-telao",
+      "duracao": 15,
+      "prompt": "A parish catechesis talk, medium shot on the stage. The man with dark-rimmed glasses talks into the microphone, explaining with friendly, animated facial expressions and small nods; the woman turns toward the projection screen above them, points up at it with her open hand, then looks back at the audience smiling and clicks the small slide remote in her hand, again every few seconds, nodding each time. Static locked-off camera, no zoom. The projection screen stays plain white and fully visible; nobody raises a hand in front of it."
     },
     {
       "id": "t2-teatro-telao-credo",
       "imagem": "t2-teatro-telao",
-      "duracao": 5,
+      "duracao": 14,
       "prompt": "A parish catechesis talk, medium shot on the stage, a solemn moment. The man with dark-rimmed glasses lowers his voice, speaks into the microphone with a serious, convinced expression and raises his free index finger for emphasis; the woman points firmly up at the projection screen and nods slowly. Static locked-off camera, no zoom. The projection screen stays plain white and fully visible."
     },
     {
       "id": "t1-teatro-aberto-credo2",
       "imagem": "t1-teatro-aberto",
-      "duracao": 6,
+      "duracao": 11,
       "prompt": "A parish catechesis talk on a theater stage, a quiet reverent moment. The man with dark-rimmed glasses holds the microphone near his chest and listens; the woman beside the screen speaks softly to the audience with a gentle smile, hands calmly together. The audience listens attentively, almost still. Static locked-off camera, no zoom. Both stay beside the screen; nobody walks in front of it. The projection screen stays plain white."
     },
     {
+      "id": "natividade",
+      "duracao": 6,
+      "prompt": "In the cave of Bethlehem at night, the Virgin Mary kneels by the manger and gazes tenderly at the newborn Baby Jesus wrapped in white cloth; Saint Joseph, standing behind her with his hands joined, smiles softly; a warm golden glow grows gently from the Baby and lights their faces; the ox and the donkey breathe calmly; the star outside the cave shines and twinkles. Reverent and peaceful. Static camera with a slow push-in."
+    },
+    {
       "id": "t3-patricia-chora",
-      "duracao": 5,
+      "duracao": 8,
       "prompt": "A parish catechesis talk, medium shot on the stage, a tender comic moment. The man with dark-rimmed glasses keeps talking calmly into the microphone, looking at the audience, and without looking at her stretches his free arm sideways to offer the small box of tissues; the woman, deeply moved, cries with a trembling smile, takes a tissue from the box, dabs her eyes and sniffles, her other hand on her chest. Static locked-off camera, no zoom. The projection screen stays plain white and fully visible; nobody raises a hand in front of it."
+    },
+    {
+      "id": "s11-leonardo-menino",
+      "duracao": 10,
+      "prompt": "In the Christmas living room, the tall man in the red T-shirt holds the small figurine of the Baby Jesus in its little manger with both hands, looks down at it tenderly, then turns toward the crucifix on the wall and lifts the figurine a little toward it, and looks back at the camera with a gentle, meaningful smile. He keeps two arms and two hands on the figurine. Christmas lights twinkle. Static camera."
+    },
+    {
+      "id": "s12b-tio-confuso",
+      "duracao": 6,
+      "prompt": "The uncle in the Santa hat scratches his head under the hat with a confused grimace, his eyes rolling and crossing for a moment as he tries to understand a difficult word, his mouth twisting under the mustache; his other hand holds the spoon still above the empty plate. Static camera."
+    },
+    {
+      "id": "s13-manjedoura-cruz",
+      "duracao": 10,
+      "prompt": "In a dark stone cave, an empty wooden manger filled with straw. A warm beam of light slowly grows brighter, and the shadow of a cross on the stone wall behind the manger becomes sharper and more defined; golden dust floats in the light. No people. Static camera with a very slow push-in."
+    },
+    {
+      "id": "s14-meia-noite",
+      "duracao": 6,
+      "prompt": "Midnight by the family nativity scene: the teenage boy in the gray hoodie, kneeling, gently places the Baby Jesus figurine into the empty manger of the nativity set on the sideboard, then pulls his hands back and smiles; behind him the family watches with tender smiles: the mother with joined hands sighs, the curly-haired woman in red is moved, the tall man in red smiles, and the uncle in the Santa hat smiles warmly. Christmas lights twinkle. Static camera."
+    },
+    {
+      "id": "s15-tio-sem-piada",
+      "duracao": 7,
+      "prompt": "At the Christmas table, the uncle in the Santa hat opens his mouth and raises his index finger to make a joke, holds it for a beat, then gives up, lowers the finger and closes his mouth with a puzzled, speechless look, still holding his fork in the other hand; behind him the curly-haired woman with her hand on his shoulder laughs, and the tall man in red laughs too. Static camera."
+    },
+    {
+      "id": "s16-tio-volta",
+      "duracao": 4,
+      "prompt": "The uncle in the Santa hat lifts the glass dish of pavê high above his head in triumph, laughing proudly; at the table the teenage boy and the curly-haired woman laugh with their hands on their foreheads, and the man in red laughs looking up. Christmas lights twinkle. Static camera."
+    },
+    {
+      "id": "s17-lucas-bordao",
+      "duracao": 6,
+      "prompt": "The teenage boy in the gray hoodie smiles warmly with his right hand resting on his chest for a moment, then raises his other hand and points straight at the camera with a confident, friendly grin, and holds the pointing pose. Christmas lights twinkle behind him. Static camera."
     }
   ]
 }
