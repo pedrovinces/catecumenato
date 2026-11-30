@@ -84,6 +84,31 @@
     "s32-lucas-bordao": 5.042
   },
   "ep05": {
-    "t3-patricia-chora": 5.042
+    "natividade": 6.042,
+    "s01-ceia": 12.042,
+    "s02-tio-pave": 6.042,
+    "s03-lucas-presepio": 8.042,
+    "s05-patricia-garfo": 5.042,
+    "s07-jesus-prega": 9.042,
+    "s07b-tio-ofendido": 7.042,
+    "s08-porta-ceu": 6.042,
+    "s09-jesus-cruz": 10.042,
+    "s11-leonardo-menino": 10.042,
+    "s12b-tio-confuso": 6.042,
+    "s13-manjedoura-cruz": 10.042,
+    "s14-meia-noite": 6.042,
+    "s15-tio-sem-piada": 7.042,
+    "s16-tio-volta": 4.042,
+    "s17-lucas-bordao": 6.042,
+    "t1-teatro-aberto-credo2": 11.042,
+    "t1-teatro-aberto": 9.042,
+    "t2-teatro-telao-credo": 14.042,
+    "t2-teatro-telao": 15.042,
+    "t3-patricia-chora": 8.042,
+    "telao/t1-teatro-aberto-abertura": 9.042,
+    "telao/t1-teatro-aberto-credo2-credo2": 11.042,
+    "telao/t2-teatro-telao-credo-credo": 14.042,
+    "telao/t2-teatro-telao-motivos": 15.042,
+    "telao/t3-patricia-chora-verbo": 8.042
   }
 }

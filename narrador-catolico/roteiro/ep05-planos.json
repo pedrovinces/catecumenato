@@ -1,0 +1,207 @@
+{
+ "_comentario": "Planos do Ep. 04 (Natal, código ep05), montados em 30/11 sobre a voz-guia; com a narração real, os cortes acompanham as palavras sozinhos. Os ids telao/... são os clipes do teatro com o slide colado no telão (scripts/slide_no_clipe.py). trecho em segundos: t1 a partir de 3,3 s (a plateia vira o rosto antes). s04-silencio e s12-menino-crucifixo são imagens paradas. O trecho do bordão sai do scripts/conferir_congela.py depois da narração real.",
+ "planos": [
+  {
+   "id": "s01-ceia",
+   "cena": "abertura"
+  },
+  {
+   "id": "s02-tio-pave",
+   "cena": "abertura",
+   "palavra": "o tio do pavê",
+   "deslocamento": -3
+  },
+  {
+   "id": "s03-lucas-presepio",
+   "cena": "abertura",
+   "palavra": "quando o Lucas",
+   "deslocamento": -3
+  },
+  {
+   "id": "s04-silencio",
+   "cena": "abertura",
+   "palavra": "Silêncio na mesa",
+   "deslocamento": -3
+  },
+  {
+   "id": "s05-patricia-garfo",
+   "cena": "abertura",
+   "palavra": "Aí a madrinha",
+   "deslocamento": -3
+  },
+  {
+   "id": "telao/t1-teatro-aberto-abertura",
+   "cena": "abertura",
+   "palavra": "Detalhe",
+   "deslocamento": -3,
+   "trecho": 3.3
+  },
+  {
+   "id": "s01-ceia",
+   "chave": "s01-ceia-b",
+   "cena": "abertura",
+   "palavra": "O Lucas escolheu",
+   "deslocamento": -3,
+   "trecho": 4.0,
+   "camera": {
+    "de": {
+     "z": 1.0
+    },
+    "para": {
+     "z": 1.3,
+     "x": 260,
+     "y": 110
+    }
+   }
+  },
+  {
+   "id": "s07-jesus-prega",
+   "cena": "passeio"
+  },
+  {
+   "id": "s07b-tio-ofendido",
+   "cena": "passeio",
+   "palavra": "Não foi visita",
+   "deslocamento": -3
+  },
+  {
+   "id": "s07-jesus-prega",
+   "chave": "s07-jesus-prega-b",
+   "cena": "passeio",
+   "palavra": "Veio com uma missão",
+   "deslocamento": -3,
+   "trecho": 2.5
+  },
+  {
+   "id": "s08-porta-ceu",
+   "cena": "passeio",
+   "palavra": "e nos salvar",
+   "deslocamento": -3
+  },
+  {
+   "id": "s09-jesus-cruz",
+   "cena": "passeio",
+   "palavra": "E a cruz",
+   "deslocamento": -3
+  },
+  {
+   "id": "s09-jesus-cruz",
+   "chave": "s09-jesus-cruz-b",
+   "cena": "passeio",
+   "palavra": "O Catecismo diz",
+   "deslocamento": -3,
+   "trecho": 6.0,
+   "camera": {
+    "de": {
+     "z": 1.0
+    },
+    "para": {
+     "z": 1.06
+    }
+   }
+  },
+  {
+   "id": "telao/t2-teatro-telao-motivos",
+   "cena": "motivos"
+  },
+  {
+   "id": "telao/t2-teatro-telao-credo-credo",
+   "cena": "credo"
+  },
+  {
+   "id": "telao/t1-teatro-aberto-credo2-credo2",
+   "cena": "credo",
+   "palavra": "No princípio",
+   "deslocamento": -3
+  },
+  {
+   "id": "natividade",
+   "cena": "credo",
+   "palavra": "E no Natal",
+   "deslocamento": -3
+  },
+  {
+   "id": "telao/t3-patricia-chora-verbo",
+   "cena": "credo",
+   "palavra": "Nessa parte",
+   "deslocamento": -3
+  },
+  {
+   "id": "s11-leonardo-menino",
+   "cena": "bebe"
+  },
+  {
+   "id": "s12-menino-crucifixo",
+   "cena": "bebe",
+   "palavra": "Esse bebê",
+   "deslocamento": -3
+  },
+  {
+   "id": "s12b-tio-confuso",
+   "cena": "bebe",
+   "palavra": "A Igreja chama",
+   "deslocamento": -3
+  },
+  {
+   "id": "s13-manjedoura-cruz",
+   "cena": "bebe",
+   "palavra": "Deus se fez homem",
+   "deslocamento": -3
+  },
+  {
+   "id": "s14-meia-noite",
+   "cena": "fecho"
+  },
+  {
+   "id": "s15-tio-sem-piada",
+   "cena": "fecho",
+   "palavra": "E o tio do pavê",
+   "deslocamento": -3
+  },
+  {
+   "id": "s16-tio-volta",
+   "cena": "fecho",
+   "palavra": "Durou até",
+   "deslocamento": -3
+  },
+  {
+   "id": "s12-menino-crucifixo",
+   "chave": "s12-menino-crucifixo-b",
+   "cena": "fecho",
+   "palavra": "Moral da história",
+   "deslocamento": -3,
+   "camera": {
+    "de": {
+     "z": 1.08
+    },
+    "para": {
+     "z": 1.18,
+     "y": 40
+    }
+   }
+  },
+  {
+   "id": "s01-ceia",
+   "chave": "s01-ceia-c",
+   "cena": "fecho",
+   "palavra": "Da próxima vez",
+   "deslocamento": -3,
+   "trecho": 2.0,
+   "camera": {
+    "de": {
+     "z": 1.18
+    },
+    "para": {
+     "z": 1.0
+    }
+   }
+  },
+  {
+   "id": "s17-lucas-bordao",
+   "cena": "fecho",
+   "palavra": "E foi assim",
+   "deslocamento": -6,
+   "trecho": 1.81
+  }
+ ]
+}

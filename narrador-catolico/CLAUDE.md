@@ -228,6 +228,14 @@ O vatican.va está bloqueado pela rede deste ambiente. Nunca citar número do Ca
   `roteiro/ep05-clipes.json` ("conferencia"); versões com o slide no telão em `assets/video/ep05/telao/`. Ao refazer cenas com eles,
   conferir se a IA mudou outros personagens ou o rosto deles; corrigir com `scripts/rosto_original.py` ou colando a
   região da versão anterior (mesmo enquadramento).
+- Ep. 4 MONTADO sobre a voz-guia (30/11, pedido do autor: "ir montando tudo e depois só encaixar a narração"): roteiro
+  `roteiro/ep05-o-motivo-de-tudo-isso.json`, planos `roteiro/ep05-planos.json`, grafismos `src/filme/GraficosEp05.tsx`;
+  prévia "Ep. 04 - Prévia montada (voz-guia, sem a narração real).mp4" no Drive. Quando a gravação chegar:
+  `assets/audio/ep05/narracao-bruta.m4a` → `--audio` no Drive → narracao.wav → acelerar (1,3x, como no ep. 3) →
+  `bash scripts/final.sh ep05 --ressincronizar --sem-drive` → `conferir_congela.py ep05` (ajustar deslocamento e trecho
+  do bordão) → trilha contínua e sonoplastia no padrão novo (ElevenLabs + MMAudio, presas aos tempos REAIS) → prévia
+  com som para o autor → só então `drive_sync.py ep05 --video --legenda --capa`. Na prévia da guia a trilha é o tapete
+  antigo (fundo.py), provisório.
 - Ep. 1: `docs/ep01-storyboard.html`. Os quadros são frames reais do vídeo final.
 - PDF de celular: páginas de 412 × 915, um plano por página e nenhum cartão partido.
 - Todo HTML de storyboard começa com `<meta charset="utf-8">`. Sem isso, o PDF sai com os acentos trocados.
