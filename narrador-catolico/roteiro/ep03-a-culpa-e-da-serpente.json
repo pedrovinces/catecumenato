@@ -19,8 +19,9 @@
     "narracao": "audio/ep03/narracao-1.3x.wav",
     "original": "audio/ep03/narracao.wav",
     "guia": "audio/ep03/narracao-guia.wav",
-    "trilha": "audio/ep03/fundo.wav",
-    "voz": "estudio"
+    "trilha": "trilha/ep03-cenas.wav",
+    "voz": "estudio",
+    "trilhaNivel": -6
   },
   "legenda": {
     "destaque": "exata",
@@ -142,6 +143,11 @@
         {
           "arquivo": "record-scratch",
           "gatilho": "Todo mundo"
+        },
+        {
+          "arquivo": "foley-ep03-abertura",
+          "inicio": 0,
+          "volume": -4
         }
       ]
     },
@@ -182,6 +188,11 @@
           "arquivo": "clack",
           "gatilho": "Gênesis",
           "volume": -6
+        },
+        {
+          "arquivo": "foley-ep03-quarto",
+          "inicio": 0,
+          "volume": -4
         }
       ]
     },
@@ -256,6 +267,11 @@
           "arquivo": "plim",
           "gatilho": "nem o roteiro",
           "volume": -3
+        },
+        {
+          "arquivo": "foley-ep03-serpente",
+          "inicio": 0,
+          "volume": -4
         }
       ]
     },
@@ -334,6 +350,11 @@
           "arquivo": "clack",
           "gatilho": "Não faço",
           "volume": -6
+        },
+        {
+          "arquivo": "foley-ep03-heranca",
+          "inicio": 0,
+          "volume": -4
         }
       ]
     },
@@ -412,6 +433,11 @@
           "arquivo": "whoosh",
           "gatilho": "até sumir",
           "volume": -2
+        },
+        {
+          "arquivo": "foley-ep03-liberdade",
+          "inicio": 0,
+          "volume": -4
         }
       ]
     },
@@ -456,6 +482,11 @@
           "arquivo": "coro",
           "gatilho": "tira o peso",
           "volume": -10
+        },
+        {
+          "arquivo": "foley-ep03-confissao",
+          "inicio": 0,
+          "volume": -4
         }
       ]
     },
@@ -534,6 +565,11 @@
           "gatilho": "E agora você também",
           "ancora": "fim",
           "deslocamento": 3
+        },
+        {
+          "arquivo": "foley-ep03-fecho",
+          "inicio": 0,
+          "volume": -4
         }
       ]
     }

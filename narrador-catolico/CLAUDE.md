@@ -95,6 +95,23 @@ episódio vem antes dele.
 O congelamento final começa em "E agora" (não em "também"): quando o narrador diz "você", a imagem já está
 parada (pedido do autor, 29/11, nos ep. 2 e 3).
 
+## Trilha por cena e sonoplastia por IA (aprovadas no ep. 3 parte 1, 30/11)
+
+O autor achou o tapete (-18/-24 dB) baixo demais, "inaudível em algumas cenas", e aprovou o teste C2:
+- Trilha: UMA peça contínua (mesmo tema e mesma orquestra do começo ao fim), feita no ElevenLabs Music v2.5 pelo
+  fal.ai com `composition_plan`: blocos de no mínimo 3 s presos às viradas da narração (piada, reflexão, suspense).
+  Sem nome de estúdio ou artista no pedido (o filtro recusa "Pixar-style"). Cada cena ganha um nível pelo clima, com
+  rampas de ~2 s; o arquivo pronto fica em `assets/trilha/<cod>-cenas.wav` (no git) e o roteiro aponta
+  `audio.trilha` para ele, com `audio.trilhaNivel` (ep. 3: -6 dB da voz nos respiros, -12 sob a fala). O
+  `final.sh` não regenera trilhas em `trilha/`.
+- Sonoplastia: MMAudio v2 (fal.ai; licença comercial explícita na página) gera o som de cada cena a partir do vídeo
+  mudo (até 30 s por pedido); fica em `assets/sfx/foley-<cod>-<cena>.wav`, com os congelamentos já em silêncio, e
+  entra como efeito da cena (`inicio: 0`, `volume: -4`). O autor gostou do nível: não subir.
+- Direitos: a página do ElevenLabs Music no fal só mostra o selo "Commercial use"; os termos do fal dizem que o
+  resultado é por conta e risco do cliente. Antes de publicar, conferir os termos da ElevenLabs.
+- Efeitos visuais novos nos planos: `tremor` (tranco de câmera numa pancada) e `revelar` (a imagem surge sobre um
+  papel vazio como umidade subindo em manchas, `src/filme/RevelaAgua.tsx`; usado na árvore genealógica).
+
 ## Voz: o padrão continua o de antes (voz_estudio.py + cadeia "estudio" do mixar.py)
 
 Teste de 28/11, a pedido do autor ("como locutor da Globo, de rádio"): `scripts/voz_locutor.py` (EQ de locutor com

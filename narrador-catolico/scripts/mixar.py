@@ -183,7 +183,9 @@ def main():
         t = ler(trilha_arq)[:, :n]
         trilha[:, : t.shape[1]] = t
         lt = loud(trilha)
-        trilha *= 10 ** ((lv + TRILHA_RESPIRO - lt) / 20)
+        # "audio.trilhaNivel" no roteiro troca o -18 dB do tapete: trilha musical mais presente (ep. 3, aprovada em 30/11)
+        nivel = float(roteiro.get("audio", {}).get("trilhaNivel", TRILHA_RESPIRO))
+        trilha *= 10 ** ((lv + nivel - lt) / 20)
         trilha = vale(trilha)
         trilha *= curva(n, fala, DUCKING, ataque=0.08, soltura=0.4)
         corte = np.ones(n)
@@ -268,7 +270,8 @@ def main():
     ).stderr
     resumo = [l.strip() for l in final.splitlines() if l.strip().startswith(("I:", "LRA:", "Peak:"))]
     tem_trilha = bool(np.any(trilha))
-    print(f"voz {lv:.1f} LUFS antes do master; trilha: {f'{TRILHA_RESPIRO:+.0f}/{TRILHA_RESPIRO + DUCKING:+.0f} dB' if tem_trilha else 'sem'}; efeitos: {'sem' if so_voz else f'{SFX_SOZINHO:+.0f}/{SFX_SOB_FALA:+.0f} dB'}")
+    nivel_t = float(roteiro.get("audio", {}).get("trilhaNivel", TRILHA_RESPIRO))
+    print(f"voz {lv:.1f} LUFS antes do master; trilha: {f'{nivel_t:+.0f}/{nivel_t + DUCKING:+.0f} dB' if tem_trilha else 'sem'}; efeitos: {'sem' if so_voz else f'{SFX_SOZINHO:+.0f}/{SFX_SOB_FALA:+.0f} dB'}")
     print(f"mix: {destino.relative_to(RAIZ)}  " + "  ".join(resumo[-3:]))
     print(f"master: ganho {ganho_db:+.1f} dB, limitador a -2,2 dBFS, loudnorm {js['normalization_type'] if 'normalization_type' in js else ''}")
     print(f"efeitos posicionados: {len(relatorio)}")

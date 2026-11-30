@@ -25,6 +25,7 @@ fi
 npx tsx scripts/linha-do-tempo.ts "$COD"
 TRILHA=$(python3 -I -c "import json,sys; print(json.load(open(sys.argv[1]))['audio'].get('trilha') or '')" "$ROT")
 case "$TRILHA" in
+  trilha/*) ;;                                         # trilha pronta (música gerada e aprovada): não regenerar
   *fundo.wav) python3 -I scripts/fundo.py "$COD" ;;   # tapete discreto (ep. 1 em diante)
   ?*) python3 -I scripts/trilha.py "$COD" ;;           # trilha com groove (versão antiga)
 esac
