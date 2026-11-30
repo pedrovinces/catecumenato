@@ -49,9 +49,9 @@ elenco = [
     ("A mãe do Lucas", RAIZ / "assets/img/ep03/s01-mae-chamando.png", (0.15, 0.0, 0.95, 0.5),
      "A dona da casa, ao fundo da ceia. Sem avental na noite de Natal.", "REFERÊNCIA PRONTA"),
     ("Patrícia, a madrinha", IMG / "esposa-D.png", (0.1, 0.02, 0.9, 0.5),
-     "Coordena o catecumenato da paróquia com o marido. Larga o garfo e responde à pergunta do Lucas. Na formação, segura o passador de slides.", "NOVA · ESCOLHIDA (D)"),
+     "Coordena o catecumenato da paróquia com o marido. Muito emocionada: sempre chora nos temas sensíveis. Larga o garfo e responde à pergunta do Lucas. Na formação, segura o passador de slides.", "NOVA · ESCOLHIDA (D)"),
     ("Leonardo, o padrinho", IMG / "marido-G.png", (0.1, 0.02, 0.9, 0.5),
-     "Coordena o catecumenato com a Patrícia. Pega o Menino do presépio e o põe ao lado do crucifixo. De óculos na formação, sem óculos em casa. Os dois com a logo do Catecumenato na camisa.", "NOVO · ESCOLHIDO (G)"),
+     "Coordena o catecumenato com a Patrícia. Pega o Menino do presépio e o põe ao lado do crucifixo. De óculos na formação, sem óculos em casa. Os dois com a logo do Catecumenato na camisa. Na formação, sempre tem um lenço para a Patrícia.", "NOVO · ESCOLHIDO (G)"),
     ("O tio do pavê", IMG / "tio-ref.png", (0.1, 0.02, 0.9, 0.5),
      "Gorro de Papai Noel, bigode grisalho, polo verde. Faz a piada “inédita” de todo ano e, no fim, fica sem piada.", "NOVO"),
     ("Jesus", IMG / "s07-jesus-prega.png", (0.15, 0.05, 0.85, 0.42),
@@ -115,6 +115,9 @@ P = [
  ("natividade", "2b. Antes do presépio", "E no Natal, \u201co Verbo se fez carne e habitou entre nós.\u201d",
   "O VERBO SE FEZ <b>CARNE</b>", '<div class="car" style="top:5%">JO 1,14 · CATECISMO 423</div>',
   "A gruta de Belém: Maria, José e o Menino na manjedoura, a estrela lá fora.", "Luz dourada cresce a partir do Menino.", "Sininhos e coro, bem baixo.", "clipe", ""),
+ ("t3-patricia-chora-verbo", "2b. Antes do presépio", "Nessa parte da formação, a Patrícia sempre chora. Todo ano. E o Leonardo já leva o lenço.",
+  "A PATRÍCIA <b>SEMPRE CHORA</b>", '<div class="balao" style="left:64%;top:47%">*SNIF*</div>',
+  "De volta ao teatro, slide de Jo 1,14 no telão. Leonardo segue falando para a plateia e, sem olhar, estende a caixinha de lenços; Patrícia chora de emoção, lenço no olho, mão no peito.", "Ele estende os lenços sem parar de falar; ela pega um e funga.", "Fungada cômica, curtinha.", "clipe", ""),
  ("s11-leonardo-menino", "3. Por que bebê", "Aí o Leonardo pegou o Menino, que esperava a meia-noite guardado na gaveta, e pôs ao lado do crucifixo da sala.",
   "O MENINO <b>AO LADO DA CRUZ</b>", "",
   "De volta à ceia: Leonardo com o Menino nas mãos, o crucifixo na parede.", "Ele leva o Menino até o crucifixo.", "Gaveta rangendo; trilha volta, suave.", "clipe", ""),
@@ -151,7 +154,7 @@ def palavras(t):
     return len(re.sub(r"\([^)]*\)", "", t).split())
 
 total = sum(palavras(p[2]) for p in P)
-FALA, CAUDA = 137.0, 5.3
+FALA, CAUDA = 144.0, 5.3
 t = 0.0
 tempos = []
 for p in P:

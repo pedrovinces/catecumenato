@@ -38,6 +38,9 @@ Na tela (planejado):
 - Trecho novo (pedido do autor, 30/11): no teatro, slide "Gerado, não criado, consubstancial ao Pai" (Niceia, 325 ·
   Catecismo 465) enquanto o narrador lê Jo 1,1-2; em "o Verbo se fez carne e habitou entre nós" (Jo 1,14), a gruta
   de Belém com Maria, José e o Menino.
+- A Patrícia chorando (pedido do autor, 30/11: "ela é muito emocionada e sempre chora em temas sensíveis"): de volta
+  ao teatro, slide de Jo 1,14 no telão; o Leonardo segue falando para a plateia e, sem olhar, estende uma caixinha de
+  lenços; ela chora de emoção, lenço no olho, mão no peito. A graça é dela, nunca da passagem bíblica.
 - O Leonardo pega o Menino do presépio e o põe ao lado do crucifixo da sala; quadro "1 PESSOA · 2 NATUREZAS
   (DIVINA E HUMANA)" com CONCÍLIO DE CALCEDÔNIA, 451 · CATECISMO 467; a sombra da manjedoura vira a cruz, com
   CATECISMO 544 ("desde a manjedoura até a cruz").
@@ -118,6 +121,8 @@ Dizer que o Filho foi criado é heresia antiga, [pausa] e a Igreja respondeu lá
 (solene, mais lento) "No princípio era o Verbo, [pausa] e o Verbo estava junto de Deus, [pausa] e o Verbo era Deus. [pausa]
 Ele estava no princípio junto de Deus." [pausa longa]
 (caloroso) E no Natal, [pausa] "o Verbo se fez carne [pausa] e habitou entre nós."
+(cúmplice) Nessa parte da formação, [pausa] a Patrícia sempre chora. [pausa] (sorrindo) Todo ano. [pausa]
+E o Leonardo já leva o lenço.
 
 [3. POR QUE BEBÊ]
 (tom: maravilhado, mais pausado)
@@ -139,7 +144,7 @@ lembre o verdadeiro motivo de tudo isso. [pausa longa]
 (sorrindo) E foi assim que eu aprendi. [pausa] E agora você também.
 ```
 
-Duração estimada: cerca de 2:20 com o logo (perto de 430 palavras, no ritmo dos episódios anteriores).
+Duração estimada: cerca de 2:25 com o logo (perto de 450 palavras, no ritmo dos episódios anteriores).
 
 Vídeo da palestra (autor, 30/11: "quando for gerar os vídeos, quero vídeo deles dando palestra"): as cenas do teatro
 viram clipes da Patrícia e do Leonardo dando a formação (ele fala ao microfone e gesticula, ela aponta o telão e troca

@@ -25,7 +25,7 @@ RAIZ = pathlib.Path(__file__).resolve().parent.parent
 LOGO = RAIZ.parent / "img" / "logo-catecumenato.jpg"
 
 # telão medido em cada imagem: (x0, y0, x1, y1) em pixels de 1536 x 2720
-TELAO = {"t1-teatro-aberto": (420, 630, 1106, 1120), "t2-teatro-telao": (165, 437, 1350, 1147)}
+TELAO = {"t1-teatro-aberto": (420, 630, 1106, 1120), "t2-teatro-telao": (165, 437, 1350, 1147), "t3-patricia-chora": (166, 438, 1349, 1148)}
 
 SLIDES = {
     "slide-abertura": ("t1-teatro-aberto",
@@ -43,6 +43,10 @@ SLIDES = {
         '<div class="tag">O Credo</div>'
         '<div class="grande">Gerado, não criado,<br><b>consubstancial ao Pai</b></div>'
         '<div class="ref">Concílio de Niceia, 325 · Catecismo 465</div>'),
+    "slide-verbo": ("t3-patricia-chora",
+        '<div class="tag">João 1,14</div>'
+        '<div class="grande">E o Verbo se fez carne<br><b>e habitou entre nós</b></div>'
+        '<div class="ref">Catecismo da Igreja Católica, 423</div>'),
     "slide-credo2": ("t1-teatro-aberto",
         '<div class="tag">O Credo</div>'
         '<div class="grande">Gerado, não criado,<br><b>consubstancial ao Pai</b></div>'
