@@ -109,6 +109,7 @@
    },
    "revelar": {
     "base": "s13-arvore-papel",
+    "desenho": "s13-arvore-desenho",
     "ate": 0.9
    }
   },

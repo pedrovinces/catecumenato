@@ -38,7 +38,7 @@ export const Plano: React.FC<{ p: PlanoQ; codigo: string; acabamento?: Acabament
         {p.video ? (
           <Clipe p={p} codigo={codigo} quadros={quadros} acabamento={acabamento} />
         ) : p.revelar ? (
-          <RevelaAgua chave={p.chave} imagem={img} base={staticFile(`img/${codigo}/${p.revelar.base}.png`)} quadros={quadros} ate={p.revelar.ate} />
+          <RevelaAgua chave={p.chave} imagem={img} base={staticFile(`img/${codigo}/${p.revelar.base}.png`)} desenho={p.revelar.desenho ? staticFile(`img/${codigo}/${p.revelar.desenho}.png`) : undefined} quadros={quadros} ate={p.revelar.ate} />
         ) : (
           <Img src={img} style={COBRIR} />
         )}

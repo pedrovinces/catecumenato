@@ -31,23 +31,24 @@ const Filtro: React.FC<{ id: string; limiar: number }> = ({ id, limiar }) => {
   );
 };
 
-export const RevelaAgua: React.FC<{ chave: string; imagem: string; base: string; quadros: number; ate: number }> = ({ chave, imagem, base, quadros, ate }) => {
+export const RevelaAgua: React.FC<{ chave: string; imagem: string; base: string; desenho?: string; quadros: number; ate: number }> = ({ chave, imagem, base, desenho, quadros, ate }) => {
   const f = useCurrentFrame();
   // o <image> do SVG não avisa o Remotion quando carrega: segura o quadro até as duas imagens estarem prontas
   const [espera] = useState(() => delayRender(`revela ${chave}`));
   useEffect(() => {
-    let faltam = 2;
+    const fontes = desenho ? [imagem, base, desenho] : [imagem, base];
+    let faltam = fontes.length;
     const pronto = () => {
       faltam -= 1;
       if (faltam === 0) continueRender(espera);
     };
-    for (const src of [imagem, base]) {
+    for (const src of fontes) {
       const im = new Image();
       im.onload = pronto;
       im.onerror = pronto;
       im.src = src;
     }
-  }, [espera, imagem, base]);
+  }, [espera, imagem, base, desenho]);
   const t = interpolate(f, [0, Math.max(1, quadros * ate)], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.inOut(Easing.sin) });
   // campo vai de ~-0,1 (topo) a ~1,1 (base); o ruído varia quase só na horizontal, então a frente sobe
   // inteira e ligada (sem ilhas soltas), com lobos arredondados de alturas diferentes
@@ -68,11 +69,19 @@ export const RevelaAgua: React.FC<{ chave: string; imagem: string; base: string;
         <mask id={`mm${id}`} maskUnits="userSpaceOnUse" x={0} y={0} width={L} height={A}>
           <rect x={0} y={0} width={L} height={A} fill={`url(#rampa${id})`} filter={`url(#molhado${id})`} />
         </mask>
+        {/* só onde há desenho (árvore, galhos, medalhões, raízes): o papel em volta fica neutro, nem molha nem muda */}
+        {desenho && (
+          <mask id={`d${id}`} maskUnits="userSpaceOnUse" x={0} y={0} width={L} height={A}>
+            <image href={desenho} x={0} y={0} width={L} height={A} preserveAspectRatio="xMidYMid slice" />
+          </mask>
+        )}
       </defs>
       <image href={base} x={0} y={0} width={L} height={A} preserveAspectRatio="xMidYMid slice" />
       {/* papel molhado um passo à frente da pintura: mais escuro e quente (fica escondido sob o desenho) */}
-      {t > 0 && t < 1 && <rect x={0} y={0} width={L} height={A} fill="#6A4520" opacity={0.3} mask={`url(#mm${id})`} style={{ mixBlendMode: "multiply" }} />}
-      <image href={imagem} x={0} y={0} width={L} height={A} preserveAspectRatio="xMidYMid slice" mask={`url(#m${id})`} />
+      <g mask={desenho ? `url(#d${id})` : undefined}>
+        {t > 0 && t < 1 && <rect x={0} y={0} width={L} height={A} fill="#6A4520" opacity={0.3} mask={`url(#mm${id})`} style={{ mixBlendMode: "multiply" }} />}
+        <image href={imagem} x={0} y={0} width={L} height={A} preserveAspectRatio="xMidYMid slice" mask={`url(#m${id})`} />
+      </g>
     </svg>
   );
 };
