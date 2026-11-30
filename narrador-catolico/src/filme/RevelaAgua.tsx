@@ -8,19 +8,19 @@ import { continueRender, delayRender, Easing, interpolate, useCurrentFrame } fro
 
 const L = 1080;
 const A = 1920;
-const NITIDEZ = 20; // quanto maior, mais seca a borda da mancha
+const NITIDEZ = 60; // quanto maior, mais seca a borda da mancha
 
 /** Campo "umidade": rampa (1 embaixo, 0 em cima) + ruído alongado na vertical; acende onde passa do limiar. */
 const Filtro: React.FC<{ id: string; limiar: number }> = ({ id, limiar }) => {
   const b = 0.5 - NITIDEZ * limiar; // saída = NITIDEZ * (campo - limiar) + 0,5, presa entre 0 e 1
   return (
     <filter id={id} x={0} y={0} width={L} height={A} filterUnits="userSpaceOnUse" colorInterpolationFilters="sRGB">
-      <feTurbulence type="fractalNoise" baseFrequency="0.0052 0.0040" numOctaves={4} seed={11} result="ruido" />
+      <feTurbulence type="fractalNoise" baseFrequency="0.0042 0.0016" numOctaves={4} seed={11} result="ruido" />
       <feColorMatrix in="ruido" type="matrix" values="1 0 0 0 0  1 0 0 0 0  1 0 0 0 0  0 0 0 0 1" result="r" />
-      <feTurbulence type="fractalNoise" baseFrequency="0.022 0.016" numOctaves={2} seed={23} result="fino" />
+      <feTurbulence type="fractalNoise" baseFrequency="0.018 0.018" numOctaves={2} seed={23} result="fino" />
       <feColorMatrix in="fino" type="matrix" values="1 0 0 0 0  1 0 0 0 0  1 0 0 0 0  0 0 0 0 1" result="f" />
-      <feComposite in="SourceGraphic" in2="r" operator="arithmetic" k1={0} k2={0.62} k3={0.62} k4={-0.3} result="s1" />
-      <feComposite in="s1" in2="f" operator="arithmetic" k1={0} k2={1} k3={0.16} k4={-0.08} result="campo" />
+      <feComposite in="SourceGraphic" in2="r" operator="arithmetic" k1={0} k2={1} k3={0.5} k4={-0.25} result="s1" />
+      <feComposite in="s1" in2="f" operator="arithmetic" k1={0} k2={1} k3={0.08} k4={-0.04} result="campo" />
       <feComponentTransfer in="campo">
         <feFuncR type="linear" slope={NITIDEZ} intercept={b} />
         <feFuncG type="linear" slope={NITIDEZ} intercept={b} />
@@ -49,8 +49,9 @@ export const RevelaAgua: React.FC<{ chave: string; imagem: string; base: string;
     }
   }, [espera, imagem, base]);
   const t = interpolate(f, [0, Math.max(1, quadros * ate)], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.inOut(Easing.sin) });
-  // campo vai de ~-0,3 (topo, ruído baixo) a ~0,95 (base, ruído alto): o limiar desce e a mancha sobe
-  const limiar = interpolate(t, [0, 1], [0.86, -0.36]);
+  // campo vai de ~-0,1 (topo) a ~1,1 (base); o ruído varia quase só na horizontal, então a frente sobe
+  // inteira e ligada (sem ilhas soltas), com lobos arredondados de alturas diferentes
+  const limiar = interpolate(t, [0, 1], [1.12, -0.2]);
   const id = chave.replace(/[^a-zA-Z0-9]/g, "");
   return (
     <svg width="100%" height="100%" viewBox={`0 0 ${L} ${A}`} preserveAspectRatio="xMidYMid slice" style={{ position: "absolute", inset: 0 }}>
@@ -60,7 +61,7 @@ export const RevelaAgua: React.FC<{ chave: string; imagem: string; base: string;
           <stop offset="1" stopColor="#fff" />
         </linearGradient>
         <Filtro id={`seco${id}`} limiar={limiar} />
-        <Filtro id={`molhado${id}`} limiar={limiar - 0.07} />
+        <Filtro id={`molhado${id}`} limiar={limiar - 0.035} />
         <mask id={`m${id}`} maskUnits="userSpaceOnUse" x={0} y={0} width={L} height={A}>
           <rect x={0} y={0} width={L} height={A} fill={`url(#rampa${id})`} filter={`url(#seco${id})`} />
         </mask>
@@ -70,7 +71,7 @@ export const RevelaAgua: React.FC<{ chave: string; imagem: string; base: string;
       </defs>
       <image href={base} x={0} y={0} width={L} height={A} preserveAspectRatio="xMidYMid slice" />
       {/* papel molhado um passo à frente da pintura: mais escuro e quente (fica escondido sob o desenho) */}
-      {t > 0 && t < 1 && <rect x={0} y={0} width={L} height={A} fill="#6A4520" opacity={0.26} mask={`url(#mm${id})`} style={{ mixBlendMode: "multiply" }} />}
+      {t > 0 && t < 1 && <rect x={0} y={0} width={L} height={A} fill="#6A4520" opacity={0.3} mask={`url(#mm${id})`} style={{ mixBlendMode: "multiply" }} />}
       <image href={imagem} x={0} y={0} width={L} height={A} preserveAspectRatio="xMidYMid slice" mask={`url(#m${id})`} />
     </svg>
   );
