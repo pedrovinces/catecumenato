@@ -18,6 +18,13 @@
  "fanfarra",
  "fanfarra-desafinada",
  "flip-calendario",
+ "foley-ep03-abertura",
+ "foley-ep03-confissao",
+ "foley-ep03-fecho",
+ "foley-ep03-heranca",
+ "foley-ep03-liberdade",
+ "foley-ep03-quarto",
+ "foley-ep03-serpente",
  "fosforo",
  "jingle-retro",
  "licenciado-turn-down-for-what",
@@ -35,10 +42,10 @@
  "ting",
  "torcida-corneta",
  "vinheta-amen",
+ "vinheta-amen-realce",
  "vinheta-coro-guia",
  "vinheta-final",
  "vinheta-final-cantada",
  "vinheta-narrador",
- "whoosh",
- "vinheta-amen-realce"
+ "whoosh"
 ]
