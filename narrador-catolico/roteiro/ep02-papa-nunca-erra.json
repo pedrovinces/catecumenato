@@ -18,10 +18,11 @@
     "narracao": "audio/ep02/narracao-ia-1.2x.wav",
     "original": "audio/ep02/narracao-ia.wav",
     "guia": "audio/ep02/narracao-guia-v2.wav",
-    "trilha": "audio/ep02/fundo.wav",
+    "trilha": "trilha/ep02-cenas.wav",
     "voz": "estudio",
     "narracao_anterior": "audio/ep02/narracao-v3-1.2x.wav",
-    "original_anterior": "audio/ep02/narracao-v3.wav"
+    "original_anterior": "audio/ep02/narracao-v3.wav",
+    "trilhaNivel": -8
   },
   "legenda": {
     "destaque": "exata",
@@ -105,6 +106,11 @@
           "arquivo": "ting",
           "gatilho": "família",
           "volume": -4
+        },
+        {
+          "arquivo": "foley-ep02-abertura",
+          "inicio": 0,
+          "volume": -4
         }
       ]
     },
@@ -165,6 +171,11 @@
           "arquivo": "ting",
           "gatilho": "Mas atenção",
           "volume": -3
+        },
+        {
+          "arquivo": "foley-ep02-nao-e",
+          "inicio": 0,
+          "volume": -4
         }
       ]
     },
@@ -276,6 +287,11 @@
         {
           "arquivo": "clack",
           "gatilho": "Cofre fechado"
+        },
+        {
+          "arquivo": "foley-ep02-cofre",
+          "inicio": 0,
+          "volume": -4
         }
       ]
     },
@@ -320,6 +336,11 @@
         {
           "arquivo": "clack",
           "gatilho": "sistema"
+        },
+        {
+          "arquivo": "foley-ep02-nada-novo",
+          "inicio": 0,
+          "volume": -4
         }
       ]
     },
@@ -369,6 +390,11 @@
           "arquivo": "torcida-corneta",
           "gatilho": "O Brasil",
           "volume": -2
+        },
+        {
+          "arquivo": "foley-ep02-quantas",
+          "inicio": 0,
+          "volume": -4
         }
       ]
     },
@@ -502,6 +528,11 @@
           "arquivo": "ting",
           "gatilho": "A missão passou",
           "volume": -2
+        },
+        {
+          "arquivo": "foley-ep02-porque",
+          "inicio": 0,
+          "volume": -4
         }
       ]
     },
@@ -565,6 +596,11 @@
           "gatilho": "E agora você também",
           "ancora": "fim",
           "deslocamento": 3
+        },
+        {
+          "arquivo": "foley-ep02-fecho",
+          "inicio": 0,
+          "volume": -4
         }
       ]
     }
