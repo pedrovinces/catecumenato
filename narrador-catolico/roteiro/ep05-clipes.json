@@ -1,0 +1,30 @@
+{
+  "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+  "estilo": "High-end 3D animated feature film. Smooth, natural, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits, shirt print and setting as the image. One continuous shot, no cuts, no text.",
+  "negativo": "blur, distortion, low quality, morphing face, changing identity, extra fingers, deformed hands, flicker, text, subtitles, watermark, scene cut, camera shake, extra arms, extra limbs, third arm, duplicated hands, warped shirt logo, person walking in front of the screen, camera movement, zoom",
+  "nota": "RASCUNHO (30/11). Ep. 04 (Natal), código ep05. Pedido do autor: \"quando for gerar os vídeos, quero vídeo deles dando palestra\": nas cenas do teatro, a Patrícia e o Leonardo falam e gesticulam como numa formação de verdade. Cuidados: (1) câmera PARADA no clipe, porque o slide é colado no telão em cada quadro (scripts/slides_telao.py; no vídeo, pelo Remotion) e o telão tem de ficar no mesmo lugar; o movimento de câmera, quando houver, é feito no Remotion depois da colagem; (2) ninguém passa na frente do telão; (3) a imagem de partida já vai com a logo na camisa (scripts/estampa_logo.py), e cada clipe é conferido quadro a quadro: se as letras da logo tremerem, a logo é reaplicada quadro a quadro seguindo o tecido vermelho; (4) eles falam sem som, a voz é a do narrador. Durações definitivas saem dos tempos da narração gravada; os outros clipes do episódio entram depois da gravação.",
+  "clipes": [
+    {
+      "id": "t1-teatro-aberto",
+      "duracao": 6,
+      "prompt": "A parish catechesis talk on a theater stage. The man with dark-rimmed glasses speaks into the handheld microphone with a warm, lively expression, nodding and gesturing toward the projection screen with his free hand; the woman on the other side of the screen smiles at the audience, nods along and clicks the small slide remote in her hand. A few people in the audience shift slightly in their seats. Static locked-off camera, no zoom. Both stay beside the screen; nobody walks in front of it. The projection screen stays plain white."
+    },
+    {
+      "id": "t2-teatro-telao",
+      "duracao": 6,
+      "prompt": "A parish catechesis talk, medium shot on the stage. The man with dark-rimmed glasses talks into the microphone, explaining with friendly, animated facial expressions and small nods; the woman turns toward the projection screen above them, points up at it with her open hand, then looks back at the audience smiling and clicks the slide remote. Static locked-off camera, no zoom. The projection screen stays plain white and fully visible; nobody raises a hand in front of it."
+    },
+    {
+      "id": "t2-teatro-telao-credo",
+      "imagem": "t2-teatro-telao",
+      "duracao": 5,
+      "prompt": "A parish catechesis talk, medium shot on the stage, a solemn moment. The man with dark-rimmed glasses lowers his voice, speaks into the microphone with a serious, convinced expression and raises his free index finger for emphasis; the woman points firmly up at the projection screen and nods slowly. Static locked-off camera, no zoom. The projection screen stays plain white and fully visible."
+    },
+    {
+      "id": "t1-teatro-aberto-credo2",
+      "imagem": "t1-teatro-aberto",
+      "duracao": 6,
+      "prompt": "A parish catechesis talk on a theater stage, a quiet reverent moment. The man with dark-rimmed glasses holds the microphone near his chest and listens; the woman beside the screen speaks softly to the audience with a gentle smile, hands calmly together. The audience listens attentively, almost still. Static locked-off camera, no zoom. Both stay beside the screen; nobody walks in front of it. The projection screen stays plain white."
+    }
+  ]
+}

@@ -195,6 +195,10 @@ O vatican.va está bloqueado pela rede deste ambiente. Nunca citar número do Ca
   `roteiro/ep05-estampa.json`; a IA não desenha logo com letra certa, então ela entra depois). Os slides das formações
   ficam dentro do telão, nunca na frente de quem está no palco, com rodapé da Paróquia São Judas Tadeu e a logo
   (`scripts/slides_telao.py`).
+- Cenas de formação no teatro (Ep. 4): na hora dos clipes, a Patrícia e o Leonardo DANDO PALESTRA (pedido do autor,
+  30/11). Câmera parada no clipe (o slide é colado no telão quadro a quadro; movimento de câmera só no Remotion,
+  depois da colagem), ninguém na frente do telão, e conferir se as letras da logo da camisa tremem; se tremerem,
+  reaplicar a logo quadro a quadro seguindo o tecido. Rascunho em `roteiro/ep05-clipes.json`.
 - Ep. 1: `docs/ep01-storyboard.html`. Os quadros são frames reais do vídeo final.
 - PDF de celular: páginas de 412 × 915, um plano por página e nenhum cartão partido.
 - Todo HTML de storyboard começa com `<meta charset="utf-8">`. Sem isso, o PDF sai com os acentos trocados.

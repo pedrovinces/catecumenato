@@ -7,8 +7,8 @@ Uso:
   python3 -I scripts/fal_clipes.py ep01 --refazer p12-medalha    # gera de novo (substitui)
   python3 -I scripts/fal_clipes.py ep01 --saldo                  # mostra o saldo e sai
 
-Lê roteiro/<codigo>-clipes.json (modelo, estilo, negativo, clipes[id, duracao, prompt, fim opcional]);
-a imagem de partida é assets/img/<codigo>/<id>.png. O vídeo sai em assets/video/<codigo>/<id>.mp4
+Lê roteiro/<codigo>-clipes.json (modelo, estilo, negativo, clipes[id, duracao, prompt, fim e imagem opcionais]);
+a imagem de partida é assets/img/<codigo>/<imagem ou id>.png ("imagem" deixa dois clipes partirem da mesma imagem). O vídeo sai em assets/video/<codigo>/<id>.mp4
 e o registro do pedido (request_id, custo estimado, url) em roteiro/<codigo>-clipes-registro.json.
 
 A chave do fal.ai não fica no código: o proxy do ambiente a injeta nos pedidos a queue.fal.run e
@@ -133,7 +133,7 @@ def main():
             print(f"retomando {c['id']}: {anterior['request_id']}", flush=True)
             pedidos.append((c, {"status_url": f"{base}/status", "response_url": base}))
             continue
-        img = RAIZ / "assets" / "img" / codigo / f"{c['id']}.png"
+        img = RAIZ / "assets" / "img" / codigo / f"{c.get('imagem', c['id'])}.png"  # "imagem": outro plano de partida
         corpo = {
             "prompt": f"{c['prompt']} {plano['estilo']}",
             "start_image_url": data_uri(img),

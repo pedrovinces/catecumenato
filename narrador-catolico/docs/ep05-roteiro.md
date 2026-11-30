@@ -141,6 +141,11 @@ lembre o verdadeiro motivo de tudo isso. [pausa longa]
 
 Duração estimada: cerca de 2:20 com o logo (perto de 430 palavras, no ritmo dos episódios anteriores).
 
+Vídeo da palestra (autor, 30/11: "quando for gerar os vídeos, quero vídeo deles dando palestra"): as cenas do teatro
+viram clipes da Patrícia e do Leonardo dando a formação (ele fala ao microfone e gesticula, ela aponta o telão e troca
+o slide), com câmera parada para o slide ser colado no telão em cada quadro. Rascunho dos pedidos em
+roteiro/ep05-clipes.json; as durações saem da narração gravada.
+
 Slides e camisas (30/11): os slides da formação ficam DENTRO do telão, nunca por cima de quem está no palco, no visual
 dos slides reais das formações, com rodapé da Paróquia São Judas Tadeu (selo com o machado) e a logo do Catecumenato
 (scripts/slides_telao.py). A logo do Catecumenato vai estampada, centrada, na camisa vermelha da Patrícia e do
