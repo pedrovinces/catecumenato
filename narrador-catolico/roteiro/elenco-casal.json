@@ -78,11 +78,13 @@
   "escolhidos": {
     "esposa": {
       "opcao": "D",
-      "media": "MAHcTtQKVZE"
+      "media": "MAHcTtQKVZE",
+      "retrato_atual": "MAHcapWRSrw"
     },
     "marido": {
       "opcao": "G",
-      "media": "MAHcTn7aMy0"
+      "media": "MAHcTn7aMy0",
+      "retrato_atual": "MAHcamhf82Y"
     },
     "quando": "29/11, escolha do autor",
     "nota": "marido G como está (o ajuste do cabelo, mais ralo e com entradas, fica disponível se o autor pedir)",
@@ -115,29 +117,60 @@
   },
   "imagens_ep05": {
     "tio-ref": "MAHcVVLKvXA",
-    "s01-ceia": "MAHcVaco1M0",
+    "s01-ceia": "MAHcahejOqk",
     "s02-tio-pave": "MAHcVWEHhds",
     "s03-lucas-presepio": "MAHcVaT43e4",
-    "s05-patricia-garfo": "MAHcVYoyZk8",
+    "s05-patricia-garfo": "MAHcaqbD1ro",
     "s06-teatro": "MAHcVd0pfxo",
     "s07-jesus-prega": "MAHcVeFPhM4",
     "s08-porta-ceu": "MAHcVTPeReM",
     "s09-jesus-cruz": "MAHcVcV7Los",
     "s10-teatro-telao": "MAHcVYtg7yY",
-    "s11-leonardo-menino": "MAHcVTWbQJY",
+    "s11-leonardo-menino": "MAHcaspA3JU",
     "s12-menino-crucifixo": "MAHcVX1bUmI",
     "s13-manjedoura-cruz": "MAHcVVQF_0Q",
-    "s14-meia-noite": "MAHcVfrG7yY",
-    "s15-tio-sem-piada": "MAHcZkGLUXw",
+    "s14-meia-noite": "MAHcak9XG5I",
+    "s15-tio-sem-piada": "MAHca0tgh6E",
     "s17-lucas-bordao": "MAHcVXVfm2c",
     "_nota": "páginas 36 a 59 do design DAHcNlTXDPI; s15 refeita (página 59, sem mancha no queixo da Patrícia); teatro com o telão livre nas páginas 56 e 57, Natividade na 58; Patrícia chorando na 60. A logo das camisas e os slides do telão entram depois, por scripts/estampa_logo.py e scripts/slides_telao.py (o Canva guarda as imagens sem eles).",
-    "s04-silencio": "MAHcVct4CtI",
+    "s04-silencio": "MAHcan3-Gos",
     "s07b-tio-ofendido": "MAHcVYkSdQw",
     "s12b-tio-confuso": "MAHcVQnK3y0",
-    "s16-tio-volta": "MAHcVRwR_mA",
-    "t1-teatro-aberto": "MAHcZXiCghw",
-    "t2-teatro-telao": "MAHcZT9SoEk",
+    "s16-tio-volta": "MAHca1xmCUk",
+    "t1-teatro-aberto": "MAHca3I2iuI",
+    "t2-teatro-telao": "MAHca9nnyeA",
     "natividade": "MAHcZQ98VWM",
-    "t3-patricia-chora": "MAHcZ_BDPSw"
+    "t3-patricia-chora": "MAHcayaaTYQ"
+  },
+  "ajuste_30_11": {
+    "pedido": "Autor: 'A Patrícia tá muito magrinha.. ela é mais cheinha'; 'o rosto antes estava bom, agora tá muito mais gordo. O corpo que precisava ficar mais cheio'; 'o Leonardo é mais alto um pouco que ela e um pouco mais moreno'; 'pode ser um pouco mais forte, mas não muito' e, depois, 'muito forte, quero menos'. Escolhas: Patrícia A, Leonardo pele B e corpo 2.",
+    "fotos_da_patricia_no_canva": {
+      "selfie": "MAHcapWKc_c",
+      "vestido_preto": "MAHcankt9TM",
+      "nota": "recortes só dela; fora do git"
+    },
+    "retrato_patricia": {
+      "media": "MAHcapWRSrw",
+      "como": "corpo mais cheio gerado pela IA (MAHcapZ_bhA) com a cabeça do retrato D devolvida por scripts/troca_cabeca.py; rosto idêntico ao D"
+    },
+    "retrato_leonardo": {
+      "media": "MAHcamhf82Y",
+      "como": "retrato G com a pele escurecida (scripts/pele_morena.py, intensidade 0.95, opção B) e o corpo 9% mais largo do pescoço para baixo (scripts/alargar_corpo.py, opção 2); rosto idêntico ao G"
+    },
+    "descartados": "a IA engordava o rosto da Patrícia (4 tentativas) e mudava o rosto do Leonardo ao escurecer a pele; o corpo forte da IA ficou forte demais para o autor",
+    "altura": "nas cenas em que os dois aparecem de pé, ele meia cabeça mais alto que ela",
+    "cenas_refeitas": {
+      "s01-ceia": "MAHcahejOqk",
+      "s04-silencio": "MAHcan3-Gos",
+      "s05-patricia-garfo": "MAHcaqbD1ro",
+      "s11-leonardo-menino": "MAHcaspA3JU",
+      "s14-meia-noite": "MAHcak9XG5I",
+      "s15-tio-sem-piada": "MAHca0tgh6E",
+      "s16-tio-volta": "MAHca1xmCUk",
+      "t1-teatro-aberto": "MAHca3I2iuI",
+      "t2-teatro-telao": "MAHca9nnyeA",
+      "t3-patricia-chora": "MAHcayaaTYQ",
+      "_nota": "páginas 69 a 78 do design DAHcNlTXDPI. Retoques locais: s05 com o rosto da versão anterior (scripts/rosto_original.py, a IA arredondou o rosto); s14 com a mãe do Lucas da versão anterior (a IA mudou o cabelo e o corpo dela). Telão das três cenas do teatro no mesmo lugar (até 3 px), remedido em scripts/slides_telao.py."
+    }
   }
 }

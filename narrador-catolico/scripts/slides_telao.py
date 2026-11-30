@@ -24,8 +24,8 @@ from PIL import Image, ImageFilter
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 LOGO = RAIZ.parent / "img" / "logo-catecumenato.jpg"
 
-# telão medido em cada imagem: (x0, y0, x1, y1) em pixels de 1536 x 2720
-TELAO = {"t1-teatro-aberto": (420, 630, 1106, 1120), "t2-teatro-telao": (165, 437, 1350, 1147), "t3-patricia-chora": (166, 438, 1349, 1148)}
+# telão medido em cada imagem: (x0, y0, x1, y1) em pixels de 1536 x 2720 (remedido em 30/11, cenas com o casal ajustado)
+TELAO = {"t1-teatro-aberto": (418, 630, 1105, 1122), "t2-teatro-telao": (166, 440, 1348, 1149), "t3-patricia-chora": (165, 437, 1348, 1147)}
 
 SLIDES = {
     "slide-abertura": ("t1-teatro-aberto",

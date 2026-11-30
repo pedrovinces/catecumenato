@@ -202,6 +202,13 @@ O vatican.va está bloqueado pela rede deste ambiente. Nunca citar número do Ca
   partida e o vídeo a carrega. No teste de 30/11 ela se deformou um pouco na camisa do Leonardo; foram oferecidas a
   colagem quadro a quadro e gestos mais contidos, e o autor decidiu deixar como está ("repensei, deixa como está").
   Pedidos em `roteiro/ep05-clipes.json`.
+- Casal ajustado (autor, 30/11): Patrícia mais cheinha COM O MESMO ROSTO (o rosto do retrato D foi aprovado; a IA
+  insiste em engordar o rosto, então o corpo novo é gerado e a cabeça aprovada volta por `scripts/troca_cabeca.py`);
+  Leonardo um pouco mais moreno e um pouco mais forte, "mas não muito" (a IA exagerou; o corpo é alargado 9% por
+  `scripts/alargar_corpo.py` e a pele por `scripts/pele_morena.py`, rosto intacto); ele meia cabeça mais alto que ela.
+  Retratos atuais e ids das cenas refeitas em `roteiro/elenco-casal.json` ("ajuste_30_11"). Ao refazer cenas com eles,
+  conferir se a IA mudou outros personagens ou o rosto deles; corrigir com `scripts/rosto_original.py` ou colando a
+  região da versão anterior (mesmo enquadramento).
 - Ep. 1: `docs/ep01-storyboard.html`. Os quadros são frames reais do vídeo final.
 - PDF de celular: páginas de 412 × 915, um plano por página e nenhum cartão partido.
 - Todo HTML de storyboard começa com `<meta charset="utf-8">`. Sem isso, o PDF sai com os acentos trocados.
