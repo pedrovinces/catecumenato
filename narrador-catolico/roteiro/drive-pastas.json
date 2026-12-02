@@ -62,5 +62,15 @@
   },
   "audio": {},
   "legenda": "docs/ep05-legenda-instagram.md"
+ },
+ "ep06": {
+  "rotulo": "Ep. 05",
+  "pasta": "15vXzYLPrlILQr-d1KbDek6t3H4_BQbxF",
+  "pasta_storyboard": "15vXzYLPrlILQr-d1KbDek6t3H4_BQbxF",
+  "storyboard": {
+   "docs/ep06-storyboard-celular.pdf": "Ep. 05 - Storyboard (celular).pdf",
+   "docs/ep06-storyboard.pdf": "Ep. 05 - Storyboard (A4).pdf"
+  },
+  "audio": {}
  }
 }
