@@ -33,6 +33,15 @@ que compara o MD5 e só envia o que mudou; destinos em `roteiro/drive-pastas.jso
 - Sem DRIVE_PONTE na sessão, o script só avisa. Gravações até ~2,9 MB vão pelo conector; o resto, dizer ao autor no
   fim da tarefa o que ficou pendente e por quê.
 
+### Publicação nas redes (YouTube Shorts, Instagram, TikTok), pedido do autor em 02/12
+
+Feita por uma sessão do Claude no app do Mac do autor, com o navegador do próprio app (ele entra nas contas; nunca
+senha no chat), usando o AGENDADOR de cada rede, com confirmação do autor antes de cada "Agendar". Instruções, decisões
+e agenda em `docs/publicacao-redes.md`, com cópia no Drive como documento Google "Publicação nas redes · instruções e
+agenda" (id `1PvAddYLV1TZVm0TFOL-88cHtsouiqXEY-1PcH8gPWa8`, na raiz do projeto). Mudou a agenda ou saiu episódio
+novo: atualizar o .md e reenviar com `drive_enviar.py enviar docs/publicacao-redes.md --pasta 1u5STBEjiF2uLkfnZ0VXFGFgx6UD3QDEE
+--nome "Publicação nas redes · instruções e agenda" --doc`. Shorts: no máximo 3 minutos.
+
 ### Canal do YouTube
 
 Pasta `Canal do YouTube` na raiz do projeto (id `1cRrX-EaSDwGxi8pxYVhgrn7rU7f60ThO`): capa 2560 × 1440, imagem de perfil

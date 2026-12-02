@@ -131,7 +131,8 @@ def enviar(tk: str, arquivo: pathlib.Path, pasta_id: str, nome: str | None, doc:
             fim = enviado + len(pedaco) - 1
             for tentativa in range(5):
                 try:
-                    st, h, corpo = chamar("PUT", sessao, tk, pedaco, {"Content-Range": f"bytes {enviado}-{fim}/{tamanho}"}, aceitar=(308,))
+                    # tipo declarado: sem ele o urllib manda "x-www-form-urlencoded" e o proxy recusa (02/12)
+                    st, h, corpo = chamar("PUT", sessao, tk, pedaco, {"Content-Range": f"bytes {enviado}-{fim}/{tamanho}", "Content-Type": tipo}, aceitar=(308,))
                     break
                 except SystemExit:
                     if tentativa == 4:
