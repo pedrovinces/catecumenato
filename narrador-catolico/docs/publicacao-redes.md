@@ -39,7 +39,9 @@ pelo navegador em que ele entra com a própria conta (caminho escolhido: "1").
 ## Decisões do autor (preencher antes da primeira publicação)
 
 - Dias e horários: A DEFINIR.
-- Ordem dos vídeos: A DEFINIR (sugestão: Ep. 02, Ep. 03 parte 1, Ep. 03 parte 2, Ep. 04 Natal antes de 25/12).
+- Ordem dos vídeos: A DEFINIR (sugestão: Ep. 02, Ep. 03 parte 1, Ep. 03 parte 2).
+- Ep. 04 (Natal): NÃO PUBLICAR (autor, 02/12: "o ep 4 ainda não deve subir"). Fica fora da agenda até o autor liberar
+  por escrito no chat.
 - YouTube, público "feito para crianças": A DEFINIR (sugestão: não).
 - Rótulo de conteúdo feito com IA (imagens e animação por IA; narração recriada pelo Chatterbox com a voz do próprio
   autor, dizendo o texto que ele gravou): A DEFINIR (sugestão: marcar no Instagram e no TikTok; no YouTube a
@@ -54,7 +56,7 @@ pelo navegador em que ele entra com a própria conta (caminho escolhido: "1").
 | 1 | Ep. 02 · O papa nunca erra? | 2:09 | A DEFINIR | pendente | pendente | pendente |
 | 2 | Ep. 03 (Parte 1) · A culpa é da serpente? | 1:48 | A DEFINIR | pendente | pendente | pendente |
 | 3 | Ep. 03 (Parte 2) · Como se confessar (sem dar branco) | 1:57 | A DEFINIR | pendente | pendente | pendente |
-| 4 | Ep. 04 · Natal · O motivo de tudo isso | a sair (≤ 3:00) | A DEFINIR | aguarda narração | aguarda narração | aguarda narração |
+| 4 | Ep. 04 · Natal · O motivo de tudo isso | a sair (≤ 3:00) | NÃO PUBLICAR | bloqueado | bloqueado | bloqueado |
 
 Shorts no YouTube: até 3 minutos. O Ep. 04 com a voz-guia deu 3:04; com a narração real acelerada tem de ficar abaixo.
 
@@ -86,6 +88,7 @@ Shorts no YouTube: até 3 minutos. O Ep. 04 com a voz-guia deu 3:04; com a narra
 
 ### Ep. 04 · Natal · O motivo de tudo isso
 
+- NÃO PUBLICAR até o autor liberar no chat (02/12). Não agendar, nem como rascunho, em nenhuma rede.
 - Aguarda a narração do autor; o vídeo final, a capa e a legenda entram na pasta "Episódio 04 - Natal" do Drive
   (id 1kj8sp6kT_-o0glhNFa8yZlvl80lyYyYQ) depois da aprovação.
 - Título no YouTube: Por que o Verbo se fez carne? O motivo do Natal #Shorts
