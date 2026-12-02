@@ -108,5 +108,5 @@ O jeito de chegar, de sentar e de ajoelhar [pausa] diz em QUEM você acredita. [
 (sorrindo) E foi assim que eu aprendi. [pausa] E agora você também.
 ```
 
-Tamanho: cerca de 370 palavras (ep. 2: 416; ep. 3 parte 1: 330; parte 2: 358). Estimativa: 2min25 na gravação,
-perto de 1min50 acelerado em 1,3x.
+Tamanho: 320 palavras (ep. 2: 416; ep. 3 parte 1: 330; parte 2: 358). Estimativa: perto de 2min05 na gravação e de
+1min40 acelerado em 1,3x.
