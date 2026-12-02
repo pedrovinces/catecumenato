@@ -1,39 +1,35 @@
-# Ep. 05 · A postura na Santa Missa · "O corpo também reza" · roteiro de narração (RASCUNHO 2)
+# Ep. 05 · A postura na Santa Missa · "Os 7 erros na missa" · roteiro de narração (RASCUNHO 3)
 
 No repositório este episódio usa o código ep06; para o autor e no Drive ele é o Ep. 05 (o seguinte ao Natal).
 
-Tema pedido pelo autor (02/12): a postura do católico na Santa Missa. Lista dele: chegar antes e acalmar o coração;
-genuflexão e vênia; visita ao Santíssimo antes de tomar o lugar; leituras e ofertório sem celular (Mt 4,4); abraço da
-paz quando o padre convidar; não sentar esparramado nem pôr o pé no banco da frente; não vigiar o relógio; sair do
-lugar depois do padre; cuidado redobrado na consagração (Jesus presente em corpo, sangue, alma e divindade); roupa
-respeitosa, para homem e mulher; sem chiclete; silêncio na igreja.
-Ajustes do autor no rascunho 1 (02/12): não usar o Lucas; criar dois personagens novos, um jovem e uma jovem (até
-aqui a série só teve protagonista homem); na vestimenta, falar dos dois, e dela: cobrir o busto e as costas, roupas
-mais modestas; falar do jejum eucarístico; falar da comunhão; manter em um episódio.
+Tema pedido pelo autor (02/12): a postura do católico na Santa Missa (lista completa nos rascunhos anteriores, no
+histórico do git). Decisões do autor até aqui: personagens novos, Thiago e Clara (irmãos, uns 17 e 19 anos), sem o
+Lucas; vestimenta dos dois (dela: busto e costas cobertos, roupa modesta); jejum eucarístico e comunhão entram; um
+episódio. Em 02/12 ele achou fracos os 5 segundos iniciais do rascunho 2 e escolheu o gancho "jogo dos 7 erros".
+Premissa que ele reforçou: o narrador conversa com o público, com humor leve e sutil para segurar a pessoa, mas o
+centro é a doutrina; pode arrancar um riso, nunca à custa do ensinamento. Consagração e comunhão sem piada.
 
-Personagens novos (nomes provisórios, o autor decide): Tiago e Clara, irmãos, uns 17 e 19 anos. Chegam atrasados e
-todo errados à missa de domingo; a cena rebobina (assinatura da série) e a missa é refeita do jeito certo, passo a
-passo. Tudo narrado; falas em balões na tela. O Padre e a Fátima aparecem como coadjuvantes.
+Formato: a missa do Thiago e da Clara tem sete erros. Contador "ERROS: n/7" na tela, como em jogo. A cada erro o
+contador sobe com um som, a cena rebobina (assinatura da série) e mostra o jeito certo. Depois do sétimo, o tom
+muda: consagração e comunhão ficam fora da contagem ("o que não é detalhe"). Tudo narrado; falas em balões.
 
 Na tela (ideias):
-- Abertura: relógio 9h03; os dois correndo pela porta da igreja, chiclete (bola estourando), celular na mão. Congela
-  em sépia, selo de rebobinar, título "O CORPO TAMBÉM REZA".
-- Antes de sair: a roupa mostrada em cima da cama ou no cabide, e não no corpo, para ilustrar sem expor ninguém: de
-  um lado bermuda de praia e regata (ele), blusa decotada de costas abertas (ela), com X vermelho; do outro, as
-  opções simples e arrumadas, com um visto. Cartela "NÃO PRECISA SER CHIQUE · PRECISA SER RESPEITOSO". Depois, os
-  dois prontos, bem vestidos. Carimbo CATECISMO 1387. Relógio "1 HORA ANTES" com copo d'água liberado; o chiclete
-  indo para a lixeira.
-- Na porta: sacrário com a lamparina acesa; a genuflexão (joelho direito no chão) e a vênia (inclinação profunda),
-  lado a lado, com as etiquetas SACRÁRIO → GENUFLEXÃO e ALTAR → VÊNIA. Os dois ajoelhados diante do Santíssimo.
-- No banco: placa "SILÊNCIO"; o Tiago esparramado com o pé no banco da frente vira o Tiago sentado direito; a
-  Fátima, no banco da frente, olhando feio para o pé.
-- A Palavra: o celular da Clara, cheio de notificações, é virado para baixo; o ambão; a frase de Mt 4,4 na tela.
-- A paz: o Tiago já de braços abertos, o Padre ainda não convidou (balão "CALMA"); depois, cumprimento sóbrio.
-- A consagração: a hóstia elevada, luz dourada, todos de joelhos; "CORPO · SANGUE · ALMA · DIVINDADE". Sem piada.
-- A comunhão: confessionário ao fundo (gancho com o ep. 3, parte 2); a fila em recolhimento; a Clara faz a
-  reverência, balão "AMÉM", comunga diante do ministro; os dois de volta ao banco, de olhos fechados. Sem piada.
-- O fim: X vermelho no relógio; o Padre saindo em procissão e depois o povo se movendo.
-- Fecho: os dois ajoelhados, serenos; a moral; o bordão (quem diz: a decidir entre a Clara, o Tiago ou os dois).
+- Gancho (0 a 5 s): a igreja em plano aberto com os dois em pleno erro (chiclete, celular, pé no banco, roupa de
+  praia); título "OS 7 ERROS NA MISSA" e o contador 0/7 desde o primeiro quadro (muita gente começa sem som).
+- 1 · Em cima da hora: relógio 9h03, os dois entrando correndo no meio do canto; rebobina: chegam cedo, rezam.
+- 2 · Roupa: as peças na cama ou no cabide, não no corpo (ilustra sem expor): bermuda de praia, regata, blusa
+  decotada de costas abertas com X; as opções simples e arrumadas com um visto. Carimbo CATECISMO 1387.
+- 3 · Chiclete: bola estourando; relógio "1 HORA ANTES", copo d'água liberado; o chiclete na lixeira. CÂN. 919.
+- 4 · O Dono da casa: os dois passando direto pelo sacrário; rebobina: genuflexão (joelho direito no chão) e vênia
+  (inclinação profunda), com as etiquetas SACRÁRIO → GENUFLEXÃO e ALTAR → VÊNIA; os dois diante do Santíssimo.
+- 5 · Banco não é sofá: o Thiago esparramado, pé no banco da frente, a Fátima olhando feio; placa SILÊNCIO.
+- 6 · Celular: a Clara rolando o feed na leitura; o celular virado para baixo; a frase de Mt 4,4 na tela.
+- 7 · Pressa: o Thiago de braços abertos antes do convite (balão "CALMA"); X no relógio; os dois em posição de
+  largada na bênção final; rebobina: o Padre sai em procissão e depois o povo.
+- O que não é detalhe: a hóstia elevada, luz dourada, todos de joelhos, "CORPO · SANGUE · ALMA · DIVINDADE"
+  (CATECISMO 1374); confessionário ao fundo (gancho com o ep. 3, parte 2; CATECISMO 1385); a fila em recolhimento,
+  balão "AMÉM", a Clara comunga diante do ministro; os dois de volta ao banco, de olhos fechados.
+- Fecho: o contador vira "7/7 CORRIGIDOS"; a moral; o bordão (quem diz: a decidir); marca.
 
 Conferido em 02/12 (vatican.va):
 - Catecismo n. 1387: "A atitude corporal (gestos, traje) deve traduzir o respeito, a solenidade, a alegria deste
@@ -60,74 +56,69 @@ Entram como conselho, sem citação: chegar cedo, a visita ao Santíssimo, sair 
 banco e os exemplos de roupa (o Catecismo pede traje que traduza respeito; não lista peças).
 
 ```
-ROTEIRO DE NARRAÇÃO · EP. 05 · "O CORPO TAMBÉM REZA"
+ROTEIRO DE NARRAÇÃO · EP. 05 · "OS 7 ERROS NA MISSA"
 Ritmo natural, como nos episódios anteriores (depois eu acelero).
 [pausa] = respiro curto, meio segundo · [pausa longa] = um segundo · MAIÚSCULAS = ênfase
 
-[ABERTURA]
-(tom: contando um causo, divertido)
-Domingo, nove e três. [pausa] A missa começou às nove. [pausa]
-O Tiago e a Clara entram correndo: [pausa] ele de bermuda de praia, [pausa] ela de blusa decotada, [pausa] os dois mascando chiclete e de olho no celular. [pausa]
-(seco) Todo mundo já foi um dos dois. [pausa] Rebobina: vamos fazer direito.
+[GANCHO]
+(tom: desafio, olhando para quem assiste)
+Tem SETE erros nesta missa. [pausa] Aposto que você comete pelo menos três. [pausa]
+(divertido) O Thiago e a Clara cometem os sete. [pausa] Conta comigo.
 
-[ANTES DE SAIR DE CASA]
-(tom: prático, leve)
-A missa começa antes da procissão de entrada. [pausa] Chegue cedo, acalme o coração, faça uma oração. [pausa]
-E a roupa? [pausa] Você se arruma para a faculdade e para o trabalho. [pausa]
-Para a missa, não precisa ser chique nem caro: [pausa] precisa ser RESPEITOSO. [pausa]
-Para ele: [pausa] bermuda de praia e regata ficam em casa. [pausa]
-Para ela: [pausa] busto e costas cobertos, roupa modesta. [pausa]
-(firme) Vai comungar? [pausa] Uma hora antes, jejum: [pausa] nada de comida nem bebida. [pausa] Água e remédio estão liberados. [pausa]
-(sorrindo) E o chiclete fica do lado de fora.
+[ERRO 1 · EM CIMA DA HORA]
+(tom: ágil)
+Um: chegar correndo, com o canto de entrada já no meio. [pausa]
+A missa começa ANTES da procissão: [pausa] chegue cedo, acalme o coração, faça uma oração. [pausa]
+(seco) Ninguém entra em entrevista de emprego derrapando.
 
-[NA PORTA]
-(tom: didático)
-Entrou? [pausa] Procure o sacrário, onde Jesus está presente. [pausa]
+[ERRO 2 · A ROUPA]
+(tom: prático, sem bronca)
+Dois: roupa de praia. [pausa] Você se arruma para a faculdade e para o trabalho. [pausa]
+Na missa, não precisa ser chique nem caro: [pausa] precisa ser RESPEITOSO. [pausa]
+Ele: [pausa] sem bermuda de praia e sem regata. [pausa] Ela: [pausa] busto e costas cobertos, roupa modesta. [pausa]
+O Catecismo pede que até o traje mostre respeito e alegria por esse encontro.
+
+[ERRO 3 · O CHICLETE]
+(tom: firme, leve)
+Três: o chiclete. [pausa] Quem vai comungar faz jejum: [pausa] uma hora antes, nada de comida nem bebida. [pausa] Água e remédio estão liberados. [pausa]
+(sorrindo) Uma hora. [pausa] Dá para aguentar.
+
+[ERRO 4 · O DONO DA CASA]
+(tom: didático, caloroso)
+Quatro: entrar sem cumprimentar o Dono da casa. [pausa] No sacrário, Jesus está presente de verdade. [pausa]
 Diante dele, genuflexão: [pausa] joelho direito no chão. [pausa]
 Diante do altar, vênia: [pausa] uma inclinação profunda do corpo. [pausa]
-(caloroso) E antes de tomar o lugar, visite o Santíssimo: [pausa] uma breve adoração é um gesto bonito, piedoso e muito recomendado.
+E antes de tomar o lugar, visite o Santíssimo: [pausa] gesto bonito, piedoso e muito recomendado.
 
-[NO BANCO]
-(tom: firme, com humor)
-Igreja é lugar de silêncio, [pausa] porque o Sagrado está ali, diante de nós. [pausa]
-E banco não é sofá: [pausa] nada de sentar esparramado [pausa] nem de apoiar o pé no banco da frente. [pausa]
-(seco) Quem está na frente agradece.
+[ERRO 5 · BANCO NÃO É SOFÁ]
+(tom: com humor)
+Cinco: tratar o banco como sofá. [pausa] Esparramado, pé no banco da frente, conversa paralela. [pausa]
+(sério) Igreja é lugar de silêncio, [pausa] porque o Sagrado está ali, diante de nós.
 
-[A PALAVRA]
+[ERRO 6 · O CELULAR]
 (tom: sério, sem perder a leveza)
-Nas leituras, celular no bolso [pausa] e a cabeça ali. [pausa] É Deus falando: [pausa]
+Seis: celular na hora das leituras. [pausa] Ali é DEUS falando com você: [pausa]
 (devagar) "Nem só de pão vive o homem, mas de toda palavra que sai da boca de Deus." [pausa]
-(seco) No ofertório, o celular continua no bolso.
+(seco) A notificação espera. [pausa] No ofertório, também.
 
-[A PAZ]
-(tom: leve)
-Abraço da paz? [pausa] Quando o padre convidar. [pausa] E para quem está perto, com sobriedade. [pausa]
-(sorrindo) Não é intervalo.
+[ERRO 7 · A PRESSA]
+(tom: ágil, divertido)
+Sete: a pressa. [pausa] Abraço da paz, quando o padre convidar, e para quem está perto. [pausa]
+Nada de vigiar o relógio. [pausa] E a bênção final não é tiro de largada: [pausa] a gente deixa o lugar depois que o padre sai do altar.
 
-[A CONSAGRAÇÃO]
-(tom: reverente, mais lento)
-Agora, o centro de tudo. [pausa] Na consagração, o pão e o vinho se tornam o Corpo e o Sangue de Cristo: [pausa]
+[O QUE NÃO É DETALHE]
+(tom: reverente, mais lento, sem piada)
+Agora, o que não entra em lista. [pausa] Na consagração, o pão e o vinho se tornam o Corpo e o Sangue de Cristo: [pausa]
 Jesus inteiro, [pausa] corpo, sangue, alma e divindade. [pausa]
-De joelhos, [pausa] olhos no altar. [pausa] É o ponto mais alto da nossa fé. [pausa]
-(firme) Todo respeito é pouco.
-
-[A COMUNHÃO]
-(tom: reverente, prático)
-Hora da comunhão. [pausa] Antes, a consciência: [pausa] quem está em pecado grave se confessa primeiro. [pausa]
-Na fila, recolhimento. [pausa] Diante da hóstia, uma reverência. [pausa]
-O ministro diz "O Corpo de Cristo", [pausa] você responde "Amém" [pausa] e comunga ali mesmo, diante dele. [pausa]
+De joelhos, [pausa] olhos no altar. [pausa] (firme) Todo respeito é pouco. [pausa]
+Na comunhão, primeiro a consciência: [pausa] quem está em pecado grave se confessa antes. [pausa]
+Na fila, recolhimento. [pausa] Uma reverência, [pausa] "Amém", [pausa] e comungue ali mesmo, diante do ministro. [pausa]
 (caloroso) De volta ao banco, silêncio e gratidão: [pausa] Jesus está em você.
-
-[O FIM]
-(tom: prático)
-E nada de vigiar o relógio, doido para ir embora. [pausa]
-A missa termina com a bênção, [pausa] e a gente deixa o lugar depois que o padre sai do altar.
 
 [FECHAMENTO]
 (tom: conclusão, sorriso na voz)
-Moral da história: [pausa] o corpo também reza. [pausa]
-O jeito de se vestir, de chegar e de ajoelhar [pausa] diz em QUEM você acredita. [pausa longa]
+Sete erros, uma razão: [pausa] ELE está ali. [pausa] E o corpo também reza. [pausa longa]
 (sorrindo) E foi assim que eu aprendi. [pausa] E agora você também.
 ```
 
-Tamanho: 409 palavras (ep. 2: 416; ep. 3 parte 1: 330; parte 2: 358).
+Tamanho: 377 palavras (ep. 2: 416; ep. 3 parte 1: 330; parte 2: 358).
