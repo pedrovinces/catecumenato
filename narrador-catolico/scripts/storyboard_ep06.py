@@ -48,8 +48,8 @@ elenco = [
      "Uns 17 anos, irmão da Clara. Comete os sete erros e corrige um por um. Quem mais apanha do humor: a bolha de chiclete, o banco virado sofá, o abraço antes da hora, a largada na bênção.", "NOVO · ESCOLHIDO DE 2 OPÇÕES"),
     ("Clara", IMG / "ref-clara.png", (0.08, 0.02, 0.92, 0.5),
      "Uns 19 anos, irmã mais velha do Thiago. Também erra (celular na leitura, chiclete), e é por ela que o episódio mostra a confissão e a comunhão. Roupa da missa: blusa de manga com gola alta, costas cobertas, saia midi.", "NOVA · ESCOLHIDA DE 2 OPÇÕES"),
-    ("O Padre", RAIZ / "assets/img/ep03/ref-padre.png", (0.1, 0.0, 0.9, 0.5),
-     "O mesmo dos ep. 2 e 3. Celebra a missa; de casula branca no altar.", "REFERÊNCIA PRONTA"),
+    ("O Padre", IMG / "ref-padre.png", (0.1, 0.0, 0.9, 0.5),
+     "Novo neste episódio, parecido com o padre da paróquia (pedido do autor, 03/12, a partir das fotos que ele enviou). Celebra a missa de casula branca; confessa de estola roxa.", "NOVO · APROVADO PELO AUTOR"),
     ("Fátima", RAIZ / "assets/img/ep03/recorte-fatima.png", (0.1, 0.0, 0.9, 0.5),
      "A mesma do ep. 2 e 3. No banco da frente, olha feio para o pé do Thiago e depois sorri aliviada.", "REFERÊNCIA PRONTA"),
 ]
