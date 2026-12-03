@@ -43,15 +43,17 @@ Conferido em 02/12 (vatican.va):
 - Catecismo n. 1324: a Eucaristia é "fonte e cume de toda a vida cristã" (a narração diz "o ponto mais alto").
 - Mt 4,4, lido na New American Bible do site do Vaticano ("One does not live by bread alone, but by every word that
   comes forth from the mouth of God"); a narração usa a redação em português enviada pelo autor.
-- IGMR (lida na edição em inglês do vatican.va, que traz adaptações dos EUA; a redação em português NÃO foi lida):
-  n. 45 (silêncio na igreja já antes da celebração); n. 56 (recolhimento na liturgia da Palavra); n. 82 (a paz aos
-  mais próximos, de modo sóbrio); n. 154 (o padre convida à paz "quando oportuno"); n. 274 (genuflexão com o joelho
-  direito até o chão; diante do Santíssimo); n. 275 (inclinação profunda ao altar); n. 160 (os fiéis não pegam a
-  hóstia sozinhos; reverência antes de receber; na boca ou na mão); n. 161 (responde "Amém" e consome a hóstia
-  inteira assim que a recebe); n. 88 (depois da comunhão, um tempo de oração em silêncio).
-A conferir na edição brasileira antes de pôr na tela: o gesto de reverência antes de comungar (a narração diz
-"uma reverência", sem dizer qual), a comunhão na mão (a IGMR diz "onde for permitido") e o n. 43 (de joelhos na
-consagração), que mudam de país para país.
+- IGMR conferida em 03/12 na tradução para o Brasil da edição típica de 2002 (texto da CNBB no site Clerus,
+  clerus.org; cópia parcial no site da Arquidiocese de Goiânia). O texto do Missal de 2023 não está aberto na
+  internet: conferir no Missal impresso antes de publicar. Números: 43 (de joelhos na consagração, salvo motivo
+  razoável; quem não ajoelha faz inclinação profunda na genuflexão do padre; nenhuma adaptação da CNBB encontrada);
+  45 (silêncio na igreja já antes da celebração); 82 (paz sóbria aos mais próximos); 154 (o padre anuncia a paz
+  e "conforme o caso" convida); 88 (silêncio após a comunhão); 160 (de pé ou de joelhos; quem comunga de pé faz
+  "devida reverência"; a CNBB não fixou o gesto); 161 ("Amém", na boca ou na mão "à sua livre escolha", consome
+  a hóstia inteira assim que recebe); 274 (genuflexão, joelho direito até o chão); 275 (inclinação profunda ao
+  altar). A comunhão na mão é permitida no Brasil (fontes diocesanas: Juiz de Fora 2023 e Diretório da
+  Arquidiocese de São Paulo, n. 164). "Diante do ministro" vem da Redemptionis Sacramentum n. 92, citada pelo
+  Diretório de São Paulo, n. 163 (o documento em si não foi lido).
 Entram como conselho, sem citação: chegar cedo, a visita ao Santíssimo, sair depois do padre, o chiclete, o pé no
 banco e os exemplos de roupa (o Catecismo pede traje que traduza respeito; não lista peças).
 
