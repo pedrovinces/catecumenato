@@ -54,6 +54,9 @@ Conferido em 02/12 (vatican.va):
   altar). A comunhão na mão é permitida no Brasil (fontes diocesanas: Juiz de Fora 2023 e Diretório da
   Arquidiocese de São Paulo, n. 164). "Diante do ministro" vem da Redemptionis Sacramentum n. 92, citada pelo
   Diretório de São Paulo, n. 163 (o documento em si não foi lido).
+- Despedida "Ide em paz, e o Senhor vos acompanhe" (piada pedida pelo autor em 03/12): conferida no folheto
+  litúrgico de 13/08/2023 da Diocese de São José dos Campos ("A alegria do Senhor seja a vossa força; ide em paz e o
+  Senhor vos acompanhe"), uma das fórmulas de despedida do Missal usado no Brasil.
 Entram como conselho, sem citação: chegar cedo, a visita ao Santíssimo, sair depois do padre, o chiclete, o pé no
 banco e os exemplos de roupa (o Catecismo pede traje que traduza respeito; não lista peças).
 
@@ -106,7 +109,9 @@ Seis: celular na hora das leituras. [pausa] Ali é DEUS falando com você: [paus
 [ERRO 7 · A PRESSA]
 (tom: ágil, divertido)
 Sete: a pressa. [pausa] Abraço da paz, quando o padre convidar, e para quem está perto. [pausa]
-Nada de vigiar o relógio. [pausa] E a bênção final não é tiro de largada: [pausa] a gente deixa o lugar depois que o padre sai do altar.
+Nada de vigiar o relógio. [pausa] E a bênção final não é tiro de largada: [pausa]
+(sorrindo) até porque o padre diz "o Senhor vos acompanhe", [pausa] e não "o Senhor vos alcance". [pausa]
+A gente deixa o lugar depois que o padre sai do altar.
 
 [O QUE NÃO É DETALHE]
 (tom: reverente, mais lento, sem piada)
@@ -123,4 +128,4 @@ Sete erros, uma razão: [pausa] ELE está ali. [pausa] E o corpo também reza. [
 (sorrindo) E foi assim que eu aprendi. [pausa] E agora você também.
 ```
 
-Tamanho: 377 palavras (ep. 2: 416; ep. 3 parte 1: 330; parte 2: 358).
+Tamanho: 396 palavras (ep. 2: 416; ep. 3 parte 1: 330; parte 2: 358).
