@@ -160,7 +160,7 @@ P = [
   "O contador vira “7/7 CORRIGIDOS”, verde. Retomada dos dois diante do sacrário.", "Aproximação lenta do sacrário.", "Sino de “moral da história” (padrão da série).", "imagem", ""),
  ("p26-bordao", "Bordão e logo", "E foi assim que eu aprendi. E agora você também.",
   "E AGORA <b>VOCÊ TAMBÉM</b>", "",
-  "A Clara com a mão no peito, o Thiago ao lado (quem diz o bordão: a decidir). Congela em “E agora”, com o gesto assentado; cartão da logo desenhada em linha.", "Mão no peito, depois aponta para a câmera.", "Record scratch no congelamento; Amém com o sino único.", "clipe", "congela"),
+  "O Thiago e a Clara lado a lado dizem o bordão juntos, os dois com a mão no peito. Congela em “E agora”, com o gesto assentado; cartão da logo desenhada em linha.", "Os dois põem a mão no peito, depois apontam juntos para a câmera.", "Record scratch no congelamento; Amém com o sino único.", "clipe", "congela"),
 ]
 
 def palavras(t):
@@ -246,7 +246,7 @@ pagina = f"""<meta charset="utf-8">
     <div class="ficha-ep">
       <span class="chip">Duração estimada <b>{mmss(DUR)}</b></span>
       <span class="chip"><b>{len(P)}</b> planos · <b>{len(vistos)}</b> imagens</span>
-      <span class="chip">Bordão: <b>a decidir</b></span>
+      <span class="chip">Bordão: <b>os dois juntos</b></span>
       <span class="chip">Fecho padrão: congela em <b>“E agora”</b></span>
     </div>
   </header>

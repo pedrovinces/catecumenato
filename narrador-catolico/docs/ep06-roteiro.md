@@ -29,7 +29,7 @@ Na tela (ideias):
 - O que não é detalhe: a hóstia elevada, luz dourada, todos de joelhos, "CORPO · SANGUE · ALMA · DIVINDADE"
   (CATECISMO 1374); confessionário ao fundo (gancho com o ep. 3, parte 2; CATECISMO 1385); a fila em recolhimento,
   balão "AMÉM", a Clara comunga diante do ministro; os dois de volta ao banco, de olhos fechados.
-- Fecho: o contador vira "7/7 CORRIGIDOS"; a moral; o bordão (quem diz: a decidir); marca.
+- Fecho: o contador vira "7/7 CORRIGIDOS"; a moral; o bordão dito pelos dois juntos (decisão do autor, 03/12); marca.
 
 Conferido em 02/12 (vatican.va):
 - Catecismo n. 1387: "A atitude corporal (gestos, traje) deve traduzir o respeito, a solenidade, a alegria deste
