@@ -1,5 +1,14 @@
 # Narrador Católico · instruções do projeto
 
+## fal.ai: NADA sem autorização prévia do autor (regra do autor, 03/12)
+
+Toda chamada ao fal.ai custa dinheiro. Antes de QUALQUER geração (imagem, clipe, trilha, sonoplastia, voz,
+teste ou refação), pedir autorização ao autor dizendo o que será gerado, quantas chamadas e o custo estimado, e
+esperar o "sim". Autorização vale para o pedido descrito, não para os seguintes. Em 02/12 as 30 imagens do
+storyboard do Ep. 05 foram geradas no fal.ai sem ele pedir (o padrão era o Canva) e o saldo acabou. Imagens de
+cena: Canva. Scripts que chamam o fal.ai (fal_clipes.py, trilha_ia.py, foley_ia.py, voz_chatter.py etc.) seguem
+a mesma regra, inclusive dentro do fluxo de episódio novo descrito abaixo.
+
 ## Entrega no Google Drive (pedido do autor)
 
 ### Envio automático, sem o autor pedir (regra do autor, 28/11)
