@@ -57,7 +57,7 @@ html_elenco = "\n".join(
     f'<div class="pessoa"><div class="fotos"><img alt="{e(n)}" src="{b64(c, 320, 400, r)}"></div><h3>{e(n)}</h3><p>{e(t)}</p><span class="estado">{e(st)}</span></div>'
     for n, c, r, t, st in elenco)
 
-REFAZER = {"p02-relogio": "a refazer: eles deveriam estar com a roupa de praia", "p06-espelho": "a refazer: o reflexo do espelho mostra só a Clara"}
+REFAZER = {}
 
 def cont(n, ok=False):
     return f'<div class="contador{" ok" if ok else ""}">ERROS: {n}/7</div>'
