@@ -170,7 +170,7 @@
           "entrada": "carimbo",
           "palavra": "O Catecismo pede",
           "posicao": "carimbo",
-          "y": 1480
+          "y": 930
         }
       ],
       "sfx": [
@@ -226,7 +226,7 @@
           "palavra": "Quem vai comungar",
           "ate": "Uma hora",
           "posicao": "carimbo",
-          "y": 1480
+          "y": 930
         }
       ],
       "sfx": [
@@ -277,7 +277,7 @@
           "palavra": "joelho direito",
           "ate": "Diante do altar",
           "posicao": "carimbo",
-          "y": 1480
+          "y": 930
         },
         {
           "conteudo": "{VÊNIA}",
@@ -293,7 +293,7 @@
           "palavra": "uma inclinação",
           "ate": "E antes",
           "posicao": "carimbo",
-          "y": 1480
+          "y": 930
         }
       ],
       "sfx": [
@@ -342,7 +342,7 @@
           "entrada": "carimbo",
           "palavra": "porque o Sagrado",
           "posicao": "carimbo",
-          "y": 1480
+          "y": 930
         }
       ],
       "sfx": [
@@ -393,7 +393,7 @@
           "palavra": "mas de toda palavra",
           "ate": "A notificação",
           "posicao": "carimbo",
-          "y": 1480
+          "y": 930
         }
       ],
       "sfx": [
@@ -492,7 +492,7 @@
           "palavra": "quando o padre convida",
           "ate": "E quando",
           "posicao": "carimbo",
-          "y": 1480
+          "y": 930
         },
         {
           "conteudo": "PARA QUEM {ESTÁ PERTO}",
@@ -506,7 +506,7 @@
           "entrada": "carimbo",
           "palavra": "um cumprimento simples",
           "posicao": "carimbo",
-          "y": 1480
+          "y": 930
         }
       ],
       "sfx": [
@@ -557,7 +557,7 @@
           "palavra": "Jesus inteiro",
           "ate": "De joelhos",
           "posicao": "carimbo",
-          "y": 1480
+          "y": 930
         },
         {
           "conteudo": "TODO RESPEITO {É POUCO}",
@@ -573,7 +573,7 @@
           "palavra": "quem está em pecado",
           "ate": "Na fila",
           "posicao": "carimbo",
-          "y": 1480
+          "y": 930
         },
         {
           "conteudo": "IGMR 160 · 161",
@@ -581,7 +581,7 @@
           "palavra": "Uma reverência",
           "ate": "De volta",
           "posicao": "carimbo",
-          "y": 1480
+          "y": 930
         },
         {
           "conteudo": "JESUS {ESTÁ EM VOCÊ}",

@@ -12,7 +12,7 @@ const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const BASE: Record<string, number> = { abertura: 0, erro1: 0, erro2: 1, erro3: 2, erro4: 3, erro5: 4, erro6: 5, erro7: 6 };
 
 const Placa: React.FC<{ texto: string; verde?: boolean; salto: number }> = ({ texto, verde = false, salto }) => (
-  <div style={{ position: "absolute", top: 250, right: 44, transform: `scale(${salto})`, transformOrigin: "right center" }}>
+  <div style={{ position: "absolute", top: 300, right: 124, transform: `scale(${salto})`, transformOrigin: "right center" }}>
     <div
       style={{
         fontFamily: LEGENDA,
@@ -78,7 +78,7 @@ const BalaoEv: React.FC<{ cenaId: string; evento: string; ate?: string; texto: s
 export const GraficosEp06: React.FC = () => (
   <>
     <Contador />
-    <BalaoEv cenaId="erro7" evento="balao" ate="A gente deixa" texto={"IDE EM PAZ, E O SENHOR\nVOS ACOMPANHE!"} cx={320} y={175} alvo={[470, 410]} tam={36} />
+    <BalaoEv cenaId="erro7" evento="balao" ate="A gente deixa" texto={"IDE EM PAZ,\nE O SENHOR\nVOS ACOMPANHE!"} cx={290} y={400} alvo={[455, 470]} tam={36} />
     <BalaoEv cenaId="bonus" evento="calma" ate="A saudação" texto="CALMA!" cx={760} y={420} alvo={[460, 600]} tam={56} />
     <BalaoEv cenaId="detalhe" evento="amem" ate="De volta ao banco" texto="AMÉM" cx={300} y={470} alvo={[390, 680]} tam={52} />
   </>
