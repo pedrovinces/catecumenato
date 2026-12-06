@@ -74,34 +74,49 @@
     "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
     "duracao": 8,
     "prompt": "The teenage boy and the young woman stand side by side smiling at the camera; together they place one hand on their chest, then both point at the camera with that same hand and hold the pose, still, until the end. Each person keeps two arms and two hands. Static camera.",
-    "enviado": "2026-12-06 17:02:50"
+    "enviado": "2026-12-06 17:02:50",
+    "url": "https://v3b.fal.media/files/b/0ab55bdd/3ALF_pqUk6QkQvXh3TNlN_0l0gC6Cp.mp4",
+    "arquivo": "assets/video/ep06/p26-bordao.mp4",
+    "concluido": "2026-12-06 17:09:56"
   },
   "p02-relogio": {
     "request_id": "01a24c4e-eff0-7e20-859c-7951ae5176b1",
     "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
     "duracao": 5,
     "prompt": "The second hand of the wooden clock in the foreground ticks forward; behind it, the teenage boy in beach shorts and tank top and the young woman in a strappy top and denim shorts run in through the church door, late and startled. Each person keeps two arms and two hands. The clock numbers stay unchanged. Static camera.",
-    "enviado": "2026-12-06 17:02:51"
+    "enviado": "2026-12-06 17:02:51",
+    "url": "https://v3b.fal.media/files/b/0ab55bd9/Ns0iRDicb9D4YcxfNLUWs_ufPXAzeq.mp4",
+    "arquivo": "assets/video/ep06/p02-relogio.mp4",
+    "concluido": "2026-12-06 17:09:58"
   },
   "p04-entrevista": {
     "request_id": "01a24c4e-f125-7af3-a0b4-40825f79dc98",
     "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
     "duracao": 5,
     "prompt": "Comic moment: the teenage boy in a suit skids into the job interview room on his shoes, papers flying from his hands into the air; the interviewer at the desk raises one eyebrow. Each person keeps two arms and two hands. Static camera.",
-    "enviado": "2026-12-06 17:02:51"
+    "enviado": "2026-12-06 17:02:51",
+    "url": "https://v3b.fal.media/files/b/0ab55bd1/z--otAwikNZnwJMl43ymo_jdQ2jawd.mp4",
+    "arquivo": "assets/video/ep06/p04-entrevista.mp4",
+    "concluido": "2026-12-06 17:09:58"
   },
   "p10-genuflexao": {
     "request_id": "01a24c4e-f243-7e50-9340-1f19c9715c6f",
     "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
     "duracao": 5,
     "prompt": "The teenage boy, kneeling on his RIGHT knee before the golden tabernacle, slowly stands up and makes the sign of the cross; his right knee is the one touching the floor, his left foot is forward. The red sanctuary lamp flickers. He keeps two arms and two hands. Static camera.",
-    "enviado": "2026-12-06 17:02:52"
+    "enviado": "2026-12-06 17:02:52",
+    "url": "https://v3b.fal.media/files/b/0ab55bda/4ADTlF1bFsOpV4ciALcWs_oCsDTufb.mp4",
+    "arquivo": "assets/video/ep06/p10-genuflexao.mp4",
+    "concluido": "2026-12-06 17:10:00"
   },
   "p15-celular": {
     "request_id": "01a24c4e-f36f-7503-bedf-c148b8578a7d",
     "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
     "duracao": 5,
     "prompt": "During the reading at Mass, the young woman in the pew scrolls her phone with her thumb, notifications popping up on the screen; the reader at the ambo in the background keeps reading. She keeps two arms and two hands. Static camera.",
-    "enviado": "2026-12-06 17:02:52"
+    "enviado": "2026-12-06 17:02:52",
+    "url": "https://v3b.fal.media/files/b/0ab55bdb/nhbK0lYo7JTZh03WzLRAz_GGxI3Ore.mp4",
+    "arquivo": "assets/video/ep06/p15-celular.mp4",
+    "concluido": "2026-12-06 17:10:01"
   }
 }
