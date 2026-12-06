@@ -30,14 +30,14 @@
     "concluido": "2026-12-06 17:08:41"
   },
   "p18-paz-cedo": {
-    "request_id": "01a24c4e-e982-7d71-9a70-eede718f9a3d",
+    "request_id": "01a24d27-ad98-7cc0-afca-636025a794be",
     "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
     "duracao": 6,
-    "prompt": "In the middle of Mass, the teenage boy stands up in the pew and opens his arms wide to hug people for the sign of peace too early; nobody hugs him back, the people around him look at him confused, and the priest in the background keeps praying with his hands joined. Each person keeps two arms and two hands. Static camera.",
-    "enviado": "2026-12-06 17:02:49",
-    "url": "https://v3b.fal.media/files/b/0ab55be1/-TW6NC3aL1xqFUhrKcv3Q_znvExErB.mp4",
+    "prompt": "The assembly at Mass stands in the pews facing the camera (toward the altar), hands joined, paying attention. In the middle, only the teenage boy in the light blue shirt is overexcited: he squeezes the older man and the woman beside him in a big hug, beaming, and keeps trying to hug more people; the man and the woman smile awkwardly, embarrassed, keep their hands joined and their eyes on the altar; the people around glance at him sideways with polite, embarrassed smiles, without scolding. Everyone keeps their feet on the floor. Each person keeps two arms and two hands. Static camera.",
+    "enviado": "2026-12-06 20:59:35",
+    "url": "https://v3b.fal.media/files/b/0ab5615f/VPXU0LUdpt98lQvpz2JL4_o1GpLtYA.mp4",
     "arquivo": "assets/video/ep06/p18-paz-cedo.mp4",
-    "concluido": "2026-12-06 17:09:48"
+    "concluido": "2026-12-06 21:04:08"
   },
   "p20-largada": {
     "request_id": "01a24c4e-ea7f-75c2-aa51-02812399f0ad",
