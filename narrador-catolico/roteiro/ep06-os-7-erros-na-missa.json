@@ -574,7 +574,7 @@
           "evento": "congela",
           "duracao": 7.5,
           "semLimite": true,
-          "deslocamento": 10
+          "deslocamento": 13
         }
       ],
       "textos": [
