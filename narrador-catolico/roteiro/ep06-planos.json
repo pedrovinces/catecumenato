@@ -1,23 +1,9 @@
 {
- "_comentario": "Planos do Ep. 05 (postura na missa, código ep06), sobre a narração final de 06/12. Clipes Kling 3: p01, p02, p04, p07, p10, p13, p15, p18, p20, p22, p24, p26; o resto é imagem com movimento. Conferência dos clipes (06/12): p01 corta para a foto antes de os dois passarem pela câmera (o congelamento cai na foto); p02 só até 'A missa começa' (depois eles dão meia-volta); p10: o clipe se levanta rápido demais, entra a foto (joelho direito no chão). Cópias *-foto.png são as imagens de partida.",
+ "_comentario": "Planos do Ep. 05 (postura na missa, código ep06), sobre a narração final de 06/12. Clipes Kling 3: p01, p02, p04, p07, p10, p13, p15, p18, p20, p22, p24, p26; o resto é imagem com movimento. Conferência dos clipes (06/12): p01: autor (06/12) quer movimento até 'cometem os sete'; p01-gancho-lento.mp4 = os 2,62 s iniciais do clipe em câmera lenta (1,95x, interpolação de movimento), congelando com os dois de frente; p02 só até 'A missa começa' (depois eles dão meia-volta); p10: o clipe se levanta rápido demais, entra a foto (joelho direito no chão). Cópias *-foto.png são as imagens de partida.",
  "planos": [
   {
-   "id": "p01-gancho",
+   "id": "p01-gancho-lento",
    "cena": "abertura"
-  },
-  {
-   "id": "p01-gancho-foto",
-   "cena": "abertura",
-   "palavra": "comete pelo",
-   "deslocamento": -3,
-   "camera": {
-    "de": {
-     "z": 1.0
-    },
-    "para": {
-     "z": 1.06
-    }
-   }
   },
   {
    "id": "p02-relogio",
