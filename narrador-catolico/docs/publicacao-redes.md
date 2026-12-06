@@ -54,7 +54,7 @@ pelo navegador em que ele entra com a própria conta (caminho escolhido: "1").
 | Ordem | Episódio | Duração | Data e hora | YouTube | Instagram | TikTok |
 |---|---|---|---|---|---|---|
 | 1 | Ep. 02 · O papa nunca erra? | 2:09 | A DEFINIR | pendente | pendente | pendente |
-| 2 | Ep. 03 (Parte 1) · A culpa é da serpente? | 1:48 | 06/12, 13h (YouTube e TikTok; pedido do autor) | pendente | pendente | pendente |
+| 2 | Ep. 03 (Parte 1) · A culpa é da serpente? | 1:48 | A DEFINIR (06/12: agendamento das 13h cancelado pelo autor) | pendente | pendente | pendente |
 | 3 | Ep. 03 (Parte 2) · Como se confessar (sem dar branco) | 1:57 | A DEFINIR | pendente | pendente | pendente |
 | 4 | Ep. 04 · Natal · O motivo de tudo isso | a sair (≤ 3:00) | NÃO PUBLICAR | bloqueado | bloqueado | bloqueado |
 
