@@ -1,0 +1,204 @@
+{
+ "_comentario": "Mapa da trilha contínua e da sonoplastia do Ep. 05 (postura na missa, código ep06), para scripts/trilha_ia.py e scripts/foley_ia.py. Cada bloco começa na frase indicada e vai até o próximo. niveis: dB relativos entre as cenas (o mixar.py põe o conjunto em audio.trilhaNivel). Consagração e comunhão sem graça nem piada.",
+ "base": [
+  "orchestral score for an animated family movie, small chamber orchestra, warm storytelling underscore"
+ ],
+ "negativos": [
+  "vocals",
+  "singing",
+  "lyrics",
+  "rap",
+  "heavy drums",
+  "electric guitar",
+  "EDM",
+  "loud",
+  "silence",
+  "ending early",
+  "long pauses"
+ ],
+ "niveis": {
+  "abertura": -13,
+  "erro1": -13,
+  "erro2": -14,
+  "erro3": -13,
+  "erro4": -15,
+  "erro5": -14,
+  "erro6": -15,
+  "erro7": -13,
+  "bonus": -13,
+  "detalhe": -16,
+  "fecho": -14
+ },
+ "blocos": [
+  {
+   "cena": "abertura",
+   "estilos": [
+    "playful game-show challenge",
+    "bouncy pizzicato and light percussion, a puzzle game starting"
+   ]
+  },
+  {
+   "cena": "erro1",
+   "estilos": [
+    "hurried comic chase, quick strings",
+    "late and running"
+   ]
+  },
+  {
+   "cena": "erro1",
+   "frase": "A missa começa",
+   "estilos": [
+    "calm and peaceful",
+    "quiet church before Mass"
+   ]
+  },
+  {
+   "cena": "erro1",
+   "frase": "Ninguém entra",
+   "estilos": [
+    "small comic button"
+   ]
+  },
+  {
+   "cena": "erro2",
+   "estilos": [
+    "light and playful, gentle",
+    "friendly advice, no scolding"
+   ]
+  },
+  {
+   "cena": "erro2",
+   "frase": "O Catecismo pede",
+   "estilos": [
+    "warm and joyful"
+   ]
+  },
+  {
+   "cena": "erro3",
+   "estilos": [
+    "playful bubbly comic, pizzicato and marimba, continuous"
+   ]
+  },
+  {
+   "cena": "erro3",
+   "frase": "Uma hora",
+   "estilos": [
+    "light comic wink"
+   ]
+  },
+  {
+   "cena": "erro4",
+   "estilos": [
+    "warm and reverent, soft strings",
+    "greeting the Lord of the house"
+   ]
+  },
+  {
+   "cena": "erro4",
+   "frase": "E antes de tomar",
+   "estilos": [
+    "gentle and devout, soft organ colors"
+   ]
+  },
+  {
+   "cena": "erro5",
+   "estilos": [
+    "lazy comic sway, bassoon"
+   ]
+  },
+  {
+   "cena": "erro5",
+   "frase": "Igreja é lugar",
+   "estilos": [
+    "soft and respectful, gentle sustained strings"
+   ]
+  },
+  {
+   "cena": "erro6",
+   "estilos": [
+    "light comic tension, plucked strings"
+   ]
+  },
+  {
+   "cena": "erro6",
+   "frase": "Nem só de pão",
+   "estilos": [
+    "solemn and luminous, sustained strings"
+   ]
+  },
+  {
+   "cena": "erro6",
+   "frase": "A notificação espera",
+   "estilos": [
+    "dry little comic button"
+   ]
+  },
+  {
+   "cena": "erro7",
+   "estilos": [
+    "comic race countdown, playful brass",
+    "runners at the starting line"
+   ]
+  },
+  {
+   "cena": "erro7",
+   "frase": "A gente deixa",
+   "estilos": [
+    "calm closing procession, warm"
+   ]
+  },
+  {
+   "cena": "bonus",
+   "estilos": [
+    "playful bonus round, cheerful"
+   ]
+  },
+  {
+   "cena": "bonus",
+   "frase": "A saudação da paz",
+   "estilos": [
+    "gentle and orderly, calm explanation"
+   ]
+  },
+  {
+   "cena": "detalhe",
+   "estilos": [
+    "reverent and luminous, slow strings and soft choir pad",
+    "sacred moment, awe"
+   ]
+  },
+  {
+   "cena": "detalhe",
+   "frase": "Na comunhão",
+   "estilos": [
+    "tender devotional strings, flowing and continuous, soft harp"
+   ]
+  },
+  {
+   "cena": "detalhe",
+   "frase": "De volta ao banco",
+   "estilos": [
+    "warm gratitude, flowing strings and soft horn, continuous"
+   ]
+  },
+  {
+   "cena": "fecho",
+   "estilos": [
+    "uplifting warm conclusion, full gentle orchestra, continuous to the end"
+   ]
+  }
+ ],
+ "foley": {
+  "abertura": "inside a church: hurried footsteps and flip-flops slapping on stone, people murmuring in the pews",
+  "erro1": "a ticking wall clock, a church door opening, then a quiet empty church, then sneakers skidding on a polished floor and papers flying",
+  "erro2": "a bedroom: clothes on a bed rustling, a hanger, then a quiet hallway with a wooden mirror",
+  "erro3": "a chewing gum bubble popping, a kitchen clock ticking, a glass of water",
+  "erro4": "a quiet church: soft footsteps, a knee touching a stone floor, clothes rustling, candle crackle",
+  "erro5": "a creaking wooden church pew, a sneaker on wood, whispering, then quiet",
+  "erro6": "a phone vibrating, notification pings, a page of a book turning, quiet church",
+  "erro7": "a quiet church, people standing up from pews, soft footsteps of a procession",
+  "bonus": "people moving in church pews, hands shaking, soft murmurs",
+  "detalhe": "quiet church, candle crackle, soft rustle of robes, people kneeling",
+  "fecho": "quiet church ambience, soft breathing"
+ }
+}

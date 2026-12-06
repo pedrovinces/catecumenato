@@ -1,0 +1,435 @@
+{
+ "chunks": [
+  {
+   "text": "",
+   "duration_ms": 10400,
+   "positive_styles": [
+    "orchestral score for an animated family movie, small chamber orchestra, warm storytelling underscore",
+    "one clear, memorable main theme that will return throughout the whole piece",
+    "playful game-show challenge",
+    "bouncy pizzicato and light percussion, a puzzle game starting",
+    "then hurried comic chase, quick strings",
+    "then late and running"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 6667,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "calm and peaceful",
+    "quiet church before Mass",
+    "then small comic button"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 17567,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "light and playful, gentle",
+    "friendly advice, no scolding"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 4367,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "warm and joyful"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 3100,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "playful bubbly comic, pizzicato and marimba, continuous"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 5500,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "light comic wink"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 11367,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "warm and reverent, soft strings",
+    "greeting the Lord of the house"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 5500,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "gentle and devout, soft organ colors"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 5233,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "lazy comic sway, bassoon"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 4067,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "soft and respectful, gentle sustained strings"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 4500,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "light comic tension, plucked strings"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 3900,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "solemn and luminous, sustained strings"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 3333,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "dry little comic button"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 10967,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "comic race countdown, playful brass",
+    "runners at the starting line",
+    "then calm closing procession, warm"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 6433,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "playful bonus round, cheerful"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 8233,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "gentle and orderly, calm explanation"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 12200,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "reverent and luminous, slow strings and soft choir pad",
+    "sacred moment, awe"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 9267,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "tender devotional strings, flowing and continuous, soft harp"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 4467,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "warm gratitude, flowing strings and soft horn, continuous"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 12933,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "uplifting warm conclusion, full gentle orchestra, continuous to the end"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  }
+ ]
+}

@@ -18,9 +18,10 @@
   "audio": {
     "narracao": "audio/ep06/narracao-1.3x.wav",
     "original": "audio/ep06/narracao.wav",
-    "trilha": "audio/ep06/fundo.wav",
+    "trilha": "trilha/ep06-cenas.wav",
     "voz": "estudio",
-    "guia": "audio/ep06/narracao-guia.wav"
+    "guia": "audio/ep06/narracao-guia.wav",
+    "trilhaNivel": -8
   },
   "legenda": {
     "destaque": "exata",
@@ -612,6 +613,7 @@
   ],
   "notas": [
     "Narração final gravada pelo autor em 06/12, só com o tratamento local (voz_estudio.py, pausa máx. 0,5 s); o autor dispensou o Chatterbox neste episódio.",
-    "Clipes: 12 no Kling 3 (autor, 06/12: os 8 principais e mais 4); os outros planos são imagens com movimento."
+    "Clipes: 12 no Kling 3 (autor, 06/12: os 8 principais e mais 4); os outros planos são imagens com movimento.",
+    "Trilha (06/12): 3 versões no ElevenLabs (US$ 5,40); a 1ª e a 2ª ficaram mudas do fim da comunhão em diante, a 3ª ficou muda no erro 3; a final é a 3ª com o trecho do erro 3 (38,9 a 48,3 s) da 1ª, com fusões de 0,5 s."
   ]
 }
