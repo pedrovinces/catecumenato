@@ -7,6 +7,7 @@ import base64
 import html
 import io
 import pathlib
+import json
 import re
 
 from PIL import Image
@@ -80,13 +81,16 @@ P = [
  ("p04-entrevista", "1 · Em cima da hora", "Ninguém entra em entrevista de emprego derrapando.",
   "ENTREVISTA DE EMPREGO <b>DERRAPANDO</b>", cont(1),
   "Corte cômico: o Thiago de terno entra derrapando numa sala de entrevista, papéis voando.", "Ele escorrega; a entrevistadora ergue a sobrancelha.", "Freada de tênis, papel voando.", "clipe", ""),
- ("p05-roupas", "2 · A roupa", "Dois: roupa de praia. Você se arruma para a faculdade e para o trabalho.",
+ ("p05-roupas", "2 · A roupa", "Dois: roupa de praia. Deus te ama de qualquer jeito, mas é questão de respeito.",
   "2 · <b>A ROUPA</b>", '<div class="rot">2 · A ROUPA</div>' + cont(2),
   "As roupas na cama, sem ninguém dentro delas (ilustra sem expor): à esquerda, bermuda de praia, regata, chinelo, blusa de alcinha e short; à direita, as roupas da missa.", "Câmera desce sobre a cama.", "Som de “erro” no contador.", "imagem", ""),
- ("p05-roupas", "2 · A roupa", "Na missa, não precisa ser chique nem caro: precisa ser RESPEITOSO.",
+ ("p02-relogio", "2 · A roupa", "Você se arruma pra faculdade, pro trabalho… e pra casa do Senhor vai de qualquer jeito?",
+  "PRA CASA DO SENHOR <b>DE QUALQUER JEITO?</b>", '<div class="car" style="top:12%">◀◀ VOLTA</div>' + cont(2),
+  "Volta a cena da chegada: os dois de roupa de praia entrando na igreja.", "Imagem parada, zoom lento nas roupas.", "Trilha leve; um “hmm” de dúvida.", "imagem", ""),
+ ("p05-roupas", "2 · A roupa", "Não precisa ser chique, muito menos caro: precisa ser RESPEITOSO.",
   "PRECISA SER <b>RESPEITOSO</b>", '<div class="tit">NÃO PRECISA SER CHIQUE<br><b>PRECISA SER RESPEITOSO</b></div>' + cont(2),
   "Cartela em serifa sobre as roupas.", "Imagem parada.", "Trilha leve.", "grafico", "escuro"),
- ("p05-roupas", "2 · A roupa", "Ele: sem bermuda de praia e sem regata. Ela: busto e costas cobertos, roupa modesta.",
+ ("p05-roupas", "2 · A roupa", "Ele: calça, nada de bermuda e regata. Ela: busto e costas cobertos, roupa modesta.",
   "BUSTO E COSTAS <b>COBERTOS</b>", '<div class="x" style="left:14%;top:30%">✕</div><div class="x" style="left:14%;top:62%">✕</div>' + cont(2),
   "X vermelho na pilha da esquerda e visto verde na da direita, peça por peça, no ritmo da fala.", "Os X e os vistos carimbam um a um.", "Carimbo seco a cada peça.", "imagem", ""),
  ("p06-espelho", "2 · A roupa", "O Catecismo pede que até o traje mostre respeito e alegria por esse encontro.",
@@ -128,18 +132,21 @@ P = [
  ("p17-ofertorio", "6 · O celular", "A notificação espera. No ofertório, também.",
   "A NOTIFICAÇÃO <b>ESPERA</b>", cont(6),
   "Ofertório: o Padre eleva a patena; os dois atentos, sem celular à vista.", "O Padre ergue a patena.", "Vibração de celular abafada, ignorada.", "clipe", ""),
- ("p18-paz-cedo", "7 · A pressa", "Sete: a pressa. Abraço da paz, quando o padre convidar,",
-  "7 · <b>A PRESSA</b>", '<div class="rot">7 · A PRESSA</div><div class="balao" style="left:52%;top:9%">CALMA</div>' + cont(7),
-  "O Thiago de braços abertos antes da hora; o Padre ainda rezando; o povo olhando, confuso.", "Ele abre os braços; ninguém retribui.", "Som de “erro”; grilo cômico.", "clipe", ""),
- ("p19-paz", "7 · A pressa", "e para quem está perto.",
-  "PARA <b>QUEM ESTÁ PERTO</b>", '<div class="car" style="top:57%">IGMR 82</div>' + cont(7),
-  "Cumprimento sóbrio com quem está do lado.", "Aperto de mão, aceno de cabeça.", "Trilha leve.", "imagem", ""),
- ("p20-largada", "7 · A pressa", "Nada de vigiar o relógio. E a bênção final não é tiro de largada: até porque o padre diz “o Senhor vos acompanhe”, e não “o Senhor vos alcance”.",
-  "NÃO É <b>TIRO DE LARGADA</b>", '<div class="balao" style="left:4%;top:7%;max-width:44%">IDE EM PAZ, E O SENHOR VOS ACOMPANHE!</div>' + cont(7),
-  "Na bênção final, os dois agachados no corredor em posição de largada; balão do Padre: “Ide em paz, e o Senhor vos acompanhe!”. X vermelho num relógio no canto.", "Eles se preparam para correr; o Padre abençoa. Na piada (“vos alcance”), os dois se entreolham, sem graça.", "Apito de largada, cortado no meio.", "clipe", ""),
+ ("p20-largada", "7 · A pressa", "Sete: a pressa. A bênção final não é tiro de largada: até porque o padre diz “o Senhor vos acompanhe”, e não “o Senhor vos alcance”.",
+  "7 · <b>NÃO É TIRO DE LARGADA</b>", '<div class="rot">7 · A PRESSA</div><div class="balao" style="left:4%;top:12%;max-width:44%">IDE EM PAZ, E O SENHOR VOS ACOMPANHE!</div>' + cont(7),
+  "Na bênção final, os dois agachados no corredor em posição de largada; balão do Padre: “Ide em paz, e o Senhor vos acompanhe!”. O contador sobe para 7/7.", "Eles se preparam para correr; o Padre abençoa. Na piada (“vos alcance”), os dois se entreolham, sem graça.", "Apito de largada, cortado no meio.", "clipe", ""),
  ("p21-saida", "7 · A pressa", "a gente deixa o lugar depois que o padre sai do altar.",
   "DEPOIS QUE O <b>PADRE SAI</b>", '<div class="car" style="top:12%">◀◀ REBOBINA</div>' + cont(7),
   "Rebobina: o Padre sai em procissão; os dois, de pé, esperam ele passar.", "A procissão atravessa o corredor.", "Fita rebobinando; canto final.", "clipe", ""),
+ ("p18-paz-cedo", "Bônus · O abraço da paz", "E um bônus, que pega muita gente: o abraço da paz. O padre já começou o “Cordeiro de Deus” e o povo sai se abraçando? Calma.",
+  "BÔNUS · <b>O ABRAÇO DA PAZ</b>", '<div class="rot">BÔNUS · O ABRAÇO DA PAZ</div><div class="balao" style="left:58%;top:24%">CALMA</div>' + cont(7).replace("ERROS: 7/7", "ERROS: 7/7 + BÔNUS"),
+  "O contador ganha “+ BÔNUS”. O Thiago de braços abertos na hora do “Cordeiro de Deus”; o Padre ainda rezando; o povo olhando, confuso. Balão “CALMA” no “Calma” da narração.", "Ele abre os braços; ninguém retribui.", "Som de “erro”; grilo cômico.", "clipe", ""),
+ ("p18b-convite", "Bônus · O abraço da paz", "A saudação da paz só acontece quando o padre convida. Se ele não convidar, a gente segue rezando.",
+  "SÓ QUANDO O <b>PADRE CONVIDA</b>", '<div class="car" style="top:57%">IGMR 154</div>' + cont(7).replace("ERROS: 7/7", "ERROS: 7/7 + BÔNUS"),
+  "O Padre atrás do altar, de braços abertos, convida para a paz; os dois esperam de pé, mãos juntas.", "Aproximação lenta do altar.", "Trilha leve.", "imagem", ""),
+ ("p19-paz", "Bônus · O abraço da paz", "E quando ele convidar: um cumprimento simples, para quem está perto.",
+  "PARA <b>QUEM ESTÁ PERTO</b>", '<div class="car" style="top:57%">IGMR 82</div>' + cont(7).replace("ERROS: 7/7", "ERROS: 7/7 + BÔNUS"),
+  "Cumprimento sóbrio com quem está do lado.", "Aperto de mão, aceno de cabeça.", "Trilha leve.", "imagem", ""),
  ("p22-consagracao", "O que não é detalhe", "Agora, o que não entra em lista. Na consagração, o pão e o vinho se tornam o Corpo e o Sangue de Cristo: Jesus inteiro, corpo, sangue, alma e divindade.",
   "CORPO · SANGUE · <b>ALMA · DIVINDADE</b>", '<div class="car" style="top:57%">CATECISMO 1374</div>',
   "O contador SOME. A hóstia elevada, luz dourada, todos de joelhos. As quatro palavras entram uma a uma. Sem piada.", "Aproximação lenta da hóstia.", "Trilha cai; sino da consagração; coro bem baixo.", "clipe", ""),
@@ -166,22 +173,30 @@ P = [
 def palavras(t):
     return len(re.sub(r"\([^)]*\)", "", t).split())
 
-total = sum(palavras(p[2]) for p in P)
-FALA, CAUDA = 112.0, 5.3
-t = 0.0
-tempos = []
+# Tempos reais: palavras da narração gravada (06/12, já tratada por voz_estudio.py), transcritas com tempo por palavra
+# (faster-whisper, roteiro/ep06-palavras-whisper.json) e divididas por 1,3 (a aceleração usada na série).
+import unicodedata
+FATOR, CAUDA = 1.3, 5.3
+def norm(x):
+    x = unicodedata.normalize("NFD", x.lower())
+    return re.sub(r"[^a-z0-9 ]", "", "".join(c for c in x if unicodedata.category(c) != "Mn"))
+W = json.loads((RAIZ / "roteiro/ep06-palavras-whisper.json").read_text(encoding="utf-8"))
+WN = [norm(w["p"]) for w in W]
+pos, inicios = 0, []
 for p in P:
-    d = palavras(p[2]) / total * FALA
-    if p[1] == "Bordão e logo":
-        d += CAUDA
-    tempos.append((t, d)); t += d
-DUR = t
+    alvo = norm(p[2]).split()[:4]
+    melhor = max(range(pos, len(W)), key=lambda i: (sum(1 for k, a in enumerate(alvo) if i + k < len(W) and WN[i + k] == a), -i))
+    inicios.append(0.0 if not inicios else W[melhor]["i"] / FATOR)
+    pos = melhor + 1
+fim_fala = W[-1]["f"] / FATOR
+tempos = [(a, (b if b is not None else fim_fala + CAUDA) - a) for a, b in zip(inicios, inicios[1:] + [None])]
+DUR = fim_fala + CAUDA
 
 def mmss(x):
     return f"{int(x // 60)}:{int(round(x % 60)):02d}"
 
 cores = {"Gancho": "#7A2E22", "1 · Em cima da hora": "#8A4B1E", "2 · A roupa": "#6B5418", "3 · O chiclete": "#7A2E5C", "4 · O Dono da casa": "#3E2A5C",
-         "5 · Banco não é sofá": "#1E4E6B", "6 · O celular": "#1E5A4E", "7 · A pressa": "#5C3A1A", "O que não é detalhe": "#2A2016", "Fechamento": "#1E6B3A", "Bordão e logo": "#5C3A1A"}
+         "5 · Banco não é sofá": "#1E4E6B", "6 · O celular": "#1E5A4E", "7 · A pressa": "#5C3A1A", "Bônus · O abraço da paz": "#7A5A1E", "O que não é detalhe": "#2A2016", "Fechamento": "#1E6B3A", "Bordão e logo": "#5C3A1A"}
 blocos = []
 for (img, bl, *_), (ini, d) in zip(P, tempos):
     if not blocos or blocos[-1][0] != bl:

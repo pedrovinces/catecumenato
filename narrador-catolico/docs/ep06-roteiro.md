@@ -1,4 +1,4 @@
-# Ep. 05 · A postura na Santa Missa · "Os 7 erros na missa" · roteiro de narração (RASCUNHO 3)
+# Ep. 05 · A postura na Santa Missa · "Os 7 erros na missa" · roteiro de narração (VERSÃO FINAL, gravada em 06/12)
 
 No repositório este episódio usa o código ep06; para o autor e no Drive ele é o Ep. 05 (o seguinte ao Natal).
 
@@ -61,71 +61,123 @@ Entram como conselho, sem citação: chegar cedo, a visita ao Santíssimo, sair 
 banco e os exemplos de roupa (o Catecismo pede traje que traduza respeito; não lista peças).
 
 ```
-ROTEIRO DE NARRAÇÃO · EP. 05 · "OS 7 ERROS NA MISSA"
-Ritmo natural, como nos episódios anteriores (depois eu acelero).
-[pausa] = respiro curto, meio segundo · [pausa longa] = um segundo · MAIÚSCULAS = ênfase
+ROTEIRO DE NARRAÇÃO · EP. 05 · "OS 7 ERROS NA MISSA" · VERSÃO FINAL (gravada pelo autor em 06/12)
+Texto enviado pelo autor; cada linha é uma respiração. MAIÚSCULAS = ênfase.
 
 [GANCHO]
 (tom: desafio, olhando para quem assiste)
-Tem SETE erros nesta missa. [pausa] Aposto que você comete pelo menos três. [pausa]
-(divertido) O Thiago e a Clara cometem os sete. [pausa] Conta comigo.
+Tem SETE erros nesta missa.
+Aposto que você comete pelo menos três.
+(divertido) O Thiago e a Clara cometem os sete.
+Conta comigo.
 
 [ERRO 1 · EM CIMA DA HORA]
 (tom: ágil)
-Um: chegar correndo, com o canto de entrada já no meio. [pausa]
-A missa começa ANTES da procissão: [pausa] chegue cedo, acalme o coração, faça uma oração. [pausa]
+Um: chegar correndo, com o canto de entrada já no meio.
+A missa começa ANTES da procissão:
+chegue cedo, acalme o coração, faça uma oração.
 (seco) Ninguém entra em entrevista de emprego derrapando.
 
 [ERRO 2 · A ROUPA]
 (tom: prático, sem bronca)
-Dois: roupa de praia. [pausa] Você se arruma para a faculdade e para o trabalho. [pausa]
-Na missa, não precisa ser chique nem caro: [pausa] precisa ser RESPEITOSO. [pausa]
-Ele: [pausa] sem bermuda de praia e sem regata. [pausa] Ela: [pausa] busto e costas cobertos, roupa modesta. [pausa]
+Dois: roupa de praia.
+Deus te ama de qualquer jeito,
+mas é questão de respeito.
+Você se arruma pra faculdade, pro trabalho…
+e pra casa do Senhor vai de qualquer jeito?
+Não precisa ser chique, muito menos caro:
+precisa ser RESPEITOSO.
+Ele:
+calça,
+nada de bermuda e regata.
+Ela:
+busto e costas cobertos, roupa modesta.
 O Catecismo pede que até o traje mostre respeito e alegria por esse encontro.
 
 [ERRO 3 · O CHICLETE]
 (tom: firme, leve)
-Três: o chiclete. [pausa] Quem vai comungar faz jejum: [pausa] uma hora antes, nada de comida nem bebida. [pausa] Água e remédio estão liberados. [pausa]
-(sorrindo) Uma hora. [pausa] Dá para aguentar.
+Três: o chiclete.
+Quem vai comungar faz jejum:
+uma hora antes, nada de comida nem bebida.
+Água e remédio estão liberados.
+(sorrindo) Uma hora.
+Dá para aguentar.
 
 [ERRO 4 · O DONO DA CASA]
 (tom: didático, caloroso)
-Quatro: entrar sem cumprimentar o Dono da casa. [pausa] No sacrário, Jesus está presente de verdade. [pausa]
-Diante dele, genuflexão: [pausa] joelho direito no chão. [pausa]
-Diante do altar, vênia: [pausa] uma inclinação profunda do corpo. [pausa]
-E antes de tomar o lugar, visite o Santíssimo: [pausa] gesto bonito, piedoso e muito recomendado.
+Quatro: entrar sem cumprimentar o Dono da casa.
+No sacrário, Jesus está presente de verdade.
+Diante dele, genuflexão:
+joelho direito no chão.
+Diante do altar, vênia:
+uma inclinação profunda do corpo.
+E antes de tomar o lugar, visite o Santíssimo:
+gesto bonito, piedoso e muito recomendado.
 
 [ERRO 5 · BANCO NÃO É SOFÁ]
 (tom: com humor)
-Cinco: tratar o banco como sofá. [pausa] Esparramado, pé no banco da frente, conversa paralela. [pausa]
-(sério) Igreja é lugar de silêncio, [pausa] porque o Sagrado está ali, diante de nós.
+Cinco: tratar o banco como sofá.
+Esparramado, pé no banco da frente, conversa paralela.
+(sério) Igreja é lugar de silêncio,
+porque o Sagrado está ali, diante de nós.
 
 [ERRO 6 · O CELULAR]
 (tom: sério, sem perder a leveza)
-Seis: celular na hora das leituras. [pausa] Ali é DEUS falando com você: [pausa]
-(devagar) "Nem só de pão vive o homem, mas de toda palavra que sai da boca de Deus." [pausa]
-(seco) A notificação espera. [pausa] No ofertório, também.
+Seis: celular na hora das leituras.
+Ali é DEUS falando com você:
+(devagar) "Nem só de pão vive o homem, mas de toda palavra que sai da boca de Deus."
+(seco) A notificação espera.
+No ofertório, também.
 
 [ERRO 7 · A PRESSA]
 (tom: ágil, divertido)
-Sete: a pressa. [pausa] Abraço da paz, quando o padre convidar, e para quem está perto. [pausa]
-Nada de vigiar o relógio. [pausa] E a bênção final não é tiro de largada: [pausa]
-(sorrindo) até porque o padre diz "o Senhor vos acompanhe", [pausa] e não "o Senhor vos alcance". [pausa]
+Sete: a pressa.
+A bênção final não é tiro de largada:
+(sorrindo) até porque o padre diz "o Senhor vos acompanhe",
+e não "o Senhor vos alcance".
 A gente deixa o lugar depois que o padre sai do altar.
+
+[ERRO BÔNUS · O ABRAÇO DA PAZ]
+(tom: divertido, depois didático)
+E um bônus,
+que pega muita gente:
+o abraço da paz.
+O padre já começou o "Cordeiro de Deus"
+e o povo sai se abraçando?
+(seco) Calma.
+A saudação da paz só acontece quando o padre convida.
+Se ele não convidar,
+a gente segue rezando.
+E quando ele convidar:
+um cumprimento simples,
+para quem está perto.
 
 [O QUE NÃO É DETALHE]
 (tom: reverente, mais lento, sem piada)
-Agora, o que não entra em lista. [pausa] Na consagração, o pão e o vinho se tornam o Corpo e o Sangue de Cristo: [pausa]
-Jesus inteiro, [pausa] corpo, sangue, alma e divindade. [pausa]
-De joelhos, [pausa] olhos no altar. [pausa] (firme) Todo respeito é pouco. [pausa]
-Na comunhão, primeiro a consciência: [pausa] quem está em pecado grave se confessa antes. [pausa]
-Na fila, recolhimento. [pausa] Uma reverência, [pausa] "Amém", [pausa] e comungue ali mesmo, diante do ministro. [pausa]
-(caloroso) De volta ao banco, silêncio e gratidão: [pausa] Jesus está em você.
+Agora, o que não entra em lista.
+Na consagração, o pão e o vinho se tornam o Corpo e o Sangue de Cristo:
+Jesus inteiro,
+corpo, sangue, alma e divindade.
+De joelhos,
+olhos no altar.
+(firme) Todo respeito é pouco.
+Na comunhão, primeiro a consciência:
+quem está em pecado grave se confessa antes.
+Na fila, recolhimento.
+Uma reverência,
+"Amém",
+e comungue ali mesmo, diante do ministro.
+(caloroso) De volta ao banco, silêncio e gratidão:
+Jesus está em você.
 
 [FECHAMENTO]
 (tom: conclusão, sorriso na voz)
-Sete erros, uma razão: [pausa] ELE está ali. [pausa] E o corpo também reza. [pausa longa]
-(sorrindo) E foi assim que eu aprendi. [pausa] E agora você também.
+Sete erros, uma razão:
+ELE está ali.
+E o corpo também reza.
+‖ respiro longo
+(sorrindo) E foi assim que eu aprendi.
+E agora você também.
 ```
 
-Tamanho: 396 palavras (ep. 2: 416; ep. 3 parte 1: 330; parte 2: 358).
+Tamanho: 450 palavras (ep. 2: 416; ep. 3 parte 1: 330; parte 2: 358).
