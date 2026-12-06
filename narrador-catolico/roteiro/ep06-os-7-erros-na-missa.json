@@ -77,6 +77,11 @@
           "arquivo": "record-scratch",
           "gatilho": "cometem os sete",
           "volume": -6
+        },
+        {
+          "arquivo": "foley-ep06-abertura",
+          "inicio": 0,
+          "volume": -4
         }
       ]
     },
@@ -120,6 +125,11 @@
           "arquivo": "whoosh",
           "gatilho": "derrapando",
           "volume": -6
+        },
+        {
+          "arquivo": "foley-ep06-erro1",
+          "inicio": 0,
+          "volume": -4
         }
       ]
     },
@@ -178,6 +188,11 @@
           "arquivo": "swish-cabide",
           "gatilho": "Ela",
           "volume": -8
+        },
+        {
+          "arquivo": "foley-ep06-erro2",
+          "inicio": 0,
+          "volume": -4
         }
       ]
     },
@@ -224,6 +239,11 @@
           "arquivo": "plim",
           "gatilho": "Dá para aguentar",
           "volume": -8
+        },
+        {
+          "arquivo": "foley-ep06-erro3",
+          "inicio": 0,
+          "volume": -4
         }
       ]
     },
@@ -286,6 +306,11 @@
           "arquivo": "rebobina",
           "gatilho": "Diante dele",
           "volume": -10
+        },
+        {
+          "arquivo": "foley-ep06-erro4",
+          "inicio": 0,
+          "volume": -4
         }
       ]
     },
@@ -330,6 +355,11 @@
           "arquivo": "cochichos",
           "gatilho": "conversa paralela",
           "volume": -14
+        },
+        {
+          "arquivo": "foley-ep06-erro5",
+          "inicio": 0,
+          "volume": -4
         }
       ]
     },
@@ -376,6 +406,11 @@
           "arquivo": "blip",
           "gatilho": "A notificação",
           "volume": -10
+        },
+        {
+          "arquivo": "foley-ep06-erro6",
+          "inicio": 0,
+          "volume": -4
         }
       ]
     },
@@ -423,6 +458,11 @@
           "arquivo": "rebobina",
           "gatilho": "A gente deixa",
           "volume": -10
+        },
+        {
+          "arquivo": "foley-ep06-erro7",
+          "inicio": 0,
+          "volume": -4
         }
       ]
     },
@@ -479,6 +519,11 @@
           "arquivo": "record-scratch",
           "gatilho": "Calma",
           "volume": -8
+        },
+        {
+          "arquivo": "foley-ep06-bonus",
+          "inicio": 0,
+          "volume": -4
         }
       ]
     },
@@ -556,6 +601,11 @@
           "arquivo": "coro",
           "gatilho": "Jesus inteiro",
           "volume": -16
+        },
+        {
+          "arquivo": "foley-ep06-detalhe",
+          "inicio": 0,
+          "volume": -4
         }
       ]
     },
@@ -607,6 +657,11 @@
           "volume": 0,
           "ancora": "fim",
           "deslocamento": 3
+        },
+        {
+          "arquivo": "foley-ep06-fecho",
+          "inicio": 0,
+          "volume": -4
         }
       ]
     }
