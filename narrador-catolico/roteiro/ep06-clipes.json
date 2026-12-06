@@ -1,0 +1,68 @@
+{
+ "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+ "estilo": "High-end 3D animated feature film. Smooth, natural, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
+ "negativo": "blur, distortion, low quality, morphing face, changing identity, extra fingers, deformed hands, flicker, text, subtitles, watermark, scene cut, camera shake, extra arms, extra limbs, third arm, duplicated hands, changing clothes",
+ "nota": "Ep. 05 (postura na missa), código ep06. Autor (06/12): Kling 3, só os 8 clipes principais; os outros planos do storyboard ficam como imagem com movimento. Duração de cada clipe: o tempo do plano na narração real (1,3x) mais uma pequena folga, total 53 s (até US$ 5,94; teto combinado US$ 6,50). Autor (06/12, depois): 'os 8 principais e mais uns 4': entram p02-relogio, p04-entrevista, p10-genuflexao e p15-celular (5 s cada). Total 73 s (US$ 8,18 a US$ 0,112/s; até US$ 10,22 no preço teto).",
+ "clipes": [
+  {
+   "id": "p01-gancho",
+   "duracao": 5,
+   "prompt": "The teenage boy in beach shorts, tank top and flip-flops and the young woman in a strappy top and denim shorts run down the church aisle toward the camera, in a hurry; the people in the pews turn their heads to look at them. Each person keeps two arms and two hands. Slow push-in."
+  },
+  {
+   "id": "p07-chiclete",
+   "duracao": 5,
+   "prompt": "The young woman in the green dress blows a big pink bubble of chewing gum that grows and then pops on her face; she freezes, embarrassed, and slowly peels the gum off her cheek with one hand. She keeps two arms and two hands. Static camera."
+  },
+  {
+   "id": "p13-esparramado",
+   "duracao": 5,
+   "prompt": "The teenage boy sprawls lazily on the church pew and stretches, his sneaker resting on the pew in front; the older woman in the front pew slowly turns her head and gives him a disapproving look. Each person keeps two arms and two hands. Static camera."
+  },
+  {
+   "id": "p18-paz-cedo",
+   "duracao": 6,
+   "prompt": "In the middle of Mass, the teenage boy stands up in the pew and opens his arms wide to hug people for the sign of peace too early; nobody hugs him back, the people around him look at him confused, and the priest in the background keeps praying with his hands joined. Each person keeps two arms and two hands. Static camera."
+  },
+  {
+   "id": "p20-largada",
+   "duracao": 10,
+   "prompt": "At the end of Mass, the priest behind the altar raises his right hand and blesses the people. In the aisle in the foreground, the teenage boy and the young woman crouch in a sprinter's starting position, ready to run out; then they glance at each other, embarrassed, and slowly stand up. Each person keeps two arms and two hands. Static camera."
+  },
+  {
+   "id": "p22-consagracao",
+   "duracao": 9,
+   "prompt": "At the consecration, the priest behind the altar slowly raises the white host with both hands; golden light glows softly behind it and the candle flames flicker. In the foreground the teenage boy and the young woman kneel in silence, seen from behind, completely still. Reverent and calm. The priest keeps two arms and two hands. Very slow push-in."
+  },
+  {
+   "id": "p24-comunhao",
+   "duracao": 5,
+   "prompt": "The young woman in the green dress bows her head reverently before the priest, who holds up the white host in front of her; she raises her eyes and answers calmly. Each person keeps two arms and two hands. Static camera."
+  },
+  {
+   "id": "p26-bordao",
+   "duracao": 8,
+   "prompt": "The teenage boy and the young woman stand side by side smiling at the camera; together they place one hand on their chest, then both point at the camera with that same hand and hold the pose, still, until the end. Each person keeps two arms and two hands. Static camera."
+  },
+  {
+   "id": "p02-relogio",
+   "duracao": 5,
+   "prompt": "The second hand of the wooden clock in the foreground ticks forward; behind it, the teenage boy in beach shorts and tank top and the young woman in a strappy top and denim shorts run in through the church door, late and startled. Each person keeps two arms and two hands. The clock numbers stay unchanged. Static camera."
+  },
+  {
+   "id": "p04-entrevista",
+   "duracao": 5,
+   "prompt": "Comic moment: the teenage boy in a suit skids into the job interview room on his shoes, papers flying from his hands into the air; the interviewer at the desk raises one eyebrow. Each person keeps two arms and two hands. Static camera."
+  },
+  {
+   "id": "p10-genuflexao",
+   "duracao": 5,
+   "prompt": "The teenage boy, kneeling on his RIGHT knee before the golden tabernacle, slowly stands up and makes the sign of the cross; his right knee is the one touching the floor, his left foot is forward. The red sanctuary lamp flickers. He keeps two arms and two hands. Static camera."
+  },
+  {
+   "id": "p15-celular",
+   "duracao": 5,
+   "prompt": "During the reading at Mass, the young woman in the pew scrolls her phone with her thumb, notifications popping up on the screen; the reader at the ambo in the background keeps reading. She keeps two arms and two hands. Static camera."
+  }
+ ]
+}

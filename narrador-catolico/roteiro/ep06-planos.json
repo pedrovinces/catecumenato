@@ -1,0 +1,192 @@
+{
+ "_comentario": "Planos do Ep. 05 (postura na missa, código ep06), sobre a narração final de 06/12. Clipes Kling 3: p01, p02, p04, p07, p10, p13, p15, p18, p20, p22, p24, p26; o resto é imagem com movimento.",
+ "planos": [
+  {
+   "id": "p01-gancho",
+   "cena": "abertura"
+  },
+  {
+   "id": "p02-relogio",
+   "cena": "erro1"
+  },
+  {
+   "id": "p03-cedo",
+   "cena": "erro1",
+   "palavra": "A missa começa",
+   "deslocamento": -3
+  },
+  {
+   "id": "p04-entrevista",
+   "cena": "erro1",
+   "palavra": "Ninguém entra",
+   "deslocamento": -3
+  },
+  {
+   "id": "p05-roupas",
+   "cena": "erro2"
+  },
+  {
+   "id": "p02-relogio",
+   "cena": "erro2",
+   "palavra": "Você se arruma",
+   "deslocamento": -3,
+   "chave": "p02-relogio-b",
+   "trecho": 1.5,
+   "camera": {
+    "de": {
+     "z": 1.0
+    },
+    "para": {
+     "z": 1.12,
+     "y": -60
+    }
+   }
+  },
+  {
+   "id": "p05-roupas",
+   "cena": "erro2",
+   "palavra": "Não precisa",
+   "deslocamento": -3,
+   "chave": "p05-roupas-b",
+   "camera": {
+    "de": {
+     "z": 1.05
+    },
+    "para": {
+     "z": 1.15
+    }
+   }
+  },
+  {
+   "id": "p06-espelho",
+   "cena": "erro2",
+   "palavra": "O Catecismo pede",
+   "deslocamento": -3
+  },
+  {
+   "id": "p07-chiclete",
+   "cena": "erro3"
+  },
+  {
+   "id": "p08-jejum",
+   "cena": "erro3",
+   "palavra": "Quem vai comungar",
+   "deslocamento": -3
+  },
+  {
+   "id": "p09-direto",
+   "cena": "erro4"
+  },
+  {
+   "id": "p10-genuflexao",
+   "cena": "erro4",
+   "palavra": "Diante dele",
+   "deslocamento": -3
+  },
+  {
+   "id": "p11-venia",
+   "cena": "erro4",
+   "palavra": "Diante do altar",
+   "deslocamento": -3
+  },
+  {
+   "id": "p12-adoracao",
+   "cena": "erro4",
+   "palavra": "E antes de tomar",
+   "deslocamento": -3
+  },
+  {
+   "id": "p13-esparramado",
+   "cena": "erro5"
+  },
+  {
+   "id": "p14-sentado",
+   "cena": "erro5",
+   "palavra": "Igreja é lugar",
+   "deslocamento": -3
+  },
+  {
+   "id": "p15-celular",
+   "cena": "erro6"
+  },
+  {
+   "id": "p16-ambao",
+   "cena": "erro6",
+   "palavra": "Nem só de pão",
+   "deslocamento": -3
+  },
+  {
+   "id": "p17-ofertorio",
+   "cena": "erro6",
+   "palavra": "A notificação",
+   "deslocamento": -3
+  },
+  {
+   "id": "p20-largada",
+   "cena": "erro7"
+  },
+  {
+   "id": "p21-saida",
+   "cena": "erro7",
+   "palavra": "A gente deixa",
+   "deslocamento": -3
+  },
+  {
+   "id": "p18-paz-cedo",
+   "cena": "bonus"
+  },
+  {
+   "id": "p18b-convite",
+   "cena": "bonus",
+   "palavra": "A saudação",
+   "deslocamento": -3
+  },
+  {
+   "id": "p19-paz",
+   "cena": "bonus",
+   "palavra": "E quando ele",
+   "deslocamento": -3
+  },
+  {
+   "id": "p22-consagracao",
+   "cena": "detalhe"
+  },
+  {
+   "id": "p23-confissao",
+   "cena": "detalhe",
+   "palavra": "Na comunhão",
+   "deslocamento": -3
+  },
+  {
+   "id": "p24-comunhao",
+   "cena": "detalhe",
+   "palavra": "Na fila",
+   "deslocamento": -3
+  },
+  {
+   "id": "p25-gracas",
+   "cena": "detalhe",
+   "palavra": "De volta ao banco",
+   "deslocamento": -3
+  },
+  {
+   "id": "p12-adoracao",
+   "cena": "fecho",
+   "chave": "p12-adoracao-b",
+   "camera": {
+    "de": {
+     "z": 1.0
+    },
+    "para": {
+     "z": 1.15
+    }
+   }
+  },
+  {
+   "id": "p26-bordao",
+   "cena": "fecho",
+   "palavra": "E foi assim",
+   "deslocamento": -3
+  }
+ ]
+}

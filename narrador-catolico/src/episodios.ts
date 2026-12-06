@@ -17,6 +17,9 @@ import cor04 from "../roteiro/ep04-cor.json";
 import roteiro05 from "../roteiro/ep05-o-motivo-de-tudo-isso.json";
 import tempos05 from "../roteiro/ep05-timestamps.json";
 import planos05 from "../roteiro/ep05-planos.json";
+import roteiro06 from "../roteiro/ep06-os-7-erros-na-missa.json";
+import tempos06 from "../roteiro/ep06-timestamps.json";
+import planos06 from "../roteiro/ep06-planos.json";
 
 export const EPISODIOS: Record<string, { roteiro: unknown; tempos: unknown; planos?: unknown; cor?: unknown }> = {
   ep01: { roteiro: roteiro01, tempos: tempos01, planos: planos01 },
@@ -24,4 +27,5 @@ export const EPISODIOS: Record<string, { roteiro: unknown; tempos: unknown; plan
   ep03: { roteiro: roteiro03, tempos: tempos03, planos: planos03, cor: cor03 },
   ep04: { roteiro: roteiro04, tempos: tempos04, planos: planos04, cor: cor04 },
   ep05: { roteiro: roteiro05, tempos: tempos05, planos: planos05 },
+  ep06: { roteiro: roteiro06, tempos: tempos06, planos: planos06 },
 };

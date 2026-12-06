@@ -1,0 +1,617 @@
+{
+  "episodio": 5,
+  "codigo": "ep06",
+  "slug": "ep06-os-7-erros-na-missa",
+  "titulo": "Os 7 erros na missa",
+  "handle": "@narradorcatolico",
+  "capa": {
+    "titulo": "Os 7 erros na missa",
+    "episodio": "05",
+    "imagem": "p01-gancho",
+    "enquadre": {
+      "escala": 1.06,
+      "x": 0,
+      "y": 120
+    },
+    "cores": []
+  },
+  "audio": {
+    "narracao": "audio/ep06/narracao-1.3x.wav",
+    "original": "audio/ep06/narracao.wav",
+    "trilha": "audio/ep06/fundo.wav",
+    "voz": "estudio",
+    "guia": "audio/ep06/narracao-guia.wav"
+  },
+  "legenda": {
+    "destaque": "exata",
+    "minPalavras": 2,
+    "maxPalavras": 4
+  },
+  "glossario": [
+    "Thiago",
+    "Clara",
+    "sacrário",
+    "genuflexão",
+    "vênia",
+    "Santíssimo",
+    "ofertório",
+    "consagração",
+    "IGMR"
+  ],
+  "pronuncia": {},
+  "cenas": [
+    {
+      "id": "abertura",
+      "cor": "sepia",
+      "cauda": 0.5,
+      "selo": {
+        "cor": "EP. 05",
+        "tempo": ""
+      },
+      "locucao": "Tem SETE erros nesta missa. [pausa] Aposto que você comete pelo menos três. [pausa] O Thiago e a Clara cometem os sete. [pausa] Conta comigo.",
+      "gatilhos": [
+        {
+          "palavra": "cometem os sete",
+          "evento": "congela",
+          "duracao": 1.3
+        }
+      ],
+      "textos": [
+        {
+          "conteudo": "OS {7 ERROS}\nNA MISSA",
+          "entrada": "pop",
+          "inicio": 0.3,
+          "ate": "Conta comigo",
+          "posicao": "titulo",
+          "y": 1000
+        }
+      ],
+      "sfx": [
+        {
+          "arquivo": "blip",
+          "gatilho": "Tem SETE",
+          "volume": -8
+        },
+        {
+          "arquivo": "record-scratch",
+          "gatilho": "cometem os sete",
+          "volume": -6
+        }
+      ]
+    },
+    {
+      "id": "erro1",
+      "cor": "sepia",
+      "cauda": 0.5,
+      "selo": {
+        "cor": "1 · EM CIMA DA HORA",
+        "tempo": ""
+      },
+      "locucao": "Um: chegar correndo, com o canto de entrada já no meio. [pausa] A missa começa ANTES da procissão: [pausa] chegue cedo, acalme o coração, faça uma oração. [pausa] Ninguém entra em entrevista de emprego derrapando.",
+      "gatilhos": [
+        {
+          "palavra": "Um",
+          "evento": "conta"
+        }
+      ],
+      "textos": [
+        {
+          "conteudo": "CHEGUE {CEDO}",
+          "entrada": "pop",
+          "palavra": "chegue cedo",
+          "ate": "Ninguém",
+          "posicao": "titulo",
+          "y": 1040
+        }
+      ],
+      "sfx": [
+        {
+          "arquivo": "moeda-jogo",
+          "gatilho": "Um",
+          "volume": -6
+        },
+        {
+          "arquivo": "rebobina",
+          "gatilho": "A missa começa",
+          "volume": -8
+        },
+        {
+          "arquivo": "whoosh",
+          "gatilho": "derrapando",
+          "volume": -6
+        }
+      ]
+    },
+    {
+      "id": "erro2",
+      "cor": "sepia",
+      "cauda": 0.5,
+      "selo": {
+        "cor": "2 · A ROUPA",
+        "tempo": ""
+      },
+      "locucao": "Dois: roupa de praia. [pausa] Deus te ama de qualquer jeito, [pausa] mas é questão de respeito. [pausa] Você se arruma pra faculdade, pro trabalho… [pausa] e pra casa do Senhor vai de qualquer jeito? [pausa] Não precisa ser chique, muito menos caro: [pausa] precisa ser RESPEITOSO. [pausa] Ele: [pausa] calça, [pausa] nada de bermuda e regata. [pausa] Ela: [pausa] busto e costas cobertos, roupa modesta. [pausa] O Catecismo pede que até o traje mostre respeito e alegria por esse encontro.",
+      "gatilhos": [
+        {
+          "palavra": "Dois",
+          "evento": "conta"
+        }
+      ],
+      "textos": [
+        {
+          "conteudo": "NÃO PRECISA SER CHIQUE\n{PRECISA SER RESPEITOSO}",
+          "entrada": "pop",
+          "palavra": "Não precisa ser chique",
+          "ate": "Ele",
+          "posicao": "titulo",
+          "y": 1040
+        },
+        {
+          "conteudo": "BUSTO E COSTAS {COBERTOS}",
+          "entrada": "pop",
+          "palavra": "busto e costas",
+          "ate": "O Catecismo",
+          "posicao": "titulo",
+          "y": 1040
+        },
+        {
+          "conteudo": "CATECISMO 1387",
+          "entrada": "carimbo",
+          "palavra": "O Catecismo pede",
+          "posicao": "carimbo",
+          "y": 1480
+        }
+      ],
+      "sfx": [
+        {
+          "arquivo": "moeda-jogo",
+          "gatilho": "Dois",
+          "volume": -6
+        },
+        {
+          "arquivo": "swish-cabide",
+          "gatilho": "Ele",
+          "volume": -8
+        },
+        {
+          "arquivo": "swish-cabide",
+          "gatilho": "Ela",
+          "volume": -8
+        }
+      ]
+    },
+    {
+      "id": "erro3",
+      "cor": "sepia",
+      "cauda": 0.5,
+      "selo": {
+        "cor": "3 · O CHICLETE",
+        "tempo": ""
+      },
+      "locucao": "Três: o chiclete. [pausa] Quem vai comungar faz jejum: [pausa] uma hora antes, nada de comida nem bebida. [pausa] Água e remédio estão liberados. [pausa] Uma hora. [pausa] Dá para aguentar.",
+      "gatilhos": [
+        {
+          "palavra": "Três",
+          "evento": "conta"
+        }
+      ],
+      "textos": [
+        {
+          "conteudo": "{UMA HORA} ANTES",
+          "entrada": "pop",
+          "palavra": "uma hora antes",
+          "ate": "Água",
+          "posicao": "titulo",
+          "y": 1040
+        },
+        {
+          "conteudo": "CÂN. 919",
+          "entrada": "carimbo",
+          "palavra": "Quem vai comungar",
+          "ate": "Uma hora",
+          "posicao": "carimbo",
+          "y": 1480
+        }
+      ],
+      "sfx": [
+        {
+          "arquivo": "moeda-jogo",
+          "gatilho": "Três",
+          "volume": -6
+        },
+        {
+          "arquivo": "plim",
+          "gatilho": "Dá para aguentar",
+          "volume": -8
+        }
+      ]
+    },
+    {
+      "id": "erro4",
+      "cor": "sepia",
+      "cauda": 0.5,
+      "selo": {
+        "cor": "4 · O DONO DA CASA",
+        "tempo": ""
+      },
+      "locucao": "Quatro: entrar sem cumprimentar o Dono da casa. [pausa] No sacrário, Jesus está presente de verdade. [pausa] Diante dele, genuflexão: [pausa] joelho direito no chão. [pausa] Diante do altar, vênia: [pausa] uma inclinação profunda do corpo. [pausa] E antes de tomar o lugar, visite o Santíssimo: [pausa] gesto bonito, piedoso e muito recomendado.",
+      "gatilhos": [
+        {
+          "palavra": "Quatro",
+          "evento": "conta"
+        }
+      ],
+      "textos": [
+        {
+          "conteudo": "{GENUFLEXÃO}",
+          "entrada": "pop",
+          "palavra": "genuflexão",
+          "ate": "Diante do altar",
+          "posicao": "titulo",
+          "y": 1040
+        },
+        {
+          "conteudo": "IGMR 274",
+          "entrada": "carimbo",
+          "palavra": "joelho direito",
+          "ate": "Diante do altar",
+          "posicao": "carimbo",
+          "y": 1480
+        },
+        {
+          "conteudo": "{VÊNIA}",
+          "entrada": "pop",
+          "palavra": "vênia",
+          "ate": "E antes",
+          "posicao": "titulo",
+          "y": 1040
+        },
+        {
+          "conteudo": "IGMR 275",
+          "entrada": "carimbo",
+          "palavra": "uma inclinação",
+          "ate": "E antes",
+          "posicao": "carimbo",
+          "y": 1480
+        }
+      ],
+      "sfx": [
+        {
+          "arquivo": "moeda-jogo",
+          "gatilho": "Quatro",
+          "volume": -6
+        },
+        {
+          "arquivo": "rebobina",
+          "gatilho": "Diante dele",
+          "volume": -10
+        }
+      ]
+    },
+    {
+      "id": "erro5",
+      "cor": "sepia",
+      "cauda": 0.5,
+      "selo": {
+        "cor": "5 · BANCO NÃO É SOFÁ",
+        "tempo": ""
+      },
+      "locucao": "Cinco: tratar o banco como sofá. [pausa] Esparramado, pé no banco da frente, conversa paralela. [pausa] Igreja é lugar de silêncio, [pausa] porque o Sagrado está ali, diante de nós.",
+      "gatilhos": [
+        {
+          "palavra": "Cinco",
+          "evento": "conta"
+        }
+      ],
+      "textos": [
+        {
+          "conteudo": "LUGAR DE {SILÊNCIO}",
+          "entrada": "pop",
+          "palavra": "lugar de silêncio",
+          "posicao": "titulo",
+          "y": 1040
+        },
+        {
+          "conteudo": "IGMR 45",
+          "entrada": "carimbo",
+          "palavra": "porque o Sagrado",
+          "posicao": "carimbo",
+          "y": 1480
+        }
+      ],
+      "sfx": [
+        {
+          "arquivo": "moeda-jogo",
+          "gatilho": "Cinco",
+          "volume": -6
+        },
+        {
+          "arquivo": "cochichos",
+          "gatilho": "conversa paralela",
+          "volume": -14
+        }
+      ]
+    },
+    {
+      "id": "erro6",
+      "cor": "sepia",
+      "cauda": 0.5,
+      "selo": {
+        "cor": "6 · O CELULAR",
+        "tempo": ""
+      },
+      "locucao": "Seis: celular na hora das leituras. [pausa] Ali é DEUS falando com você: [pausa] \"Nem só de pão vive o homem, mas de toda palavra que sai da boca de Deus.\" [pausa] A notificação espera. [pausa] No ofertório, também.",
+      "gatilhos": [
+        {
+          "palavra": "Seis",
+          "evento": "conta"
+        }
+      ],
+      "textos": [
+        {
+          "conteudo": "NEM SÓ DE PÃO\n{VIVE O HOMEM}",
+          "entrada": "pop",
+          "palavra": "Nem só de pão",
+          "ate": "A notificação",
+          "posicao": "titulo",
+          "y": 1040
+        },
+        {
+          "conteudo": "MT 4,4",
+          "entrada": "carimbo",
+          "palavra": "mas de toda palavra",
+          "ate": "A notificação",
+          "posicao": "carimbo",
+          "y": 1480
+        }
+      ],
+      "sfx": [
+        {
+          "arquivo": "moeda-jogo",
+          "gatilho": "Seis",
+          "volume": -6
+        },
+        {
+          "arquivo": "blip",
+          "gatilho": "A notificação",
+          "volume": -10
+        }
+      ]
+    },
+    {
+      "id": "erro7",
+      "cor": "sepia",
+      "cauda": 0.5,
+      "selo": {
+        "cor": "7 · A PRESSA",
+        "tempo": ""
+      },
+      "locucao": "Sete: a pressa. [pausa] A bênção final não é tiro de largada: [pausa] até porque o padre diz \"o Senhor vos acompanhe\", [pausa] e não \"o Senhor vos alcance\". [pausa] A gente deixa o lugar depois que o padre sai do altar.",
+      "gatilhos": [
+        {
+          "palavra": "Sete",
+          "evento": "conta"
+        },
+        {
+          "palavra": "A bênção final",
+          "evento": "balao"
+        }
+      ],
+      "textos": [
+        {
+          "conteudo": "NÃO É {TIRO DE LARGADA}",
+          "entrada": "pop",
+          "palavra": "tiro de largada",
+          "ate": "até porque",
+          "posicao": "titulo",
+          "y": 1040
+        }
+      ],
+      "sfx": [
+        {
+          "arquivo": "moeda-jogo",
+          "gatilho": "Sete",
+          "volume": -6
+        },
+        {
+          "arquivo": "claque-curta",
+          "gatilho": "vos alcance",
+          "volume": -10
+        },
+        {
+          "arquivo": "rebobina",
+          "gatilho": "A gente deixa",
+          "volume": -10
+        }
+      ]
+    },
+    {
+      "id": "bonus",
+      "cor": "sepia",
+      "cauda": 0.5,
+      "selo": {
+        "cor": "BÔNUS · O ABRAÇO DA PAZ",
+        "tempo": ""
+      },
+      "locucao": "E um bônus, [pausa] que pega muita gente: [pausa] o abraço da paz. [pausa] O padre já começou o \"Cordeiro de Deus\" [pausa] e o povo sai se abraçando? [pausa] Calma. [pausa] A saudação da paz só acontece quando o padre convida. [pausa] Se ele não convidar, [pausa] a gente segue rezando. [pausa] E quando ele convidar: [pausa] um cumprimento simples, [pausa] para quem está perto.",
+      "gatilhos": [
+        {
+          "palavra": "E um bônus",
+          "evento": "bonus"
+        },
+        {
+          "palavra": "Calma",
+          "evento": "calma"
+        }
+      ],
+      "textos": [
+        {
+          "conteudo": "IGMR 154",
+          "entrada": "carimbo",
+          "palavra": "quando o padre convida",
+          "ate": "E quando",
+          "posicao": "carimbo",
+          "y": 1480
+        },
+        {
+          "conteudo": "PARA QUEM {ESTÁ PERTO}",
+          "entrada": "pop",
+          "palavra": "para quem está perto",
+          "posicao": "titulo",
+          "y": 1040
+        },
+        {
+          "conteudo": "IGMR 82",
+          "entrada": "carimbo",
+          "palavra": "um cumprimento simples",
+          "posicao": "carimbo",
+          "y": 1480
+        }
+      ],
+      "sfx": [
+        {
+          "arquivo": "fanfarra-desafinada",
+          "gatilho": "E um bônus",
+          "volume": -12
+        },
+        {
+          "arquivo": "record-scratch",
+          "gatilho": "Calma",
+          "volume": -8
+        }
+      ]
+    },
+    {
+      "id": "detalhe",
+      "cor": "sepia",
+      "cauda": 0.5,
+      "selo": {
+        "cor": "O QUE NÃO É DETALHE",
+        "tempo": ""
+      },
+      "locucao": "Agora, o que não entra em lista. [pausa] Na consagração, o pão e o vinho se tornam o Corpo e o Sangue de Cristo: [pausa] Jesus inteiro, [pausa] corpo, sangue, alma e divindade. [pausa] De joelhos, [pausa] olhos no altar. [pausa] Todo respeito é pouco. [pausa] Na comunhão, primeiro a consciência: [pausa] quem está em pecado grave se confessa antes. [pausa] Na fila, recolhimento. [pausa] Uma reverência, [pausa] \"Amém\", [pausa] e comungue ali mesmo, diante do ministro. [pausa] De volta ao banco, silêncio e gratidão: [pausa] Jesus está em você.",
+      "gatilhos": [
+        {
+          "palavra": "Amém",
+          "evento": "amem"
+        }
+      ],
+      "textos": [
+        {
+          "conteudo": "CORPO · SANGUE\n{ALMA · DIVINDADE}",
+          "entrada": "pop",
+          "palavra": "corpo, sangue",
+          "ate": "De joelhos",
+          "posicao": "titulo",
+          "y": 1040
+        },
+        {
+          "conteudo": "CATECISMO 1374",
+          "entrada": "carimbo",
+          "palavra": "Jesus inteiro",
+          "ate": "De joelhos",
+          "posicao": "carimbo",
+          "y": 1480
+        },
+        {
+          "conteudo": "TODO RESPEITO {É POUCO}",
+          "entrada": "pop",
+          "palavra": "Todo respeito",
+          "ate": "Na comunhão",
+          "posicao": "titulo",
+          "y": 1040
+        },
+        {
+          "conteudo": "CATECISMO 1385",
+          "entrada": "carimbo",
+          "palavra": "quem está em pecado",
+          "ate": "Na fila",
+          "posicao": "carimbo",
+          "y": 1480
+        },
+        {
+          "conteudo": "IGMR 160 · 161",
+          "entrada": "carimbo",
+          "palavra": "Uma reverência",
+          "ate": "De volta",
+          "posicao": "carimbo",
+          "y": 1480
+        },
+        {
+          "conteudo": "JESUS {ESTÁ EM VOCÊ}",
+          "entrada": "pop",
+          "palavra": "Jesus está em você",
+          "posicao": "titulo",
+          "y": 1040
+        }
+      ],
+      "sfx": [
+        {
+          "arquivo": "sino",
+          "gatilho": "Na consagração",
+          "volume": -6
+        },
+        {
+          "arquivo": "coro",
+          "gatilho": "Jesus inteiro",
+          "volume": -16
+        }
+      ]
+    },
+    {
+      "id": "fecho",
+      "cor": "sepia",
+      "cauda": 5.3,
+      "locucao": "Sete erros, uma razão: [pausa] ELE está ali. [pausa] E o corpo também reza. [pausa longa] E foi assim que eu aprendi. [pausa] E agora você também.",
+      "gatilhos": [
+        {
+          "palavra": "Sete erros",
+          "evento": "corrigidos"
+        },
+        {
+          "palavra": "E agora",
+          "evento": "congela",
+          "duracao": 7.5,
+          "semLimite": true,
+          "deslocamento": 10
+        }
+      ],
+      "textos": [
+        {
+          "conteudo": "SETE ERROS,\n{UMA RAZÃO}",
+          "entrada": "pop",
+          "palavra": "Sete erros",
+          "ate": "E foi assim",
+          "posicao": "titulo",
+          "y": 1040
+        },
+        {
+          "conteudo": "SIGA @narradorcatolico",
+          "entrada": "pop",
+          "palavra": "E agora você também",
+          "ancora": "fim",
+          "deslocamento": 3,
+          "posicao": "assinatura"
+        }
+      ],
+      "sfx": [
+        {
+          "arquivo": "sino",
+          "gatilho": "Sete erros",
+          "volume": -4
+        },
+        {
+          "arquivo": "vinheta-amen-realce",
+          "gatilho": "E agora você também",
+          "volume": 0,
+          "ancora": "fim",
+          "deslocamento": 3
+        }
+      ]
+    }
+  ],
+  "notas": [
+    "Narração final gravada pelo autor em 06/12, só com o tratamento local (voz_estudio.py, pausa máx. 0,5 s); o autor dispensou o Chatterbox neste episódio.",
+    "Clipes: 12 no Kling 3 (autor, 06/12: os 8 principais e mais 4); os outros planos são imagens com movimento."
+  ]
+}

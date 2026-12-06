@@ -15,6 +15,7 @@ import { ChatGrupo, GraficosEp02 } from "./GraficosEp02";
 import { GraficosEp03 } from "./GraficosEp03";
 import { AnexoEp04, GraficosEp04 } from "./GraficosEp04";
 import { GraficosEp05 } from "./GraficosEp05";
+import { GraficosEp06 } from "./GraficosEp06";
 
 const CREME = "#F6EBD3";
 const OURO = "#EBCB86";
@@ -414,6 +415,7 @@ export const Sobreposicoes: React.FC<{ planos: PlanoQ[]; janelas: Janela[]; codi
       {codigo === "ep03" && <GraficosEp03 />}
       {codigo === "ep04" && <GraficosEp04 />}
       {codigo === "ep05" && <GraficosEp05 />}
+      {codigo === "ep06" && <GraficosEp06 />}
       {cena.textos.map((t, i) => (
         <TextoFilme key={i} t={t} f={f} cor={cena.cor} temSelo={temSelo} vinhetaExterna={vinhetaExterna} />
       ))}
