@@ -164,13 +164,6 @@
           "ate": "O Catecismo",
           "posicao": "titulo",
           "y": 1040
-        },
-        {
-          "conteudo": "CATECISMO 1387",
-          "entrada": "carimbo",
-          "palavra": "O Catecismo pede",
-          "posicao": "carimbo",
-          "y": 930
         }
       ],
       "sfx": [
@@ -219,14 +212,6 @@
           "ate": "Água",
           "posicao": "titulo",
           "y": 1040
-        },
-        {
-          "conteudo": "CÂN. 919",
-          "entrada": "carimbo",
-          "palavra": "Quem vai comungar",
-          "ate": "Uma hora",
-          "posicao": "carimbo",
-          "y": 930
         }
       ],
       "sfx": [
@@ -272,28 +257,12 @@
           "y": 1040
         },
         {
-          "conteudo": "IGMR 274",
-          "entrada": "carimbo",
-          "palavra": "joelho direito",
-          "ate": "Diante do altar",
-          "posicao": "carimbo",
-          "y": 930
-        },
-        {
           "conteudo": "{VÊNIA}",
           "entrada": "pop",
           "palavra": "vênia",
           "ate": "E antes",
           "posicao": "titulo",
           "y": 1040
-        },
-        {
-          "conteudo": "IGMR 275",
-          "entrada": "carimbo",
-          "palavra": "uma inclinação",
-          "ate": "E antes",
-          "posicao": "carimbo",
-          "y": 930
         }
       ],
       "sfx": [
@@ -336,13 +305,6 @@
           "palavra": "lugar de silêncio",
           "posicao": "titulo",
           "y": 1040
-        },
-        {
-          "conteudo": "IGMR 45",
-          "entrada": "carimbo",
-          "palavra": "porque o Sagrado",
-          "posicao": "carimbo",
-          "y": 930
         }
       ],
       "sfx": [
@@ -386,14 +348,6 @@
           "ate": "A notificação",
           "posicao": "titulo",
           "y": 1040
-        },
-        {
-          "conteudo": "MT 4,4",
-          "entrada": "carimbo",
-          "palavra": "mas de toda palavra",
-          "ate": "A notificação",
-          "posicao": "carimbo",
-          "y": 930
         }
       ],
       "sfx": [
@@ -487,26 +441,11 @@
       ],
       "textos": [
         {
-          "conteudo": "IGMR 154",
-          "entrada": "carimbo",
-          "palavra": "quando o padre convida",
-          "ate": "E quando",
-          "posicao": "carimbo",
-          "y": 930
-        },
-        {
           "conteudo": "PARA QUEM {ESTÁ PERTO}",
           "entrada": "pop",
           "palavra": "para quem está perto",
           "posicao": "titulo",
           "y": 1040
-        },
-        {
-          "conteudo": "IGMR 82",
-          "entrada": "carimbo",
-          "palavra": "um cumprimento simples",
-          "posicao": "carimbo",
-          "y": 930
         }
       ],
       "sfx": [
@@ -552,36 +491,12 @@
           "y": 1040
         },
         {
-          "conteudo": "CATECISMO 1374",
-          "entrada": "carimbo",
-          "palavra": "Jesus inteiro",
-          "ate": "De joelhos",
-          "posicao": "carimbo",
-          "y": 930
-        },
-        {
           "conteudo": "TODO RESPEITO {É POUCO}",
           "entrada": "pop",
           "palavra": "Todo respeito",
           "ate": "Na comunhão",
           "posicao": "titulo",
           "y": 1040
-        },
-        {
-          "conteudo": "CATECISMO 1385",
-          "entrada": "carimbo",
-          "palavra": "quem está em pecado",
-          "ate": "Na fila",
-          "posicao": "carimbo",
-          "y": 930
-        },
-        {
-          "conteudo": "IGMR 160 · 161",
-          "entrada": "carimbo",
-          "palavra": "Uma reverência",
-          "ate": "De volta",
-          "posicao": "carimbo",
-          "y": 930
         },
         {
           "conteudo": "JESUS {ESTÁ EM VOCÊ}",
