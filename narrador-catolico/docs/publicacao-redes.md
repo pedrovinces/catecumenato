@@ -42,9 +42,9 @@ pelo navegador em que ele entra com a própria conta (caminho escolhido: "1").
 - Ordem dos vídeos: A DEFINIR (sugestão: Ep. 02, Ep. 03 parte 1, Ep. 03 parte 2).
 - Ep. 04 (Natal): NÃO PUBLICAR (autor, 02/12: "o ep 4 ainda não deve subir"). Fica fora da agenda até o autor liberar
   por escrito no chat.
-- YouTube, público "feito para crianças": A DEFINIR (sugestão: não).
+- YouTube, público "feito para crianças": NÃO (autor, 06/12).
 - Rótulo de conteúdo feito com IA (imagens e animação por IA; narração recriada pelo Chatterbox com a voz do próprio
-  autor, dizendo o texto que ele gravou): A DEFINIR (sugestão: marcar no Instagram e no TikTok; no YouTube a
+  autor, dizendo o texto que ele gravou): NENHUM, em nenhuma rede (autor, 06/12). Antes: A DEFINIR (sugestão: marcar no Instagram e no TikTok; no YouTube a
   declaração é pedida para conteúdo realista que engane, o que não é o caso de animação, mas a decisão é do autor).
 - Pendência antes da primeira publicação: conferir os termos de uso da trilha feita no ElevenLabs (CLAUDE.md, seção
   "Trilha por cena e sonoplastia por IA").
@@ -54,7 +54,7 @@ pelo navegador em que ele entra com a própria conta (caminho escolhido: "1").
 | Ordem | Episódio | Duração | Data e hora | YouTube | Instagram | TikTok |
 |---|---|---|---|---|---|---|
 | 1 | Ep. 02 · O papa nunca erra? | 2:09 | A DEFINIR | pendente | pendente | pendente |
-| 2 | Ep. 03 (Parte 1) · A culpa é da serpente? | 1:48 | A DEFINIR | pendente | pendente | pendente |
+| 2 | Ep. 03 (Parte 1) · A culpa é da serpente? | 1:48 | 06/12, 13h (YouTube e TikTok; pedido do autor) | pendente | pendente | pendente |
 | 3 | Ep. 03 (Parte 2) · Como se confessar (sem dar branco) | 1:57 | A DEFINIR | pendente | pendente | pendente |
 | 4 | Ep. 04 · Natal · O motivo de tudo isso | a sair (≤ 3:00) | NÃO PUBLICAR | bloqueado | bloqueado | bloqueado |
 
@@ -93,3 +93,10 @@ Shorts no YouTube: até 3 minutos. O Ep. 04 com a voz-guia deu 3:04; com a narra
   (id 1kj8sp6kT_-o0glhNFa8yZlvl80lyYyYQ) depois da aprovação.
 - Título no YouTube: Por que o Verbo se fez carne? O motivo do Natal #Shorts
 - Legenda: docs/ep05-legenda-instagram.md (vai para o Drive com o vídeo).
+
+## Publicação por API (pedido do autor em 06/12: "acesse por api")
+
+Conferido em 06/12: YouTube Data API (videos.insert) deixa PRIVADO, sem recurso, todo vídeo enviado por projeto de API
+não auditado (criado depois de 28/07/2020) até o projeto passar pela auditoria do YouTube; a Content Posting API do
+TikTok, sem auditoria, só publica como privado (SELF_ONLY) e não tem agendamento. Os dois exigem app de desenvolvedor
+aprovado; a auditoria leva dias ou semanas. Até lá, agendar pelo navegador (este guia) ou o autor agenda nos apps.
