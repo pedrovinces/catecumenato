@@ -2,7 +2,7 @@
  "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
  "estilo": "High-end 3D animated feature film. Smooth, natural, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
  "negativo": "blur, distortion, low quality, morphing face, changing identity, extra fingers, deformed hands, flicker, text, subtitles, watermark, scene cut, camera shake, extra arms, extra limbs, third arm, duplicated hands, changing clothes",
- "nota": "Ep. 05 (postura na missa), código ep06. Autor (06/12): Kling 3, só os 8 clipes principais; os outros planos do storyboard ficam como imagem com movimento. Duração de cada clipe: o tempo do plano na narração real (1,3x) mais uma pequena folga, total 53 s (até US$ 5,94; teto combinado US$ 6,50). Autor (06/12, depois): 'os 8 principais e mais uns 4': entram p02-relogio, p04-entrevista, p10-genuflexao e p15-celular (5 s cada). Total 73 s (US$ 8,18 a US$ 0,112/s; até US$ 10,22 no preço teto). Autor (06/12): p18-paz-cedo refeito (imagem nova do Canva: assembleia virada para o altar, sem padre); clipe novo autorizado (6 s).",
+ "nota": "Ep. 05 (postura na missa), código ep06. Autor (06/12): Kling 3, só os 8 clipes principais; os outros planos do storyboard ficam como imagem com movimento. Duração de cada clipe: o tempo do plano na narração real (1,3x) mais uma pequena folga, total 53 s (até US$ 5,94; teto combinado US$ 6,50). Autor (06/12, depois): 'os 8 principais e mais uns 4': entram p02-relogio, p04-entrevista, p10-genuflexao e p15-celular (5 s cada). Total 73 s (US$ 8,18 a US$ 0,112/s; até US$ 10,22 no preço teto). Autor (06/12): p18-paz-cedo refeito (imagem nova do Canva: assembleia virada para o altar, sem padre); clipe novo autorizado (6 s). Autor (06/12): clipes novos da genuflexão (p10-genuflexao-v2, a partir da foto espelhada, joelho direito) e da vênia (p11-venia), 5 s cada, US$ 1,12.",
  "clipes": [
   {
    "id": "p01-gancho",
@@ -55,14 +55,20 @@
    "prompt": "Comic moment: the teenage boy in a suit skids into the job interview room on his shoes, papers flying from his hands into the air; the interviewer at the desk raises one eyebrow. Each person keeps two arms and two hands. Static camera."
   },
   {
-   "id": "p10-genuflexao",
-   "duracao": 5,
-   "prompt": "The teenage boy, kneeling on his RIGHT knee before the golden tabernacle, slowly stands up and makes the sign of the cross; his right knee is the one touching the floor, his left foot is forward. The red sanctuary lamp flickers. He keeps two arms and two hands. Static camera."
-  },
-  {
    "id": "p15-celular",
    "duracao": 5,
    "prompt": "During the reading at Mass, the young woman in the pew scrolls her phone with her thumb, notifications popping up on the screen; the reader at the ambo in the background keeps reading. She keeps two arms and two hands. Static camera."
+  },
+  {
+   "id": "p10-genuflexao-v2",
+   "imagem": "p10-genuflexao-foto",
+   "duracao": 5,
+   "prompt": "Genuflection before the tabernacle: the teenage boy is kneeling on his RIGHT knee, which touches the floor; he stays there for a moment, reverent, head slightly bowed toward the golden tabernacle, then slowly rises and stands up straight, calm and respectful. His left foot stays forward on the floor while he kneels. The red sanctuary lamp flickers. He keeps two arms and two hands. Static camera."
+  },
+  {
+   "id": "p11-venia",
+   "duracao": 5,
+   "prompt": "The young woman in the green dress stands before the altar and makes a deep, slow bow from the waist (a profound bow of the body), holds it for a moment with her hands joined, then slowly straightens up, calm and reverent. She keeps two arms and two hands. Static camera."
   }
  ]
 }

@@ -118,5 +118,25 @@
     "url": "https://v3b.fal.media/files/b/0ab55bdb/nhbK0lYo7JTZh03WzLRAz_GGxI3Ore.mp4",
     "arquivo": "assets/video/ep06/p15-celular.mp4",
     "concluido": "2026-12-06 17:10:01"
+  },
+  "p10-genuflexao-v2": {
+    "request_id": "01a24db1-0eda-7be1-8dea-c6080f73dc7c",
+    "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+    "duracao": 5,
+    "prompt": "Genuflection before the tabernacle: the teenage boy is kneeling on his RIGHT knee, which touches the floor; he stays there for a moment, reverent, head slightly bowed toward the golden tabernacle, then slowly rises and stands up straight, calm and respectful. His left foot stays forward on the floor while he kneels. The red sanctuary lamp flickers. He keeps two arms and two hands. Static camera.",
+    "enviado": "2026-12-06 23:29:39",
+    "url": "https://v3b.fal.media/files/b/0ab564e3/m-zBZXnO4nv9zYiZvzIrg_ODhxovJs.mp4",
+    "arquivo": "assets/video/ep06/p10-genuflexao-v2.mp4",
+    "concluido": "2026-12-06 23:33:53"
+  },
+  "p11-venia": {
+    "request_id": "01a24db1-1036-7b83-adfc-3ea44d4e77bd",
+    "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+    "duracao": 5,
+    "prompt": "The young woman in the green dress stands before the altar and makes a deep, slow bow from the waist (a profound bow of the body), holds it for a moment with her hands joined, then slowly straightens up, calm and reverent. She keeps two arms and two hands. Static camera.",
+    "enviado": "2026-12-06 23:29:39",
+    "url": "https://v3b.fal.media/files/b/0ab564e8/Y3xD87sQJIZVngb-mqW3y_output.mp4",
+    "arquivo": "assets/video/ep06/p11-venia.mp4",
+    "concluido": "2026-12-06 23:34:44"
   }
 }
