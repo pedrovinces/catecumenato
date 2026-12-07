@@ -8,6 +8,10 @@ nunca no meio do gesto (no ep. 3 parte 2 congelou com a mão do Lucas borrada, a
 episódio: o quadro do congelamento, a que instante do clipe ele corresponde, quanto a imagem se move ali e a
 sugestão de ajuste: "deslocamento" do gatilho congela (quadros depois de "E") e "trecho" do último plano (segundos
 pulados do clipe), para o congelamento cair MARGEM quadros antes de "você" com o gesto parado.
+
+Exceção do Ep. 4 (autor, 07/12: "eles só devem apontar ... falando você também, e no também congelar a imagem"):
+quando o gatilho congela do roteiro está em "também", o limite passa a ser o começo de "também" (o gesto acontece em
+"você" e tem de estar assentado ali).
 """
 import json
 import pathlib
@@ -51,6 +55,11 @@ def conferir(cod):
     fecho = [c for c in L["cenas"] if c["id"] == "fecho"][0]
     F = fecho["inicio"] + fecho["congelas"][-1]["inicio"]
     e, agora, voce, tambem = achar(L["legendas"], "E agora você também")
+    roteiros = [a for a in (RAIZ / "roteiro").glob(f"{cod}-*.json") if "slug" in json.loads(a.read_text(encoding="utf-8"))]
+    gat = [g for c in json.loads(roteiros[0].read_text(encoding="utf-8"))["cenas"] if c["id"] == "fecho"
+           for g in c.get("gatilhos", []) if g["evento"] == "congela"][-1]
+    em_tambem = gat["palavra"].strip().lower() == "também"
+    limite, alvo, nome = (tambem + 1, tambem, "'também'") if em_tambem else (voce - 2, voce - MARGEM, "'você'")
     planos = json.loads((RAIZ / "roteiro" / f"{cod}-planos.json").read_text(encoding="utf-8"))
     planos = planos["planos"] if isinstance(planos, dict) else planos
     p = planos[-1]
@@ -69,13 +78,13 @@ def conferir(cod):
     picos = [i for i in range(len(mov)) if mov[i] > 5]
     ini_busca = picos[-1] if picos else 0
     assenta = next((i for i in range(ini_busca, len(mov) - 4) if all(mov[i:i + 4] < PARADO)), len(mov) - 1) / fps_c
-    ok = mov_em(t_de(F)) < PARADO and F <= voce - 2
-    print(f"{cod} ({p['id']}): congela no quadro {F} ('E' {e}, 'você' {voce}) → clipe {t_de(F):.2f} s, movimento "
-          f"{mov_em(t_de(F)):.1f} → {'OK' if ok else 'AJUSTAR'}")
-    alvo = voce - MARGEM
+    ok = mov_em(t_de(F)) < PARADO and F <= limite
+    print(f"{cod} ({p['id']}): congela no quadro {F} ('E' {e}, 'você' {voce}, 'também' {tambem}; limite {nome}) → clipe "
+          f"{t_de(F):.2f} s, movimento {mov_em(t_de(F)):.1f} → {'OK' if ok else 'AJUSTAR'}")
     novo_trecho = round(assenta + FOLGA - (alvo - inicio) / FPS, 2)
-    print(f"   gesto parado a partir de {assenta:.2f} s do clipe; sugestão: deslocamento do congela {alvo - e} quadros "
-          f"(quadro {alvo}), trecho do plano {novo_trecho} s (hoje {trecho} s)")
+    print(f"   gesto parado a partir de {assenta:.2f} s do clipe; sugestão: congela no quadro {alvo} "
+          f"(deslocamento {alvo - (tambem if em_tambem else e)} sobre '{gat['palavra']}'), trecho do plano {novo_trecho} s "
+          f"(hoje {trecho} s)")
     return ok
 
 

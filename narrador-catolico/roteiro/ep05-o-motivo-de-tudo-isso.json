@@ -503,11 +503,12 @@
           "evento": "volta"
         },
         {
-          "palavra": "E agora",
+          "palavra": "também",
           "evento": "congela",
           "duracao": 7.5,
           "semLimite": true,
-          "deslocamento": 6
+          "deslocamento": 0,
+          "nota": "Ep. 4 (autor, 07/12): congela no começo de 'também'; o gesto de apontar acontece em 'você' (antes ficou corrido, congelando em 'E agora')."
         }
       ],
       "textos": [
