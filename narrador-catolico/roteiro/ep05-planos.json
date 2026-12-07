@@ -201,21 +201,12 @@
    }
   },
   {
-   "id": "s17b-casal-bordao",
+   "id": "s17c-casal-bordao-gesto",
    "cena": "fecho",
    "palavra": "E foi assim",
    "deslocamento": -6,
-   "trecho": 0.2,
-   "nota": "Bordão, parte 1 (autor, 07/12: em 'eu aprendi' a mão no peito; só em 'E agora você também' apontam). Começo do s17b: a imagem aprovada com a logo carimbada, os dois com a mão direita no peito."
-  },
-  {
-   "id": "s17c-casal-bordao-inv",
-   "cena": "fecho",
-   "palavra": "E agora",
-   "deslocamento": 0,
-   "trecho": 4.7,
-   "fusao": 0,
-   "nota": "Bordão, parte 2: corte seco no 'E' para os dois apontando. Fim do s17c invertido = quadro 118 do logo/s17b, o congelado já aprovado. A passagem do peito para o apontar não presta em nenhum dos dois clipes (o Kling junta as mãos e deforma os braços entre 2,7 e 3,2 s do invertido), por isso o corte."
+   "trecho": 0,
+   "nota": "Bordão sem corte (autor, 07/12: 'E foi assim que eu aprendi' com a mão no peito; 'E agora você também' apontam; o corte seco foi recusado: 'tá cortando'). O s17c invertido refeito no tempo por scripts/retemporizar.py (mapa 0:36,35:64,47:82,95:120): mão no peito a 1x até o quadro 3837 (fim de 'aprendi', 3838), o gesto de apontar 1,9x mais rápido de 3837 a 3849, e o congelado em 3849 cai no quadro 82 do invertido, com o gesto assentado. Plano começa em 3802 (E foi assim, -6); mudou a palavra ou o deslocamento, refazer o mapa."
   }
  ]
 }
