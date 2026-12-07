@@ -138,5 +138,15 @@
     "url": "https://v3b.fal.media/files/b/0ab564e8/Y3xD87sQJIZVngb-mqW3y_output.mp4",
     "arquivo": "assets/video/ep06/p11-venia.mp4",
     "concluido": "2026-12-06 23:34:44"
+  },
+  "p21-saida": {
+    "request_id": "01a25022-8388-7411-b257-d4744e82a9fb",
+    "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+    "duracao": 4,
+    "prompt": "Final procession at the end of Mass, walking slowly down the central aisle toward the camera in this order: in front, the minister in a white alb holding the processional cross high, flanked by two altar servers in red and white carrying candles; behind them more altar servers; and LAST, at the end of the procession, the priest in the white chasuble with hands joined. The people, including the teenage boy and the young woman on the left, stand still in their pews facing the aisle and wait respectfully; nobody leaves the pew before the priest passes. Each person keeps two arms and two hands. Static camera.",
+    "enviado": "2026-12-07 10:52:48",
+    "url": "https://v3b.fal.media/files/b/0ab574ed/j7Mdqmh32j5MiK8HxXAYW_Cu0epQ40.mp4",
+    "arquivo": "assets/video/ep06/p21-saida.mp4",
+    "concluido": "2026-12-07 10:58:25"
   }
 }
