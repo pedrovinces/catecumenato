@@ -41,7 +41,7 @@ topo de `scripts/prompt_clipe.py`); o `fal_clipes.py` monta o prompt, confere e 
 ### Envio automático, sem o autor pedir (regra do autor, 28/11)
 
 Reforçada pelo autor em 07/12 ("Fez, manda. Se teve uma atualização, você substitui o arquivo"): vale para TUDO,
-inclusive prévias (com nome "<rotulo> - Prévia ... .mp4"), imagens de prévia, clipes, roteiro/narração (documento
+inclusive prévias (com nome "<rotulo> - Prévia ... .mp4"; ficam na subpasta "Prévias" do episódio, ver abaixo), imagens de prévia, clipes, roteiro/narração (documento
 Google), storyboard, legenda e capas. Nunca usar `--sem-drive` nem esperar aprovação para subir: a aprovação do autor
 decide o que entra no vídeo, não o que vai para o Drive. Onde abaixo aparece "só então drive_sync", ler como
 "subir já a prévia e, aprovada, subir a final". Fim de cada tarefa: `drive_sync.py <cod>` com as opções do que mudou.
@@ -115,6 +115,11 @@ Organização (seguir o padrão que o autor criou):
     (`Ep. NN - Capa (Reels 1080x1920).png`, `(grade 4x5).jpg`, `(grade 3x4).jpg`).
   - `Ep. NN - Storyboard (celular).pdf` e `Ep. NN - Storyboard (A4).pdf`: o storyboard com tudo.
   - `Ep. NN - Narração com rubricas`: documento Google com o texto da narração, rubricas e pausas.
+  - Subpasta `Prévias` (pedido do autor, 07/12: "as prévias devem ficar numa pasta específica delas em cada
+    episódio"): toda prévia de aprovação (vídeo, imagem ou trecho de som de antes e depois). O `drive_enviar.py`
+    manda para lá sozinho todo arquivo com "Prévia" ou "antes e depois" no nome (cria a subpasta na primeira vez);
+    basta passar a pasta do episódio (ou da parte) em `--pasta`. Prévias soltas: `drive_enviar.py organizar-previas`.
+    Nunca deixar prévia solta ao lado do vídeo final. Ep. 4: `Prévias` id `1UDpXG1s0LOxmF0K9pOVnLGEvW4dOflq7`.
   - Subpastas com os arquivos brutos (pedido do autor): `Imagens (Canva)` (PNGs de cena em resolução cheia e
     recortes do elenco), `Clipes (fal.ai)` (MP4 originais do Kling) e `Áudio bruto` (gravação original do autor).
     Ep. 3 parte 1: `Imagens (Canva)` `1tRBhzN3KfyO5dxiU9WDwdwLiCPYWbtmZ`, `Clipes (fal.ai)` `1zZ_f-6vAB7a0COe38v02_idAGT5QKLAX`,

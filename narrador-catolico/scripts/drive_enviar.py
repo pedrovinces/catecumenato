@@ -14,10 +14,15 @@ Uso:
   python3 -I scripts/drive_enviar.py pasta "Episódio 03 - Pecado Original"      # acha ou cria a subpasta; imprime o id
   python3 -I scripts/drive_enviar.py enviar <arquivo> --pasta <id> [--nome "Nome no Drive"] [--doc]
   python3 -I scripts/drive_enviar.py listar [--pasta <id>]
+  python3 -I scripts/drive_enviar.py organizar-previas                          # põe as prévias soltas em "Prévias"
 
 - "enviar" usa upload retomável em blocos de 16 MB (vídeos de 100 MB ou mais passam inteiros).
 - Se já existe um arquivo com o mesmo nome na pasta, o conteúdo é substituído (sem duplicar).
 - --doc converte um .txt/.md em documento Google (para a narração com rubricas).
+- Prévias (pedido do autor em 07/12: "as prévias devem ficar numa pasta específica delas em cada episódio"): arquivo
+  cujo nome tem "Prévia" (ou "antes e depois", os trechos de comparação de som) vai sozinho para a subpasta "Prévias"
+  da pasta indicada, criada na primeira vez. Episódio em partes: a subpasta fica dentro da pasta de cada parte, como
+  os brutos. "organizar-previas" move para lá as prévias que estiverem soltas nas pastas dos episódios.
 """
 import json
 import mimetypes
@@ -25,6 +30,7 @@ import os
 import pathlib
 import sys
 import time
+import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -38,6 +44,7 @@ UPLOAD = f"https://{HOST}/upload/drive/v3/files"
 BLOCO = 16 * 1024 * 1024  # múltiplo de 256 KiB, como a API exige
 PASTA_MIME = "application/vnd.google-apps.folder"
 DOC_MIME = "application/vnd.google-apps.document"
+PREVIAS = "Prévias"
 
 
 def falhar(msg: str):
@@ -106,8 +113,50 @@ def pasta(tk: str, nome: str, pai: str = RAIZ_DRIVE) -> str:
     return chamar("POST", f"{API}/files?supportsAllDrives=true", tk, meta, {"Content-Type": "application/json; charset=UTF-8"})[2]["id"]
 
 
+def eh_previa(nome: str) -> bool:
+    n = "".join(c for c in unicodedata.normalize("NFKD", nome.lower()) if not unicodedata.combining(c))
+    return "previa" in n or "antes e depois" in n
+
+
+def pasta_das_previas(tk: str, pasta_id: str) -> str:
+    """A subpasta "Prévias" da pasta dada (criada se faltar); se a pasta dada já é a "Prévias", ela mesma."""
+    nome = chamar("GET", f"{API}/files/{pasta_id}?fields=name&supportsAllDrives=true", tk)[2]["name"]
+    return pasta_id if nome == PREVIAS else pasta(tk, PREVIAS, pasta_id)
+
+
+def mover(tk: str, arq_id: str, de: str, para: str):
+    url = f"{API}/files/{arq_id}?" + urllib.parse.urlencode({"addParents": para, "removeParents": de, "supportsAllDrives": "true"})
+    chamar("PATCH", url, tk, b"{}", {"Content-Type": "application/json; charset=UTF-8"})
+
+
+def organizar_previas(tk: str):
+    """Move as prévias soltas na pasta de cada episódio (e de cada parte) para a subpasta "Prévias"."""
+    total = 0
+    episodios = [x for x in buscar(tk, f"'{RAIZ_DRIVE}' in parents and mimeType = '{PASTA_MIME}' and trashed = false")
+                 if x["name"].startswith("Episódio")]
+    for ep in sorted(episodios, key=lambda x: x["name"]):
+        pastas = [ep] + [x for x in buscar(tk, f"'{ep['id']}' in parents and mimeType = '{PASTA_MIME}' and trashed = false")
+                         if x["name"].startswith("Parte")]
+        for p in pastas:
+            soltas = [x for x in buscar(tk, f"'{p['id']}' in parents and mimeType != '{PASTA_MIME}' and trashed = false")
+                      if eh_previa(x["name"])]
+            if not soltas:
+                continue
+            destino = pasta(tk, PREVIAS, p["id"])
+            for x in sorted(soltas, key=lambda x: x["name"]):
+                if buscar(tk, f"'{destino}' in parents and name = '{aspas(x['name'])}' and trashed = false"):
+                    print(f"já existe em {p['name']}/{PREVIAS}, ficou onde estava: {x['name']}")
+                    continue
+                mover(tk, x["id"], p["id"], destino)
+                total += 1
+                print(f"movido: {p['name']}/{x['name']} → {p['name']}/{PREVIAS}/")
+    print(f"prévias movidas: {total}")
+
+
 def enviar(tk: str, arquivo: pathlib.Path, pasta_id: str, nome: str | None, doc: bool):
     nome = nome or arquivo.name
+    if eh_previa(nome):
+        pasta_id = pasta_das_previas(tk, pasta_id)
     tamanho = arquivo.stat().st_size
     tipo = "text/plain" if doc else (mimetypes.guess_type(arquivo.name)[0] or "application/octet-stream")
     existente = buscar(tk, f"'{pasta_id}' in parents and name = '{aspas(nome)}' and trashed = false")
@@ -174,6 +223,8 @@ def main():
         if not destino:
             falhar("informe --pasta <id>")
         enviar(tk, pathlib.Path(args[0]), destino, nome, doc)
+    elif cmd == "organizar-previas":
+        organizar_previas(tk)
     else:
         sys.exit(__doc__)
 
