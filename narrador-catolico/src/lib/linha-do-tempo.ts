@@ -195,7 +195,7 @@ export const resolverLinha = (roteiroBruto: unknown, tsBruto: unknown, opcoes: {
     const eventos: Record<string, number[]> = {};
     const congelas: Janela[] = [];
     for (const g of cena.gatilhos) {
-      const f = rel(inicioDaFrase(g.palavra, g.ocorrencia)) + (g.deslocamento ?? 0);
+      const f = rel(momento(g.palavra, g.ocorrencia, "palavra", g.ancora)) + (g.deslocamento ?? 0);
       (eventos[g.evento] ??= []).push(f);
       if (g.evento === "congela") {
         let fimC = g.ate ? rel(inicioDaFrase(g.ate, undefined, "ate")) : f + q(g.duracao ?? CONGELA_PADRAO);

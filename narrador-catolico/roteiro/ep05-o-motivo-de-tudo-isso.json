@@ -505,10 +505,11 @@
         {
           "palavra": "também",
           "evento": "congela",
+          "ancora": "fim",
           "duracao": 7.5,
           "semLimite": true,
           "deslocamento": 0,
-          "nota": "Ep. 4 (autor, 07/12): congela no começo de 'também'; o gesto de apontar acontece em 'você' (antes ficou corrido, congelando em 'E agora')."
+          "nota": "Ep. 4 (autor, 07/12): congela no FIM de 'também'; os dois apontam em 'você também' (antes ficou corrido, congelando em 'E agora')."
         }
       ],
       "textos": [

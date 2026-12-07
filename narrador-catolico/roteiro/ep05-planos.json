@@ -206,7 +206,7 @@
    "palavra": "E foi assim",
    "deslocamento": -6,
    "trecho": 0,
-   "nota": "Bordão sem corte e sem pressa (autor, 07/12: 'E foi assim que eu aprendi' com a mão no peito; apontam em 'você também' e congela em 'também'; o corte seco foi recusado, 'tá cortando', e o gesto a 1,9x ficou 'meio corrido'). O s17c invertido (24 fps) refeito no tempo por scripts/retemporizar.py (mapa 0:24,51:61,72:84,90:98, --total 260): mão no peito a ~0,9x até o quadro 3853, o gesto de apontar 1,4x mais rápido de 3853 a 3874 ('você' 3855) e o congelado em 3874 (começo de 'também') cai no quadro 84 do invertido, com o gesto assentado. Plano começa em 3802 (E foi assim, -6); mudou a palavra ou o deslocamento, refazer o mapa."
+   "nota": "Bordão sem corte e sem pressa (autor, 07/12: 'E foi assim que eu aprendi' com a mão no peito; apontam em 'você também' e congela no fim de 'também'; o corte seco foi recusado, 'tá cortando', e o gesto a 1,9x ficou 'meio corrido'). O s17c invertido (24 fps) refeito no tempo por scripts/retemporizar.py (mapa 0:24,51:61,75:84,90:98, --total 260): mão no peito a ~0,9x até o quadro 3853, o gesto de apontar 1,2x mais rápido de 3853 a 3877 ('você' 3855), apontando parado durante 'também' e o congelado em 3881 (fim de 'também') cai no quadro ~88 do invertido. Plano começa em 3802 (E foi assim, -6); mudou a palavra ou o deslocamento, refazer o mapa."
   }
  ]
 }

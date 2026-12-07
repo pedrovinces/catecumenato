@@ -10,8 +10,8 @@ sugestão de ajuste: "deslocamento" do gatilho congela (quadros depois de "E") e
 pulados do clipe), para o congelamento cair MARGEM quadros antes de "você" com o gesto parado.
 
 Exceção do Ep. 4 (autor, 07/12: "eles só devem apontar ... falando você também, e no também congelar a imagem"):
-quando o gatilho congela do roteiro está em "também", o limite passa a ser o começo de "também" (o gesto acontece em
-"você" e tem de estar assentado ali).
+quando o gatilho congela do roteiro está em "também" (com "ancora": "fim"), o limite passa a ser o fim de "também"
+(os dois apontam em "você também" e o gesto tem de estar assentado ali).
 """
 import json
 import pathlib
@@ -59,7 +59,10 @@ def conferir(cod):
     gat = [g for c in json.loads(roteiros[0].read_text(encoding="utf-8"))["cenas"] if c["id"] == "fecho"
            for g in c.get("gatilhos", []) if g["evento"] == "congela"][-1]
     em_tambem = gat["palavra"].strip().lower() == "também"
-    limite, alvo, nome = (tambem + 1, tambem, "'também'") if em_tambem else (voce - 2, voce - MARGEM, "'você'")
+    fim_tambem = [w for g in L["legendas"] for w in g["palavras"]
+                  if w["texto"].upper().strip(".,!?…") == "TAMBÉM" and w["inicio"] == tambem][-1]["fim"]
+    base = fim_tambem if gat.get("ancora") == "fim" else tambem
+    limite, alvo, nome = (base + 1, base, "'também'") if em_tambem else (voce - 2, voce - MARGEM, "'você'")
     planos = json.loads((RAIZ / "roteiro" / f"{cod}-planos.json").read_text(encoding="utf-8"))
     planos = planos["planos"] if isinstance(planos, dict) else planos
     p = planos[-1]
@@ -83,7 +86,7 @@ def conferir(cod):
           f"{t_de(F):.2f} s, movimento {mov_em(t_de(F)):.1f} → {'OK' if ok else 'AJUSTAR'}")
     novo_trecho = round(assenta + FOLGA - (alvo - inicio) / FPS, 2)
     print(f"   gesto parado a partir de {assenta:.2f} s do clipe; sugestão: congela no quadro {alvo} "
-          f"(deslocamento {alvo - (tambem if em_tambem else e)} sobre '{gat['palavra']}'), trecho do plano {novo_trecho} s "
+          f"(deslocamento {alvo - (base if em_tambem else e)} sobre '{gat['palavra']}'), trecho do plano {novo_trecho} s "
           f"(hoje {trecho} s)")
     return ok
 

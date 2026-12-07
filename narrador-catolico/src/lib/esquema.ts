@@ -8,6 +8,7 @@ export const Gatilho = z.object({
   ocorrencia: z.number().int().positive().optional(),
   evento: z.string().min(1),
   deslocamento: z.number().int().optional(), // quadros (negativo adianta)
+  ancora: z.enum(["inicio", "fim"]).optional(), // conta do início (padrão) ou do fim da frase
   duracao: z.number().positive().optional(), // segundos (congela)
   ate: z.string().optional(), // congela termina no início desta palavra
   semLimite: z.boolean().optional(), // congela fora da faixa 0,8 a 1,5 s (cartão final)
