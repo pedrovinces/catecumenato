@@ -1,0 +1,365 @@
+{
+ "chunks": [
+  {
+   "text": "",
+   "duration_ms": 6033,
+   "positive_styles": [
+    "warm Christmas orchestral score for an animated family movie, small chamber orchestra with celesta and soft glockenspiel, gentle storytelling underscore",
+    "one clear, memorable main theme that will return throughout the whole piece",
+    "cozy festive Christmas dinner, light sleigh bells, warm and playful"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 10600,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "curious little question, light pizzicato",
+    "then playful and conspiratorial, bouncy pizzicato"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 15167,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "light and friendly, gentle strings",
+    "then warm and firm, purposeful strings",
+    "then small comic button, bassoon and pizzicato"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 6700,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "noble and hopeful, rising strings and soft horns"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 6200,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "solemn and serious, low strings, reverent, no comedy"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 4467,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "quiet and reflective, sustained strings"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 11600,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "light didactic, steady gentle pulse, clear and simple"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 9767,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "firm and slightly dramatic, low strings"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 7233,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "sacred and solemn, soft organ-like pads and strings, very calm"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 5733,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "tender Christmas lullaby, celesta and warm strings, then a light tender comic touch"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 11633,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "wonder and tenderness, music box and soft strings"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 4100,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "small comic button, light pizzicato"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 6433,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "solemn and moving, warm strings, reverent"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 3100,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "warm Christmas midnight, tender celesta and strings"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 5833,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "light comic, playful pizzicato"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 5467,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "warm and uplifting, gentle build"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 13800,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "emotional festive Christmas crescendo, full warm orchestra, sleigh bells"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  }
+ ]
+}

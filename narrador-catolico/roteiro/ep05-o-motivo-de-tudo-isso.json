@@ -1,542 +1,575 @@
 {
- "episodio": 4,
- "codigo": "ep05",
- "slug": "ep05-o-motivo-de-tudo-isso",
- "titulo": "O motivo de tudo isso",
- "handle": "@narradorcatolico",
- "capa": {
-  "titulo": "Por que o Verbo se fez carne?",
-  "episodio": "04 · NATAL",
-  "imagem": "s03-lucas-presepio",
-  "enquadre": {
-   "escala": 1.06,
-   "x": 0,
-   "y": 120
+  "episodio": 4,
+  "codigo": "ep05",
+  "slug": "ep05-o-motivo-de-tudo-isso",
+  "titulo": "O motivo de tudo isso",
+  "handle": "@narradorcatolico",
+  "capa": {
+    "titulo": "Por que o Verbo se fez carne?",
+    "episodio": "04 · NATAL",
+    "imagem": "s03-lucas-presepio",
+    "enquadre": {
+      "escala": 1.06,
+      "x": 0,
+      "y": 120
+    },
+    "cores": []
   },
-  "cores": []
- },
- "audio": {
-  "narracao": "audio/ep05/narracao-1.3x.wav",
-  "original": "audio/ep05/narracao.wav",
-  "guia": "audio/ep05/narracao-guia.wav",
-  "trilha": "audio/ep05/fundo.wav",
-  "voz": "estudio"
- },
- "legenda": {
-  "destaque": "exata",
-  "minPalavras": 2,
-  "maxPalavras": 4
- },
- "glossario": [
-  "Lucas",
-  "Patrícia",
-  "Leonardo",
-  "catecumenato",
-  "pavê",
-  "presépio",
-  "Niceia",
-  "consubstancial",
-  "hipostática",
-  "Verbo",
-  "manjedoura"
- ],
- "pronuncia": {},
- "cenas": [
-  {
-   "id": "abertura",
-   "cor": "sepia",
-   "cauda": 0.5,
-   "selo": {
-    "cor": "EP. 04 · NATAL",
-    "tempo": ""
-   },
-   "locucao": "Ceia de Natal na casa do Lucas. [pausa] Pisca-pisca piscando, [pausa] (irônico) o tio do pavê fazendo a piada inédita de todo ano… [pausa] quando o Lucas olha pro presépio e solta: [pausa] (desconfiado) \"Se Jesus é Deus, [pausa] pra que virar bebê?\" [pausa] (seco) Silêncio na mesa. [pausa] Até o tio largou o pavê. [pausa] (cúmplice) Aí a madrinha dele, a Patrícia, largou o garfo. [pausa] (leve) Detalhe: [pausa] ela e o Leonardo, o padrinho, coordenam o catecumenato da paróquia, [pausa] a preparação de adultos pro Batismo. [pausa] (cúmplice) O Lucas escolheu a pior mesa pra fazer essa pergunta. [pausa] (sorrindo) Ou a melhor.",
-   "gatilhos": [
-    {
-     "palavra": "a piada inédita",
-     "evento": "piada"
-    },
-    {
-     "palavra": "Se Jesus é Deus",
-     "evento": "pergunta"
-    },
-    {
-     "palavra": "Silêncio na mesa",
-     "evento": "congela",
-     "duracao": 1.3
-    },
-    {
-     "palavra": "Ou a melhor",
-     "evento": "melhor"
-    }
-   ],
-   "textos": [
-    {
-     "conteudo": "O MOTIVO DE\n{TUDO ISSO}",
-     "entrada": "pop",
-     "inicio": 0.35,
-     "ate": "Pisca-pisca",
-     "posicao": "titulo",
-     "y": 1000
-    },
-    {
-     "conteudo": "CATECISMO 1247",
-     "entrada": "carimbo",
-     "palavra": "coordenam o catecumenato",
-     "ate": "a preparação",
-     "posicao": "carimbo",
-     "y": 1180
-    }
-   ],
-   "sfx": [
-    {
-     "arquivo": "sino",
-     "gatilho": "Ceia de Natal",
-     "volume": -14
-    },
-    {
-     "arquivo": "ting",
-     "gatilho": "Pisca-pisca",
-     "volume": -14
-    },
-    {
-     "arquivo": "ting",
-     "gatilho": "Pisca-pisca",
-     "volume": -14,
-     "deslocamento": 6
-    },
-    {
-     "arquivo": "ting",
-     "gatilho": "Pisca-pisca",
-     "volume": -14,
-     "deslocamento": 12
-    },
-    {
-     "arquivo": "blip",
-     "gatilho": "a piada inédita",
-     "volume": -8
-    },
-    {
-     "arquivo": "plim",
-     "gatilho": "Se Jesus é Deus",
-     "volume": -6
-    },
-    {
-     "arquivo": "record-scratch",
-     "gatilho": "Silêncio na mesa",
-     "volume": -2
-    },
-    {
-     "arquivo": "ting",
-     "gatilho": "largou o garfo",
-     "volume": -6
-    },
-    {
-     "arquivo": "whoosh",
-     "gatilho": "Detalhe",
-     "volume": -6
-    },
-    {
-     "arquivo": "plim",
-     "gatilho": "Ou a melhor",
-     "volume": -8
-    }
-   ]
+  "audio": {
+    "narracao": "audio/ep05/narracao-chatter-1.3x.wav",
+    "original": "audio/ep05/narracao-chatter.wav",
+    "guia": "audio/ep05/narracao-guia.wav",
+    "trilha": "trilha/ep05-cenas.wav",
+    "voz": "estudio",
+    "original_anterior": "audio/ep05/narracao.wav",
+    "narracao_anterior": "audio/ep05/narracao-1.3x.wav",
+    "trilhaNivel": -8
   },
-  {
-   "id": "passeio",
-   "cor": "sepia",
-   "selo": {
-    "cor": "1 · NÃO VEIO A PASSEIO",
-    "tempo": ""
-   },
-   "locucao": "Primeiro: [pausa] Jesus não veio a passeio. [pausa] (cúmplice) Não foi visita de fim de ano, [pausa] que chega, come o pavê e vai embora. [pausa] (firme) Veio com uma missão: [pausa] pregar e nos apresentar o Reino dos Céus, [pausa] e nos salvar pela sua Paixão, [pausa] abrindo pra nós as portas do Céu. [pausa] (firme) E a cruz NÃO foi acidente de percurso. [pausa] Ele mesmo disse: [pausa] (devagar) \"Ninguém me tira a vida, [pausa] mas eu a dou livremente.\" [pausa] (sério) O Catecismo diz com todas as letras: [pausa] a Paixão é a razão de ser da Encarnação.",
-   "gatilhos": [
-    {
-     "palavra": "a passeio",
-     "evento": "passeio"
-    },
-    {
-     "palavra": "veio a passeio",
-     "evento": "xis1",
-     "deslocamento": 12
-    },
-    {
-     "palavra": "come o pavê",
-     "evento": "eunhein"
-    },
-    {
-     "palavra": "pregar",
-     "evento": "missao1"
-    },
-    {
-     "palavra": "e nos salvar",
-     "evento": "missao2"
-    },
-    {
-     "palavra": "acidente de percurso",
-     "evento": "acidente"
-    },
-    {
-     "palavra": "acidente de percurso",
-     "evento": "xis2",
-     "deslocamento": 12
-    },
-    {
-     "palavra": "O Catecismo diz",
-     "evento": "escuro"
-    }
-   ],
-   "textos": [
-    {
-     "conteudo": "MC 1,15 · CATECISMO 541",
-     "entrada": "carimbo",
-     "palavra": "o Reino dos Céus",
-     "ate": "e nos salvar",
-     "posicao": "carimbo",
-     "y": 1180
-    },
-    {
-     "conteudo": "CATECISMO 1026",
-     "entrada": "carimbo",
-     "palavra": "as portas do Céu",
-     "ate": "E a cruz",
-     "posicao": "carimbo",
-     "y": 1180
-    },
-    {
-     "conteudo": "JO 10,18",
-     "entrada": "carimbo",
-     "palavra": "Ninguém me tira",
-     "ate": "O Catecismo diz",
-     "posicao": "carimbo",
-     "y": 1180
-    },
-    {
-     "conteudo": "A PAIXÃO É A {RAZÃO DE SER}\nDA ENCARNAÇÃO",
-     "entrada": "pop",
-     "palavra": "a Paixão é a razão",
-     "ate": "ser da Encarnação",
-     "posicao": "titulo",
-     "ancora": "inicio",
-     "y": 820
-    },
-    {
-     "conteudo": "CATECISMO 607",
-     "entrada": "carimbo",
-     "palavra": "a Paixão é a razão",
-     "ate": "ser da Encarnação",
-     "posicao": "carimbo",
-     "y": 1180
-    }
-   ],
-   "sfx": [
-    {
-     "arquivo": "pagina",
-     "gatilho": "Primeiro",
-     "volume": -8
-    },
-    {
-     "arquivo": "clack",
-     "gatilho": "veio a passeio",
-     "volume": -2,
-     "deslocamento": 12
-    },
-    {
-     "arquivo": "blip",
-     "gatilho": "come o pavê",
-     "volume": -6
-    },
-    {
-     "arquivo": "coro",
-     "gatilho": "pregar",
-     "volume": -14
-    },
-    {
-     "arquivo": "sino",
-     "gatilho": "as portas do Céu",
-     "volume": -10
-    },
-    {
-     "arquivo": "clack",
-     "gatilho": "acidente de percurso",
-     "volume": -2,
-     "deslocamento": 12
-    },
-    {
-     "arquivo": "thud-livro",
-     "gatilho": "O Catecismo diz",
-     "volume": -8
-    }
-   ]
+  "legenda": {
+    "destaque": "exata",
+    "minPalavras": 2,
+    "maxPalavras": 4
   },
-  {
-   "id": "motivos",
-   "cor": "sepia",
-   "selo": {
-    "cor": "2 · OS QUATRO MOTIVOS",
-    "tempo": ""
-   },
-   "locucao": "(cúmplice) No catecumenato, [pausa] tem até slide. [pausa] (didático) São os quatro motivos que o Catecismo dá: [pausa] para nos salvar, reconciliando-nos com Deus; [pausa] para conhecermos o amor de Deus; [pausa] para ser o nosso modelo de santidade; [pausa] e para nos fazer participantes da natureza divina.",
-   "gatilhos": [],
-   "textos": [],
-   "sfx": [
+  "glossario": [
+    "Lucas",
+    "Patrícia",
+    "Leonardo",
+    "catecumenato",
+    "pavê",
+    "presépio",
+    "Niceia",
+    "consubstancial",
+    "hipostática",
+    "Verbo",
+    "manjedoura"
+  ],
+  "pronuncia": {},
+  "cenas": [
     {
-     "arquivo": "whoosh",
-     "gatilho": "No catecumenato",
-     "volume": -6
+      "id": "abertura",
+      "cor": "sepia",
+      "cauda": 0.5,
+      "selo": {
+        "cor": "EP. 04 · NATAL",
+        "tempo": ""
+      },
+      "locucao": "Ceia de Natal na casa do Lucas. [pausa] Pisca-pisca piscando, [pausa] (irônico) o tio do pavê fazendo a piada inédita de todo ano… [pausa] quando o Lucas olha pro presépio e solta: [pausa] (desconfiado) \"Se Jesus é Deus, [pausa] pra que virar bebê?\" [pausa] (seco) Silêncio na mesa. [pausa] Até o tio largou o pavê. [pausa] (cúmplice) Aí a madrinha dele, a Patrícia, largou o garfo. [pausa] (leve) Detalhe: [pausa] ela e o Leonardo, o padrinho, coordenam o catecumenato da paróquia, [pausa] a preparação de adultos pro Batismo. [pausa] (cúmplice) O Lucas escolheu a pior mesa pra fazer essa pergunta. [pausa] (sorrindo) Ou a melhor.",
+      "gatilhos": [
+        {
+          "palavra": "a piada inédita",
+          "evento": "piada"
+        },
+        {
+          "palavra": "Se Jesus é Deus",
+          "evento": "pergunta"
+        },
+        {
+          "palavra": "Silêncio na mesa",
+          "evento": "congela",
+          "duracao": 1.3
+        },
+        {
+          "palavra": "Ou a melhor",
+          "evento": "melhor"
+        }
+      ],
+      "textos": [
+        {
+          "conteudo": "O MOTIVO DE\n{TUDO ISSO}",
+          "entrada": "pop",
+          "inicio": 0.35,
+          "ate": "Pisca-pisca",
+          "posicao": "titulo",
+          "y": 1000
+        },
+        {
+          "conteudo": "CATECISMO 1247",
+          "entrada": "carimbo",
+          "palavra": "coordenam o catecumenato",
+          "ate": "a preparação",
+          "posicao": "carimbo",
+          "y": 1180
+        }
+      ],
+      "sfx": [
+        {
+          "arquivo": "sino",
+          "gatilho": "Ceia de Natal",
+          "volume": -14
+        },
+        {
+          "arquivo": "ting",
+          "gatilho": "Pisca-pisca",
+          "volume": -14
+        },
+        {
+          "arquivo": "ting",
+          "gatilho": "Pisca-pisca",
+          "volume": -14,
+          "deslocamento": 6
+        },
+        {
+          "arquivo": "ting",
+          "gatilho": "Pisca-pisca",
+          "volume": -14,
+          "deslocamento": 12
+        },
+        {
+          "arquivo": "blip",
+          "gatilho": "a piada inédita",
+          "volume": -8
+        },
+        {
+          "arquivo": "plim",
+          "gatilho": "Se Jesus é Deus",
+          "volume": -6
+        },
+        {
+          "arquivo": "record-scratch",
+          "gatilho": "Silêncio na mesa",
+          "volume": -2
+        },
+        {
+          "arquivo": "ting",
+          "gatilho": "largou o garfo",
+          "volume": -6
+        },
+        {
+          "arquivo": "whoosh",
+          "gatilho": "Detalhe",
+          "volume": -6
+        },
+        {
+          "arquivo": "plim",
+          "gatilho": "Ou a melhor",
+          "volume": -8
+        },
+        {
+          "arquivo": "foley-ep05-abertura",
+          "inicio": 0,
+          "volume": -4
+        }
+      ]
     },
     {
-     "arquivo": "blip",
-     "gatilho": "para nos salvar",
-     "volume": -8
+      "id": "passeio",
+      "cor": "sepia",
+      "selo": {
+        "cor": "1 · NÃO VEIO A PASSEIO",
+        "tempo": ""
+      },
+      "locucao": "Primeiro: [pausa] Jesus não veio a passeio. [pausa] (cúmplice) Não foi visita de fim de ano, [pausa] que chega, come o pavê e vai embora. [pausa] (firme) Veio com uma missão: [pausa] pregar e nos apresentar o Reino dos Céus, [pausa] e nos salvar pela sua Paixão, [pausa] abrindo pra nós as portas do Céu. [pausa] (firme) E a cruz NÃO foi acidente de percurso. [pausa] Ele mesmo disse: [pausa] (devagar) \"Ninguém me tira a vida, [pausa] mas eu a dou livremente.\" [pausa] (sério) O Catecismo diz com todas as letras: [pausa] a Paixão é a razão de ser da Encarnação.",
+      "gatilhos": [
+        {
+          "palavra": "a passeio",
+          "evento": "passeio"
+        },
+        {
+          "palavra": "veio a passeio",
+          "evento": "xis1",
+          "deslocamento": 12
+        },
+        {
+          "palavra": "come o pavê",
+          "evento": "eunhein"
+        },
+        {
+          "palavra": "pregar",
+          "evento": "missao1"
+        },
+        {
+          "palavra": "e nos salvar",
+          "evento": "missao2"
+        },
+        {
+          "palavra": "acidente de percurso",
+          "evento": "acidente"
+        },
+        {
+          "palavra": "acidente de percurso",
+          "evento": "xis2",
+          "deslocamento": 12
+        },
+        {
+          "palavra": "O Catecismo diz",
+          "evento": "escuro"
+        }
+      ],
+      "textos": [
+        {
+          "conteudo": "MC 1,15 · CATECISMO 541",
+          "entrada": "carimbo",
+          "palavra": "o Reino dos Céus",
+          "ate": "e nos salvar",
+          "posicao": "carimbo",
+          "y": 1180
+        },
+        {
+          "conteudo": "CATECISMO 1026",
+          "entrada": "carimbo",
+          "palavra": "as portas do Céu",
+          "ate": "E a cruz",
+          "posicao": "carimbo",
+          "y": 1180
+        },
+        {
+          "conteudo": "JO 10,18",
+          "entrada": "carimbo",
+          "palavra": "Ninguém me tira",
+          "ate": "O Catecismo diz",
+          "posicao": "carimbo",
+          "y": 1180
+        },
+        {
+          "conteudo": "A PAIXÃO É A {RAZÃO DE SER}\nDA ENCARNAÇÃO",
+          "entrada": "pop",
+          "palavra": "a Paixão é a razão",
+          "ate": "ser da Encarnação",
+          "posicao": "titulo",
+          "ancora": "inicio",
+          "y": 820
+        },
+        {
+          "conteudo": "CATECISMO 607",
+          "entrada": "carimbo",
+          "palavra": "a Paixão é a razão",
+          "ate": "ser da Encarnação",
+          "posicao": "carimbo",
+          "y": 1180
+        }
+      ],
+      "sfx": [
+        {
+          "arquivo": "pagina",
+          "gatilho": "Primeiro",
+          "volume": -8
+        },
+        {
+          "arquivo": "clack",
+          "gatilho": "veio a passeio",
+          "volume": -2,
+          "deslocamento": 12
+        },
+        {
+          "arquivo": "blip",
+          "gatilho": "come o pavê",
+          "volume": -6
+        },
+        {
+          "arquivo": "coro",
+          "gatilho": "pregar",
+          "volume": -14
+        },
+        {
+          "arquivo": "sino",
+          "gatilho": "as portas do Céu",
+          "volume": -10
+        },
+        {
+          "arquivo": "clack",
+          "gatilho": "acidente de percurso",
+          "volume": -2,
+          "deslocamento": 12
+        },
+        {
+          "arquivo": "thud-livro",
+          "gatilho": "O Catecismo diz",
+          "volume": -8
+        },
+        {
+          "arquivo": "foley-ep05-passeio",
+          "inicio": 0,
+          "volume": -4
+        }
+      ]
     },
     {
-     "arquivo": "blip",
-     "gatilho": "para conhecermos",
-     "volume": -8
+      "id": "motivos",
+      "cor": "sepia",
+      "selo": {
+        "cor": "2 · OS QUATRO MOTIVOS",
+        "tempo": ""
+      },
+      "locucao": "(cúmplice) No catecumenato, [pausa] tem até slide. [pausa] (didático) São os quatro motivos que o Catecismo dá: [pausa] para nos salvar, reconciliando-nos com Deus; [pausa] para conhecermos o amor de Deus; [pausa] para ser o nosso modelo de santidade; [pausa] e para nos fazer participantes da natureza divina.",
+      "gatilhos": [],
+      "textos": [],
+      "sfx": [
+        {
+          "arquivo": "whoosh",
+          "gatilho": "No catecumenato",
+          "volume": -6
+        },
+        {
+          "arquivo": "blip",
+          "gatilho": "para nos salvar",
+          "volume": -8
+        },
+        {
+          "arquivo": "blip",
+          "gatilho": "para conhecermos",
+          "volume": -8
+        },
+        {
+          "arquivo": "blip",
+          "gatilho": "para ser o nosso",
+          "volume": -8
+        },
+        {
+          "arquivo": "blip",
+          "gatilho": "e para nos fazer",
+          "volume": -8
+        },
+        {
+          "arquivo": "foley-ep05-motivos",
+          "inicio": 0,
+          "volume": -4
+        }
+      ]
     },
     {
-     "arquivo": "blip",
-     "gatilho": "para ser o nosso",
-     "volume": -8
+      "id": "credo",
+      "cor": "sepia",
+      "selo": {
+        "cor": "3 · ANTES DO PRESÉPIO",
+        "tempo": ""
+      },
+      "locucao": "(firme) Mas não pense que Jesus começou a existir no presépio. [pausa] Dizer que o Filho foi criado é heresia antiga, [pausa] e a Igreja respondeu lá em Niceia: [pausa] (devagar) gerado, não criado, [pausa] consubstancial ao Pai. [pausa] (solene, mais lento) \"No princípio era o Verbo, [pausa] e o Verbo estava junto de Deus, [pausa] e o Verbo era Deus. [pausa] Ele estava no princípio junto de Deus.\" [pausa longa] (caloroso) E no Natal, [pausa] \"o Verbo se fez carne [pausa] e habitou entre nós.\"",
+      "gatilhos": [
+        {
+          "palavra": "heresia antiga",
+          "evento": "heresia"
+        },
+        {
+          "palavra": "e habitou entre nós",
+          "evento": "snif",
+          "ancora": "fim",
+          "deslocamento": 18
+        }
+      ],
+      "textos": [
+        {
+          "conteudo": "CONCÍLIO DE NICEIA, 325",
+          "entrada": "carimbo",
+          "palavra": "respondeu lá em Niceia",
+          "ate": "No princípio",
+          "posicao": "carimbo",
+          "y": 1180
+        },
+        {
+          "conteudo": "JO 1,1-2",
+          "entrada": "carimbo",
+          "palavra": "No princípio",
+          "ate": "E no Natal",
+          "posicao": "carimbo",
+          "y": 1180
+        },
+        {
+          "conteudo": "JO 1,14 · CATECISMO 423",
+          "entrada": "carimbo",
+          "palavra": "o Verbo se fez carne",
+          "posicao": "carimbo",
+          "y": 1180,
+          "duracao": 3.0
+        }
+      ],
+      "sfx": [
+        {
+          "arquivo": "whoosh",
+          "gatilho": "Mas não pense",
+          "volume": -6
+        },
+        {
+          "arquivo": "clack",
+          "gatilho": "heresia antiga",
+          "volume": -4
+        },
+        {
+          "arquivo": "coro",
+          "gatilho": "No princípio",
+          "volume": -14
+        },
+        {
+          "arquivo": "sino",
+          "gatilho": "E no Natal",
+          "volume": -12
+        },
+        {
+          "arquivo": "foley-ep05-credo",
+          "inicio": 0,
+          "volume": -4
+        }
+      ],
+      "cauda": 2.6
     },
     {
-     "arquivo": "blip",
-     "gatilho": "e para nos fazer",
-     "volume": -8
+      "id": "bebe",
+      "cor": "sepia",
+      "selo": {
+        "cor": "4 · POR QUE BEBÊ",
+        "tempo": ""
+      },
+      "locucao": "Aí o Leonardo pegou o Menino, [pausa] que esperava a meia-noite guardado na gaveta, [pausa] e pôs ao lado do crucifixo da sala. [pausa] (firme) Esse bebê é verdadeiro Deus e verdadeiro homem: [pausa] uma única Pessoa, com duas naturezas. [pausa] A Igreja chama isso de união hipostática. [pausa] (sorrindo) Palavra difícil, [pausa] verdade simples. [pausa] (sério) Deus se fez homem de verdade [pausa] para dar a vida por nós. [pausa] Da manjedoura até a cruz, [pausa] é o mesmo Jesus.",
+      "gatilhos": [
+        {
+          "palavra": "uma única Pessoa",
+          "evento": "naturezas"
+        },
+        {
+          "palavra": "Palavra difícil",
+          "evento": "hipo"
+        }
+      ],
+      "textos": [
+        {
+          "conteudo": "CALCEDÔNIA, 451 · CATECISMO 467",
+          "entrada": "carimbo",
+          "palavra": "com duas naturezas",
+          "ate": "A Igreja chama",
+          "posicao": "carimbo",
+          "y": 1180
+        },
+        {
+          "conteudo": "UNIÃO {HIPOSTÁTICA}",
+          "entrada": "pop",
+          "palavra": "união hipostática",
+          "ate": "Deus se fez homem",
+          "posicao": "titulo",
+          "y": 1000
+        },
+        {
+          "conteudo": "DA {MANJEDOURA}\nATÉ A {CRUZ}",
+          "entrada": "pop",
+          "palavra": "Da manjedoura até a cruz",
+          "posicao": "titulo",
+          "y": 1000
+        },
+        {
+          "conteudo": "CATECISMO 544 · 468",
+          "entrada": "carimbo",
+          "palavra": "Da manjedoura até a cruz",
+          "posicao": "carimbo",
+          "y": 1180
+        }
+      ],
+      "sfx": [
+        {
+          "arquivo": "pagina",
+          "gatilho": "Aí o Leonardo",
+          "volume": -10
+        },
+        {
+          "arquivo": "blip",
+          "gatilho": "uma única Pessoa",
+          "volume": -8
+        },
+        {
+          "arquivo": "plim",
+          "gatilho": "Palavra difícil",
+          "volume": -6
+        },
+        {
+          "arquivo": "sino",
+          "gatilho": "Da manjedoura",
+          "volume": -8
+        },
+        {
+          "arquivo": "foley-ep05-bebe",
+          "inicio": 0,
+          "volume": -4
+        }
+      ]
+    },
+    {
+      "id": "fecho",
+      "cor": "sepia",
+      "cauda": 5.3,
+      "locucao": "À meia-noite, [pausa] quem pôs o Menino na manjedoura foi o Lucas. [pausa] (sorrindo) E o tio do pavê, [pausa] pela primeira vez em trinta Natais, [pausa] ficou sem piada. [pausa] (cúmplice) Durou até servirem o pavê. [pausa] Moral da história: [pausa] aquele menino nasceu com a cruz no horizonte, [pausa] (caloroso) para abrir o Céu para você. [pausa] Da próxima vez que você olhar para um presépio, [pausa] ou se reunir com sua família no Natal, [pausa] lembre o verdadeiro motivo de tudo isso. [pausa longa] (sorrindo) E foi assim que eu aprendi. [pausa] E agora você também.",
+      "gatilhos": [
+        {
+          "palavra": "ficou sem piada",
+          "evento": "sempiada"
+        },
+        {
+          "palavra": "Durou até",
+          "evento": "volta"
+        },
+        {
+          "palavra": "E agora",
+          "evento": "congela",
+          "duracao": 7.5,
+          "semLimite": true,
+          "deslocamento": 6
+        }
+      ],
+      "textos": [
+        {
+          "conteudo": "NASCEU COM A\n{CRUZ NO HORIZONTE}",
+          "entrada": "pop",
+          "palavra": "aquele menino nasceu",
+          "ate": "Da próxima vez",
+          "posicao": "titulo",
+          "y": 1000
+        },
+        {
+          "conteudo": "O VERDADEIRO {MOTIVO}\nDE TUDO ISSO",
+          "entrada": "pop",
+          "palavra": "lembre o verdadeiro motivo",
+          "ate": "E foi assim",
+          "posicao": "titulo",
+          "y": 1000
+        },
+        {
+          "conteudo": "SIGA @narradorcatolico",
+          "entrada": "pop",
+          "palavra": "E agora você também",
+          "ancora": "fim",
+          "deslocamento": 3,
+          "posicao": "assinatura"
+        }
+      ],
+      "sfx": [
+        {
+          "arquivo": "sino",
+          "gatilho": "À meia-noite",
+          "volume": -12
+        },
+        {
+          "arquivo": "ting",
+          "gatilho": "quem pôs o Menino",
+          "volume": -10
+        },
+        {
+          "arquivo": "plim",
+          "gatilho": "ficou sem piada",
+          "volume": -6
+        },
+        {
+          "arquivo": "blip",
+          "gatilho": "Durou até",
+          "volume": -4
+        },
+        {
+          "arquivo": "sino",
+          "gatilho": "Moral",
+          "volume": -4
+        },
+        {
+          "arquivo": "vinheta-amen-realce",
+          "gatilho": "E agora você também",
+          "volume": 0,
+          "ancora": "fim",
+          "deslocamento": 3
+        },
+        {
+          "arquivo": "foley-ep05-fecho",
+          "inicio": 0,
+          "volume": -4
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "credo",
-   "cor": "sepia",
-   "selo": {
-    "cor": "3 · ANTES DO PRESÉPIO",
-    "tempo": ""
-   },
-   "locucao": "(firme) Mas não pense que Jesus começou a existir no presépio. [pausa] Dizer que o Filho foi criado é heresia antiga, [pausa] e a Igreja respondeu lá em Niceia: [pausa] (devagar) gerado, não criado, [pausa] consubstancial ao Pai. [pausa] (solene, mais lento) \"No princípio era o Verbo, [pausa] e o Verbo estava junto de Deus, [pausa] e o Verbo era Deus. [pausa] Ele estava no princípio junto de Deus.\" [pausa longa] (caloroso) E no Natal, [pausa] \"o Verbo se fez carne [pausa] e habitou entre nós.\"",
-   "gatilhos": [
-    {
-     "palavra": "heresia antiga",
-     "evento": "heresia"
-    },
-    {
-     "palavra": "e habitou entre nós",
-     "evento": "snif",
-     "ancora": "fim",
-     "deslocamento": 18
-    }
-   ],
-   "textos": [
-    {
-     "conteudo": "CONCÍLIO DE NICEIA, 325",
-     "entrada": "carimbo",
-     "palavra": "respondeu lá em Niceia",
-     "ate": "No princípio",
-     "posicao": "carimbo",
-     "y": 1180
-    },
-    {
-     "conteudo": "JO 1,1-2",
-     "entrada": "carimbo",
-     "palavra": "No princípio",
-     "ate": "E no Natal",
-     "posicao": "carimbo",
-     "y": 1180
-    },
-    {
-     "conteudo": "JO 1,14 · CATECISMO 423",
-     "entrada": "carimbo",
-     "palavra": "o Verbo se fez carne",
-     "posicao": "carimbo",
-     "y": 1180,
-     "duracao": 3.0
-    }
-   ],
-   "sfx": [
-    {
-     "arquivo": "whoosh",
-     "gatilho": "Mas não pense",
-     "volume": -6
-    },
-    {
-     "arquivo": "clack",
-     "gatilho": "heresia antiga",
-     "volume": -4
-    },
-    {
-     "arquivo": "coro",
-     "gatilho": "No princípio",
-     "volume": -14
-    },
-    {
-     "arquivo": "sino",
-     "gatilho": "E no Natal",
-     "volume": -12
-    }
-   ],
-   "cauda": 2.6
-  },
-  {
-   "id": "bebe",
-   "cor": "sepia",
-   "selo": {
-    "cor": "4 · POR QUE BEBÊ",
-    "tempo": ""
-   },
-   "locucao": "Aí o Leonardo pegou o Menino, [pausa] que esperava a meia-noite guardado na gaveta, [pausa] e pôs ao lado do crucifixo da sala. [pausa] (firme) Esse bebê é verdadeiro Deus e verdadeiro homem: [pausa] uma única Pessoa, com duas naturezas. [pausa] A Igreja chama isso de união hipostática. [pausa] (sorrindo) Palavra difícil, [pausa] verdade simples. [pausa] (sério) Deus se fez homem de verdade [pausa] para dar a vida por nós. [pausa] Da manjedoura até a cruz, [pausa] é o mesmo Jesus.",
-   "gatilhos": [
-    {
-     "palavra": "uma única Pessoa",
-     "evento": "naturezas"
-    },
-    {
-     "palavra": "Palavra difícil",
-     "evento": "hipo"
-    }
-   ],
-   "textos": [
-    {
-     "conteudo": "CALCEDÔNIA, 451 · CATECISMO 467",
-     "entrada": "carimbo",
-     "palavra": "com duas naturezas",
-     "ate": "A Igreja chama",
-     "posicao": "carimbo",
-     "y": 1180
-    },
-    {
-     "conteudo": "UNIÃO {HIPOSTÁTICA}",
-     "entrada": "pop",
-     "palavra": "união hipostática",
-     "ate": "Deus se fez homem",
-     "posicao": "titulo",
-     "y": 1000
-    },
-    {
-     "conteudo": "DA {MANJEDOURA}\nATÉ A {CRUZ}",
-     "entrada": "pop",
-     "palavra": "Da manjedoura até a cruz",
-     "posicao": "titulo",
-     "y": 1000
-    },
-    {
-     "conteudo": "CATECISMO 544 · 468",
-     "entrada": "carimbo",
-     "palavra": "Da manjedoura até a cruz",
-     "posicao": "carimbo",
-     "y": 1180
-    }
-   ],
-   "sfx": [
-    {
-     "arquivo": "pagina",
-     "gatilho": "Aí o Leonardo",
-     "volume": -10
-    },
-    {
-     "arquivo": "blip",
-     "gatilho": "uma única Pessoa",
-     "volume": -8
-    },
-    {
-     "arquivo": "plim",
-     "gatilho": "Palavra difícil",
-     "volume": -6
-    },
-    {
-     "arquivo": "sino",
-     "gatilho": "Da manjedoura",
-     "volume": -8
-    }
-   ]
-  },
-  {
-   "id": "fecho",
-   "cor": "sepia",
-   "cauda": 5.3,
-   "locucao": "À meia-noite, [pausa] quem pôs o Menino na manjedoura foi o Lucas. [pausa] (sorrindo) E o tio do pavê, [pausa] pela primeira vez em trinta Natais, [pausa] ficou sem piada. [pausa] (cúmplice) Durou até servirem o pavê. [pausa] Moral da história: [pausa] aquele menino nasceu com a cruz no horizonte, [pausa] (caloroso) para abrir o Céu para você. [pausa] Da próxima vez que você olhar para um presépio, [pausa] ou se reunir com sua família no Natal, [pausa] lembre o verdadeiro motivo de tudo isso. [pausa longa] (sorrindo) E foi assim que eu aprendi. [pausa] E agora você também.",
-   "gatilhos": [
-    {
-     "palavra": "ficou sem piada",
-     "evento": "sempiada"
-    },
-    {
-     "palavra": "Durou até",
-     "evento": "volta"
-    },
-    {
-     "palavra": "E agora",
-     "evento": "congela",
-     "duracao": 7.5,
-     "semLimite": true,
-     "deslocamento": 6
-    }
-   ],
-   "textos": [
-    {
-     "conteudo": "NASCEU COM A\n{CRUZ NO HORIZONTE}",
-     "entrada": "pop",
-     "palavra": "aquele menino nasceu",
-     "ate": "Da próxima vez",
-     "posicao": "titulo",
-     "y": 1000
-    },
-    {
-     "conteudo": "O VERDADEIRO {MOTIVO}\nDE TUDO ISSO",
-     "entrada": "pop",
-     "palavra": "lembre o verdadeiro motivo",
-     "ate": "E foi assim",
-     "posicao": "titulo",
-     "y": 1000
-    },
-    {
-     "conteudo": "SIGA @narradorcatolico",
-     "entrada": "pop",
-     "palavra": "E agora você também",
-     "ancora": "fim",
-     "deslocamento": 3,
-     "posicao": "assinatura"
-    }
-   ],
-   "sfx": [
-    {
-     "arquivo": "sino",
-     "gatilho": "À meia-noite",
-     "volume": -12
-    },
-    {
-     "arquivo": "ting",
-     "gatilho": "quem pôs o Menino",
-     "volume": -10
-    },
-    {
-     "arquivo": "plim",
-     "gatilho": "ficou sem piada",
-     "volume": -6
-    },
-    {
-     "arquivo": "blip",
-     "gatilho": "Durou até",
-     "volume": -4
-    },
-    {
-     "arquivo": "sino",
-     "gatilho": "Moral",
-     "volume": -4
-    },
-    {
-     "arquivo": "vinheta-amen-realce",
-     "gatilho": "E agora você também",
-     "volume": 0,
-     "ancora": "fim",
-     "deslocamento": 3
-    }
-   ]
-  }
- ],
- "notas": [
-  "Montado em 30/11 sobre a voz-guia (scripts/guia_espeak.py), antes da gravação: quando a narração real chegar, entra em audio.original/narracao e o final.sh roda com --ressincronizar; conferir o congelamento final com scripts/conferir_congela.py.",
-  "Narração real gravada pelo autor em 07/12 (2:46 bruta). Não gravou \"Nessa parte da formação, a Patrícia sempre chora. Todo ano. E o Leonardo já leva o lenço.\": a cena dela chorando ficou como respiro mudo de 2,6 s (cauda da cena credo) depois de \"e habitou entre nós\", com o balão *SNIF*, para a graça não cair sobre o versículo. Contrações faladas (pro, pra, com sua família) passaram para o texto."
- ]
+  ],
+  "notas": [
+    "Montado em 30/11 sobre a voz-guia (scripts/guia_espeak.py), antes da gravação: quando a narração real chegar, entra em audio.original/narracao e o final.sh roda com --ressincronizar; conferir o congelamento final com scripts/conferir_congela.py.",
+    "Narração real gravada pelo autor em 07/12 (2:46 bruta). Não gravou \"Nessa parte da formação, a Patrícia sempre chora. Todo ano. E o Leonardo já leva o lenço.\": a cena dela chorando ficou como respiro mudo de 2,6 s (cauda da cena credo) depois de \"e habitou entre nós\", com o balão *SNIF*, para a graça não cair sobre o versículo. Contrações faladas (pro, pra, com sua família) passaram para o texto."
+  ]
 }
