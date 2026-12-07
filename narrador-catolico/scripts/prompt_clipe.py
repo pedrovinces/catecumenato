@@ -90,6 +90,10 @@ def conferir(c: dict) -> tuple[list[str], list[str]]:
         for f in frases(acao):
             if MEMBROS.search(f) and not LADO_EXPLICITO.search(f) and not re.search(r"\b(both hands|same hand|that hand|that same)\b", f, re.I):
                 erros.append(f"batida {i + 1}: diga qual lado (right/left) em: {f!r}")
+        movem = {r for r in pers for f in frases(acao) if r in f and MEMBROS.search(f) and not re.search(r"\b(keeps?|holds?|stays?|rest(s|ing)?)\b", f, re.I)}
+        if len(movem) > 1:
+            avisos.append(f"batida {i + 1}: {', '.join(sorted(movem))} mudam o braço ao mesmo tempo; no bordão do casal (07/12) o Kling "
+                          "juntou as mãos e deformou os braços nessa passagem: prefira uma pessoa por vez ou planeje um corte")
     if bat and abs(t - dur) > 1e-6:
         erros.append(f"as batidas terminam em {t} s, mas o clipe tem {dur} s")
     tudo = " ".join([str(d.get("quadro_inicial", "")), str(d.get("quadro_final", ""))] + [str(b.get("acao", "")) for b in bat] + list(d.get("fixo", [])))

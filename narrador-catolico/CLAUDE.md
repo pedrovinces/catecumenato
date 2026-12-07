@@ -20,7 +20,9 @@ topo de `scripts/prompt_clipe.py`); o `fal_clipes.py` monta o prompt, confere e 
 - Quadro inicial descrito como está na imagem: qual mão (direita/esquerda) está onde, onde estão os outros braços.
 - Batidas com tempo (de/até em segundos, cobrindo o clipe todo), uma ação por frase, SEMPRE com o lado do membro.
   Cada pessoa mexe um membro por vez; quem aponta com a mão que estava no peito usa a MESMA mão (no bordão do casal
-  o Leonardo trocou de mão e o Kling deformou os rostos na passagem).
+  o Leonardo trocou de mão e o Kling deformou os rostos na passagem). Duas pessoas coladas trocando a pose do braço ao
+  mesmo tempo o Kling não resolve (2 tentativas no bordão: as mãos se juntam no meio); planejar uma por vez ou um
+  corte seco entre as duas poses, que foi a solução do bordão do Ep. 4 (peito no s17b, corte no "E agora" para o s17c).
 - Quadro final (a pose que o Remotion congela), o que fica parado (`fixo`) e câmera concreta (static/locked-off).
 - Proibido termo vago (naturally, some, gestures, a bit, cinematic camera...); o conferidor lista e barra.
 - Até 2500 caracteres no prompt montado (limite do campo na API oficial da Kling); não repetir o que o estilo já diz.

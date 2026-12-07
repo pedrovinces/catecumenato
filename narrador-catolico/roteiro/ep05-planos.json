@@ -201,12 +201,21 @@
    }
   },
   {
-   "id": "logo/s17b-casal-bordao",
+   "id": "s17b-casal-bordao",
    "cena": "fecho",
    "palavra": "E foi assim",
    "deslocamento": -6,
-   "trecho": 3.33,
-   "nota": "Bordão com a Patrícia e o Leonardo apontando (pedido do autor, 07/12). Clipe com a logo real colada quadro a quadro (scripts/logo_no_clipe.py); antes de 3,3 s o Kling muda os rostos, não usar."
+   "trecho": 0.2,
+   "nota": "Bordão, parte 1 (autor, 07/12: em 'eu aprendi' a mão no peito; só em 'E agora você também' apontam). Começo do s17b: a imagem aprovada com a logo carimbada, os dois com a mão direita no peito."
+  },
+  {
+   "id": "s17c-casal-bordao-inv",
+   "cena": "fecho",
+   "palavra": "E agora",
+   "deslocamento": 0,
+   "trecho": 4.7,
+   "fusao": 0,
+   "nota": "Bordão, parte 2: corte seco no 'E' para os dois apontando. Fim do s17c invertido = quadro 118 do logo/s17b, o congelado já aprovado. A passagem do peito para o apontar não presta em nenhum dos dois clipes (o Kling junta as mãos e deforma os braços entre 2,7 e 3,2 s do invertido), por isso o corte."
   }
  ]
 }
