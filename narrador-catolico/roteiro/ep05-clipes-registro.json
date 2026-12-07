@@ -208,5 +208,25 @@
     "url": "https://v3b.fal.media/files/b/0ab4955e/DaYE4lHxnR0Zlzkr0SRxU_451gM9VB.mp4",
     "arquivo": "assets/video/ep05/s17-lucas-bordao.mp4",
     "concluido": "2026-11-30 19:59:48"
+  },
+  "s05b-patricia-garfo-caindo": {
+    "request_id": "01a25243-6e6a-7e80-9fc5-1a39d798ebd8",
+    "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+    "duracao": 5,
+    "prompt": "The curly-haired woman in the red shirt stays frozen in shock at the Christmas table: wide eyes, open mouth, eyebrows raised, her body completely still like a statue. Only her fingers loosen: the fork slips from her raised right hand and falls onto the plate below, bouncing once with a clink. Her left hand stays flat on the table. Christmas lights glow softly in the background. Static camera, no zoom.",
+    "enviado": "2026-12-07 20:48:00",
+    "url": "https://v3b.fal.media/files/b/0ab582cc/0M1v4d3jgJ4WAS40-ucGh_output.mp4",
+    "arquivo": "assets/video/ep05/s05b-patricia-garfo-caindo.mp4",
+    "concluido": "2026-12-07 20:50:13"
+  },
+  "s17b-casal-bordao": {
+    "request_id": "01a2524b-0133-77a1-bc0e-69cb02e8f3d6",
+    "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+    "duracao": 6,
+    "prompt": "The curly-haired woman (left) and the tall man (right), both in red shirts, stand side by side in a cozy Christmas living room and smile warmly at the camera. Each keeps one hand resting on their own chest for a moment, then lifts that SAME hand away from the chest and points the index finger straight at the camera with a confident, friendly grin, and both hold the pointing pose still until the end. Her other arm stays hidden behind his shoulder; his other arm stays down at his side, out of frame. Only these two people; no other hands appear. Christmas lights twinkle behind them. Static camera, no zoom.",
+    "enviado": "2026-12-07 20:56:17",
+    "url": "https://v3b.fal.media/files/b/0ab582fe/Da7jsOVWl0y2mfNi4vrfA_output.mp4",
+    "arquivo": "assets/video/ep05/s17b-casal-bordao.mp4",
+    "concluido": "2026-12-07 20:58:29"
   }
 }

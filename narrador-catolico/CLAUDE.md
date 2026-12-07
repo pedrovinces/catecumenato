@@ -263,6 +263,11 @@ O vatican.va está bloqueado pela rede deste ambiente. Nunca citar número do Ca
   partida e o vídeo a carrega. No teste de 30/11 ela se deformou um pouco na camisa do Leonardo; foram oferecidas a
   colagem quadro a quadro e gestos mais contidos, e o autor decidiu deixar como está ("repensei, deixa como está").
   Pedidos em `roteiro/ep05-clipes.json`.
+- Logo trocada pelo Kling (07/12): quando a mão sai de cima do peito, o Kling inventa o pedaço escondido da estampa e as
+  letras saem erradas ("CAIA CUUL NAJO"). `python3 -I scripts/logo_no_clipe.py <cod> <id>` acompanha o tronco quadro a
+  quadro, apaga a estampa deformada e cola a logo real; config em `roteiro/<cod>-estampa.json` ("_clipes"), saída em
+  `assets/video/<cod>/logo/<id>.mp4` (o plano usa "logo/<id>"; o bruto do Kling fica intocado). Conferir os quadros
+  de movimento e o quadro congelado. Usado no bordão do casal do Ep. 4 (s17b), que substitui o Lucas só neste episódio.
 - Casal ajustado (autor, 30/11): Patrícia mais cheinha COM O MESMO ROSTO (o rosto do retrato D foi aprovado; a IA
   insiste em engordar o rosto, então o corpo novo é gerado e a cabeça aprovada volta por `scripts/troca_cabeca.py`);
   Leonardo um pouco mais moreno e um pouco mais forte, "mas não muito" (a IA exagerou; o corpo é alargado 9% por

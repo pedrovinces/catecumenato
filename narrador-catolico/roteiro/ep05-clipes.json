@@ -110,6 +110,16 @@
       "id": "s17-lucas-bordao",
       "duracao": 6,
       "prompt": "The teenage boy in the gray hoodie smiles warmly with his right hand resting on his chest for a moment, then raises his other hand and points straight at the camera with a confident, friendly grin, and holds the pointing pose. Christmas lights twinkle behind him. Static camera."
+    },
+    {
+      "id": "s05b-patricia-garfo-caindo",
+      "duracao": 5,
+      "prompt": "The curly-haired woman in the red shirt stays frozen in shock at the Christmas table: wide eyes, open mouth, eyebrows raised, her body completely still like a statue. Only her fingers loosen: the fork slips from her raised right hand and falls onto the plate below, bouncing once with a clink. Her left hand stays flat on the table. Christmas lights glow softly in the background. Static camera, no zoom."
+    },
+    {
+      "id": "s17b-casal-bordao",
+      "duracao": 6,
+      "prompt": "The curly-haired woman (left) and the tall man (right), both in red shirts, stand side by side in a cozy Christmas living room and smile warmly at the camera. Each keeps one hand resting on their own chest for a moment, then lifts that SAME hand away from the chest and points the index finger straight at the camera with a confident, friendly grin, and both hold the pointing pose still until the end. Her other arm stays hidden behind his shoulder; his other arm stays down at his side, out of frame. Only these two people; no other hands appear. Christmas lights twinkle behind them. Static camera, no zoom."
     }
   ],
   "conferencia": {
@@ -121,6 +131,8 @@
     "s17-lucas-bordao": "mão no peito até 2,8 s; o apontar assenta em 4,3 s e fica parado até o fim; conferir_congela.py decide o trecho",
     "s03-lucas-presepio": "a manjedoura do presépio continua vazia (gancho da meia-noite)",
     "telao": "slides colados quadro a quadro em assets/video/ep05/telao/ (scripts/slide_no_clipe.py); câmera parada nos cinco, desvio máximo de 1 px; slide sempre atrás das mãos",
-    "previa": "Ep. 04 - Prévia dos clipes (sem narração).mp4 na pasta do episódio no Drive"
+    "previa": "Ep. 04 - Prévia dos clipes (sem narração).mp4 na pasta do episódio no Drive",
+    "s05b-patricia-garfo-caindo": "pedido do autor (07/12): \"ela chocada congelada e o garfo caindo da mão dela\" em \"largou o garfo\"; autorizado (US$ 0,70)",
+    "s17b-casal-bordao": "07/12: de 0 a 2,7 s os dois com a mão no peito; de 2,8 a 3,2 s o Kling muda os rostos e dá um tranco (NÃO usar); de 3,3 s ao fim os dois se inclinam e apontam para a câmera (ela com a direita, o braço esquerdo atrás dele; ele com a esquerda, a direita na cintura dela: sem braço a mais), parados a partir de 4,1 s. A estampa saiu com letras erradas (\"CAIA CUUL NAJO\"): versão com a logo real colada quadro a quadro em assets/video/ep05/logo/ (scripts/logo_no_clipe.py, config em ep05-estampa.json, \"_clipes\"). Plano usa trecho 3,33 s e congela em 4,90 s do clipe."
   }
 }

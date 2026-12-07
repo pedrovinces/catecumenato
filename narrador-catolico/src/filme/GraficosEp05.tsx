@@ -192,7 +192,8 @@ export const GraficosEp05: React.FC = () => {
       {cena.id === "fecho" && (
         <>
           <BalaoEv evento="sempiada" ate="Durou até" texto="…" cx={330} y={300} alvo={[300, 760]} tam={60} />
-          <BalaoEv evento="volta" ate="Moral" texto={"É PAVÊ OU\nPACOMÊ?"} cx={880} y={290} alvo={[560, 560]} tam={32} />
+          {/* ao lado da boca (medida no vídeo: ~500, 690), com o rabicho horizontal; antes saía do nariz (autor, 07/12) */}
+          <BalaoEv evento="volta" ate="Moral" texto={"É PAVÊ OU\nPACOMÊ?"} cx={845} y={600} alvo={[560, 700]} tam={32} />
         </>
       )}
     </>

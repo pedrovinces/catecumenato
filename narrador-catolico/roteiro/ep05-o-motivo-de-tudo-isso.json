@@ -16,14 +16,14 @@
     "cores": []
   },
   "audio": {
-    "narracao": "audio/ep05/narracao-chatter-1.3x.wav",
-    "original": "audio/ep05/narracao-chatter.wav",
+    "narracao": "audio/ep05/narracao-1.3x.wav",
+    "original": "audio/ep05/narracao.wav",
     "guia": "audio/ep05/narracao-guia.wav",
     "trilha": "trilha/ep05-cenas.wav",
     "voz": "estudio",
-    "original_anterior": "audio/ep05/narracao.wav",
-    "narracao_anterior": "audio/ep05/narracao-1.3x.wav",
-    "trilhaNivel": -8
+    "trilhaNivel": -8,
+    "narracao_chatter": "audio/ep05/narracao-chatter-1.3x.wav",
+    "original_chatter": "audio/ep05/narracao-chatter.wav"
   },
   "legenda": {
     "destaque": "exata",
@@ -66,7 +66,8 @@
         {
           "palavra": "Silêncio na mesa",
           "evento": "congela",
-          "duracao": 1.3
+          "ate": "Aí a madrinha",
+          "semLimite": true
         },
         {
           "palavra": "Ou a melhor",
@@ -131,8 +132,9 @@
         },
         {
           "arquivo": "ting",
-          "gatilho": "largou o garfo",
-          "volume": -6
+          "gatilho": "garfo",
+          "volume": -4,
+          "deslocamento": 3
         },
         {
           "arquivo": "whoosh",
@@ -343,7 +345,7 @@
           "palavra": "e habitou entre nós",
           "evento": "snif",
           "ancora": "fim",
-          "deslocamento": 18
+          "deslocamento": 58
         }
       ],
       "textos": [
@@ -399,7 +401,7 @@
           "volume": -4
         }
       ],
-      "cauda": 2.6
+      "cauda": 3.4
     },
     {
       "id": "bebe",
@@ -570,6 +572,8 @@
   ],
   "notas": [
     "Montado em 30/11 sobre a voz-guia (scripts/guia_espeak.py), antes da gravação: quando a narração real chegar, entra em audio.original/narracao e o final.sh roda com --ressincronizar; conferir o congelamento final com scripts/conferir_congela.py.",
-    "Narração real gravada pelo autor em 07/12 (2:46 bruta). Não gravou \"Nessa parte da formação, a Patrícia sempre chora. Todo ano. E o Leonardo já leva o lenço.\": a cena dela chorando ficou como respiro mudo de 2,6 s (cauda da cena credo) depois de \"e habitou entre nós\", com o balão *SNIF*, para a graça não cair sobre o versículo. Contrações faladas (pro, pra, com sua família) passaram para o texto."
+    "Narração real gravada pelo autor em 07/12 (2:46 bruta). Não gravou \"Nessa parte da formação, a Patrícia sempre chora. Todo ano. E o Leonardo já leva o lenço.\": a cena dela chorando ficou como respiro mudo de 2,6 s (cauda da cena credo) depois de \"e habitou entre nós\", com o balão *SNIF*, para a graça não cair sobre o versículo. Contrações faladas (pro, pra, com sua família) passaram para o texto.",
+    "Voz (07/12): o autor comparou a voz tratada com a do Chatterbox HD e escolheu a dele (\"usa minha voz\"). O Chatterbox fica registrado em audio.narracao_chatter.",
+    "Ajustes do autor em 07/12, depois da prévia: (1) o congelamento da abertura segue até \"Aí a madrinha\" (\"até o tio largou o pavê\" fica congelado, mantendo o suspense); (2) em \"largou o garfo\" entra a Patrícia chocada e parada com o garfo escorregando da mão e batendo no prato (s05b, clipe novo, com o tilintar no \"garfo\"); (3) o balão *SNIF* casa com o lenço no nariz dela (t3 com trecho 4,2 s); (4) o balão final do tio sai da boca, não do nariz; (5) bordão com a Patrícia e o Leonardo apontando para a câmera (s17b, no lugar do Lucas, só neste episódio, a pedido do autor), com a logo real colada quadro a quadro porque o Kling trocou as letras da estampa."
   ]
 }

@@ -155,5 +155,113 @@
    70,
    77
   ]
- ]
+ ],
+ "s05b-patricia-garfo-caindo": [
+  [
+   10,
+   98,
+   48,
+   72
+  ]
+ ],
+ "s17b-casal-bordao": [
+  [
+   2,
+   59,
+   55.5,
+   77,
+   31
+  ],
+  [
+   56,
+   100,
+   44.5,
+   88,
+   69
+  ]
+ ],
+ "_clipes": {
+  "_nota": "scripts/logo_no_clipe.py: troca a logo que o Kling redesenhou (letras erradas) pela real, quadro a quadro. Pixels do clipe no quadro de referência: rastreio (área do tronco para medir o movimento), apagar (caixa da logo deformada), logo [centro_x, topo, largura].",
+  "s17b-casal-bordao": {
+   "de": 78,
+   "ate": 144,
+   "referencia": 118,
+   "pessoas": [
+    {
+     "rastreio": [
+      330,
+      1150,
+      570,
+      1500
+     ],
+     "apagar": [
+      225,
+      1030,
+      550,
+      1495
+     ],
+     "logo": [
+      415,
+      1050,
+      250
+     ]
+    },
+    {
+     "rastreio": [
+      630,
+      840,
+      850,
+      1450
+     ],
+     "apagar": [
+      [
+       600,
+       835
+      ],
+      [
+       775,
+       835
+      ],
+      [
+       775,
+       1190
+      ],
+      [
+       668,
+       1190
+      ],
+      [
+       656,
+       1160
+      ],
+      [
+       633,
+       1120
+      ],
+      [
+       617,
+       1090
+      ],
+      [
+       605,
+       1060
+      ],
+      [
+       598,
+       1030
+      ],
+      [
+       600,
+       1000
+      ]
+     ],
+     "logo": [
+      790,
+      870,
+      260
+     ]
+    }
+   ]
+  }
+ }
 }

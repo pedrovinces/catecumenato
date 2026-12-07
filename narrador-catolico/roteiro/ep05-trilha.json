@@ -25,32 +25,146 @@
   "fecho": -13
  },
  "blocos": [
-  {"cena": "abertura", "estilos": ["cozy festive Christmas dinner, light sleigh bells, warm and playful"]},
-  {"cena": "abertura", "frase": "quando o Lucas", "estilos": ["curious little question, light pizzicato"]},
-  {"cena": "abertura", "frase": "Aí a madrinha", "estilos": ["playful and conspiratorial, bouncy pizzicato"]},
-  {"cena": "abertura", "frase": "Detalhe", "estilos": ["light and friendly, gentle strings"]},
-  {"cena": "passeio", "estilos": ["warm and firm, purposeful strings"]},
-  {"cena": "passeio", "frase": "Não foi visita", "estilos": ["small comic button, bassoon and pizzicato"]},
-  {"cena": "passeio", "frase": "Veio com uma missão", "estilos": ["noble and hopeful, rising strings and soft horns"]},
-  {"cena": "passeio", "frase": "E a cruz", "estilos": ["solemn and serious, low strings, reverent, no comedy"]},
-  {"cena": "passeio", "frase": "O Catecismo diz", "estilos": ["quiet and reflective, sustained strings"]},
-  {"cena": "motivos", "estilos": ["light didactic, steady gentle pulse, clear and simple"]},
-  {"cena": "credo", "estilos": ["firm and slightly dramatic, low strings"]},
-  {"cena": "credo", "frase": "No princípio", "estilos": ["sacred and solemn, soft organ-like pads and strings, very calm"]},
-  {"cena": "credo", "frase": "E no Natal", "estilos": ["tender Christmas lullaby, celesta and warm strings, then a light tender comic touch"]},
-  {"cena": "bebe", "estilos": ["wonder and tenderness, music box and soft strings"]},
-  {"cena": "bebe", "frase": "A Igreja chama", "estilos": ["small comic button, light pizzicato"]},
-  {"cena": "bebe", "frase": "Deus se fez homem", "estilos": ["solemn and moving, warm strings, reverent"]},
-  {"cena": "fecho", "estilos": ["warm Christmas midnight, tender celesta and strings"]},
-  {"cena": "fecho", "frase": "E o tio do pavê", "estilos": ["light comic, playful pizzicato"]},
-  {"cena": "fecho", "frase": "Moral da história", "estilos": ["warm and uplifting, gentle build"]},
-  {"cena": "fecho", "frase": "Da próxima vez", "estilos": ["emotional festive Christmas crescendo, full warm orchestra, sleigh bells"]}
+  {
+   "cena": "abertura",
+   "estilos": [
+    "cozy festive Christmas dinner, light sleigh bells, warm and playful"
+   ]
+  },
+  {
+   "cena": "abertura",
+   "frase": "quando o Lucas",
+   "estilos": [
+    "curious little question, light pizzicato"
+   ]
+  },
+  {
+   "cena": "abertura",
+   "frase": "Aí a madrinha",
+   "estilos": [
+    "playful and conspiratorial, bouncy pizzicato"
+   ]
+  },
+  {
+   "cena": "abertura",
+   "frase": "Detalhe",
+   "estilos": [
+    "light and friendly, gentle strings"
+   ]
+  },
+  {
+   "cena": "passeio",
+   "estilos": [
+    "warm and firm, purposeful strings"
+   ]
+  },
+  {
+   "cena": "passeio",
+   "frase": "Não foi visita",
+   "estilos": [
+    "small comic button, bassoon and pizzicato"
+   ]
+  },
+  {
+   "cena": "passeio",
+   "frase": "Veio com uma missão",
+   "estilos": [
+    "noble and hopeful, rising strings and soft horns"
+   ]
+  },
+  {
+   "cena": "passeio",
+   "frase": "E a cruz",
+   "estilos": [
+    "solemn and serious, low strings, reverent, no comedy"
+   ]
+  },
+  {
+   "cena": "passeio",
+   "frase": "O Catecismo diz",
+   "estilos": [
+    "quiet and reflective, sustained strings"
+   ]
+  },
+  {
+   "cena": "motivos",
+   "estilos": [
+    "light didactic, steady gentle pulse, clear and simple"
+   ]
+  },
+  {
+   "cena": "credo",
+   "estilos": [
+    "firm and slightly dramatic, low strings"
+   ]
+  },
+  {
+   "cena": "credo",
+   "frase": "No princípio",
+   "estilos": [
+    "sacred and solemn, soft organ-like pads and strings, very calm"
+   ]
+  },
+  {
+   "cena": "credo",
+   "frase": "E no Natal",
+   "estilos": [
+    "tender Christmas lullaby, celesta and warm strings, then a light tender comic touch"
+   ]
+  },
+  {
+   "cena": "bebe",
+   "estilos": [
+    "wonder and tenderness, music box and soft strings"
+   ]
+  },
+  {
+   "cena": "bebe",
+   "frase": "A Igreja chama",
+   "estilos": [
+    "small comic button, light pizzicato"
+   ]
+  },
+  {
+   "cena": "bebe",
+   "frase": "Deus se fez homem",
+   "estilos": [
+    "solemn and moving, warm strings, reverent"
+   ]
+  },
+  {
+   "cena": "fecho",
+   "estilos": [
+    "warm Christmas midnight, tender celesta and strings"
+   ]
+  },
+  {
+   "cena": "fecho",
+   "frase": "E o tio do pavê",
+   "estilos": [
+    "light comic, playful pizzicato"
+   ]
+  },
+  {
+   "cena": "fecho",
+   "frase": "Moral da história",
+   "estilos": [
+    "warm and uplifting, gentle build"
+   ]
+  },
+  {
+   "cena": "fecho",
+   "frase": "Da próxima vez",
+   "estilos": [
+    "emotional festive Christmas crescendo, full warm orchestra, sleigh bells"
+   ]
+  }
  ],
  "foley": {
-  "abertura": "a cozy Christmas dinner at home: cutlery and plates clinking, glasses toasting, family murmuring and laughing, a fork dropping on a plate; then a small parish auditorium with a quiet audience",
+  "abertura": "a cozy Christmas dinner at home: cutlery and plates clinking, glasses toasting, family murmuring and laughing; then a tense silent moment; then a metal fork falling from a hand and clinking sharply on a ceramic plate, bouncing once; then a small parish auditorium with a quiet audience",
   "passeio": "a hillside with gentle wind and a crowd murmuring; a grand heavenly door opening with a soft whoosh; footsteps on an old stone street with a heavy wooden cross, distant crowd",
   "motivos": "a small parish auditorium: quiet audience, soft rustling of clothes, a slide remote clicking",
-  "credo": "a small parish auditorium with a quiet audience; a quiet stable at night with an ox and a donkey breathing softly; a woman sniffling and crying softly, a tissue being pulled from a box",
+  "credo": "a small parish auditorium with a quiet audience; a quiet stable at night with an ox and a donkey breathing softly; then a woman crying and sniffling loudly with a tissue at her nose, a tissue pulled from a box, soft sobs",
   "bebe": "a quiet living room at night: a drawer opening, soft rustle of hands holding a figurine; a man scratching his head; a quiet stone cave",
   "fecho": "a Christmas family at midnight: soft murmurs, a small figurine placed gently in a wooden manger, laughter, a glass dish lifted, people laughing together"
  }

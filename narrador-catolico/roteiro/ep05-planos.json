@@ -24,10 +24,11 @@
    "deslocamento": -3
   },
   {
-   "id": "s05-patricia-garfo",
+   "id": "s05b-patricia-garfo-caindo",
    "cena": "abertura",
    "palavra": "Aí a madrinha",
-   "deslocamento": -3
+   "deslocamento": -3,
+   "trecho": 1.95
   },
   {
    "id": "telao/t1-teatro-aberto-abertura",
@@ -125,7 +126,8 @@
    "cena": "credo",
    "palavra": "e habitou entre nós",
    "ancora": "fim",
-   "deslocamento": 4
+   "deslocamento": 4,
+   "trecho": 4.2
   },
   {
    "id": "s11-leonardo-menino",
@@ -198,11 +200,12 @@
    }
   },
   {
-   "id": "s17-lucas-bordao",
+   "id": "logo/s17b-casal-bordao",
    "cena": "fecho",
    "palavra": "E foi assim",
    "deslocamento": -6,
-   "trecho": 2.74
+   "trecho": 3.33,
+   "nota": "Bordão com a Patrícia e o Leonardo apontando (pedido do autor, 07/12). Clipe com a logo real colada quadro a quadro (scripts/logo_no_clipe.py); antes de 3,3 s o Kling muda os rostos, não usar."
   }
  ]
 }
