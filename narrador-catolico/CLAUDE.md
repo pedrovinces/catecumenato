@@ -13,6 +13,12 @@ a mesma regra, inclusive dentro do fluxo de episódio novo descrito abaixo.
 
 ### Envio automático, sem o autor pedir (regra do autor, 28/11)
 
+Reforçada pelo autor em 07/12 ("Fez, manda. Se teve uma atualização, você substitui o arquivo"): vale para TUDO,
+inclusive prévias (com nome "<rotulo> - Prévia ... .mp4"), imagens de prévia, clipes, roteiro/narração (documento
+Google), storyboard, legenda e capas. Nunca usar `--sem-drive` nem esperar aprovação para subir: a aprovação do autor
+decide o que entra no vídeo, não o que vai para o Drive. Onde abaixo aparece "só então drive_sync", ler como
+"subir já a prévia e, aprovada, subir a final". Fim de cada tarefa: `drive_sync.py <cod>` com as opções do que mudou.
+
 Tudo o que for produzido sobe para o Drive na hora, sem esperar pedido, e a versão nova substitui a anterior
 (mesmo nome no Drive; na pasta fica só a última). Ferramenta: `python3 -I scripts/drive_sync.py <cod> [opções]`,
 que compara o MD5 e só envia o que mudou; destinos em `roteiro/drive-pastas.json`.
