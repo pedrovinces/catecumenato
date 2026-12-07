@@ -2,7 +2,7 @@
  "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
  "estilo": "High-end 3D animated feature film. Smooth, natural, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
  "negativo": "blur, distortion, low quality, morphing face, changing identity, extra fingers, deformed hands, flicker, text, subtitles, watermark, scene cut, camera shake, extra arms, extra limbs, third arm, duplicated hands, changing clothes",
- "nota": "Ep. 05 (postura na missa), código ep06. Autor (06/12): Kling 3, só os 8 clipes principais; os outros planos do storyboard ficam como imagem com movimento. Duração de cada clipe: o tempo do plano na narração real (1,3x) mais uma pequena folga, total 53 s (até US$ 5,94; teto combinado US$ 6,50). Autor (06/12, depois): 'os 8 principais e mais uns 4': entram p02-relogio, p04-entrevista, p10-genuflexao e p15-celular (5 s cada). Total 73 s (US$ 8,18 a US$ 0,112/s; até US$ 10,22 no preço teto). Autor (06/12): p18-paz-cedo refeito (imagem nova do Canva: assembleia virada para o altar, sem padre); clipe novo autorizado (6 s). Autor (06/12): clipes novos da genuflexão (p10-genuflexao-v2, a partir da foto espelhada, joelho direito) e da vênia (p11-venia), 5 s cada, US$ 1,12.",
+ "nota": "Ep. 05 (postura na missa), código ep06. Autor (06/12): Kling 3, só os 8 clipes principais; os outros planos do storyboard ficam como imagem com movimento. Duração de cada clipe: o tempo do plano na narração real (1,3x) mais uma pequena folga, total 53 s (até US$ 5,94; teto combinado US$ 6,50). Autor (06/12, depois): 'os 8 principais e mais uns 4': entram p02-relogio, p04-entrevista, p10-genuflexao e p15-celular (5 s cada). Total 73 s (US$ 8,18 a US$ 0,112/s; até US$ 10,22 no preço teto). Autor (06/12): p18-paz-cedo refeito (imagem nova do Canva: assembleia virada para o altar, sem padre); clipe novo autorizado (6 s). Autor (06/12): clipes novos da genuflexão (p10-genuflexao-v2, a partir da foto espelhada, joelho direito) e da vênia (p11-venia), 5 s cada, US$ 1,12. Autor (07/12): clipe da procissão final (p21-saida, 4 s, US$ 0,45). Autor (07/12): procissão na ordem litúrgica (cruz e coroinhas à frente, padre por último); imagem nova do Canva; o clipe anterior (ordem errada) foi descartado.",
  "clipes": [
   {
    "id": "p01-gancho",
@@ -69,6 +69,11 @@
    "id": "p11-venia",
    "duracao": 5,
    "prompt": "The young woman in the green dress stands before the altar and makes a deep, slow bow from the waist (a profound bow of the body), holds it for a moment with her hands joined, then slowly straightens up, calm and reverent. She keeps two arms and two hands. Static camera."
+  },
+  {
+   "id": "p21-saida",
+   "duracao": 4,
+   "prompt": "Final procession at the end of Mass, walking slowly down the central aisle toward the camera in this order: in front, the minister in a white alb holding the processional cross high, flanked by two altar servers in red and white carrying candles; behind them more altar servers; and LAST, at the end of the procession, the priest in the white chasuble with hands joined. The people, including the teenage boy and the young woman on the left, stand still in their pews facing the aisle and wait respectfully; nobody leaves the pew before the priest passes. Each person keeps two arms and two hands. Static camera."
   }
  ]
 }
