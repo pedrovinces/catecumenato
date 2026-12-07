@@ -131,6 +131,10 @@ O autor achou o tapete (-18/-24 dB) baixo demais, "inaudível em algumas cenas",
 - Sonoplastia: MMAudio v2 (fal.ai; licença comercial explícita na página) gera o som de cada cena a partir do vídeo
   mudo (até 30 s por pedido); fica em `assets/sfx/foley-<cod>-<cena>.wav`, com os congelamentos já em silêncio, e
   entra como efeito da cena (`inicio: 0`, `volume: -4`). O autor gostou do nível: não subir.
+- Som pontual que o MMAudio não acerta (Ep. 4, 07/12: o garfo batendo no prato e o fungado de choro; o autor pediu
+  "pode usar IA para sintetizar"): `python3 -I scripts/sfx_ia.py <nome> "<descrição em inglês>" <segundos>`
+  (ElevenLabs Sound Effects v2 no fal.ai, US$ 0,002/s; mesma regra de autorização) gera assets/sfx/<nome>.wav,
+  que entra no roteiro como sfx com gatilho e deslocamento, preso ao quadro do impacto medido no vídeo mudo.
 - Direitos: a página do ElevenLabs Music no fal só mostra o selo "Commercial use"; os termos do fal dizem que o
   resultado é por conta e risco do cliente. Antes de publicar, conferir os termos da ElevenLabs.
 - Efeitos visuais novos nos planos: `tremor` (tranco de câmera numa pancada) e `revelar` (a imagem surge sobre um
@@ -267,7 +271,9 @@ O vatican.va está bloqueado pela rede deste ambiente. Nunca citar número do Ca
   letras saem erradas ("CAIA CUUL NAJO"). `python3 -I scripts/logo_no_clipe.py <cod> <id>` acompanha o tronco quadro a
   quadro, apaga a estampa deformada e cola a logo real; config em `roteiro/<cod>-estampa.json` ("_clipes"), saída em
   `assets/video/<cod>/logo/<id>.mp4` (o plano usa "logo/<id>"; o bruto do Kling fica intocado). Conferir os quadros
-  de movimento e o quadro congelado. Usado no bordão do casal do Ep. 4 (s17b), que substitui o Lucas só neste episódio.
+  de movimento e o quadro congelado. Usado no bordão do casal do Ep. 4 (s17b), que substitui o Lucas só neste episódio,
+  e no garfo caindo (s05b, com `"oclusao": true`: o garfo e os dedos que passam na frente da estampa ficam intactos;
+  `"apagar"` aceita caixa, polígono ou formas com círculo, para não comer o cabelo em volta da logo).
 - Casal ajustado (autor, 30/11): Patrícia mais cheinha COM O MESMO ROSTO (o rosto do retrato D foi aprovado; a IA
   insiste em engordar o rosto, então o corpo novo é gerado e a cabeça aprovada volta por `scripts/troca_cabeca.py`);
   Leonardo um pouco mais moreno e um pouco mais forte, "mas não muito" (a IA exagerou; o corpo é alargado 9% por

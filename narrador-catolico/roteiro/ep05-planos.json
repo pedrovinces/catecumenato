@@ -24,11 +24,12 @@
    "deslocamento": -3
   },
   {
-   "id": "s05b-patricia-garfo-caindo",
+   "id": "logo/s05b-patricia-garfo-caindo",
    "cena": "abertura",
-   "palavra": "Aí a madrinha",
+   "palavra": "a madrinha",
    "deslocamento": -3,
-   "trecho": 1.95
+   "trecho": 2.31,
+   "nota": "Clipe com a logo real colada quadro a quadro (o Kling escreveu LUME LATO); começa no quadro 55 do clipe, depois do fantasma dos quadros 44 a 52; o garfo bate no prato no quadro 480, em \"garfo\"."
   },
   {
    "id": "telao/t1-teatro-aberto-abertura",

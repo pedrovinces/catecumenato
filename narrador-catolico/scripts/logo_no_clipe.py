@@ -15,8 +15,10 @@ Quando a mão sai de cima do peito, o Kling inventa o pedaço da logo que estava
    sombra da camisa) na posição definida no quadro de referência, levada pelo movimento medido.
 
 Configuração em roteiro/<cod>-estampa.json, chave "_clipes" → "<id>": {"de": quadro, "ate": quadro,
-"referencia": quadro, "pessoas": [{"rastreio": [x0, y0, x1, y1], "apagar": [x0, y0, x1, y1] ou polígono [[x, y], ...],
-"desvio": 28 (opcional),
+"referencia": quadro, "pessoas": [{"rastreio": [x0, y0, x1, y1], "apagar": [x0, y0, x1, y1], polígono [[x, y], ...] ou
+{"formas": [caixa, polígono ou {"circulo": [cx, cy, r]}, ...]},
+"desvio": 28 (opcional), "oclusao": true (opcional: o que passa na frente da estampa, como a mão ou um garfo caindo,
+medido contra a referência alinhada, não é apagado),
 "logo": [centro_x, topo, largura]}]}, em pixels do clipe no quadro de referência. Entrada:
 assets/video/<cod>/<id>.mp4 (o bruto do Kling, intocado); saída: assets/video/<cod>/logo/<id>.mp4 (os quadros fora
 do intervalo saem iguais), que o plano usa como "logo/<id>".
@@ -108,6 +110,7 @@ def main():
     bruto = subprocess.run(["ffmpeg", "-v", "error", "-i", str(entrada), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True, check=True).stdout
     v = np.frombuffer(bruto, np.uint8).reshape(-1, H, W, 3)
     de, ate, ref = cfg["de"], min(cfg["ate"], len(v) - 1), cfg["referencia"]
+    oclusao = bool(cfg.get("oclusao"))  # algo passa na frente da estampa (garfo caindo): protegido quadro a quadro
     logo = logo_transparente()
     pessoas = []
     for p in cfg["pessoas"]:
@@ -121,10 +124,15 @@ def main():
         camada[ya:yb, xa:xb] = la[ya - top:yb - top, xa - left:xb - left]
         ap = p["apagar"]
         area = np.zeros((H, W), np.uint8)
-        if isinstance(ap[0], list):  # polígono (ex.: a divisa entre os dois corpos não pode ser apagada)
-            cv2.fillPoly(area, [np.array(ap, np.int32)], 1)
-        else:
-            area[ap[1]:ap[3], ap[0]:ap[2]] = 1
+        formas = ap["formas"] if isinstance(ap, dict) else [ap]
+        for f in formas:
+            if isinstance(f, dict):  # {"circulo": [cx, cy, r]}: o círculo da logo, sem pegar o cabelo em volta
+                cxc, cyc, r = f["circulo"]
+                cv2.circle(area, (int(cxc), int(cyc)), int(r), 1, -1)
+            elif isinstance(f[0], list):  # polígono (ex.: a divisa entre os dois corpos não pode ser apagada)
+                cv2.fillPoly(area, [np.array(f, np.int32)], 1)
+            else:
+                area[f[1]:f[3], f[0]:f[2]] = 1
         # máscara da logo deformada, medida UMA vez no quadro de referência e levada pelo movimento do tronco
         # (assim ela não pisca de um quadro para o outro)
         qr = v[ref]
@@ -149,6 +157,12 @@ def main():
             hq = hsv01(q)
             prot = protegidos(hq)
             mv = cv2.warpAffine(velha, m, (W, H), flags=cv2.INTER_LINEAR) > 0.3
+            if oclusao:  # objeto largo que passa na frente da estampa (garfo, dedos) fica como está: compara com a
+                # referência alinhada; a abertura morfológica descarta as bordas finas da estampa que só tremem
+                alinhada = cv2.warpAffine(np.ascontiguousarray(v[ref]), m, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+                dif = (np.abs(q.astype(np.int16) - alinhada.astype(np.int16)).max(-1) > 50).astype(np.uint8)
+                dif = cv2.morphologyEx(dif, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))  # tira só o tremor de 1 px; os dentes do garfo ficam
+                prot = prot | (cv2.dilate(dif, np.ones((7, 7), np.uint8)) > 0)
             if i != ref:  # mais o que destoa do tecido neste quadro, perto de onde a logo estava
                 tec = tecido(hq)
                 liso, _ = fundo_liso(q, tec & ~prot, 18)

@@ -66,7 +66,7 @@
         {
           "palavra": "Silêncio na mesa",
           "evento": "congela",
-          "ate": "Aí a madrinha",
+          "ate": "a madrinha",
           "semLimite": true
         },
         {
@@ -131,10 +131,10 @@
           "volume": -2
         },
         {
-          "arquivo": "ting",
+          "arquivo": "garfo-prato",
           "gatilho": "garfo",
           "volume": -4,
-          "deslocamento": 3
+          "deslocamento": -4
         },
         {
           "arquivo": "whoosh",
@@ -345,7 +345,7 @@
           "palavra": "e habitou entre nós",
           "evento": "snif",
           "ancora": "fim",
-          "deslocamento": 58
+          "deslocamento": 78
         }
       ],
       "textos": [
@@ -394,6 +394,13 @@
           "arquivo": "sino",
           "gatilho": "E no Natal",
           "volume": -12
+        },
+        {
+          "arquivo": "fungado-choro",
+          "gatilho": "e habitou entre nós",
+          "ancora": "fim",
+          "deslocamento": 55,
+          "volume": -4
         },
         {
           "arquivo": "foley-ep05-credo",
