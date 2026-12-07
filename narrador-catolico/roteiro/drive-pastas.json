@@ -60,7 +60,9 @@
    "docs/ep05-storyboard-celular.pdf": "Ep. 04 - Storyboard (celular).pdf",
    "docs/ep05-storyboard.pdf": "Ep. 04 - Storyboard (A4).pdf"
   },
-  "audio": {},
+  "audio": {
+   "narracao-bruta.m4a": "Ep. 04 - Narração (gravação original).m4a"
+  },
   "legenda": "docs/ep05-legenda-instagram.md"
  },
  "ep06": {

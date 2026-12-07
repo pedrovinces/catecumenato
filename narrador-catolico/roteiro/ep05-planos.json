@@ -123,8 +123,9 @@
   {
    "id": "telao/t3-patricia-chora-verbo",
    "cena": "credo",
-   "palavra": "Nessa parte",
-   "deslocamento": -3
+   "palavra": "e habitou entre nós",
+   "ancora": "fim",
+   "deslocamento": 4
   },
   {
    "id": "s11-leonardo-menino",
@@ -201,7 +202,7 @@
    "cena": "fecho",
    "palavra": "E foi assim",
    "deslocamento": -6,
-   "trecho": 1.81
+   "trecho": 2.74
   }
  ]
 }

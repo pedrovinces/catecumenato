@@ -50,7 +50,7 @@
     "cor": "EP. 04 · NATAL",
     "tempo": ""
    },
-   "locucao": "Ceia de Natal na casa do Lucas. [pausa] Pisca-pisca piscando, [pausa] (irônico) o tio do pavê fazendo a piada inédita de todo ano… [pausa] quando o Lucas olha para o presépio e solta: [pausa] (desconfiado) \"Se Jesus é Deus, [pausa] pra que virar bebê?\" [pausa] (seco) Silêncio na mesa. [pausa] Até o tio largou o pavê. [pausa] (cúmplice) Aí a madrinha dele, a Patrícia, largou o garfo. [pausa] (leve) Detalhe: [pausa] ela e o Leonardo, o padrinho, coordenam o catecumenato da paróquia, [pausa] a preparação de adultos para o Batismo. [pausa] (cúmplice) O Lucas escolheu a pior mesa para fazer essa pergunta. [pausa] (sorrindo) Ou a melhor.",
+   "locucao": "Ceia de Natal na casa do Lucas. [pausa] Pisca-pisca piscando, [pausa] (irônico) o tio do pavê fazendo a piada inédita de todo ano… [pausa] quando o Lucas olha pro presépio e solta: [pausa] (desconfiado) \"Se Jesus é Deus, [pausa] pra que virar bebê?\" [pausa] (seco) Silêncio na mesa. [pausa] Até o tio largou o pavê. [pausa] (cúmplice) Aí a madrinha dele, a Patrícia, largou o garfo. [pausa] (leve) Detalhe: [pausa] ela e o Leonardo, o padrinho, coordenam o catecumenato da paróquia, [pausa] a preparação de adultos pro Batismo. [pausa] (cúmplice) O Lucas escolheu a pior mesa pra fazer essa pergunta. [pausa] (sorrindo) Ou a melhor.",
    "gatilhos": [
     {
      "palavra": "a piada inédita",
@@ -150,7 +150,7 @@
     "cor": "1 · NÃO VEIO A PASSEIO",
     "tempo": ""
    },
-   "locucao": "Primeiro: [pausa] Jesus não veio a passeio. [pausa] (cúmplice) Não foi visita de fim de ano, [pausa] que chega, come o pavê e vai embora. [pausa] (firme) Veio com uma missão: [pausa] pregar e nos apresentar o Reino dos Céus, [pausa] e nos salvar pela sua Paixão, [pausa] abrindo para nós as portas do Céu. [pausa] (firme) E a cruz NÃO foi acidente de percurso. [pausa] Ele mesmo disse: [pausa] (devagar) \"Ninguém me tira a vida, [pausa] mas eu a dou livremente.\" [pausa] (sério) O Catecismo diz com todas as letras: [pausa] a Paixão é a razão de ser da Encarnação.",
+   "locucao": "Primeiro: [pausa] Jesus não veio a passeio. [pausa] (cúmplice) Não foi visita de fim de ano, [pausa] que chega, come o pavê e vai embora. [pausa] (firme) Veio com uma missão: [pausa] pregar e nos apresentar o Reino dos Céus, [pausa] e nos salvar pela sua Paixão, [pausa] abrindo pra nós as portas do Céu. [pausa] (firme) E a cruz NÃO foi acidente de percurso. [pausa] Ele mesmo disse: [pausa] (devagar) \"Ninguém me tira a vida, [pausa] mas eu a dou livremente.\" [pausa] (sério) O Catecismo diz com todas as letras: [pausa] a Paixão é a razão de ser da Encarnação.",
    "gatilhos": [
     {
      "palavra": "a passeio",
@@ -315,15 +315,17 @@
     "cor": "3 · ANTES DO PRESÉPIO",
     "tempo": ""
    },
-   "locucao": "(firme) Mas não pense que Jesus começou a existir no presépio. [pausa] Dizer que o Filho foi criado é heresia antiga, [pausa] e a Igreja respondeu lá em Niceia: [pausa] (devagar) gerado, não criado, [pausa] consubstancial ao Pai. [pausa] (solene, mais lento) \"No princípio era o Verbo, [pausa] e o Verbo estava junto de Deus, [pausa] e o Verbo era Deus. [pausa] Ele estava no princípio junto de Deus.\" [pausa longa] (caloroso) E no Natal, [pausa] \"o Verbo se fez carne [pausa] e habitou entre nós.\" [pausa] (cúmplice) Nessa parte da formação, [pausa] a Patrícia sempre chora. [pausa] (sorrindo) Todo ano. [pausa] E o Leonardo já leva o lenço.",
+   "locucao": "(firme) Mas não pense que Jesus começou a existir no presépio. [pausa] Dizer que o Filho foi criado é heresia antiga, [pausa] e a Igreja respondeu lá em Niceia: [pausa] (devagar) gerado, não criado, [pausa] consubstancial ao Pai. [pausa] (solene, mais lento) \"No princípio era o Verbo, [pausa] e o Verbo estava junto de Deus, [pausa] e o Verbo era Deus. [pausa] Ele estava no princípio junto de Deus.\" [pausa longa] (caloroso) E no Natal, [pausa] \"o Verbo se fez carne [pausa] e habitou entre nós.\"",
    "gatilhos": [
     {
      "palavra": "heresia antiga",
      "evento": "heresia"
     },
     {
-     "palavra": "a Patrícia sempre chora",
-     "evento": "snif"
+     "palavra": "e habitou entre nós",
+     "evento": "snif",
+     "ancora": "fim",
+     "deslocamento": 18
     }
    ],
    "textos": [
@@ -347,9 +349,9 @@
      "conteudo": "JO 1,14 · CATECISMO 423",
      "entrada": "carimbo",
      "palavra": "o Verbo se fez carne",
-     "ate": "Nessa parte",
      "posicao": "carimbo",
-     "y": 1180
+     "y": 1180,
+     "duracao": 3.0
     }
    ],
    "sfx": [
@@ -372,13 +374,9 @@
      "arquivo": "sino",
      "gatilho": "E no Natal",
      "volume": -12
-    },
-    {
-     "arquivo": "plim",
-     "gatilho": "a Patrícia sempre chora",
-     "volume": -6
     }
-   ]
+   ],
+   "cauda": 2.6
   },
   {
    "id": "bebe",
@@ -457,7 +455,7 @@
    "id": "fecho",
    "cor": "sepia",
    "cauda": 5.3,
-   "locucao": "À meia-noite, [pausa] quem pôs o Menino na manjedoura foi o Lucas. [pausa] (sorrindo) E o tio do pavê, [pausa] pela primeira vez em trinta Natais, [pausa] ficou sem piada. [pausa] (cúmplice) Durou até servirem o pavê. [pausa] Moral da história: [pausa] aquele menino nasceu com a cruz no horizonte, [pausa] (caloroso) para abrir o Céu para você. [pausa] Da próxima vez que você olhar para um presépio, [pausa] ou se reunir com a sua família no Natal, [pausa] lembre o verdadeiro motivo de tudo isso. [pausa longa] (sorrindo) E foi assim que eu aprendi. [pausa] E agora você também.",
+   "locucao": "À meia-noite, [pausa] quem pôs o Menino na manjedoura foi o Lucas. [pausa] (sorrindo) E o tio do pavê, [pausa] pela primeira vez em trinta Natais, [pausa] ficou sem piada. [pausa] (cúmplice) Durou até servirem o pavê. [pausa] Moral da história: [pausa] aquele menino nasceu com a cruz no horizonte, [pausa] (caloroso) para abrir o Céu para você. [pausa] Da próxima vez que você olhar para um presépio, [pausa] ou se reunir com sua família no Natal, [pausa] lembre o verdadeiro motivo de tudo isso. [pausa longa] (sorrindo) E foi assim que eu aprendi. [pausa] E agora você também.",
    "gatilhos": [
     {
      "palavra": "ficou sem piada",
@@ -472,7 +470,7 @@
      "evento": "congela",
      "duracao": 7.5,
      "semLimite": true,
-     "deslocamento": 9
+     "deslocamento": 6
     }
    ],
    "textos": [
@@ -538,6 +536,7 @@
   }
  ],
  "notas": [
-  "Montado em 30/11 sobre a voz-guia (scripts/guia_espeak.py), antes da gravação: quando a narração real chegar, entra em audio.original/narracao e o final.sh roda com --ressincronizar; conferir o congelamento final com scripts/conferir_congela.py."
+  "Montado em 30/11 sobre a voz-guia (scripts/guia_espeak.py), antes da gravação: quando a narração real chegar, entra em audio.original/narracao e o final.sh roda com --ressincronizar; conferir o congelamento final com scripts/conferir_congela.py.",
+  "Narração real gravada pelo autor em 07/12 (2:46 bruta). Não gravou \"Nessa parte da formação, a Patrícia sempre chora. Todo ano. E o Leonardo já leva o lenço.\": a cena dela chorando ficou como respiro mudo de 2,6 s (cauda da cena credo) depois de \"e habitou entre nós\", com o balão *SNIF*, para a graça não cair sobre o versículo. Contrações faladas (pro, pra, com sua família) passaram para o texto."
  ]
 }
