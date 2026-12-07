@@ -23,13 +23,20 @@ const BalaoEv: React.FC<{
   y: number;
   alvo: [number, number];
   tam?: number;
-}> = ({ evento, ate, texto, cx, y, alvo, tam = 40 }) => {
+  /** Acompanha a boca quando a cabeça se move: [quadros desde a entrada, y do balão, alvo x, alvo y], interpolados. */
+  trilha?: [number, number, number, number][];
+}> = ({ evento, ate, texto, cx, y, alvo, tam = 40, trilha }) => {
   const { f, ev, pal, cena } = useCena();
   const e = ev(evento);
   if (e === undefined) return null;
   const fim = ate ? pal(ate) - 3 : cena.duracao;
   if (f < e || f >= fim) return null;
-  return <Balao texto={texto} cx={cx} y={y} alvo={alvo} d={f - e} op={saindo(f, fim)} tam={tam} />;
+  const d = f - e;
+  const ds = trilha?.map((t) => t[0]);
+  const por = (i: number) => (trilha && ds ? interpolate(d, ds, trilha.map((t) => t[i]), clamp) : undefined);
+  const yy = por(1) ?? y;
+  const al: [number, number] = trilha ? [por(2)!, por(3)!] : alvo;
+  return <Balao texto={texto} cx={cx} y={yy} alvo={al} d={d} op={saindo(f, fim)} tam={tam} />;
 };
 
 /** Placa de madeira com a pergunta, riscada por um X vermelho que se desenha. */
@@ -192,8 +199,25 @@ export const GraficosEp05: React.FC = () => {
       {cena.id === "fecho" && (
         <>
           <BalaoEv evento="sempiada" ate="Durou até" texto="…" cx={330} y={300} alvo={[300, 760]} tam={60} />
-          {/* ao lado da boca (medida no vídeo: ~500, 690), com o rabicho horizontal; antes saía do nariz (autor, 07/12) */}
-          <BalaoEv evento="volta" ate="Moral" texto={"É PAVÊ OU\nPACOMÊ?"} cx={845} y={600} alvo={[560, 700]} tam={32} />
+          {/* ao lado da boca, com o rabicho horizontal; antes saía do nariz (autor, 07/12). A cabeça desce ~150 px entre
+              os quadros 12 e 20 do balão (canto da boca medido no vídeo final: ~595,548 até ~625,695), e o balão desce junto */}
+          <BalaoEv
+            evento="volta"
+            ate="Moral"
+            texto={"É PAVÊ OU\nPACOMÊ?"}
+            cx={845}
+            y={600}
+            alvo={[560, 700]}
+            tam={32}
+            trilha={[
+              [0, 458, 595, 548],
+              [12, 455, 600, 545],
+              [14, 495, 610, 585],
+              [16, 540, 630, 630],
+              [20, 605, 625, 695],
+              [60, 600, 630, 690],
+            ]}
+          />
         </>
       )}
     </>

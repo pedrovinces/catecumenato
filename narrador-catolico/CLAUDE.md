@@ -135,6 +135,9 @@ O autor achou o tapete (-18/-24 dB) baixo demais, "inaudível em algumas cenas",
   "pode usar IA para sintetizar"): `python3 -I scripts/sfx_ia.py <nome> "<descrição em inglês>" <segundos>`
   (ElevenLabs Sound Effects v2 no fal.ai, US$ 0,002/s; mesma regra de autorização) gera assets/sfx/<nome>.wav,
   que entra no roteiro como sfx com gatilho e deslocamento, preso ao quadro do impacto medido no vídeo mudo.
+  Nível: com volume -4 os dois sumiram (sob a fala o mixar.py abaixa o efeito mais 6 dB; na pausa a trilha sobe).
+  Ficaram garfo +8 e fungado +10; conferir com `python3 -I scripts/mixar.py <cod> --stems` (out/stems/) e mandar
+  trecho de antes e depois ao autor.
 - Direitos: a página do ElevenLabs Music no fal só mostra o selo "Commercial use"; os termos do fal dizem que o
   resultado é por conta e risco do cliente. Antes de publicar, conferir os termos da ElevenLabs.
 - Efeitos visuais novos nos planos: `tremor` (tranco de câmera numa pancada) e `revelar` (a imagem surge sobre um

@@ -133,7 +133,7 @@
         {
           "arquivo": "garfo-prato",
           "gatilho": "garfo",
-          "volume": -4,
+          "volume": 8,
           "deslocamento": -4
         },
         {
@@ -400,7 +400,7 @@
           "gatilho": "e habitou entre nós",
           "ancora": "fim",
           "deslocamento": 55,
-          "volume": -4
+          "volume": 10
         },
         {
           "arquivo": "foley-ep05-credo",

@@ -169,6 +169,7 @@
   "fecho": "a Christmas family at midnight: soft murmurs, a small figurine placed gently in a wooden manger, laughter, a glass dish lifted, people laughing together"
  },
  "notas": [
-  "07/12: a sonoplastia do MMAudio (refeita para abertura e credo) não acertou o garfo (só baques graves; o agudo veio 0,4 s depois do impacto) nem o fungado (silêncio com o lenço no nariz). Com a autorização do autor (\"pode usar IA para sintetizar\"), os dois sons foram feitos à parte no ElevenLabs Sound Effects v2 (scripts/sfx_ia.py, US$ 0,01): garfo-prato no quadro 480 e fungado-choro no 2482, como sfx do roteiro. O tilintar tardio do MMAudio (16,30 a 16,62 s) foi abaixado 12 dB no foley da abertura."
+  "07/12: a sonoplastia do MMAudio (refeita para abertura e credo) não acertou o garfo (só baques graves; o agudo veio 0,4 s depois do impacto) nem o fungado (silêncio com o lenço no nariz). Com a autorização do autor (\"pode usar IA para sintetizar\"), os dois sons foram feitos à parte no ElevenLabs Sound Effects v2 (scripts/sfx_ia.py, US$ 0,01): garfo-prato no quadro 480 e fungado-choro no 2482, como sfx do roteiro. O tilintar tardio do MMAudio (16,30 a 16,62 s) foi abaixado 12 dB no foley da abertura.",
+  "07/12, nível: com volume -4 os dois sumiam (garfo 18 dB abaixo da voz por causa do ducking sob a fala; fungado 10 dB abaixo da trilha, que sobe na pausa). Subidos para garfo +8 (pico 8 dB abaixo dos picos da voz) e fungado +10 (cerca de 4 dB acima da trilha). Prévia de antes e depois no Drive: \"Ep. 04 - Prévia do som (garfo e fungado, antes e depois).mp4\". Medir sempre com mixar.py --stems: efeito pontual sob a fala precisa de volume bem acima do -4 da sonoplastia."
  ]
 }
