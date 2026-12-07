@@ -25,7 +25,8 @@ topo de `scripts/prompt_clipe.py`); o `fal_clipes.py` monta o prompt, confere e 
   seco entre as duas poses o autor RECUSOU ("tá cortando"): ele quer o gesto contínuo do clipe gerado. Para o gesto
   cair na palavra, `scripts/retemporizar.py` refaz o tempo do clipe (mapa quadro de saída:quadro de entrada; acelera
   só o gesto, sem misturar quadros, que duplica o rosto). Bordão do Ep. 4: s17c-casal-bordao-gesto. Gesto acelerado
-  1,9x o autor achou "meio corrido": ficar perto de 1,2x; se não couber, mudar o ponto do congelamento com ele.
+  1,9x o autor achou "meio corrido": ficar perto de 1,2x. No pedido do clipe do bordão, a pose final (apontando)
+  tem de durar até o fim de "também", onde a imagem congela.
 - Quadro final (a pose que o Remotion congela), o que fica parado (`fixo`) e câmera concreta (static/locked-off).
 - Proibido termo vago (naturally, some, gestures, a bit, cinematic camera...); o conferidor lista e barra.
 - Até 2500 caracteres no prompt montado (limite do campo na API oficial da Kling); não repetir o que o estilo já diz.
@@ -142,9 +143,9 @@ Como enviar: `python3 -I scripts/drive_enviar.py` (upload retomável, sem limite
 Português SEMPRE, inclusive nas respostas no chat (o autor cobrou em 29/11 respostas em inglês); sem travessões; sem as palavras proibidas listadas nas preferências do autor. O bordão
 "E foi assim que eu aprendi. E agora você também." é sempre a última frase; qualquer chamada para o próximo
 episódio vem antes dele.
-O congelamento final começa em "E agora" (não em "também"): quando o narrador diz "você", a imagem já está
-parada (pedido do autor, 29/11, nos ep. 2 e 3). Exceção do Ep. 4 (autor, 07/12): mão no peito em "E foi assim que
-eu aprendi. E agora", os dois apontam em "você também" e a imagem congela no FIM de "também" (ver "Fecho padrão").
+Fecho (regra do autor em 07/12, para todos os episódios): mão no peito em "E foi assim que eu aprendi. E agora",
+apontam em "você" e a imagem congela no FIM de "também" (ver "Fecho padrão"). A regra antiga (congelar em "E agora")
+ficou nos ep. 2 e 3.
 
 ## Trilha por cena e sonoplastia por IA (aprovadas no ep. 3 parte 1, 30/11)
 
@@ -245,23 +246,27 @@ para peças de motion (vinhetas, cartelas, sobreposições) que depois são enca
 ## Fecho padrão de TODOS os episódios (aprovado pelo autor em 29/11: "quero essa vinheta a todos")
 
 Vale para todo episódio novo; nos já feitos, aplicado nos ep. 2 e 3 (partes 1 e 2). O ep. 1 já foi publicado.
-- Corte: o congelamento final entra em "E agora" (gatilho `{"palavra": "E agora", "evento": "congela",
-  "duracao": 7.5, "semLimite": true, "deslocamento": N}` na cena "fecho"). Quando o narrador diz "você", a imagem já
-  está parada. O record scratch e a descida da trilha vão junto com o congelamento.
+- Bordão, regra NOVA do autor em 07/12 (vista no Ep. 4: "Está perfeito assim"; e sobre os outros: "Vale para
+  todos"): mão no peito em "E foi assim que eu aprendi. E agora"; os personagens apontam para a frente em "você",
+  com "também" dito já apontando e parado; a imagem congela no FIM de "também". Gatilho na cena "fecho":
+  `{"palavra": "também", "evento": "congela", "ancora": "fim", "duracao": 7.5, "semLimite": true}` (os gatilhos
+  aceitam `ancora` desde 07/12). O gesto do clipe cai em "você" ajustando o `trecho` do último plano ou, se a mão
+  ficar pouco tempo no peito, com `scripts/retemporizar.py` (mapa quadro de saída:quadro de entrada), sem acelerar o
+  gesto além de ~1,2x (1,9x o autor achou "meio corrido"). O record scratch e a descida da trilha vão junto com o
+  congelamento; o raspão fica encostado no Amém do cartão (0,1 s antes) e o autor aprovou assim.
+- Antes (29/11 a 07/12), o congelamento entrava em "E agora", com a imagem já parada em "você". Assim estão os
+  ep. 2 e 3 (partes 1 e 2), prontos e ainda não publicados; aplicar a regra nova neles só se o autor pedir. O Ep. 5
+  (código ep06), montado em outra sessão, ainda está com o congela em "E agora" (deslocamento 13): trocar antes de
+  fechar.
 - E nunca no meio do gesto (autor, 29/11: "está congelando antes dele apontar"; a mão do Lucas congelou borrada). O
-  gesto do bordão (mão no peito, depois apontar) tem de estar assentado no quadro congelado. Conferir SEMPRE com
-  `python3 -I scripts/conferir_congela.py <cod>` depois da linha do tempo: ele mede o movimento do clipe no quadro do
-  congelamento e sugere o `deslocamento` do congela (quadros depois de "E", caindo 6 quadros antes de "você") e o
-  `trecho` do último plano (segundos pulados do clipe, para o gesto assentar a tempo). Valores em 29/11: ep02 +5 e
-  1,25 s; ep03 +10 e 1,4 s; ep04 +12 e 1,76 s.
-- Ep. 4 (Natal, ep05), pedido do autor em 07/12 depois de ver o gesto acelerado entre "aprendi" e "E agora" ("ficou
-  meio corrido. Eles só devem apontar para frente, falando você também ... e no também congelar a imagem"; depois:
-  "congela no final da palavra também"): gatilho congela `{"palavra": "também", "ancora": "fim"}` (quadro 3881; os
-  gatilhos aceitam `ancora` desde 07/12), mão no peito até o fim de "E agora", gesto do clipe gerado de "você" (3855)
-  até 3877, 1,2x mais rápido que o original em vez de 1,9x, apontando parado durante "também" (mapa do retemporizar.py
-  na nota do plano s17c-casal-bordao-gesto). O record scratch vai junto e cai 0,1 s antes do Amém do cartão. O
-  conferir_congela.py lê o gatilho do roteiro e, em "também", usa essa palavra como limite. Se vale para os próximos
-  episódios, o autor ainda não disse: perguntar.
+  gesto do bordão tem de estar assentado no quadro congelado. Conferir SEMPRE com
+  `python3 -I scripts/conferir_congela.py <cod>` depois da linha do tempo: ele lê o gatilho do roteiro, mede o
+  movimento do clipe no quadro do congelamento e diz se o gesto está parado ali; com o congela em "também" (regra
+  nova) o limite é o fim dessa palavra, com o congela antigo em "E agora", 6 quadros antes de "você". Também sugere o
+  `trecho` do último plano (segundos pulados do clipe, para o gesto assentar a tempo).
+- Ep. 4 (Natal, ep05), onde a regra nasceu: congela no quadro 3881, mão no peito até o fim de "E agora", gesto do
+  clipe gerado de "você" (3855) até 3877, 1,2x, apontando parado durante "também" (mapa do retemporizar.py na nota do
+  plano s17c-casal-bordao-gesto).
 - Cartão: o antigo do Remotion (src/marca/Revelacao.tsx), com a logo desenhada em linha, entrando com a assinatura
   `{"palavra": "E agora você também", "ancora": "fim", "posicao": "assinatura"}`.
 - Som: sfx `vinheta-amen-realce` (Amém + UM sino, G7, no realce da auréola, 2,62 s depois do Amém), gatilho

@@ -1,17 +1,15 @@
 #!/usr/bin/env python3
-"""Confere o congelamento final: a imagem tem de parar com o gesto do bordão já assentado e antes de "você".
+"""Confere o congelamento final: a imagem tem de parar com o gesto do bordão já assentado (regra atual: fim de "também").
 
 Uso: python3 -I scripts/conferir_congela.py <cod> [<cod> ...]   (depois de `npx tsx scripts/linha-do-tempo.ts <cod>`)
 
-Regra do autor (29/11): o congelamento entra em "E agora", para que ao ouvir "você" a imagem já esteja parada; e
-nunca no meio do gesto (no ep. 3 parte 2 congelou com a mão do Lucas borrada, antes de ele apontar). Para cada
-episódio: o quadro do congelamento, a que instante do clipe ele corresponde, quanto a imagem se move ali e a
-sugestão de ajuste: "deslocamento" do gatilho congela (quadros depois de "E") e "trecho" do último plano (segundos
-pulados do clipe), para o congelamento cair MARGEM quadros antes de "você" com o gesto parado.
-
-Exceção do Ep. 4 (autor, 07/12: "eles só devem apontar ... falando você também, e no também congelar a imagem"):
-quando o gatilho congela do roteiro está em "também" (com "ancora": "fim"), o limite passa a ser o fim de "também"
-(os dois apontam em "você também" e o gesto tem de estar assentado ali).
+Regra do autor (07/12, para todos os episódios): mão no peito em "E foi assim que eu aprendi. E agora", apontar em
+"você" e congelar no FIM de "também" (gatilho {"palavra": "também", "evento": "congela", "ancora": "fim", ...}); e
+nunca no meio do gesto (no ep. 3 parte 2 congelou com a mão do Lucas borrada, antes de ele apontar). O script lê o
+gatilho do roteiro: em "também", o limite é essa palavra; com o congela antigo em "E agora" (regra de 29/11, que
+ficou nos ep. 2 e 3), o limite é MARGEM quadros antes de "você". Para cada episódio: o quadro do congelamento, a que
+instante do clipe ele corresponde, quanto a imagem se move ali e a sugestão de ajuste do "trecho" do último plano
+(segundos pulados do clipe) para o gesto estar parado no congelamento.
 """
 import json
 import pathlib
