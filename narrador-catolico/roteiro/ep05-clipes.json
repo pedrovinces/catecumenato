@@ -120,6 +120,43 @@
       "id": "s17b-casal-bordao",
       "duracao": 6,
       "prompt": "The curly-haired woman (left) and the tall man (right), both in red shirts, stand side by side in a cozy Christmas living room and smile warmly at the camera. Each keeps one hand resting on their own chest for a moment, then lifts that SAME hand away from the chest and points the index finger straight at the camera with a confident, friendly grin, and both hold the pointing pose still until the end. Her other arm stays hidden behind his shoulder; his other arm stays down at his side, out of frame. Only these two people; no other hands appear. Christmas lights twinkle behind them. Static camera, no zoom."
+    },
+    {
+      "id": "s17c-casal-bordao",
+      "duracao": 5,
+      "inverter": true,
+      "nota": "Bordão refeito (autor, 07/12: apontar só em 'E agora você também'; em 'eu aprendi', mão no peito). Partida = quadro 118 do logo/s17b (o congelado que o autor viu, logo real). Gerado no sentido apontar -> mão no peito (a mão COBRE a estampa) e usado invertido (s17c-casal-bordao-inv): o último quadro volta a ser a imagem aprovada. Cada um mexe só o braço com que aponta; no s17b o Leonardo trocava de mão e o Kling deformou os rostos na passagem.",
+      "direcao": {
+        "personagens": {
+          "THE WOMAN": "the curly-haired woman on the LEFT of the frame, in a red T-shirt with a white print and a black skirt",
+          "THE MAN": "the tall dark-haired man on the RIGHT of the frame, standing beside her in the same red T-shirt and jeans"
+        },
+        "quadro_inicial": "THE WOMAN points her right index finger straight at the camera with the thumb up, her right hand in front of the center of her chest; THE MAN points his left index finger straight at the camera with the thumb up, his left hand on the right side of the frame at chest height; THE MAN's right arm is around THE WOMAN's back and his right hand rests on her right hip at the left edge of the frame; THE WOMAN's left arm is hidden behind THE MAN; both smile wide at the camera",
+        "batidas": [
+          {
+            "de": 0,
+            "ate": 0.8,
+            "acao": "Both hold the opening pose without moving, smiling at the camera."
+          },
+          {
+            "de": 0.8,
+            "ate": 1.6,
+            "acao": "At the same time, THE WOMAN bends her right elbow and brings her right hand back to her body, laying it flat on the center of her own chest with the palm on the shirt and the fingers together. THE MAN bends his left elbow and brings his left hand back to his body, laying it flat on the center of his own chest with the palm on the shirt and the fingers together. One smooth, unhurried movement for each of them."
+          },
+          {
+            "de": 1.6,
+            "ate": 5,
+            "acao": "THE WOMAN keeps her right hand and THE MAN keeps his left hand resting flat on their own chest. Both smile warmly at the camera, only breathing and blinking, with no other movement."
+          }
+        ],
+        "quadro_final": "THE WOMAN's right hand and THE MAN's left hand rest flat on the centers of their own chests, both smiling warmly at the camera",
+        "fixo": [
+          "THE MAN's right hand stays on THE WOMAN's right hip at the left edge of the frame, without moving",
+          "THE WOMAN's left arm stays hidden behind THE MAN",
+          "each person moves only one arm: THE WOMAN her right arm, THE MAN his left arm"
+        ],
+        "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+      }
     }
   ],
   "conferencia": {

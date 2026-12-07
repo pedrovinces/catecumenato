@@ -9,6 +9,27 @@ storyboard do Ep. 05 foram geradas no fal.ai sem ele pedir (o padrão era o Canv
 cena: Canva. Scripts que chamam o fal.ai (fal_clipes.py, trilha_ia.py, foley_ia.py, voz_chatter.py etc.) seguem
 a mesma regra, inclusive dentro do fluxo de episódio novo descrito abaixo.
 
+## Prompt de clipe: ordens exatas, nunca genérico (regra do autor, 07/12)
+
+O autor cobrou: "prompts meio genéricos ... sem dar as ordens exatas para o modelo ... tendo que refazer o trabalho o
+tempo todo". Todo clipe novo do fal.ai leva o bloco `"direcao"` em `roteiro/<cod>-clipes.json` (campos e motivos no
+topo de `scripts/prompt_clipe.py`); o `fal_clipes.py` monta o prompt, confere e RECUSA o envio se faltar algo. Sem
+`--enviar` ele só mostra o prompt final e o custo (é isso que se mostra ao autor para pedir a autorização).
+- Personagens com rótulo fixo em maiúsculas (THE WOMAN, THE MAN) e a posição no quadro (LEFT/RIGHT); o mesmo rótulo
+  em todas as frases, sem "he/she" soltos.
+- Quadro inicial descrito como está na imagem: qual mão (direita/esquerda) está onde, onde estão os outros braços.
+- Batidas com tempo (de/até em segundos, cobrindo o clipe todo), uma ação por frase, SEMPRE com o lado do membro.
+  Cada pessoa mexe um membro por vez; quem aponta com a mão que estava no peito usa a MESMA mão (no bordão do casal
+  o Leonardo trocou de mão e o Kling deformou os rostos na passagem).
+- Quadro final (a pose que o Remotion congela), o que fica parado (`fixo`) e câmera concreta (static/locked-off).
+- Proibido termo vago (naturally, some, gestures, a bit, cinematic camera...); o conferidor lista e barra.
+- Até 2500 caracteres no prompt montado (limite do campo na API oficial da Kling); não repetir o que o estilo já diz.
+- Quando a pose final importa, dar a imagem final (`"fim"`) ou gerar no sentido inverso e usar `"inverter": true`:
+  mão que COBRE a estampa no clipe gerado vira mão que revela a estampa certa no invertido, e o último quadro é a
+  imagem aprovada.
+- Imagens de cena (Canva): mesma disciplina no texto (quem, onde no quadro, qual mão segura o quê, contagem de
+  pessoas, o que não pode aparecer).
+
 ## Entrega no Google Drive (pedido do autor)
 
 ### Envio automático, sem o autor pedir (regra do autor, 28/11)
