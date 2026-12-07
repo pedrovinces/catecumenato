@@ -145,7 +145,7 @@ Português SEMPRE, inclusive nas respostas no chat (o autor cobrou em 29/11 resp
 episódio vem antes dele.
 Fecho (regra do autor em 07/12, para todos os episódios): mão no peito em "E foi assim que eu aprendi. E agora",
 apontam em "você" e a imagem congela no FIM de "também" (ver "Fecho padrão"). A regra antiga (congelar em "E agora")
-ficou nos ep. 2 e 3.
+ficou nos ep. 2 e 3 (publicados ou agendados).
 
 ## Trilha por cena e sonoplastia por IA (aprovadas no ep. 3 parte 1, 30/11)
 
@@ -254,10 +254,10 @@ Vale para todo episódio novo; nos já feitos, aplicado nos ep. 2 e 3 (partes 1 
   ficar pouco tempo no peito, com `scripts/retemporizar.py` (mapa quadro de saída:quadro de entrada), sem acelerar o
   gesto além de ~1,2x (1,9x o autor achou "meio corrido"). O record scratch e a descida da trilha vão junto com o
   congelamento; o raspão fica encostado no Amém do cartão (0,1 s antes) e o autor aprovou assim.
-- Antes (29/11 a 07/12), o congelamento entrava em "E agora", com a imagem já parada em "você". Assim estão os
-  ep. 2 e 3 (partes 1 e 2), prontos e ainda não publicados; aplicar a regra nova neles só se o autor pedir. O Ep. 5
-  (código ep06), montado em outra sessão, ainda está com o congela em "E agora" (deslocamento 13): trocar antes de
-  fechar.
+- Antes (29/11 a 07/12), o congelamento entrava em "E agora", com a imagem já parada em "você". Assim ficam os
+  ep. 2 e 3 parte 1 (já publicados) e o ep. 3 parte 2 (publica em 08/12): não mexer (autor, 07/12: "A partir dos
+  próximos segue essa normativa"). O Ep. 5 (código ep06), montado em outra sessão, ainda está com o congela em
+  "E agora" (deslocamento 13): trocar para a regra nova antes de fechar.
 - E nunca no meio do gesto (autor, 29/11: "está congelando antes dele apontar"; a mão do Lucas congelou borrada). O
   gesto do bordão tem de estar assentado no quadro congelado. Conferir SEMPRE com
   `python3 -I scripts/conferir_congela.py <cod>` depois da linha do tempo: ele lê o gatilho do roteiro, mede o

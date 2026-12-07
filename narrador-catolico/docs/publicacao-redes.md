@@ -39,7 +39,8 @@ pelo navegador em que ele entra com a própria conta (caminho escolhido: "1").
 ## Decisões do autor (preencher antes da primeira publicação)
 
 - Dias e horários: A DEFINIR.
-- Ordem dos vídeos: A DEFINIR (sugestão: Ep. 02, Ep. 03 parte 1, Ep. 03 parte 2).
+- Ordem dos vídeos: Ep. 02, Ep. 03 parte 1, Ep. 03 parte 2 (autor, 07/12: os dois primeiros já publicados; a parte 2
+  vai em 08/12).
 - Ep. 04 (Natal): NÃO PUBLICAR (autor, 02/12: "o ep 4 ainda não deve subir"). Fica fora da agenda até o autor liberar
   por escrito no chat.
 - YouTube, público "feito para crianças": NÃO (autor, 06/12).
@@ -53,12 +54,14 @@ pelo navegador em que ele entra com a própria conta (caminho escolhido: "1").
 
 | Ordem | Episódio | Duração | Data e hora | YouTube | Instagram | TikTok |
 |---|---|---|---|---|---|---|
-| 1 | Ep. 02 · O papa nunca erra? | 2:09 | A DEFINIR | pendente | pendente | pendente |
-| 2 | Ep. 03 (Parte 1) · A culpa é da serpente? | 1:48 | A DEFINIR (06/12: agendamento das 13h cancelado pelo autor) | pendente | pendente | pendente |
-| 3 | Ep. 03 (Parte 2) · Como se confessar (sem dar branco) | 1:57 | A DEFINIR | pendente | pendente | pendente |
-| 4 | Ep. 04 · Natal · O motivo de tudo isso | a sair (≤ 3:00) | NÃO PUBLICAR | bloqueado | bloqueado | bloqueado |
+| 1 | Ep. 02 · O papa nunca erra? | 2:09 | publicado (informado pelo autor em 07/12) | a conferir | a conferir | a conferir |
+| 2 | Ep. 03 (Parte 1) · A culpa é da serpente? | 1:48 | publicado (informado pelo autor em 07/12) | a conferir | a conferir | a conferir |
+| 3 | Ep. 03 (Parte 2) · Como se confessar (sem dar branco) | 1:57 | 08/12 (autor, 07/12); hora a confirmar | a conferir | a conferir | a conferir |
+| 4 | Ep. 04 · Natal · O motivo de tudo isso | 2:15 | NÃO PUBLICAR | bloqueado | bloqueado | bloqueado |
 
-Shorts no YouTube: até 3 minutos. O Ep. 04 com a voz-guia deu 3:04; com a narração real acelerada tem de ficar abaixo.
+Shorts no YouTube: até 3 minutos. O Ep. 04 com a narração real ficou com 2:15.
+"a conferir": o autor disse em 07/12 que publicou, sem dizer as redes nem os links; preencher quando a sessão do Mac
+ou o autor confirmar.
 
 ## Arquivos e textos por episódio
 
@@ -89,8 +92,9 @@ Shorts no YouTube: até 3 minutos. O Ep. 04 com a voz-guia deu 3:04; com a narra
 ### Ep. 04 · Natal · O motivo de tudo isso
 
 - NÃO PUBLICAR até o autor liberar no chat (02/12). Não agendar, nem como rascunho, em nenhuma rede.
-- Aguarda a narração do autor; o vídeo final, a capa e a legenda entram na pasta "Episódio 04 - Natal" do Drive
-  (id 1kj8sp6kT_-o0glhNFa8yZlvl80lyYyYQ) depois da aprovação.
+- Vídeo final aprovado pelo autor em 07/12 (narração real, fecho novo: aponta em "você", congela no fim de
+  "também"): https://drive.google.com/file/d/1j0jKsTHX0-YqR1aAbK5_uE8pt4xIrixW/view. Capa e legenda na pasta
+  "Episódio 04 - Natal" do Drive (id 1kj8sp6kT_-o0glhNFa8yZlvl80lyYyYQ).
 - Título no YouTube: Por que o Verbo se fez carne? O motivo do Natal #Shorts
 - Legenda: docs/ep05-legenda-instagram.md (vai para o Drive com o vídeo).
 
