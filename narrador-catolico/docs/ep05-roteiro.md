@@ -1,6 +1,11 @@
-# Ep. 04 · Natal · "O motivo de tudo isso" · roteiro de narração (RASCUNHO 6)
+# Ep. 04 · Natal · "O motivo de tudo isso" · roteiro de narração (VERSÃO FINAL, gravada em 07/12)
 
 No repositório este episódio usa o código ep05; para o autor e no Drive ele é o Ep. 04.
+
+Versão final: o bloco de narração abaixo é o texto que o autor gravou em 07/12, conferido palavra por palavra com a
+transcrição da gravação. Mudanças em relação ao rascunho 6: contrações faladas (pro, pra, com sua família); a frase
+da Patrícia chorando ("Nessa parte da formação...") não foi gravada e virou um respiro sem narração, com o balão
+*SNIF* na tela; o bordão ficou com a Patrícia e o Leonardo, no lugar do Lucas (pedido do autor, 07/12).
 
 Tema pedido pelo autor (29/11, 1º domingo do Advento): por que o Verbo se fez carne e habitou entre nós (Jo 1,14).
 Jesus veio pregar e nos apresentar o Reino dos Céus e nos salvar pela Paixão, abrindo as portas da eternidade; não
@@ -46,7 +51,8 @@ Na tela (planejado):
   CATECISMO 544 ("desde a manjedoura até a cruz").
 - Fechamento: meia-noite; o Lucas põe o Menino na manjedoura; a família e os padrinhos em volta; o tio do pavê com o
   dedo levantado e a boca aberta, sem piada.
-- Bordão: o Lucas, mão no peito e depois apontando (conferir o congelamento com scripts/conferir_congela.py).
+- Bordão (versão final, autor, 07/12): a Patrícia e o Leonardo, no lugar do Lucas; mão no peito em "E foi assim que eu
+  aprendi. E agora", apontam para a frente em "você" e a imagem congela no fim de "também".
 
 Humor (rascunho 5, autor: "e o humor?"): a graça fica nas pessoas e nos mal-entendidos, nunca na cruz, na Paixão ou
 no dogma. Piadas visuais, sem custo de narração: no "silêncio na mesa", o tio congelado com a colher de pavê a
@@ -80,7 +86,7 @@ Conferido no Catecismo da Igreja Católica enviado pelo autor (PDF, edição em 
 As citações bíblicas seguem a redação que aparece no Catecismo; outras traduções mudam algumas palavras.
 
 ```
-ROTEIRO DE NARRAÇÃO · EP. 04 · "O MOTIVO DE TUDO ISSO"
+ROTEIRO DE NARRAÇÃO · EP. 04 · "O MOTIVO DE TUDO ISSO" · VERSÃO FINAL (gravada pelo autor em 07/12)
 Ritmo natural, como nos episódios anteriores (depois eu acelero).
 [pausa] = respiro curto, meio segundo · [pausa longa] = um segundo · MAIÚSCULAS = ênfase
 
@@ -88,20 +94,20 @@ Ritmo natural, como nos episódios anteriores (depois eu acelero).
 (tom: contando um causo, divertido)
 Ceia de Natal na casa do Lucas. [pausa]
 Pisca-pisca piscando, [pausa] (irônico) o tio do pavê fazendo a piada inédita de todo ano… [pausa]
-quando o Lucas olha para o presépio e solta: [pausa]
+quando o Lucas olha pro presépio e solta: [pausa]
 (desconfiado) "Se Jesus é Deus, [pausa] pra que virar bebê?" [pausa]
 (seco) Silêncio na mesa. [pausa] Até o tio largou o pavê. [pausa]
 (cúmplice) Aí a madrinha dele, a Patrícia, largou o garfo. [pausa]
 (leve) Detalhe: [pausa] ela e o Leonardo, o padrinho, coordenam o catecumenato da paróquia, [pausa]
-a preparação de adultos para o Batismo. [pausa]
-(cúmplice) O Lucas escolheu a pior mesa para fazer essa pergunta. [pausa] (sorrindo) Ou a melhor.
+a preparação de adultos pro Batismo. [pausa]
+(cúmplice) O Lucas escolheu a pior mesa pra fazer essa pergunta. [pausa] (sorrindo) Ou a melhor.
 
 [1. NÃO VEIO A PASSEIO]
 (tom: caloroso e firme)
 Primeiro: [pausa] Jesus não veio a passeio. [pausa]
 (cúmplice) Não foi visita de fim de ano, [pausa] que chega, come o pavê e vai embora. [pausa]
 (firme) Veio com uma missão: [pausa] pregar e nos apresentar o Reino dos Céus, [pausa]
-e nos salvar pela sua Paixão, [pausa] abrindo para nós as portas do Céu. [pausa]
+e nos salvar pela sua Paixão, [pausa] abrindo pra nós as portas do Céu. [pausa]
 (firme) E a cruz NÃO foi acidente de percurso. [pausa]
 Ele mesmo disse: [pausa] (devagar) "Ninguém me tira a vida, [pausa] mas eu a dou livremente." [pausa]
 (sério) O Catecismo diz com todas as letras: [pausa] a Paixão é a razão de ser da Encarnação.
@@ -121,8 +127,7 @@ Dizer que o Filho foi criado é heresia antiga, [pausa] e a Igreja respondeu lá
 (solene, mais lento) "No princípio era o Verbo, [pausa] e o Verbo estava junto de Deus, [pausa] e o Verbo era Deus. [pausa]
 Ele estava no princípio junto de Deus." [pausa longa]
 (caloroso) E no Natal, [pausa] "o Verbo se fez carne [pausa] e habitou entre nós."
-(cúmplice) Nessa parte da formação, [pausa] a Patrícia sempre chora. [pausa] (sorrindo) Todo ano. [pausa]
-E o Leonardo já leva o lenço.
+‖ respiro de 2,6 s, sem narração (na tela: a Patrícia chora com o lenço; balão *SNIF*)
 
 [3. POR QUE BEBÊ]
 (tom: maravilhado, mais pausado)
@@ -139,12 +144,12 @@ Da manjedoura até a cruz, [pausa] é o mesmo Jesus.
 (sorrindo) E o tio do pavê, [pausa] pela primeira vez em trinta Natais, [pausa] ficou sem piada. [pausa]
 (cúmplice) Durou até servirem o pavê. [pausa]
 Moral da história: [pausa] aquele menino nasceu com a cruz no horizonte, [pausa] (caloroso) para abrir o Céu para você. [pausa]
-Da próxima vez que você olhar para um presépio, [pausa] ou se reunir com a sua família no Natal, [pausa]
+Da próxima vez que você olhar para um presépio, [pausa] ou se reunir com sua família no Natal, [pausa]
 lembre o verdadeiro motivo de tudo isso. [pausa longa]
 (sorrindo) E foi assim que eu aprendi. [pausa] E agora você também.
 ```
 
-Duração estimada: cerca de 2:25 com o logo (perto de 450 palavras, no ritmo dos episódios anteriores).
+Duração final: 2:15 com o logo (narração acelerada 1,3x; 424 palavras; ep. 2: 416; ep. 3 parte 1: 330; parte 2: 358).
 
 Vídeo da palestra (autor, 30/11: "quando for gerar os vídeos, quero vídeo deles dando palestra"): as cenas do teatro
 viram clipes da Patrícia e do Leonardo dando a formação (ele fala ao microfone e gesticula, ela aponta o telão e troca
