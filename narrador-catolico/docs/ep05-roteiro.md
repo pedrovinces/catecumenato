@@ -17,7 +17,8 @@ Situação: uma ceia de Natal em família, bem do dia a dia (o autor preferiu is
 alcance). Tudo narrado; falas de personagens aparecem em balões na tela.
 
 Personagens:
-- Lucas (o mesmo dos ep. 3): faz a pergunta que abre o episódio e diz o bordão no fim (aprendeu na ceia).
+- Lucas (o mesmo dos ep. 3): faz a pergunta que abre o episódio e põe o Menino na manjedoura à meia-noite (o
+  bordão, planejado para ele, ficou com a Patrícia e o Leonardo na versão final).
 - A mãe do Lucas: dona da casa, ao fundo.
 - Os padrinhos do Lucas, Patrícia e Leonardo (o casal; esposa D e marido G, em roteiro/elenco-casal.json),
   coadjuvantes que interagem: a Patrícia responde à pergunta; o Leonardo pega o Menino do presépio e põe ao lado
