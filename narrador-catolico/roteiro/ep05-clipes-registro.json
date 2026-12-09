@@ -1,12 +1,12 @@
 {
-  "t3-patricia-chora": {
+  "t3-priscila-chora": {
     "request_id": "01a22dfe-92f5-7323-92bc-0dff29ac2f6f",
     "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
     "duracao": 8,
     "prompt": "A parish catechesis talk, medium shot on the stage, a tender comic moment. The man with dark-rimmed glasses keeps talking calmly into the microphone, looking at the audience, and without looking at her stretches his free arm sideways to offer the small box of tissues; the woman, deeply moved, cries with a trembling smile, takes a tissue from the box, dabs her eyes and sniffles, her other hand on her chest. Static locked-off camera, no zoom. The projection screen stays plain white and fully visible; nobody raises a hand in front of it.",
     "enviado": "2026-11-30 19:46:28",
     "url": "https://v3b.fal.media/files/b/0ab49549/SI9f1GRJPs9M23nWzWVWt_43QOozad.mp4",
-    "arquivo": "assets/video/ep05/t3-patricia-chora.mp4",
+    "arquivo": "assets/video/ep05/t3-priscila-chora.mp4",
     "concluido": "2026-11-30 19:57:43"
   },
   "s01-ceia": {
@@ -39,14 +39,14 @@
     "arquivo": "assets/video/ep05/s03-lucas-presepio.mp4",
     "concluido": "2026-11-30 19:53:00"
   },
-  "s05-patricia-garfo": {
+  "s05-priscila-garfo": {
     "request_id": "01a22dfe-87d8-7683-a998-3f2e71fee010",
     "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
     "duracao": 5,
     "prompt": "At the Christmas table, the curly-haired woman in the red shirt raises her index finger a little higher with a confident, warm smile, as if about to explain something important, and nods once; her other hand rests on the table beside the plate with the fork. Fairy lights twinkle behind her. Static camera with a slight push-in.",
     "enviado": "2026-11-30 19:46:25",
     "url": "https://v3b.fal.media/files/b/0ab49522/Cj7noGNswy35NO-M0a6FZ_PD1ykO0V.mp4",
-    "arquivo": "assets/video/ep05/s05-patricia-garfo.mp4",
+    "arquivo": "assets/video/ep05/s05-priscila-garfo.mp4",
     "concluido": "2026-11-30 19:53:02"
   },
   "t1-teatro-aberto": {
@@ -139,14 +139,14 @@
     "arquivo": "assets/video/ep05/natividade.mp4",
     "concluido": "2026-11-30 19:57:40"
   },
-  "s11-leonardo-menino": {
+  "s11-leandro-menino": {
     "request_id": "01a22dfe-940f-76c0-b59e-1d83ab4c2784",
     "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
     "duracao": 10,
     "prompt": "In the Christmas living room, the tall man in the red T-shirt holds the small figurine of the Baby Jesus in its little manger with both hands, looks down at it tenderly, then turns toward the crucifix on the wall and lifts the figurine a little toward it, and looks back at the camera with a gentle, meaningful smile. He keeps two arms and two hands on the figurine. Christmas lights twinkle. Static camera.",
     "enviado": "2026-11-30 19:46:28",
     "url": "https://v3b.fal.media/files/b/0ab49552/UgwOifwH4ZGu6I7oHxK-U_MH5ytvPa.mp4",
-    "arquivo": "assets/video/ep05/s11-leonardo-menino.mp4",
+    "arquivo": "assets/video/ep05/s11-leandro-menino.mp4",
     "concluido": "2026-11-30 19:57:44"
   },
   "s12b-tio-confuso": {
@@ -209,14 +209,14 @@
     "arquivo": "assets/video/ep05/s17-lucas-bordao.mp4",
     "concluido": "2026-11-30 19:59:48"
   },
-  "s05b-patricia-garfo-caindo": {
+  "s05b-priscila-garfo-caindo": {
     "request_id": "01a25243-6e6a-7e80-9fc5-1a39d798ebd8",
     "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
     "duracao": 5,
     "prompt": "The curly-haired woman in the red shirt stays frozen in shock at the Christmas table: wide eyes, open mouth, eyebrows raised, her body completely still like a statue. Only her fingers loosen: the fork slips from her raised right hand and falls onto the plate below, bouncing once with a clink. Her left hand stays flat on the table. Christmas lights glow softly in the background. Static camera, no zoom.",
     "enviado": "2026-12-07 20:48:00",
     "url": "https://v3b.fal.media/files/b/0ab582cc/0M1v4d3jgJ4WAS40-ucGh_output.mp4",
-    "arquivo": "assets/video/ep05/s05b-patricia-garfo-caindo.mp4",
+    "arquivo": "assets/video/ep05/s05b-priscila-garfo-caindo.mp4",
     "concluido": "2026-12-07 20:50:13"
   },
   "s17b-casal-bordao": {

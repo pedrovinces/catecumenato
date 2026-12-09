@@ -1,5 +1,5 @@
 {
- "_comentario": "Tronco da Patrícia e do Leonardo em cada imagem, em % da imagem: [x0, x1, topo (peito), fundo (fim da camisa)]. Usado por scripts/estampa_logo.py. O 5º valor, quando há, fixa o centro horizontal do corpo (centro do rosto) para quem aparece cortado ou atrás de alguém.",
+ "_comentario": "Tronco da Priscila e do Leandro em cada imagem, em % da imagem: [x0, x1, topo (peito), fundo (fim da camisa)]. Usado por scripts/estampa_logo.py. O 5º valor, quando há, fixa o centro horizontal do corpo (centro do rosto) para quem aparece cortado ou atrás de alguém.",
  "t1-teatro-aberto": [
   [
    8,
@@ -61,7 +61,7 @@
    88
   ]
  ],
- "s05-patricia-garfo": [
+ "s05-priscila-garfo": [
   [
    10,
    98,
@@ -69,7 +69,7 @@
    72
   ]
  ],
- "s11-leonardo-menino": [
+ "s11-leandro-menino": [
   [
    12,
    100,
@@ -141,7 +141,7 @@
    90
   ]
  ],
- "t3-patricia-chora": [
+ "t3-priscila-chora": [
   [
    3,
    39,
@@ -156,7 +156,7 @@
    77
   ]
  ],
- "s05b-patricia-garfo-caindo": [
+ "s05b-priscila-garfo-caindo": [
   [
    10,
    98,
@@ -263,7 +263,7 @@
     }
    ]
   },
-  "s05b-patricia-garfo-caindo": {
+  "s05b-priscila-garfo-caindo": {
    "de": 0,
    "ate": 120,
    "referencia": 110,

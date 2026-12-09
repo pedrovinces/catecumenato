@@ -1,4 +1,4 @@
-"""Ep. 04 (Natal), 30/11: pedido do autor, "o Leonardo é um pouco mais moreno". A IA mudava o rosto junto com a pele; aqui o retrato aprovado fica igual e só a pele escurece.
+"""Ep. 04 (Natal), 30/11: pedido do autor, "o Leandro é um pouco mais moreno". A IA mudava o rosto junto com a pele; aqui o retrato aprovado fica igual e só a pele escurece.
 
 Deixa a pele de um personagem mais morena sem mexer em mais nada (rosto, olhos, cabelo, roupa e fundo intactos).
 

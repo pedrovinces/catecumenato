@@ -24,7 +24,7 @@
    "deslocamento": -3
   },
   {
-   "id": "logo/s05b-patricia-garfo-caindo",
+   "id": "logo/s05b-priscila-garfo-caindo",
    "cena": "abertura",
    "palavra": "a madrinha",
    "deslocamento": -3,
@@ -123,7 +123,7 @@
    "deslocamento": -3
   },
   {
-   "id": "telao/t3-patricia-chora-verbo",
+   "id": "telao/t3-priscila-chora-verbo",
    "cena": "credo",
    "palavra": "e habitou entre nós",
    "ancora": "fim",
@@ -131,7 +131,7 @@
    "trecho": 4.2
   },
   {
-   "id": "s11-leonardo-menino",
+   "id": "s11-leandro-menino",
    "cena": "bebe"
   },
   {

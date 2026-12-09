@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Devolve a uma cena refeita pela IA o rosto da versão anterior da MESMA cena (mesmo enquadramento).
 
-Ep. 04 (Natal), 30/11: ao refazer as cenas com a Patrícia mais cheinha, a IA às vezes arredonda o rosto dela ou
-muda o do Leonardo; o autor quer o rosto de antes ("o rosto antes estava bom"). Como a cena refeita mantém o
+Ep. 04 (Natal), 30/11: ao refazer as cenas com a Priscila mais cheinha, a IA às vezes arredonda o rosto dela ou
+muda o do Leandro; o autor quer o rosto de antes ("o rosto antes estava bom"). Como a cena refeita mantém o
 enquadramento, o rosto antigo é colado dentro de uma elipse de borda suave, depois de um alinhamento fino.
-Opcional: escurecer a pele colada (Leonardo mais moreno), na mesma medida de scripts/pele_morena.py.
+Opcional: escurecer a pele colada (Leandro mais moreno), na mesma medida de scripts/pele_morena.py.
 
 Uso: python3 -I scripts/rosto_original.py <cena antiga.png> <cena nova.png> <saída.png> <cx> <cy> <rx> <ry> [pele 0..1]
      (cx, cy, rx, ry: centro e semieixos da elipse em px, cobrindo o rosto da cena NOVA)

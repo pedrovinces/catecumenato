@@ -2,7 +2,7 @@
   "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
   "estilo": "High-end 3D animated feature film. Smooth, natural, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits, shirt print and setting as the image. One continuous shot, no cuts, no text.",
   "negativo": "blur, distortion, low quality, morphing face, changing identity, extra fingers, deformed hands, flicker, text, subtitles, watermark, scene cut, camera shake, extra arms, extra limbs, third arm, duplicated hands, warped shirt logo, person walking in front of the screen, camera movement, zoom",
-  "nota": "Ep. 04 (Natal), código ep05. Pedido do autor (30/11): 'pode fazer o vídeo todo, considerando uma folga por conta da narração'; a narração será gravada depois. Por isso cada clipe tem cerca de 50% a mais de duração que o tempo estimado do plano no storyboard (FALA 144 s), arredondado para cima (Kling aceita de 3 a 15 s); planos que voltam (ceia, Jesus pregando) usam trechos diferentes do mesmo clipe. Cenas do teatro: Patrícia e Leonardo dando palestra, câmera PARADA (o slide é colado no telão quadro a quadro por scripts/slide_no_clipe.py), ninguém na frente do telão; a imagem de partida já leva a logo na camisa (o autor decidiu deixar a logo como o Kling a carregar). Imagens de partida: as cenas refeitas em 30/11 (Patrícia mais cheinha, Leonardo mais moreno), em assets/img/ep05/.",
+  "nota": "Ep. 04 (Natal), código ep05. Pedido do autor (30/11): 'pode fazer o vídeo todo, considerando uma folga por conta da narração'; a narração será gravada depois. Por isso cada clipe tem cerca de 50% a mais de duração que o tempo estimado do plano no storyboard (FALA 144 s), arredondado para cima (Kling aceita de 3 a 15 s); planos que voltam (ceia, Jesus pregando) usam trechos diferentes do mesmo clipe. Cenas do teatro: Priscila e Leandro dando palestra, câmera PARADA (o slide é colado no telão quadro a quadro por scripts/slide_no_clipe.py), ninguém na frente do telão; a imagem de partida já leva a logo na camisa (o autor decidiu deixar a logo como o Kling a carregar). Imagens de partida: as cenas refeitas em 30/11 (Priscila mais cheinha, Leandro mais moreno), em assets/img/ep05/.",
   "clipes": [
     {
       "id": "s01-ceia",
@@ -20,7 +20,7 @@
       "prompt": "The teenage boy in the gray hoodie, sitting at the Christmas table, keeps pointing at the nativity scene with a skeptical raised eyebrow, then turns his head toward the camera and asks a question with an honest, puzzled face, shrugging slightly. The manger in the nativity scene stays empty. Christmas lights twinkle. Static camera."
     },
     {
-      "id": "s05-patricia-garfo",
+      "id": "s05-priscila-garfo",
       "duracao": 5,
       "prompt": "At the Christmas table, the curly-haired woman in the red shirt raises her index finger a little higher with a confident, warm smile, as if about to explain something important, and nods once; her other hand rests on the table beside the plate with the fork. Fairy lights twinkle behind her. Static camera with a slight push-in."
     },
@@ -72,12 +72,12 @@
       "prompt": "In the cave of Bethlehem at night, the Virgin Mary kneels by the manger and gazes tenderly at the newborn Baby Jesus wrapped in white cloth; Saint Joseph, standing behind her with his hands joined, smiles softly; a warm golden glow grows gently from the Baby and lights their faces; the ox and the donkey breathe calmly; the star outside the cave shines and twinkles. Reverent and peaceful. Static camera with a slow push-in."
     },
     {
-      "id": "t3-patricia-chora",
+      "id": "t3-priscila-chora",
       "duracao": 8,
       "prompt": "A parish catechesis talk, medium shot on the stage, a tender comic moment. The man with dark-rimmed glasses keeps talking calmly into the microphone, looking at the audience, and without looking at her stretches his free arm sideways to offer the small box of tissues; the woman, deeply moved, cries with a trembling smile, takes a tissue from the box, dabs her eyes and sniffles, her other hand on her chest. Static locked-off camera, no zoom. The projection screen stays plain white and fully visible; nobody raises a hand in front of it."
     },
     {
-      "id": "s11-leonardo-menino",
+      "id": "s11-leandro-menino",
       "duracao": 10,
       "prompt": "In the Christmas living room, the tall man in the red T-shirt holds the small figurine of the Baby Jesus in its little manger with both hands, looks down at it tenderly, then turns toward the crucifix on the wall and lifts the figurine a little toward it, and looks back at the camera with a gentle, meaningful smile. He keeps two arms and two hands on the figurine. Christmas lights twinkle. Static camera."
     },
@@ -112,7 +112,7 @@
       "prompt": "The teenage boy in the gray hoodie smiles warmly with his right hand resting on his chest for a moment, then raises his other hand and points straight at the camera with a confident, friendly grin, and holds the pointing pose. Christmas lights twinkle behind him. Static camera."
     },
     {
-      "id": "s05b-patricia-garfo-caindo",
+      "id": "s05b-priscila-garfo-caindo",
       "duracao": 5,
       "prompt": "The curly-haired woman in the red shirt stays frozen in shock at the Christmas table: wide eyes, open mouth, eyebrows raised, her body completely still like a statue. Only her fingers loosen: the fork slips from her raised right hand and falls onto the plate below, bouncing once with a clink. Her left hand stays flat on the table. Christmas lights glow softly in the background. Static camera, no zoom."
     },
@@ -125,7 +125,7 @@
       "id": "s17c-casal-bordao",
       "duracao": 5,
       "inverter": true,
-      "nota": "Bordão refeito (autor, 07/12: apontar só em 'E agora você também'; em 'eu aprendi', mão no peito). Partida = quadro 118 do logo/s17b (o congelado que o autor viu, logo real). Gerado no sentido apontar -> mão no peito (a mão COBRE a estampa) e usado invertido (s17c-casal-bordao-inv): o último quadro volta a ser a imagem aprovada. Cada um mexe só o braço com que aponta; no s17b o Leonardo trocava de mão e o Kling deformou os rostos na passagem.",
+      "nota": "Bordão refeito (autor, 07/12: apontar só em 'E agora você também'; em 'eu aprendi', mão no peito). Partida = quadro 118 do logo/s17b (o congelado que o autor viu, logo real). Gerado no sentido apontar -> mão no peito (a mão COBRE a estampa) e usado invertido (s17c-casal-bordao-inv): o último quadro volta a ser a imagem aprovada. Cada um mexe só o braço com que aponta; no s17b o Leandro trocava de mão e o Kling deformou os rostos na passagem.",
       "direcao": {
         "personagens": {
           "THE WOMAN": "the curly-haired woman on the LEFT of the frame, in a red T-shirt with a white print and a black skirt",
@@ -163,15 +163,15 @@
     "_quando": "30/11, 21 clipes gerados (US$ 18,92), conferidos de 4 a 8 quadros cada, com ampliação onde há mãos, copos e contato. Nenhum braço ou mão a mais.",
     "t1-teatro-aberto": "alguns da plateia viram o rosto para trás entre 1,5 e 3,2 s; usar de 3,3 s em diante (sobram 5,7 s para os 6,2 s estimados, com a desaceleração do Plano.tsx cobre)",
     "s07b-tio-ofendido": "o tio dá as costas de birra entre 3,6 e 6,3 s e volta emburrado; serve à piada; de costas o cabelo aparece mais escuro",
-    "s11-leonardo-menino": "as letras da logo na camisa se deformam ('INATCA') quando ele vira; o autor decidiu deixar a logo como o Kling carrega",
-    "s15-tio-sem-piada": "a Patrícia e o Leonardo saem do quadro a partir de 4,2 s e o tio fica sozinho; usar de 0 a 4,2 s (casal rindo) ou o fim inteiro como piada (todos saem antes da piada); refazer custa cerca de US$ 1",
+    "s11-leandro-menino": "as letras da logo na camisa se deformam ('INATCA') quando ele vira; o autor decidiu deixar a logo como o Kling carrega",
+    "s15-tio-sem-piada": "a Priscila e o Leandro saem do quadro a partir de 4,2 s e o tio fica sozinho; usar de 0 a 4,2 s (casal rindo) ou o fim inteiro como piada (todos saem antes da piada); refazer custa cerca de US$ 1",
     "s17-lucas-bordao": "mão no peito até 2,8 s; o apontar assenta em 4,3 s e fica parado até o fim; conferir_congela.py decide o trecho",
     "s03-lucas-presepio": "a manjedoura do presépio continua vazia (gancho da meia-noite)",
     "telao": "slides colados quadro a quadro em assets/video/ep05/telao/ (scripts/slide_no_clipe.py); câmera parada nos cinco, desvio máximo de 1 px; slide sempre atrás das mãos",
     "previa": "Ep. 04 - Prévia dos clipes (sem narração).mp4 na pasta do episódio no Drive",
-    "s05b-patricia-garfo-caindo": "pedido do autor (07/12): \"ela chocada congelada e o garfo caindo da mão dela\" em \"largou o garfo\"; autorizado (US$ 0,70)",
+    "s05b-priscila-garfo-caindo": "pedido do autor (07/12): \"ela chocada congelada e o garfo caindo da mão dela\" em \"largou o garfo\"; autorizado (US$ 0,70)",
     "s17b-casal-bordao": "07/12: de 0 a 2,7 s os dois com a mão no peito; de 2,8 a 3,2 s o Kling muda os rostos e dá um tranco (NÃO usar); de 3,3 s ao fim os dois se inclinam e apontam para a câmera (ela com a direita, o braço esquerdo atrás dele; ele com a esquerda, a direita na cintura dela: sem braço a mais), parados a partir de 4,1 s. A estampa saiu com letras erradas (\"CAIA CUUL NAJO\"): versão com a logo real colada quadro a quadro em assets/video/ep05/logo/ (scripts/logo_no_clipe.py, config em ep05-estampa.json, \"_clipes\"). Plano usa trecho 3,33 s e congela em 4,90 s do clipe.",
-    "s05b-patricia-garfo-caindo-logo": "07/12: o Kling escreveu \"CATE LUME LATO\" na estampa; versão com a logo real colada em assets/video/ep05/logo/ (logo_no_clipe.py com \"oclusao\": o garfo e os dedos que passam na frente ficam intactos). Nos quadros 44 a 52 sobra um fantasma da logo; o plano começa no quadro 55 (trecho 2,31 s, em \"a madrinha\").",
-    "s17c-casal-bordao": "07/12, US$ 0,70. Invertido: 0 a 2,4 s mãos no peito (rostos bons, mas a concha da logo da Patrícia vira estrela e o texto pequeno da camisa do Leonardo vira garrancho), 2,7 a 3,2 s passagem ruim (as mãos dos dois se juntam no meio, braços deformados), 3,3 s em diante apontando, e o último quadro é a imagem aprovada. Usado só o fim (trecho 4,7 s) depois de um corte seco no 'E agora'; o peito vem do começo do s17b, que tem a logo carimbada. Lição: duas pessoas trocando a pose do braço ao mesmo tempo, coladas, o Kling não resolve (aconteceu nos dois clipes do bordão); o prompt_clipe.py agora avisa. Depois o autor recusou o corte seco ('tá cortando') e pediu o movimento do clipe gerado: s17c-casal-bordao-gesto (scripts/retemporizar.py) usa o invertido inteiro, mão no peito até 'aprendi' e o gesto 1,9x mais rápido até o congelado em 3849."
+    "s05b-priscila-garfo-caindo-logo": "07/12: o Kling escreveu \"CATE LUME LATO\" na estampa; versão com a logo real colada em assets/video/ep05/logo/ (logo_no_clipe.py com \"oclusao\": o garfo e os dedos que passam na frente ficam intactos). Nos quadros 44 a 52 sobra um fantasma da logo; o plano começa no quadro 55 (trecho 2,31 s, em \"a madrinha\").",
+    "s17c-casal-bordao": "07/12, US$ 0,70. Invertido: 0 a 2,4 s mãos no peito (rostos bons, mas a concha da logo da Priscila vira estrela e o texto pequeno da camisa do Leandro vira garrancho), 2,7 a 3,2 s passagem ruim (as mãos dos dois se juntam no meio, braços deformados), 3,3 s em diante apontando, e o último quadro é a imagem aprovada. Usado só o fim (trecho 4,7 s) depois de um corte seco no 'E agora'; o peito vem do começo do s17b, que tem a logo carimbada. Lição: duas pessoas trocando a pose do braço ao mesmo tempo, coladas, o Kling não resolve (aconteceu nos dois clipes do bordão); o prompt_clipe.py agora avisa. Depois o autor recusou o corte seco ('tá cortando') e pediu o movimento do clipe gerado: s17c-casal-bordao-gesto (scripts/retemporizar.py) usa o invertido inteiro, mão no peito até 'aprendi' e o gesto 1,9x mais rápido até o congelado em 3849."
   }
 }

@@ -32,8 +32,8 @@
   },
   "glossario": [
     "Lucas",
-    "Patrícia",
-    "Leonardo",
+    "Priscila",
+    "Leandro",
     "catecumenato",
     "pavê",
     "presépio",
@@ -53,7 +53,7 @@
         "cor": "EP. 04 · NATAL",
         "tempo": ""
       },
-      "locucao": "Ceia de Natal na casa do Lucas. [pausa] Pisca-pisca piscando, [pausa] (irônico) o tio do pavê fazendo a piada inédita de todo ano… [pausa] quando o Lucas olha pro presépio e solta: [pausa] (desconfiado) \"Se Jesus é Deus, [pausa] pra que virar bebê?\" [pausa] (seco) Silêncio na mesa. [pausa] Até o tio largou o pavê. [pausa] (cúmplice) Aí a madrinha dele, a Patrícia, largou o garfo. [pausa] (leve) Detalhe: [pausa] ela e o Leonardo, o padrinho, coordenam o catecumenato da paróquia, [pausa] a preparação de adultos pro Batismo. [pausa] (cúmplice) O Lucas escolheu a pior mesa pra fazer essa pergunta. [pausa] (sorrindo) Ou a melhor.",
+      "locucao": "Ceia de Natal na casa do Lucas. [pausa] Pisca-pisca piscando, [pausa] (irônico) o tio do pavê fazendo a piada inédita de todo ano… [pausa] quando o Lucas olha pro presépio e solta: [pausa] (desconfiado) \"Se Jesus é Deus, [pausa] pra que virar bebê?\" [pausa] (seco) Silêncio na mesa. [pausa] Até o tio largou o pavê. [pausa] (cúmplice) Aí a madrinha dele, a Priscila, largou o garfo. [pausa] (leve) Detalhe: [pausa] ela e o Leandro, o padrinho, coordenam o catecumenato da paróquia, [pausa] a preparação de adultos pro Batismo. [pausa] (cúmplice) O Lucas escolheu a pior mesa pra fazer essa pergunta. [pausa] (sorrindo) Ou a melhor.",
       "gatilhos": [
         {
           "palavra": "a piada inédita",
@@ -417,7 +417,7 @@
         "cor": "4 · POR QUE BEBÊ",
         "tempo": ""
       },
-      "locucao": "Aí o Leonardo pegou o Menino, [pausa] que esperava a meia-noite guardado na gaveta, [pausa] e pôs ao lado do crucifixo da sala. [pausa] (firme) Esse bebê é verdadeiro Deus e verdadeiro homem: [pausa] uma única Pessoa, com duas naturezas. [pausa] A Igreja chama isso de união hipostática. [pausa] (sorrindo) Palavra difícil, [pausa] verdade simples. [pausa] (sério) Deus se fez homem de verdade [pausa] para dar a vida por nós. [pausa] Da manjedoura até a cruz, [pausa] é o mesmo Jesus.",
+      "locucao": "Aí o Leandro pegou o Menino, [pausa] que esperava a meia-noite guardado na gaveta, [pausa] e pôs ao lado do crucifixo da sala. [pausa] (firme) Esse bebê é verdadeiro Deus e verdadeiro homem: [pausa] uma única Pessoa, com duas naturezas. [pausa] A Igreja chama isso de união hipostática. [pausa] (sorrindo) Palavra difícil, [pausa] verdade simples. [pausa] (sério) Deus se fez homem de verdade [pausa] para dar a vida por nós. [pausa] Da manjedoura até a cruz, [pausa] é o mesmo Jesus.",
       "gatilhos": [
         {
           "palavra": "uma única Pessoa",
@@ -463,7 +463,7 @@
       "sfx": [
         {
           "arquivo": "pagina",
-          "gatilho": "Aí o Leonardo",
+          "gatilho": "Aí o Leandro",
           "volume": -10
         },
         {
@@ -581,8 +581,8 @@
   ],
   "notas": [
     "Montado em 30/11 sobre a voz-guia (scripts/guia_espeak.py), antes da gravação: quando a narração real chegar, entra em audio.original/narracao e o final.sh roda com --ressincronizar; conferir o congelamento final com scripts/conferir_congela.py.",
-    "Narração real gravada pelo autor em 07/12 (2:46 bruta). Não gravou \"Nessa parte da formação, a Patrícia sempre chora. Todo ano. E o Leonardo já leva o lenço.\": a cena dela chorando ficou como respiro mudo de 2,6 s (cauda da cena credo) depois de \"e habitou entre nós\", com o balão *SNIF*, para a graça não cair sobre o versículo. Contrações faladas (pro, pra, com sua família) passaram para o texto.",
+    "Narração real gravada pelo autor em 07/12 (2:46 bruta). Não gravou \"Nessa parte da formação, a Priscila sempre chora. Todo ano. E o Leandro já leva o lenço.\": a cena dela chorando ficou como respiro mudo de 2,6 s (cauda da cena credo) depois de \"e habitou entre nós\", com o balão *SNIF*, para a graça não cair sobre o versículo. Contrações faladas (pro, pra, com sua família) passaram para o texto.",
     "Voz (07/12): o autor comparou a voz tratada com a do Chatterbox HD e escolheu a dele (\"usa minha voz\"). O Chatterbox fica registrado em audio.narracao_chatter.",
-    "Ajustes do autor em 07/12, depois da prévia: (1) o congelamento da abertura segue até \"Aí a madrinha\" (\"até o tio largou o pavê\" fica congelado, mantendo o suspense); (2) em \"largou o garfo\" entra a Patrícia chocada e parada com o garfo escorregando da mão e batendo no prato (s05b, clipe novo, com o tilintar no \"garfo\"); (3) o balão *SNIF* casa com o lenço no nariz dela (t3 com trecho 4,2 s); (4) o balão final do tio sai da boca, não do nariz; (5) bordão com a Patrícia e o Leonardo apontando para a câmera (s17b, no lugar do Lucas, só neste episódio, a pedido do autor), com a logo real colada quadro a quadro porque o Kling trocou as letras da estampa."
+    "Ajustes do autor em 07/12, depois da prévia: (1) o congelamento da abertura segue até \"Aí a madrinha\" (\"até o tio largou o pavê\" fica congelado, mantendo o suspense); (2) em \"largou o garfo\" entra a Priscila chocada e parada com o garfo escorregando da mão e batendo no prato (s05b, clipe novo, com o tilintar no \"garfo\"); (3) o balão *SNIF* casa com o lenço no nariz dela (t3 com trecho 4,2 s); (4) o balão final do tio sai da boca, não do nariz; (5) bordão com a Priscila e o Leandro apontando para a câmera (s17b, no lugar do Lucas, só neste episódio, a pedido do autor), com a logo real colada quadro a quadro porque o Kling trocou as letras da estampa."
   ]
 }

@@ -3,7 +3,7 @@
 
 Uso: python3 -I scripts/slides_telao.py <pasta com as imagens estampadas> <pasta de saída>
 
-Pedido do autor (30/11): o slide fica no fundo, no telão, e não por cima do braço do Leonardo; rodapé com a logo
+Pedido do autor (30/11): o slide fica no fundo, no telão, e não por cima do braço do Leandro; rodapé com a logo
 do Catecumenato e o selo da Paróquia São Judas Tadeu (com o machado). O visual imita os slides reais das formações
 (fotos do autor): fundo azul-claro, seta vermelha antes do título, texto escuro. O slide é desenhado em HTML no
 tamanho exato do telão (medido na imagem), fotografado pelo Chromium e colado no retângulo, com o brilho do projetor
@@ -25,7 +25,7 @@ RAIZ = pathlib.Path(__file__).resolve().parent.parent
 LOGO = RAIZ.parent / "img" / "logo-catecumenato.jpg"
 
 # telão medido em cada imagem: (x0, y0, x1, y1) em pixels de 1536 x 2720 (remedido em 30/11, cenas com o casal ajustado)
-TELAO = {"t1-teatro-aberto": (418, 630, 1105, 1122), "t2-teatro-telao": (166, 440, 1348, 1149), "t3-patricia-chora": (165, 437, 1348, 1147)}
+TELAO = {"t1-teatro-aberto": (418, 630, 1105, 1122), "t2-teatro-telao": (166, 440, 1348, 1149), "t3-priscila-chora": (165, 437, 1348, 1147)}
 
 SLIDES = {
     "slide-abertura": ("t1-teatro-aberto",
@@ -43,7 +43,7 @@ SLIDES = {
         '<div class="tag">O Credo</div>'
         '<div class="grande">Gerado, não criado,<br><b>consubstancial ao Pai</b></div>'
         '<div class="ref">Concílio de Niceia, 325 · Catecismo 465</div>'),
-    "slide-verbo": ("t3-patricia-chora",
+    "slide-verbo": ("t3-priscila-chora",
         '<div class="tag">João 1,14</div>'
         '<div class="grande">E o Verbo se fez carne<br><b>e habitou entre nós</b></div>'
         '<div class="ref">Catecismo da Igreja Católica, 423</div>'),

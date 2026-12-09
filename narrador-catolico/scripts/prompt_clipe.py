@@ -22,7 +22,7 @@ Por que cada parte (guia de prompt do Kling 3.0 no blog do fal, fev. 2026, https
 - movimento explícito, em ordem, com palavras de ligação ("then", "at the same time"); a câmera também;
 - image-to-video: a imagem é a âncora; o prompt diz como a cena evolui a partir dela.
 Lições do projeto: dizer SEMPRE qual mão (direita/esquerda) e onde fica a outra (ep. 3: braço a mais no abraço; ep. 4:
-o Leonardo trocou de mão no bordão e o Kling se perdeu); uma ação por membro de cada vez; mão saindo de cima da
+o Leandro trocou de mão no bordão e o Kling se perdeu); uma ação por membro de cada vez; mão saindo de cima da
 estampa faz o Kling inventar letras: preferir o sentido que COBRE a estampa e inverter o clipe ("inverter": true).
 
 Uso: python3 -I scripts/prompt_clipe.py <cod> [id ...]   mostra o prompt montado e os problemas, sem enviar nada.

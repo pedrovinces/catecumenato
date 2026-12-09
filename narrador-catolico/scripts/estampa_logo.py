@@ -3,7 +3,7 @@
 
 Uso: python3 -I scripts/estampa_logo.py <pasta de entrada> <pasta de saída> <config.json>
 
-Pedido do autor (30/11): a logo da pastoral na blusa da Patrícia e do Leonardo, como na camisa de verdade (a foto
+Pedido do autor (30/11): a logo da pastoral na blusa da Priscila e do Leandro, como na camisa de verdade (a foto
 mostra a estampa grande, no lado esquerdo de quem veste, começando na altura do peito). A IA desenha logo com letra
 errada, então a estampa é colada aqui, com a logo real:
 - o fundo vermelho da logo vira transparente (a camisa é do mesmo vermelho);

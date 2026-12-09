@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Deixa um personagem um pouco mais encorpado alargando o corpo na horizontal, do pescoço para baixo; a cabeça fica intacta.
 
-Ep. 04 (Natal), 30/11: o autor pediu o Leonardo "um pouco mais forte, mas não muito" e achou forte demais o que a IA
+Ep. 04 (Natal), 30/11: o autor pediu o Leandro "um pouco mais forte, mas não muito" e achou forte demais o que a IA
 gerou ("quero menos"). Aqui a medida é exata: o corpo do retrato aprovado ganha uma porcentagem fixa de largura
 (ombros, tronco, braços), com transição suave no pescoço. Serve para retratos de fundo liso (o fundo esticado não aparece).
 

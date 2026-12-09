@@ -389,7 +389,7 @@
   {
    "cena": "abertura",
    "i": 50,
-   "texto": "Patrícia,",
+   "texto": "Priscila,",
    "inicio": 15.789,
    "fim": 16.481
   },
@@ -445,7 +445,7 @@
   {
    "cena": "abertura",
    "i": 58,
-   "texto": "Leonardo,",
+   "texto": "Leandro,",
    "inicio": 18.813,
    "fim": 19.467
   },
@@ -1985,7 +1985,7 @@
   {
    "cena": "bebe",
    "i": 2,
-   "texto": "Leonardo",
+   "texto": "Leandro",
    "inicio": 109.644,
    "fim": 110.213
   },

@@ -4,8 +4,8 @@ No repositório este episódio usa o código ep05; para o autor e no Drive ele �
 
 Versão final: o bloco de narração abaixo é o texto que o autor gravou em 07/12, conferido palavra por palavra com a
 transcrição da gravação. Mudanças em relação ao rascunho 6: contrações faladas (pro, pra, com sua família); a frase
-da Patrícia chorando ("Nessa parte da formação...") não foi gravada e virou um respiro sem narração, com o balão
-*SNIF* na tela; o bordão ficou com a Patrícia e o Leonardo, no lugar do Lucas (pedido do autor, 07/12).
+da Priscila chorando ("Nessa parte da formação...") não foi gravada e virou um respiro sem narração, com o balão
+*SNIF* na tela; o bordão ficou com a Priscila e o Leandro, no lugar do Lucas (pedido do autor, 07/12).
 
 Tema pedido pelo autor (29/11, 1º domingo do Advento): por que o Verbo se fez carne e habitou entre nós (Jo 1,14).
 Jesus veio pregar e nos apresentar o Reino dos Céus e nos salvar pela Paixão, abrindo as portas da eternidade; não
@@ -18,10 +18,10 @@ alcance). Tudo narrado; falas de personagens aparecem em balões na tela.
 
 Personagens:
 - Lucas (o mesmo dos ep. 3): faz a pergunta que abre o episódio e põe o Menino na manjedoura à meia-noite (o
-  bordão, planejado para ele, ficou com a Patrícia e o Leonardo na versão final).
+  bordão, planejado para ele, ficou com a Priscila e o Leandro na versão final).
 - A mãe do Lucas: dona da casa, ao fundo.
-- Os padrinhos do Lucas, Patrícia e Leonardo (o casal; esposa D e marido G, em roteiro/elenco-casal.json),
-  coadjuvantes que interagem: a Patrícia responde à pergunta; o Leonardo pega o Menino do presépio e põe ao lado
+- Os padrinhos do Lucas, Priscila e Leandro (o casal; esposa D e marido G, em roteiro/elenco-casal.json),
+  coadjuvantes que interagem: a Priscila responde à pergunta; o Leandro pega o Menino do presépio e põe ao lado
   do crucifixo. Uma cena deles no catecumenato (pedido do autor): os dois em frente ao palco do teatro da paróquia,
   ela com o passador de slides, ele com o microfone e de óculos (como na foto da formação); é ali que aparecem os
   quatro motivos, no telão. O teatro é o da foto do autor (recorte com as pessoas desfocadas, no Canva). Continuidade: no batismo do Lucas (ep. 3, parte 1) já havia padrinhos ao fundo.
@@ -37,22 +37,22 @@ Na tela (planejado):
   de Nossa Senhora da Conceição à direita, piano de cauda preto, cortinas cinza. Os padrinhos de camiseta vermelha
   lisa, em frente ao palco, de frente para a plateia (de costas, desfocada). No telão: "POR QUE O VERBO SE FEZ
   CARNE?" e, adiante, os quatro motivos (o telão sai em branco na imagem; o texto entra pelo Remotion).
-- De volta à ceia, a Patrícia responde; os gráficos entram como cartelas: placa "A PASSEIO?" com X vermelho;
+- De volta à ceia, a Priscila responde; os gráficos entram como cartelas: placa "A PASSEIO?" com X vermelho;
   JO 10,18; CATECISMO 607; a missão em dois passos, 1 PREGAR O REINO (MC 1,15 · CATECISMO 541) e 2 SALVAR PELA
   PAIXÃO, com uma porta dourada que se abre (CATECISMO 1026); os quatro motivos numerados no telão do teatro
   (CATECISMO 457 a 460).
 - Trecho novo (pedido do autor, 30/11): no teatro, slide "Gerado, não criado, consubstancial ao Pai" (Niceia, 325 ·
   Catecismo 465) enquanto o narrador lê Jo 1,1-2; em "o Verbo se fez carne e habitou entre nós" (Jo 1,14), a gruta
   de Belém com Maria, José e o Menino.
-- A Patrícia chorando (pedido do autor, 30/11: "ela é muito emocionada e sempre chora em temas sensíveis"): de volta
-  ao teatro, slide de Jo 1,14 no telão; o Leonardo segue falando para a plateia e, sem olhar, estende uma caixinha de
+- A Priscila chorando (pedido do autor, 30/11: "ela é muito emocionada e sempre chora em temas sensíveis"): de volta
+  ao teatro, slide de Jo 1,14 no telão; o Leandro segue falando para a plateia e, sem olhar, estende uma caixinha de
   lenços; ela chora de emoção, lenço no olho, mão no peito. A graça é dela, nunca da passagem bíblica.
-- O Leonardo pega o Menino do presépio e o põe ao lado do crucifixo da sala; quadro "1 PESSOA · 2 NATUREZAS
+- O Leandro pega o Menino do presépio e o põe ao lado do crucifixo da sala; quadro "1 PESSOA · 2 NATUREZAS
   (DIVINA E HUMANA)" com CONCÍLIO DE CALCEDÔNIA, 451 · CATECISMO 467; a sombra da manjedoura vira a cruz, com
   CATECISMO 544 ("desde a manjedoura até a cruz").
 - Fechamento: meia-noite; o Lucas põe o Menino na manjedoura; a família e os padrinhos em volta; o tio do pavê com o
   dedo levantado e a boca aberta, sem piada.
-- Bordão (versão final, autor, 07/12): a Patrícia e o Leonardo, no lugar do Lucas; mão no peito em "E foi assim que eu
+- Bordão (versão final, autor, 07/12): a Priscila e o Leandro, no lugar do Lucas; mão no peito em "E foi assim que eu
   aprendi. E agora", apontam para a frente em "você" e a imagem congela no fim de "também".
 
 Humor (rascunho 5, autor: "e o humor?"): a graça fica nas pessoas e nos mal-entendidos, nunca na cruz, na Paixão ou
@@ -98,8 +98,8 @@ Pisca-pisca piscando, [pausa] (irônico) o tio do pavê fazendo a piada inédita
 quando o Lucas olha pro presépio e solta: [pausa]
 (desconfiado) "Se Jesus é Deus, [pausa] pra que virar bebê?" [pausa]
 (seco) Silêncio na mesa. [pausa] Até o tio largou o pavê. [pausa]
-(cúmplice) Aí a madrinha dele, a Patrícia, largou o garfo. [pausa]
-(leve) Detalhe: [pausa] ela e o Leonardo, o padrinho, coordenam o catecumenato da paróquia, [pausa]
+(cúmplice) Aí a madrinha dele, a Priscila, largou o garfo. [pausa]
+(leve) Detalhe: [pausa] ela e o Leandro, o padrinho, coordenam o catecumenato da paróquia, [pausa]
 a preparação de adultos pro Batismo. [pausa]
 (cúmplice) O Lucas escolheu a pior mesa pra fazer essa pergunta. [pausa] (sorrindo) Ou a melhor.
 
@@ -128,11 +128,11 @@ Dizer que o Filho foi criado é heresia antiga, [pausa] e a Igreja respondeu lá
 (solene, mais lento) "No princípio era o Verbo, [pausa] e o Verbo estava junto de Deus, [pausa] e o Verbo era Deus. [pausa]
 Ele estava no princípio junto de Deus." [pausa longa]
 (caloroso) E no Natal, [pausa] "o Verbo se fez carne [pausa] e habitou entre nós."
-‖ respiro de 2,6 s, sem narração (na tela: a Patrícia chora com o lenço; balão *SNIF*)
+‖ respiro de 2,6 s, sem narração (na tela: a Priscila chora com o lenço; balão *SNIF*)
 
 [3. POR QUE BEBÊ]
 (tom: maravilhado, mais pausado)
-Aí o Leonardo pegou o Menino, [pausa] que esperava a meia-noite guardado na gaveta, [pausa]
+Aí o Leandro pegou o Menino, [pausa] que esperava a meia-noite guardado na gaveta, [pausa]
 e pôs ao lado do crucifixo da sala. [pausa]
 (firme) Esse bebê é verdadeiro Deus e verdadeiro homem: [pausa] uma única Pessoa, com duas naturezas. [pausa]
 A Igreja chama isso de união hipostática. [pausa] (sorrindo) Palavra difícil, [pausa] verdade simples. [pausa]
@@ -153,14 +153,14 @@ lembre o verdadeiro motivo de tudo isso. [pausa longa]
 Duração final: 2:15 com o logo (narração acelerada 1,3x; 424 palavras; ep. 2: 416; ep. 3 parte 1: 330; parte 2: 358).
 
 Vídeo da palestra (autor, 30/11: "quando for gerar os vídeos, quero vídeo deles dando palestra"): as cenas do teatro
-viram clipes da Patrícia e do Leonardo dando a formação (ele fala ao microfone e gesticula, ela aponta o telão e troca
+viram clipes da Priscila e do Leandro dando a formação (ele fala ao microfone e gesticula, ela aponta o telão e troca
 o slide), com câmera parada para o slide ser colado no telão em cada quadro. Rascunho dos pedidos em
 roteiro/ep05-clipes.json; as durações saem da narração gravada.
 
 Slides e camisas (30/11): os slides da formação ficam DENTRO do telão, nunca por cima de quem está no palco, no visual
 dos slides reais das formações, com rodapé da Paróquia São Judas Tadeu (selo com o machado) e a logo do Catecumenato
-(scripts/slides_telao.py). A logo do Catecumenato vai estampada, centrada, na camisa vermelha da Patrícia e do
-Leonardo em todas as cenas (scripts/estampa_logo.py, posições em roteiro/ep05-estampa.json).
+(scripts/slides_telao.py). A logo do Catecumenato vai estampada, centrada, na camisa vermelha da Priscila e do
+Leandro em todas as cenas (scripts/estampa_logo.py, posições em roteiro/ep05-estampa.json).
 
-Decididas pelo autor (29/11): o tio do pavê fica, ironizado; missão e união hipostática juntas; o Leonardo de óculos
+Decididas pelo autor (29/11): o tio do pavê fica, ironizado; missão e união hipostática juntas; o Leandro de óculos
 na cena do teatro.

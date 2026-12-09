@@ -15,6 +15,7 @@ Uso:
   python3 -I scripts/drive_enviar.py enviar <arquivo> --pasta <id> [--nome "Nome no Drive"] [--doc]
   python3 -I scripts/drive_enviar.py listar [--pasta <id>]
   python3 -I scripts/drive_enviar.py organizar-previas                          # põe as prévias soltas em "Prévias"
+  python3 -I scripts/drive_enviar.py renomear <id> "Nome novo"                   # muda só o nome (mesmo arquivo e link)
 
 - "enviar" usa upload retomável em blocos de 16 MB (vídeos de 100 MB ou mais passam inteiros).
 - Se já existe um arquivo com o mesmo nome na pasta, o conteúdo é substituído (sem duplicar).
@@ -129,6 +130,13 @@ def mover(tk: str, arq_id: str, de: str, para: str):
     chamar("PATCH", url, tk, b"{}", {"Content-Type": "application/json; charset=UTF-8"})
 
 
+def renomear(tk: str, arq_id: str, nome: str):
+    meta = json.dumps({"name": nome}).encode()
+    info = chamar("PATCH", f"{API}/files/{arq_id}?supportsAllDrives=true&fields=id,name", tk, meta,
+                  {"Content-Type": "application/json; charset=UTF-8"})[2]
+    print(f"renomeado: {info['name']} → https://drive.google.com/file/d/{info['id']}/view")
+
+
 def organizar_previas(tk: str):
     """Move as prévias soltas na pasta de cada episódio (e de cada parte) para a subpasta "Prévias"."""
     total = 0
@@ -223,6 +231,8 @@ def main():
         if not destino:
             falhar("informe --pasta <id>")
         enviar(tk, pathlib.Path(args[0]), destino, nome, doc)
+    elif cmd == "renomear":
+        renomear(tk, args[0], args[1])
     elif cmd == "organizar-previas":
         organizar_previas(tk)
     else:

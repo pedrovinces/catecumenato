@@ -20,7 +20,7 @@ topo de `scripts/prompt_clipe.py`); o `fal_clipes.py` monta o prompt, confere e 
 - Quadro inicial descrito como está na imagem: qual mão (direita/esquerda) está onde, onde estão os outros braços.
 - Batidas com tempo (de/até em segundos, cobrindo o clipe todo), uma ação por frase, SEMPRE com o lado do membro.
   Cada pessoa mexe um membro por vez; quem aponta com a mão que estava no peito usa a MESMA mão (no bordão do casal
-  o Leonardo trocou de mão e o Kling deformou os rostos na passagem). Duas pessoas coladas trocando a pose do braço ao
+  o Leandro trocou de mão e o Kling deformou os rostos na passagem). Duas pessoas coladas trocando a pose do braço ao
   mesmo tempo o Kling não resolve (2 tentativas no bordão: as mãos se juntam no meio); planejar uma por vez. Corte
   seco entre as duas poses o autor RECUSOU ("tá cortando"): ele quer o gesto contínuo do clipe gerado. Para o gesto
   cair na palavra, `scripts/retemporizar.py` refaz o tempo do clipe (mapa quadro de saída:quadro de entrada; acelera
@@ -304,15 +304,15 @@ O vatican.va está bloqueado pela rede deste ambiente. Nunca citar número do Ca
 - Ep. 4 (Natal, código ep05): `docs/ep05-storyboard.html`, gerado por `scripts/storyboard_ep05.py` com as imagens de cena
   reais (ids em roteiro/elenco-casal.json). Pasta no Drive: `Episódio 04 - Natal` (id `1kj8sp6kT_-o0glhNFa8yZlvl80lyYyYQ`).
 - Logo do Catecumenato (pedido do autor, 30/11): está em `../img/logo-catecumenato.jpg` (raiz do repositório). Vai
-  estampada, CENTRADA, na camisa vermelha da Patrícia e do Leonardo (`scripts/estampa_logo.py`, posições em
+  estampada, CENTRADA, na camisa vermelha da Priscila e do Leandro (`scripts/estampa_logo.py`, posições em
   `roteiro/ep05-estampa.json`; a IA não desenha logo com letra certa, então ela entra depois). Os slides das formações
   ficam dentro do telão, nunca na frente de quem está no palco, com rodapé da Paróquia São Judas Tadeu e a logo
   (`scripts/slides_telao.py`).
-- Cenas de formação no teatro (Ep. 4): na hora dos clipes, a Patrícia e o Leonardo DANDO PALESTRA (pedido do autor,
+- Cenas de formação no teatro (Ep. 4): na hora dos clipes, a Priscila e o Leandro DANDO PALESTRA (pedido do autor,
   30/11). Câmera parada no clipe (o slide é colado no telão quadro a quadro; movimento de câmera só no Remotion,
   depois da colagem), ninguém na frente do telão. O Kling aproxima um pouco mesmo com "static camera"; o slide é
   colado acompanhando o telão quadro a quadro (`scripts/slide_no_clipe.py`). Logo da camisa: vai na imagem de
-  partida e o vídeo a carrega. No teste de 30/11 ela se deformou um pouco na camisa do Leonardo; foram oferecidas a
+  partida e o vídeo a carrega. No teste de 30/11 ela se deformou um pouco na camisa do Leandro; foram oferecidas a
   colagem quadro a quadro e gestos mais contidos, e o autor decidiu deixar como está ("repensei, deixa como está").
   Pedidos em `roteiro/ep05-clipes.json`.
 - Logo trocada pelo Kling (07/12): quando a mão sai de cima do peito, o Kling inventa o pedaço escondido da estampa e as
@@ -322,9 +322,15 @@ O vatican.va está bloqueado pela rede deste ambiente. Nunca citar número do Ca
   de movimento e o quadro congelado. Usado no bordão do casal do Ep. 4 (s17b), que substitui o Lucas só neste episódio,
   e no garfo caindo (s05b, com `"oclusao": true`: o garfo e os dedos que passam na frente da estampa ficam intactos;
   `"apagar"` aceita caixa, polígono ou formas com círculo, para não comer o cabelo em volta da logo).
-- Casal ajustado (autor, 30/11): Patrícia mais cheinha COM O MESMO ROSTO (o rosto do retrato D foi aprovado; a IA
+- Nomes do casal (autor, 09/12): PRISCILA (a madrinha) e LEANDRO (o padrinho), em todo o material: narração,
+  legenda, roteiro, storyboard, ids e nomes de arquivo (aqui e no Drive). O nome antigo não volta a aparecer em
+  nada novo. O autor vai regravar a narração com os nomes novos; quando chegar, seguir o fluxo de "Quando a gravação
+  chegar" abaixo, com outro nome de arquivo (a gravação antiga só sai do Drive se o autor disser). O texto da
+  locução no roteiro já está com os nomes novos (mesmo número de palavras, os tempos da gravação antiga continuam
+  valendo até a nova). Até lá, o vídeo final e as prévias no Drive ainda têm os nomes antigos na voz e na legenda.
+- Casal ajustado (autor, 30/11): Priscila mais cheinha COM O MESMO ROSTO (o rosto do retrato D foi aprovado; a IA
   insiste em engordar o rosto, então o corpo novo é gerado e a cabeça aprovada volta por `scripts/troca_cabeca.py`);
-  Leonardo um pouco mais moreno e um pouco mais forte, "mas não muito" (a IA exagerou; o corpo é alargado 9% por
+  Leandro um pouco mais moreno e um pouco mais forte, "mas não muito" (a IA exagerou; o corpo é alargado 9% por
   `scripts/alargar_corpo.py` e a pele por `scripts/pele_morena.py`, rosto intacto); ele meia cabeça mais alto que ela.
   Retratos atuais e ids das cenas refeitas em `roteiro/elenco-casal.json` ("ajuste_30_11"). Clipes do Ep. 4 (30/11): os 21 gerados com
   cerca de 50% de folga sobre o tempo estimado (o autor grava a narração depois); trechos a evitar e observações em

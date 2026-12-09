@@ -1,6 +1,6 @@
 // Grafismos do Ep. 04, Natal ("O motivo de tudo isso", código ep05): os balões do tio do pavê e da pergunta do Lucas,
 // as placas "A PASSEIO?" e "ACIDENTE DE PERCURSO?" riscadas com X vermelho, os dois passos da missão, o fundo
-// escurecido de "a Paixão é a razão de ser da Encarnação", o carimbo da heresia de Ário, o *SNIF* da Patrícia,
+// escurecido de "a Paixão é a razão de ser da Encarnação", o carimbo da heresia de Ário, o *SNIF* da Priscila,
 // o quadro "1 PESSOA · 2 NATUREZAS" e o balão vazio do tio sem piada.
 // Coordenadas em px do quadro 1080 x 1920, medidas nas imagens de partida; nada essencial acima de AREA.topo.
 import React from "react";

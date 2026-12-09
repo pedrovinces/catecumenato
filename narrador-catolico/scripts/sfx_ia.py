@@ -4,7 +4,7 @@
 Uso: python3 -I scripts/sfx_ia.py <nome> "<descrição em inglês>" <segundos> [--influencia 0.6]
 
 Quando a sonoplastia da cena (foley_ia.py, MMAudio) não acerta um som pontual, ele é feito à parte aqui e entra no
-roteiro como sfx com gatilho e deslocamento (Ep. 04, 07/12: o garfo batendo no prato e o fungado da Patrícia; o
+roteiro como sfx com gatilho e deslocamento (Ep. 04, 07/12: o garfo batendo no prato e o fungado da Priscila; o
 autor pediu "pode usar IA para sintetizar"). O silêncio do começo é cortado (o som começa no ataque, para cair no
 quadro do gatilho), o arquivo sai em assets/sfx/<nome>.wav (48 kHz, estéreo, pico em -3 dBFS, como os de sfx.py)
 e o nome entra em src/sfx-disponiveis.json.

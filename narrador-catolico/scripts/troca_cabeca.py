@@ -1,4 +1,4 @@
-"""Ep. 04 (Natal), 30/11: o autor achou a Patrícia magra demais, mas reprovou o rosto engordado pela IA ("o rosto antes estava bom"). A IA gera o corpo mais cheio no mesmo enquadramento e este script devolve a cabeça aprovada por cima.
+"""Ep. 04 (Natal), 30/11: o autor achou a Priscila magra demais, mas reprovou o rosto engordado pela IA ("o rosto antes estava bom"). A IA gera o corpo mais cheio no mesmo enquadramento e este script devolve a cabeça aprovada por cima.
 
 Uso: python3 -I scripts/troca_cabeca.py <retrato aprovado.png> <corpo novo.png> <saída.png> [linha inicial da busca da gola, abaixo da boca; padrão 1000]
 

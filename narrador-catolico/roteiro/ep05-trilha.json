@@ -1,5 +1,5 @@
 {
- "_comentario": "Mapa da trilha contínua e da sonoplastia do Ep. 04 (Natal, código ep05), para scripts/trilha_ia.py e scripts/foley_ia.py. Cada bloco começa na frase indicada e vai até o próximo. niveis: dB relativos entre as cenas (o mixar.py põe o conjunto em audio.trilhaNivel). A cruz, a Paixão, o Credo e Jo 1 sem graça nem piada: a graça fica no tio do pavê e na Patrícia chorando.",
+ "_comentario": "Mapa da trilha contínua e da sonoplastia do Ep. 04 (Natal, código ep05), para scripts/trilha_ia.py e scripts/foley_ia.py. Cada bloco começa na frase indicada e vai até o próximo. niveis: dB relativos entre as cenas (o mixar.py põe o conjunto em audio.trilhaNivel). A cruz, a Paixão, o Credo e Jo 1 sem graça nem piada: a graça fica no tio do pavê e na Priscila chorando.",
  "base": [
   "warm Christmas orchestral score for an animated family movie, small chamber orchestra with celesta and soft glockenspiel, gentle storytelling underscore"
  ],
