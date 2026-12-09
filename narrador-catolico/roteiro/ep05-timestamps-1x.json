@@ -1,6 +1,6 @@
 {
  "fonte": "narracao-alinhada+pausas+whisper",
- "metodo": "DTW de MFCC contra a faixa-guia + encaixe nas bordas de silêncio + correção pelos inícios do faster-whisper onde o DTW escorregou (scripts/tempos_whisper.py)",
+ "metodo": "DTW de MFCC contra a faixa-guia + encaixe nas bordas de silêncio + correção pelos inícios do faster-whisper onde o DTW escorregou (scripts/tempos_whisper.py) + nomes trocados por síntese (versão A, scripts/trocar_nomes_voz.py)",
  "gerado": "2026-12-07T19:59:32",
  "duracao": 162.525,
  "cenas": [
@@ -355,64 +355,64 @@
    "cena": "abertura",
    "i": 45,
    "texto": "Aí",
-   "inicio": 18.27,
-   "fim": 18.735
+   "inicio": 18.245,
+   "fim": 18.56
   },
   {
    "cena": "abertura",
    "i": 46,
    "texto": "a",
-   "inicio": 18.735,
-   "fim": 18.775
+   "inicio": 18.56,
+   "fim": 18.58
   },
   {
    "cena": "abertura",
    "i": 47,
    "texto": "madrinha",
-   "inicio": 18.77,
-   "fim": 19.176
+   "inicio": 18.58,
+   "fim": 19.005
   },
   {
    "cena": "abertura",
    "i": 48,
    "texto": "dele,",
-   "inicio": 19.176,
-   "fim": 19.593
+   "inicio": 19.005,
+   "fim": 19.43
   },
   {
    "cena": "abertura",
    "i": 49,
    "texto": "a",
-   "inicio": 19.593,
-   "fim": 19.633
+   "inicio": 19.55,
+   "fim": 19.65
   },
   {
    "cena": "abertura",
    "i": 50,
    "texto": "Priscila,",
-   "inicio": 19.628,
-   "fim": 20.411
+   "inicio": 19.65,
+   "fim": 20.41
   },
   {
    "cena": "abertura",
    "i": 51,
    "texto": "largou",
-   "inicio": 20.411,
-   "fim": 20.77
+   "inicio": 20.41,
+   "fim": 20.74
   },
   {
    "cena": "abertura",
    "i": 52,
    "texto": "o",
-   "inicio": 20.77,
-   "fim": 20.81
+   "inicio": 20.74,
+   "fim": 20.78
   },
   {
    "cena": "abertura",
    "i": 53,
    "texto": "garfo.",
-   "inicio": 20.799,
-   "fim": 21.22
+   "inicio": 20.77,
+   "fim": 21.17
   },
   {
    "cena": "abertura",
@@ -425,43 +425,43 @@
    "cena": "abertura",
    "i": 55,
    "texto": "ela",
-   "inicio": 22.55,
-   "fim": 22.732
+   "inicio": 22.57,
+   "fim": 22.69
   },
   {
    "cena": "abertura",
    "i": 56,
    "texto": "e",
-   "inicio": 22.732,
-   "fim": 22.772
+   "inicio": 22.69,
+   "fim": 22.73
   },
   {
    "cena": "abertura",
    "i": 57,
    "texto": "o",
-   "inicio": 22.761,
-   "fim": 22.811
+   "inicio": 22.73,
+   "fim": 22.79
   },
   {
    "cena": "abertura",
    "i": 58,
    "texto": "Leandro,",
-   "inicio": 23.2,
-   "fim": 23.591
+   "inicio": 22.79,
+   "fim": 23.5
   },
   {
    "cena": "abertura",
    "i": 59,
    "texto": "o",
-   "inicio": 23.601,
-   "fim": 23.651
+   "inicio": 23.52,
+   "fim": 23.68
   },
   {
    "cena": "abertura",
    "i": 60,
    "texto": "padrinho,",
-   "inicio": 24.02,
-   "fim": 24.62
+   "inicio": 23.7,
+   "fim": 24.38
   },
   {
    "cena": "abertura",
@@ -1972,43 +1972,43 @@
    "cena": "bebe",
    "i": 0,
    "texto": "Aí",
-   "inicio": 104.27,
-   "fim": 104.537
+   "inicio": 104.245,
+   "fim": 104.575
   },
   {
    "cena": "bebe",
    "i": 1,
    "texto": "o",
-   "inicio": 104.537,
-   "fim": 104.63
+   "inicio": 104.575,
+   "fim": 104.715
   },
   {
    "cena": "bebe",
    "i": 2,
    "texto": "Leandro",
-   "inicio": 104.63,
-   "fim": 105.082
+   "inicio": 104.715,
+   "fim": 104.98
   },
   {
    "cena": "bebe",
    "i": 3,
    "texto": "pegou",
-   "inicio": 105.082,
-   "fim": 105.442
+   "inicio": 104.98,
+   "fim": 105.31
   },
   {
    "cena": "bebe",
    "i": 4,
    "texto": "o",
-   "inicio": 105.442,
-   "fim": 105.539
+   "inicio": 105.31,
+   "fim": 105.415
   },
   {
    "cena": "bebe",
    "i": 5,
    "texto": "Menino,",
-   "inicio": 105.539,
-   "fim": 105.85
+   "inicio": 105.415,
+   "fim": 105.735
   },
   {
    "cena": "bebe",

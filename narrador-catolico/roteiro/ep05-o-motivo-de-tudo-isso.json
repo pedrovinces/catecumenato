@@ -16,8 +16,10 @@
     "cores": []
   },
   "audio": {
-    "narracao": "audio/ep05/narracao-1.3x.wav",
-    "original": "audio/ep05/narracao.wav",
+    "narracao": "audio/ep05/narracao-nomes-A-1.3x.wav",
+    "original": "audio/ep05/narracao-nomes-A.wav",
+    "narracao_anterior": "audio/ep05/narracao-1.3x.wav",
+    "original_anterior": "audio/ep05/narracao.wav",
     "guia": "audio/ep05/narracao-guia.wav",
     "trilha": "trilha/ep05-cenas.wav",
     "voz": "estudio",

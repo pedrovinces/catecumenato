@@ -324,19 +324,21 @@ O vatican.va está bloqueado pela rede deste ambiente. Nunca citar número do Ca
   `"apagar"` aceita caixa, polígono ou formas com círculo, para não comer o cabelo em volta da logo).
 - Nomes do casal (autor, 09/12): PRISCILA (a madrinha) e LEANDRO (o padrinho), em todo o material: narração,
   legenda, roteiro, storyboard, ids e nomes de arquivo (aqui e no Drive). O nome antigo não volta a aparecer em
-  nada novo. O autor vai regravar a narração com os nomes novos; quando chegar, seguir o fluxo de "Quando a gravação
-  chegar" abaixo, com outro nome de arquivo (a gravação antiga só sai do Drive se o autor disser). O texto da
-  locução no roteiro já está com os nomes novos (mesmo número de palavras, os tempos da gravação antiga continuam
-  valendo até a nova). Até lá, o vídeo final e as prévias no Drive ainda têm os nomes antigos na voz e na legenda.
+  nada novo. Em vez de regravar, o autor escolheu as frases sintetizadas na voz dele (opção 1, abaixo); se um dia
+  regravar, seguir o fluxo de "Quando a gravação chegar" abaixo, com outro nome de arquivo (a gravação antiga só
+  sai do Drive se o autor disser). As prévias antigas no Drive (pasta Prévias) e a gravação em "Áudio bruto"
+  ainda têm os nomes antigos: aguardam decisão do autor.
   Alternativa sem regravar (teste A, autorizado em 09/12: 12 chamadas, ~US$ 0,02): `scripts/trocar_nomes_voz.py`
   sintetiza as 3 frases com a voz do próprio autor (Chatterbox multilíngue com 12 s da narração do Ep. 4 como
   referência, depois Chatterbox HD speech-to-speech) e cola na gravação: versão A (frase inteira) e B (só o nome;
   a 2ª frase vai inteira). Saída: assets/audio/ep05/narracao-nomes-{A,B}.wav e -1.3x.wav, tempos em
   roteiro/ep05-timestamps-nomes-{A,B}.json e -1x.json. Tomadas e conversões fora do git (cópia em
   assets/audio/ep05/nomes-sintese/). Medido: mudar o tom da voz sintetizada afasta a voz da do autor e estraga a
-  dicção de "Leandro"; não fazer. Depois da escolha do autor: copiar os tempos da versão escolhida para
-  ep05-timestamps.json e -1x.json, apontar `audio.narracao`/`audio.original` do roteiro para os arquivos dela,
-  `bash scripts/final.sh ep05` e conferir_congela.py (o bordão não muda).
+  dicção de "Leandro"; não fazer. ESCOLHA DO AUTOR (09/12): opção 1, a versão A (frase inteira). Aplicada: o
+  roteiro aponta `audio.narracao`/`audio.original` para narracao-nomes-A(-1.3x).wav (a gravação com os nomes
+  antigos ficou em `narracao_anterior`/`original_anterior`) e os tempos da versão A foram copiados para
+  ep05-timestamps.json e -1x.json. Não rodar `final.sh ep05 --ressincronizar` nem o tempos_whisper.py: refazem
+  os tempos a partir do DTW e desfazem as bordas das frases trocadas (AJUSTES no script).
 - Casal ajustado (autor, 30/11): Priscila mais cheinha COM O MESMO ROSTO (o rosto do retrato D foi aprovado; a IA
   insiste em engordar o rosto, então o corpo novo é gerado e a cabeça aprovada volta por `scripts/troca_cabeca.py`);
   Leandro um pouco mais moreno e um pouco mais forte, "mas não muito" (a IA exagerou; o corpo é alargado 9% por
