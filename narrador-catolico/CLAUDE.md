@@ -328,6 +328,15 @@ O vatican.va está bloqueado pela rede deste ambiente. Nunca citar número do Ca
   chegar" abaixo, com outro nome de arquivo (a gravação antiga só sai do Drive se o autor disser). O texto da
   locução no roteiro já está com os nomes novos (mesmo número de palavras, os tempos da gravação antiga continuam
   valendo até a nova). Até lá, o vídeo final e as prévias no Drive ainda têm os nomes antigos na voz e na legenda.
+  Alternativa sem regravar (teste A, autorizado em 09/12: 12 chamadas, ~US$ 0,02): `scripts/trocar_nomes_voz.py`
+  sintetiza as 3 frases com a voz do próprio autor (Chatterbox multilíngue com 12 s da narração do Ep. 4 como
+  referência, depois Chatterbox HD speech-to-speech) e cola na gravação: versão A (frase inteira) e B (só o nome;
+  a 2ª frase vai inteira). Saída: assets/audio/ep05/narracao-nomes-{A,B}.wav e -1.3x.wav, tempos em
+  roteiro/ep05-timestamps-nomes-{A,B}.json e -1x.json. Tomadas e conversões fora do git (cópia em
+  assets/audio/ep05/nomes-sintese/). Medido: mudar o tom da voz sintetizada afasta a voz da do autor e estraga a
+  dicção de "Leandro"; não fazer. Depois da escolha do autor: copiar os tempos da versão escolhida para
+  ep05-timestamps.json e -1x.json, apontar `audio.narracao`/`audio.original` do roteiro para os arquivos dela,
+  `bash scripts/final.sh ep05` e conferir_congela.py (o bordão não muda).
 - Casal ajustado (autor, 30/11): Priscila mais cheinha COM O MESMO ROSTO (o rosto do retrato D foi aprovado; a IA
   insiste em engordar o rosto, então o corpo novo é gerado e a cabeça aprovada volta por `scripts/troca_cabeca.py`);
   Leandro um pouco mais moreno e um pouco mais forte, "mas não muito" (a IA exagerou; o corpo é alargado 9% por
