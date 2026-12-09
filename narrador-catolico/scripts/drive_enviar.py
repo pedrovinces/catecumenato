@@ -16,6 +16,7 @@ Uso:
   python3 -I scripts/drive_enviar.py listar [--pasta <id>]
   python3 -I scripts/drive_enviar.py organizar-previas                          # põe as prévias soltas em "Prévias"
   python3 -I scripts/drive_enviar.py renomear <id> "Nome novo"                   # muda só o nome (mesmo arquivo e link)
+  python3 -I scripts/drive_enviar.py lixeira <id> [<id> ...]                     # manda para a lixeira (30 dias para restaurar)
 
 - "enviar" usa upload retomável em blocos de 16 MB (vídeos de 100 MB ou mais passam inteiros).
 - Se já existe um arquivo com o mesmo nome na pasta, o conteúdo é substituído (sem duplicar).
@@ -137,6 +138,13 @@ def renomear(tk: str, arq_id: str, nome: str):
     print(f"renomeado: {info['name']} → https://drive.google.com/file/d/{info['id']}/view")
 
 
+def lixeira(tk: str, arq_id: str):
+    """Manda para a lixeira do Drive (o Drive apaga de vez depois de 30 dias; até lá dá para restaurar)."""
+    info = chamar("PATCH", f"{API}/files/{arq_id}?supportsAllDrives=true&fields=id,name,trashed", tk,
+                  json.dumps({"trashed": True}).encode(), {"Content-Type": "application/json; charset=UTF-8"})[2]
+    print(f"lixeira: {info['name']}")
+
+
 def organizar_previas(tk: str):
     """Move as prévias soltas na pasta de cada episódio (e de cada parte) para a subpasta "Prévias"."""
     total = 0
@@ -233,6 +241,9 @@ def main():
         enviar(tk, pathlib.Path(args[0]), destino, nome, doc)
     elif cmd == "renomear":
         renomear(tk, args[0], args[1])
+    elif cmd == "lixeira":
+        for arq_id in args:
+            lixeira(tk, arq_id)
     elif cmd == "organizar-previas":
         organizar_previas(tk)
     else:

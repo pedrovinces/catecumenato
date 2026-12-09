@@ -326,8 +326,9 @@ O vatican.va está bloqueado pela rede deste ambiente. Nunca citar número do Ca
   legenda, roteiro, storyboard, ids e nomes de arquivo (aqui e no Drive). O nome antigo não volta a aparecer em
   nada novo. Em vez de regravar, o autor escolheu as frases sintetizadas na voz dele (opção 1, abaixo); se um dia
   regravar, seguir o fluxo de "Quando a gravação chegar" abaixo, com outro nome de arquivo (a gravação antiga só
-  sai do Drive se o autor disser). As prévias antigas no Drive (pasta Prévias) e a gravação em "Áudio bruto"
-  ainda têm os nomes antigos: aguardam decisão do autor.
+  sai do Drive se o autor disser). Decisões do autor (09/12) sobre o que tinha os nomes antigos: as 7 prévias
+  antigas foram para a lixeira do Drive (`drive_enviar.py lixeira <id>`); a gravação original em "Áudio bruto"
+  fica; os dois designs do Canva ficam como estão.
   Alternativa sem regravar (teste A, autorizado em 09/12: 12 chamadas, ~US$ 0,02): `scripts/trocar_nomes_voz.py`
   sintetiza as 3 frases com a voz do próprio autor (Chatterbox multilíngue com 12 s da narração do Ep. 4 como
   referência, depois Chatterbox HD speech-to-speech) e cola na gravação: versão A (frase inteira) e B (só o nome;
