@@ -27,6 +27,10 @@ css += """
 .quadro .slide small { font-size: 4px; font-weight: 700; color: #6B5418; letter-spacing: 0.04em; }
 .quadro .contador { position: absolute; right: 6%; top: 4%; z-index: 4; font-family: var(--sans); font-weight: 800; font-size: 8px; letter-spacing: 0.06em; color: #fff; background: rgba(150,22,18,0.92); border: 1px solid #FFD9CF; padding: 3px 6px; }
 .quadro .crono { position: absolute; right: 5%; top: 3%; z-index: 4; font-family: var(--sans); font-weight: 800; font-size: 9px; color: #fff; background: rgba(0,0,0,0.72); border: 1px solid #FF8A7E; border-radius: 4px; padding: 2px 5px; font-variant-numeric: tabular-nums; }
+.quadro .recorde { position: absolute; right: 5%; top: 11.5%; z-index: 4; font-family: var(--sans); font-weight: 800; font-size: 5.5px; letter-spacing: 0.08em; color: #1A1424; background: #F2C14E; border-radius: 3px; padding: 2px 4px; transform: rotate(-4deg); }
+.quadro .carregando { position: absolute; z-index: 5; display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.quadro .carregando span { width: 22px; height: 22px; border-radius: 50%; background: rgba(0,0,0,0.55); border: 3px solid rgba(255,255,255,0.25); border-top-color: #fff; border-right-color: #fff; box-shadow: 0 0 4px rgba(0,0,0,0.6); }
+.quadro .carregando small { font-family: var(--sans); font-weight: 800; font-size: 5.5px; color: #fff; background: rgba(0,0,0,0.65); border-radius: 3px; padding: 1px 4px; }
 .quadro .credo-l { position: absolute; left: 7%; right: 7%; top: 40%; z-index: 4; font-family: var(--serifa); font-size: 7px; line-height: 1.5; color: rgba(246,235,211,0.5); text-align: center; background: rgba(18,13,10,0.78); border: 1px solid rgba(168,131,46,0.6); border-radius: 6px; padding: 5px 4px; }
 .quadro .credo-l b { color: var(--ouro); font-size: 8.5px; }
 .quadro .interrog { position: absolute; right: 5%; top: 5%; z-index: 4; display: flex; flex-direction: column; align-items: center; gap: 1px; }
@@ -95,7 +99,7 @@ elenco = [
      "casula verde do Tempo Comum sobre a alva (nota 9). Celebra a missa do plano 1.", "NOVO"),
     ("Priscila, a madrinha", "c10-teatro-plateia", (0.58, 0.43, 1.0, 0.727),
      "A mesma do Ep. 04. Coordena o catecumenato com o Leandro; no palco, segura o passador de slides na mão direita. "
-     "Camisa vermelha lisa: a logo do Catecumenato entra na montagem, centrada.", "REFERÊNCIA PRONTA (EP. 04)"),
+     "Camisa vermelha lisa: a logo do Catecumenato entra na montagem, centrada. Gag da série: em todo episódio ela chora em algum momento, e o Leandro sempre tem o lenço.", "REFERÊNCIA PRONTA (EP. 04)"),
     ("Leandro, o padrinho", "c10-teatro-plateia", (0.0, 0.40, 0.40, 0.682),
      "O mesmo do Ep. 04. De óculos na formação, fala ao microfone. Meia cabeça mais alto que a Priscila.",
      "REFERÊNCIA PRONTA (EP. 04)"),
@@ -122,9 +126,9 @@ html_elenco = "\n".join(
 #  na tela, movimento, som, tipo, classes extra, nota)
 P = [
  ("01", "c01-missa", None, "Gancho", "(desafio) Você reza o Credo todo domingo. (rápido) Sem respirar.",
-  "SEM <b>RESPIRAR</b>", '<div class="crono">0:07</div>',
-  "Missa de domingo: o padre novo no altar, de casula verde, mãos postas; a assembleia reza o Credo em ritmo acelerado. No meio dela, o Davi, mãos juntas no automático, olha o relógio da parede. Cronômetro correndo no canto.",
-  "Imagem acelerada; o povo fala rápido; os olhos do Davi vão ao relógio.", "Murmúrio de reza acelerado, voz levemente afinada.", "clipe", "", ""),
+  "SEM <b>RESPIRAR</b>", '<div class="crono">0:19</div><div class="recorde">RECORDE DA PARÓQUIA</div>',
+  "Missa de domingo: o padre novo no altar, de casula verde, mãos postas; a assembleia reza o Credo em ritmo acelerado. No meio dela, o Davi, mãos juntas no automático, olha o relógio da parede. Cronômetro correndo no canto; em “Sem respirar”, ele para em 0:19 e ganha o selo RECORDE DA PARÓQUIA (humor).",
+  "Imagem acelerada; o povo fala rápido; os olhos do Davi vão ao relógio.", "Murmúrio de reza acelerado, voz levemente afinada; apito de chegada no recorde.", "clipe", "", ""),
  ("02", "c01-missa", "sepia-grafico", "Gancho", "(devagar) Mas sabe o que está dizendo? Hoje: a primeira frase.",
   "FRASE POR FRASE · <b>1/13</b>",
   '<div class="contador">1/13</div><div class="tit" style="top:16%">O CREDO,<br><b>FRASE POR FRASE</b></div>'
@@ -141,9 +145,9 @@ P = [
   "O colega sozinho no quadro, braços cruzados, sobrancelha erguida, meio sorriso. O terço de cima fica livre para o balão.",
   "Ele ergue a sobrancelha e inclina a cabeça.", "Plim curto na pergunta.", "clipe", "", ""),
  ("05", "c05-davi-travou", None, "Abertura", "(seco) O Davi travou.",
-  "O DAVI <b>TRAVOU</b>", "",
-  "O Davi de olhos arregalados e boca entreaberta, a mão direita meio erguida, o terço pendurado do bolso.",
-  "Congelamento curto em sépia (efeito da série).", "Record scratch e a trilha some.", "imagem", "congela", ""),
+  "O DAVI <b>TRAVOU</b>", '<div class="carregando" style="left:66%;top:5%"><span></span><small>carregando…</small></div>',
+  "O Davi de olhos arregalados e boca entreaberta, a mão direita meio erguida, o terço pendurado do bolso. Ao lado da cabeça, um ícone de carregando gira sem parar (humor: ele travou como um computador).",
+  "Congelamento curto em sépia (efeito da série); o ícone de carregando continua girando.", "Record scratch, a trilha some e um bipe curto de erro.", "imagem", "congela", ""),
  ("06", "c06-teatro-davi", None, "Abertura", "(cúmplice) No domingo, levou a pergunta à Priscila e ao Leandro, que coordenam o catecumenato da paróquia.",
   "COORDENAM O <b>CATECUMENATO</b>",
   '<div class="slide" style="left:28%;right:28%;top:14%;height:8.8%;font-size:5.5px;line-height:1.15;gap:1px;padding:1px 3px"><b>CREIO EM DEUS PAI<br>TODO-PODEROSO</b><small>PARÓQUIA SÃO JUDAS TADEU · CATECUMENATO</small></div>',
@@ -159,7 +163,7 @@ P = [
   "Céu estrelado com a galáxia em espiral sobre as montanhas. Na montagem, opção de tela dividida com o 08b (universo em cima, Davi embaixo), como no rascunho do Gustavo; as duas imagens existem separadas.",
   "A câmera sobe às estrelas; a galáxia gira devagar.", "Trilha cresce.", "clipe", "", "Nuance opcional: nota 7."),
  ("08b", "c08b-davi-luz", None, "1. Creio", "e olha para dentro: a consciência, a sede de verdade, o desejo de um amor que não acaba.",
-  "OLHA PARA <b>DENTRO</b>", '<div class="rot" style="top:8%">CONSCIÊNCIA · VERDADE · AMOR</div><div class="car" style="top:88%">CATECISMO 31–34</div>',
+  "OLHA PARA <b>DENTRO</b>", '<div class="rot" style="top:8%">CONSCIÊNCIA · VERDADE · AMOR</div><div class="car" style="top:88%">CATECISMO 31 A 34</div>',
   "O Davi de perfil no escuro, olhos fechados, uma luz acesa no peito. Entram um a um: CONSCIÊNCIA · VERDADE · AMOR.",
   "A câmera mergulha na luz do peito; a luz pulsa a cada palavra.", "Um clique a cada item.", "clipe", "", ""),
  ("08c", "c08c-tomas", None, "1. Creio", "(cúmplice) São Tomás de Aquino contou cinco caminhos.",
@@ -173,9 +177,9 @@ P = [
   "Aproximação lenta da pena; a chama da vela tremula.", "Coro suave, sustentado.", "grafico", "", "Tradução e rótulo: nota 6."),
  ("10", "c10-teatro-plateia", None, "1. Creio", "(firme) A Igreja ensina: a razão pode conhecer Deus com certeza. E a fé vai além: crê porque Deus falou.",
   "PORQUE <b>DEUS FALOU</b>",
-  '<div class="slide" style="left:11%;right:11%;top:16%;height:22%;font-size:8px"><span><b>RAZÃO</b> → Deus existe</span><span><b>FÉ</b> → Deus falou</span><small>PARÓQUIA SÃO JUDAS TADEU · CATECUMENATO</small></div><div class="car" style="top:3%">CATECISMO 36 · 50</div>',
+  '<div class="slide" style="left:11%;right:11%;top:16%;height:22%;font-size:8px"><span><b>RAZÃO</b> → Deus existe</span><span><b>FÉ</b> → Deus falou</span><small>PARÓQUIA SÃO JUDAS TADEU · CATECUMENATO</small></div><div class="car" style="top:3%">CATECISMO 36 · 50 · HB 1,1-2</div>',
   "De volta ao teatro, plateia de costas, o Davi na frente. O Leandro fala ao microfone (mão direita) e abre a esquerda para o telão; a Priscila, com o passador na mão direita, avança o slide. No telão, em dois degraus: RAZÃO → “Deus existe”; FÉ → “Deus falou” (Bíblia aberta com luz).",
-  "O Leandro fala ao microfone; a Priscila avança o slide.", "Um clique de passador a cada degrau.", "clipe", "", "Referência bíblica: nota 4."),
+  "O Leandro fala ao microfone; a Priscila avança o slide.", "Um clique de passador a cada degrau.", "clipe", "", "Hb 1,1-2 no lugar de Hb 11,6: nota 4."),
  ("11", "c11-sarca", None, "2. Em Deus", "(solene) Em Deus: um só. Que se apresentou a Moisés assim: (devagar) “Eu sou aquele que sou.”",
   "EU SOU <b>AQUELE QUE SOU</b>", '<div class="car" style="top:6%">EX 3,14 · CATECISMO 200 · 213</div>',
   "A sarça ardente ao entardecer, no deserto; Moisés descalço, de joelhos, o braço protegendo o rosto, as sandálias no chão. A frase em serifa.",
@@ -187,7 +191,7 @@ P = [
   "Os selos entram e somem; a última frase acende em dourado.", "Sino suave na última frase.", "grafico", "", "Número do Catecismo trocado: nota 8."),
  ("13a", "c13a-jesus-monte", None, "3. Pai", "(caloroso) Pai: Pai de um Filho eterno. (intrigado) Eterno? (cúmplice) Guarda essa pergunta.",
   "PAI DE UM <b>FILHO ETERNO</b>",
-  '<div class="interrog"><span>?</span><small>EP. 3</small></div><div class="car" style="top:88%">CATECISMO 238–240</div>',
+  '<div class="interrog"><span>?</span><small>EP. 3</small></div><div class="car" style="top:88%">CATECISMO 238 A 240</div>',
   "Jesus reza ao Pai no alto do monte, ao pôr do sol sobre o lago, olhos no céu e mãos abertas. Na palavra “Eterno?”, um ponto de interrogação dourado fica pendurado no canto com a etiqueta “EP. 3” (o gancho fica aberto: o Filho eterno é o assunto de “E em Jesus Cristo, seu único Filho”).",
   "Jesus ergue os olhos ao céu; o “?” balança e fica.", "Trilha calorosa; um plim no “Eterno?”.", "clipe", "", "Contador da série: nota 1."),
  ("13b", "c13b-pai-nosso", None, "3. Pai", "E, por Jesus, Pai nosso também. (cúmplice) Não patrão. Não juiz de plantão. (sorrindo) Pai.",
@@ -197,6 +201,10 @@ P = [
   '<div class="car" style="top:88%">MT 6,9 · RM 8,15</div>',
   "Jesus sentado na pedra, o indicador direito apontando para o alto, ensina o Pai-Nosso a quatro discípulos de mãos postas. Placas “PATRÃO?” e “JUIZ DE PLANTÃO?” com X vermelho.",
   "As placas carimbam uma de cada vez; em “Pai”, as placas somem e a luz esquenta.", "Carimbo seco duas vezes; depois trilha calorosa.", "clipe", "", ""),
+ ("13c", "c13c-priscila-chora", None, "3. Pai", "(sem narração, 1,5 s)",
+  "", '<div class="balao" style="left:60%;top:21%">*SNIF*</div>',
+  "Corte rápido para o teatro: a Priscila chora de emoção, lenço no olho e mão no peito; o Leandro segue falando ao microfone e, sem olhar, estende a caixinha de lenços. Na primeira fila, o Davi ergue as sobrancelhas. Gag da série, vinda do Ep. 04: em todo episódio a Priscila chora em algum momento.",
+  "Ela funga e puxa um lenço; ele não para de falar.", "Fungada cômica, curtinha; a trilha calorosa continua.", "imagem", "", "Humor: nota 11. Como imagem com movimento não custa nada; vira clipe se o autor quiser."),
  ("14", "c14-anunciacao", None, "4. Todo-Poderoso", "(firme) Todo-poderoso: o único atributo de Deus que o Credo nomeia. “Para Deus nada é impossível.”",
   "NADA É <b>IMPOSSÍVEL</b>", '<div class="car" style="top:88%">LC 1,37 · CATECISMO 268 · 273</div>',
   "A Anunciação: o anjo Gabriel, de pé, com um lírio na mão esquerda, estende a direita para Maria, ajoelhada, de manto azul, mãos no peito. A frase em serifa.",
@@ -209,10 +217,14 @@ P = [
   "A CRUZ. <b>E O TÚMULO VAZIO.</b>", '<div class="car" style="top:88%">1COR 1,24-25 · CATECISMO 272</div>',
   "A cruz ao entardecer, serena, sem sangue e sem a placa do título; o sol baixo ao fundo. Em “túmulo vazio”, a luz do amanhecer cresce atrás da cruz.",
   "A câmera sobe devagar até a cruz.", "Silêncio e um sino grave; em “túmulo vazio”, um acorde que abre.", "clipe", "", "Ressurreição incluída: nota 5."),
- ("16", "c16-coca-cabeca", None, "Fechamento", "(sorriso na voz) O Davi respondeu ao colega. (seco) Ele não se converteu. Mas soltou outra:",
+ ("16a", "c16-coca-cabeca", None, "Fechamento", "(sorriso na voz) O Davi respondeu ao colega. (seco) Ele não se converteu.",
   "ELE NÃO <b>SE CONVERTEU</b>", '<div class="balao vazio" style="left:60%;top:6%">cri, cri…</div>',
   "De volta ao corredor: o Davi explica com as duas mãos abertas; o colega coça a cabeça com a mão direita, a esquerda na alça da mochila.",
-  "O colega coça a cabeça e pensa (o dedo erguido fica para o plano 17).", "Grilo cômico curtinho.", "clipe", "", ""),
+  "O colega coça a cabeça e pensa.", "Grilo cômico curtinho.", "clipe", "", ""),
+ ("16b", "c16b-link", None, "Fechamento", "Mas pediu o link do catecumenato. (seco) Pra um amigo. E soltou outra:",
+  "PRA UM <b>AMIGO</b>", '<div class="balao dir" style="left:40%;top:8%">ME MANDA O LINK?</div>',
+  "O colega, com sorriso amarelo, segura o celular na mão direita com a tela virada para o Davi, a esquerda na alça da mochila; o Davi sorri de canto. Balão: ME MANDA O LINK? Ideia do próprio Gustavo (no elenco dele, o colega “pede o link”), que pisca para quem assiste: o link está na bio.",
+  "Ele estende o celular e desvia o olhar.", "Plim curto de notificação; o grilo volta por um instante.", "clipe", "", "Humor: nota 11."),
  ("17", "c17-tv-tempestade", None, "Fechamento", "(cético) “Se Deus é Pai e todo-poderoso, por que o mundo está desse jeito?” (sorrindo) O Davi sorriu: essa é a próxima frase do Credo.",
   "A PRÓXIMA FRASE <b>DO CREDO</b>",
   '<div class="balao" style="left:4%;top:35%">SE DEUS É PAI<br>E TODO-PODEROSO, POR QUE<br>O MUNDO ESTÁ DESSE JEITO?</div>'
@@ -242,7 +254,7 @@ RITMO, CAUDA = 444 / 144.0, 5.3  # palavras por segundo do Ep. 04 já acelerado 
 t = 0.0
 tempos = []
 for p in P:
-    d = palavras(p[4]) / RITMO
+    d = palavras(p[4]) / RITMO or 1.5  # plano sem narração: 1,5 s
     if p[3] == "Bordão e logo":
         d += CAUDA
     tempos.append((t, d)); t += d
@@ -306,20 +318,28 @@ notas = """
 <p>O colega é a caricatura do Gustavo e veio de jaleco com estetoscópio. Sem óculos: o Leandro já usa, e os dois ficariam parecidos. O rascunho dá ao Davi o curso de engenharia; a narração não fala de curso nenhum, diz “na faculdade”.</p>
 <p><span class="feito">DECIDIDO: A</span><b>A:</b> o Davi estuda medicina também (ou outro curso da saúde): muda uma linha do elenco, nada nas imagens. <b>B:</b> manter engenharia; o encontro acontece no corredor da faculdade, que é comum aos cursos. <b>C:</b> tirar o estetoscópio (refazer 4 cenas e a referência no Canva, sem custo de fal.ai).</p></li>
 <li><h4>Plano 10: Hb 11,6 → Hb 1,1-2</h4>
-<p>A frase é “crê porque Deus falou”. Hb 1,1-2 diz exatamente isso, e o Catecismo (n. 65) cita: <q>Muitas vezes e de muitos modos falou Deus antigamente aos nossos pais, pelos Profetas.</q> <q>Nestes dias, que são os últimos, falou-nos pelo seu Filho</q>. Hb 11,6 trata da fé necessária para agradar a Deus; casa menos com o slide. Sugestão: no rodapé, <b>CATECISMO 36 · 50 · HB 1,1-2</b>.</p></li>
+<p>A frase é “crê porque Deus falou”. Hb 1,1-2 diz exatamente isso, e o Catecismo (n. 65) cita: <q>Muitas vezes e de muitos modos falou Deus antigamente aos nossos pais, pelos Profetas.</q> <q>Nestes dias, que são os últimos, falou-nos pelo seu Filho</q>. Hb 11,6 trata da fé necessária para agradar a Deus; casa menos com o slide. <span class="feito">FEITO</span>Rodapé: <b>CATECISMO 36 · 50 · HB 1,1-2</b>.</p></li>
 <li><h4>Plano 15: a cruz e a ressurreição</h4>
 <p>O Catecismo (n. 272) diz que o Pai mostrou a sua onipotência <q>na humilhação voluntária e na ressurreição de seu Filho</q>, <q>pelas quais venceu o mal</q>. A narração para na cruz.</p>
 <p><span class="feito">DECIDIDO: A</span><b>A:</b> “Foi a cruz. | E o túmulo vazio.” (+4 palavras, cerca de 1 s; a imagem da cruz segue e a luz do amanhecer entra no fim). <b>B:</b> manter como está e deixar a ressurreição para o episódio do artigo dela.</p></li>
 <li><h4>Plano 9: a frase de Santo Agostinho</h4>
-<p>A tradução do Gustavo é outra versão do mesmo trecho das Confissões (I,1). A do Catecismo (n. 30) é: <q>nos fizeste para Ti e o nosso coração não descansa enquanto não repousar em Ti</q>. As duas servem; como a frase na tela é a do Gustavo, o rótulo ficou só “CONFISSÕES I,1” (com “CATECISMO 30” o leitor acharia outras palavras lá).</p></li>
+<p>A tradução do Gustavo é outra versão do mesmo trecho das Confissões (I,1). A do Catecismo (n. 30) é: <q>nos fizeste para Ti e o nosso coração não descansa enquanto não repousar em Ti</q>. As duas servem; como a frase na tela é a do Gustavo, o rótulo ficou apenas “CONFISSÕES I,1” (com “CATECISMO 30” o leitor acharia outras palavras lá).</p></li>
 <li><h4>Plano 8: “a razão já chega a Deus”</h4>
-<p>Correto (Catecismo 36: Deus <q>pode ser conhecido, com certeza, pela luz natural da razão humana, a partir das coisas criadas</q>). O n. 37 equilibra: o homem encontra <q>muitas dificuldades para chegar ao conhecimento de Deus</q> por esse caminho, e por isso a Revelação. O plano 10 já cobre isso (“a fé vai além”). Nada a mudar; fica o registro para quem perguntar nos comentários.</p></li>
+<p>Correto (Catecismo 36: Deus <q>pode ser conhecido, com certeza, pela luz natural da razão humana, a partir das coisas criadas</q>). O n. 37 equilibra: o homem encontra <q>muitas dificuldades para chegar ao conhecimento de Deus</q> por esse caminho, e por isso Deus vem ao encontro do homem e fala. O plano 10 já cobre isso (“a fé vai além”). Nada a mudar; fica o registro para quem perguntar nos comentários.</p></li>
 <li><h4>Plano 12: Catecismo 212 → 213</h4>
 <p><span class="feito">FEITO</span>O n. 213 tem as duas ideias da fala: <q>Deus é a plenitude do Ser e de toda a perfeição, sem princípio nem fim</q>. O 212 também foi conferido e serve; o rótulo ficou “1JO 4,8 · CATECISMO 213 · 221” (o 221 diz que <q>a própria essência de Deus é Amor</q>).</p></li>
 <li><h4>Plano 1: cor da casula</h4>
 <p>O padre está de verde (Tempo Comum). Se o episódio sair no Advento ou na Quaresma, a casula muda para roxo (uma imagem no Canva).</p></li>
 <li><h4>Plano 17: onde passa o noticiário</h4>
 <p>O rascunho pedia o noticiário “atrás da janela do laboratório”. A cena saiu na lanchonete da faculdade, com a TV na parede: a tempestade fica visível e os dois cabem no quadro. Se preferir o laboratório, é uma imagem nova no Canva.</p></li>
+<li><h4>Toque de humor (pedido do autor, 12/12)</h4>
+<p><span class="feito">FEITO</span>Quatro acréscimos, todos com imagem do Canva ou texto da montagem, sem custo de fal.ai:</p>
+<ul>
+<li><b>Plano 1:</b> o cronômetro para em 0:19 com o selo RECORDE DA PARÓQUIA.</li>
+<li><b>Plano 5:</b> o Davi trava como um computador: ícone de carregando girando e bipe de erro.</li>
+<li><b>Plano 13c:</b> a Priscila chora e o Leandro estende o lenço sem parar de falar (*SNIF*), 1,5 s sem narração. Vira gag fixa da série.</li>
+<li><b>Plano 16b:</b> “Mas pediu o link do catecumenato. Pra um amigo. E soltou outra:” (+9 palavras; antes era “Mas soltou outra:”).</li>
+</ul></li>
 """
 
 # ---------- narração completa ----------
@@ -373,7 +393,7 @@ pagina = f"""<meta charset="utf-8">
   </section>
   <section class="quebra" id="narracao">
     <div class="olho">Narração completa para gravar</div>
-    <p class="lead">O texto do Gustavo com as rubricas e as decisões do autor de 12/12. Ritmo natural, como nos episódios anteriores; depois eu acelero e sincronizo a legenda. | = respiro curto · ‖ = respiro longo.</p>
+    <p class="lead">O texto do Gustavo com as rubricas e as decisões do autor de 12/12 (ressurreição no plano 15 e o link “pra um amigo” no 16b). Ritmo natural, como nos episódios anteriores; depois eu acelero e sincronizo a legenda. | = respiro curto · ‖ = respiro longo.</p>
     <article class="roteiro"><h3>Credo · Ep. 01 · “Creio em Deus Pai Todo-Poderoso”</h3>{html_rot}</article>
   </section>
   <section class="quebra" id="notas">
@@ -386,11 +406,11 @@ pagina = f"""<meta charset="utf-8">
     <ol class="passos-prod">
       <li>O autor aprova o storyboard (notas 1, 3 e 5 decididas em 12/12) ou pede ajuste em qualquer plano.</li>
       <li>Gravação da narração com as rubricas; o áudio vem para mim.</li>
-      <li>Com o áudio sincronizado, os 18 clipes no fal.ai no tempo de cada fala, só depois da autorização do autor (estimativa: entre US$ 13 e US$ 25, de 5 a 10 s por clipe, a cerca de US$ 0,14/s), mais trilha e sonoplastia, também com autorização.</li>
+      <li>Com o áudio sincronizado, os 18 clipes no fal.ai no tempo de cada fala, e apenas depois da autorização do autor (estimativa: entre US$ 13 e US$ 25, de 5 a 10 s por clipe, a cerca de US$ 0,14/s), mais trilha e sonoplastia, também com autorização.</li>
       <li>Montagem no mesmo motor dos episódios anteriores: legenda karaokê, carimbos, sépia, contador da série, slides no telão, logo na camisa da Priscila e do Leandro, fecho padrão com o congelamento conferido; prévia para o autor aprovar.</li>
     </ol>
   </section>
-  <p class="fontes">Fontes conferidas no Catecismo da Igreja Católica (texto oficial em português, vatican.va): n. 30 (Santo Agostinho, Confissões I,1), 31 a 34 (os “caminhos” a partir do mundo material e da pessoa humana; o 32 cita Rm 1,19-20), 36 (Deus conhecido com certeza pela luz natural da razão), 37, 50 (a Revelação divina), 65 (Hb 1,1-2), 157 (a fé, mais certa que qualquer conhecimento humano), 190 e 191 (as três partes e os doze artigos do Credo), 200 (Deus é único), 212 e 213 (Ex 3,14: “Eu sou Aquele que sou”; sem princípio nem fim), 221 (1Jo 4,8: Deus é Amor), 238 a 240 (Deus Pai; Pai eternamente em relação ao seu Filho único), 268 (a onipotência, único atributo nomeado no Símbolo), 270 e 271 (paternidade e poder), 272 (1Cor 1,24-25: a onipotência na humilhação e na ressurreição do Filho), 273 (Lc 1,37), 309 (por que o mal existe). Bíblia: Rm 1,20 · Sl 19(18),2 · Ex 3,5 e 3,14 · 1Jo 4,8 · Mt 6,9 · Rm 8,15 · Lc 1,37 · 1Cor 1,24-25 · Hb 1,1-2. São Tomás de Aquino, Suma Teológica I, q. 2, a. 3 (as cinco vias).</p>
+  <p class="fontes">Fontes conferidas no Catecismo da Igreja Católica (texto oficial em português, vatican.va): n. 30 (Santo Agostinho, Confissões I,1), 31 a 34 (os “caminhos” a partir do mundo material e da pessoa humana; o 32 cita Rm 1,19-20), 36 (Deus conhecido com certeza pela luz natural da razão), 37, 50 (Deus fala ao homem), 65 (Hb 1,1-2), 157 (a fé, mais certa que qualquer conhecimento humano), 190 e 191 (as três partes e os doze artigos do Credo), 200 (Deus é único), 212 e 213 (Ex 3,14: “Eu sou Aquele que sou”; sem princípio nem fim), 221 (1Jo 4,8: Deus é Amor), 238 a 240 (Deus Pai; Pai eternamente em relação ao seu Filho único), 268 (a onipotência, único atributo nomeado no Símbolo), 270 e 271 (paternidade e poder), 272 (1Cor 1,24-25: a onipotência na humilhação e na ressurreição do Filho), 273 (Lc 1,37), 309 (por que o mal existe). Bíblia: Rm 1,20 · Sl 19(18),2 · Ex 3,5 e 3,14 · 1Jo 4,8 · Mt 6,9 · Rm 8,15 · Lc 1,37 · 1Cor 1,24-25 · Hb 1,1-2. São Tomás de Aquino, Suma Teológica I, q. 2, a. 3 (as cinco vias).</p>
 </div>
 """
 (RAIZ / "docs/credo01-storyboard.html").write_text(pagina, encoding="utf-8")

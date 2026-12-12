@@ -370,6 +370,11 @@ O vatican.va está bloqueado pela rede deste ambiente. Nunca citar número do Ca
   (celular 412 × 915, um plano por página). Decisões do autor em 12/12: a série conta frases, não
   artigos (13 episódios; contador 1/13, 2/13...; o "?" do plano 13 leva "EP. 3"), o Davi estuda medicina e o plano 15
   termina em "Foi a cruz. E o túmulo vazio." (Catecismo 272).
+- Humor (autor, 12/12: "Quero as 4" e "Pode aplicar"): cronômetro da missa para em 0:19 com o selo RECORDE DA
+  PARÓQUIA (plano 1); ícone de carregando e bipe de erro no "O Davi travou" (plano 5); plano 13c sem narração (1,5 s):
+  a Priscila chora e o Leandro estende o lenço sem parar de falar, gag fixa da série; plano 16 dividido em 16a e 16b,
+  com "Mas pediu o link do catecumenato. Pra um amigo. E soltou outra:" (o link era ideia do Gustavo). No plano 10, o
+  rodapé ganhou HB 1,1-2 (Catecismo 65). Duração estimada: 1:46.
 - Elenco novo (ids do Canva em `roteiro/elenco-credo.json`; imagens em `assets/img/credo01/`): Davi (protagonista e
   bordão), o colega do laboratório (caricatura do Gustavo, pedida pelo autor; versão v4b) e um padre novo. Priscila e
   Leandro voltam do Ep. 04. Fotos e recortes do Gustavo (pessoa real) ficam fora do git: só no scratchpad e no Canva.

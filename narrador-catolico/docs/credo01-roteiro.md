@@ -5,8 +5,12 @@ no Drive, "Credo · Ep. 01". Roteiro e storyboard de partida: PDF do Gustavo (19
 natural), enviado pelo autor em 12/12 com o pedido: "Pode criar o personagem e usar esse storyboard para fazermos o
 primeiro cap da série. Quero personagens novos. Capriche nas diferenças entre eles."
 
-O texto abaixo é o do Gustavo, com uma mudança decidida pelo autor em 12/12: "E o túmulo vazio." no fim do bloco
-4 (Catecismo 272: a onipotência do Pai na humilhação voluntária e na ressurreição do Filho). Outras decisões de
+O texto abaixo é o do Gustavo, com duas mudanças decididas pelo autor em 12/12: "E o túmulo vazio." no fim do bloco
+4 (Catecismo 272: a onipotência do Pai na humilhação voluntária e na ressurreição do Filho) e, no fechamento,
+"Mas pediu o link do catecumenato. Pra um amigo. E soltou outra:" no lugar de "Mas soltou outra:" (humor; a ideia
+do link é do próprio Gustavo). Outros toques de humor aprovados, sem narração: recorde da paróquia no cronômetro
+(plano 1), ícone de carregando no "O Davi travou" (plano 5) e a Priscila chorando com o Leandro estendendo o lenço
+(plano 13c, 1,5 s, gag fixa da série). Outras decisões de
 12/12: a série conta frases, não artigos (13 episódios; contador 1/13, 2/13...; o "?" do plano 13 leva "EP. 3"), e o
 Davi estuda medicina. Notas de revisão completas no storyboard (`docs/credo01-storyboard.html`).
 
@@ -55,7 +59,8 @@ Sem começo, | sem fim, | sem precisar de nada. | (caloroso) E São João comple
 (tom: caloroso)
 Pai: | Pai de um Filho eterno. | (intrigado) Eterno? | (cúmplice) Guarda essa pergunta. |
 E, por Jesus, | Pai nosso também. |
-(cúmplice) Não patrão. | Não juiz de plantão. | (sorrindo) Pai.
+(cúmplice) Não patrão. | Não juiz de plantão. | (sorrindo) Pai. ‖
+(sem narração, 1,5 s: corte para a Priscila chorando no teatro, *SNIF*)
 
 [4 · TODO-PODEROSO]
 (tom: firme, depois sério)
@@ -66,7 +71,7 @@ E o maior sinal dele | não foi um raio. | (devagar) Foi a cruz. | E o túmulo v
 
 [FECHAMENTO]
 (tom: conclusão, sorriso na voz)
-O Davi respondeu ao colega. | (seco) Ele não se converteu. | Mas soltou outra: |
+O Davi respondeu ao colega. | (seco) Ele não se converteu. | Mas pediu o link do catecumenato. | (seco) Pra um amigo. | E soltou outra: |
 (cético) “Se Deus é Pai e todo-poderoso, | por que o mundo está desse jeito?” |
 (sorrindo) O Davi sorriu: | essa é a próxima frase do Credo. ‖
 Moral da história: | quem diz “creio” não está chutando. | (caloroso) Está respondendo a um Pai | que falou primeiro. ‖
