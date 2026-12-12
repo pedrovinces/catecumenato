@@ -86,9 +86,11 @@ def b64(nome, larg, alt=None, recorte=None, efeito=None):
 # ---------- elenco ----------
 # (nome, imagem, recorte (x0, y0, x1, y1) na proporção 4:5, texto, estado)
 elenco = [
-    ("Davi", "davi-ref", (0.15, 0.02, 0.85, 0.514),
+    ("Davi", "davi-jaleco-ref", (0.15, 0.02, 0.85, 0.514),
      "Protagonista da série do Credo. Uns 20 anos, estudante de medicina, crismado, “católico de domingo”: reza o Credo no automático. "
-     "Camisa xadrez verde e azul aberta sobre camiseta creme, mochila azul-marinho, terço de madeira no bolso, cabelo crespo curto. "
+     "Na faculdade, jaleco branco aberto com as mangas puxadas até o meio do antebraço e crachá azul, sem estetoscópio (o estetoscópio é do colega), "
+     "por cima da camisa xadrez verde e azul e da camiseta creme; mochila azul-marinho nas duas alças, terço de madeira no bolso, cabelo crespo curto. "
+     "Na missa e no teatro, sem o jaleco. "
      "Faz o caminho da série inteira e diz o bordão.", "NOVO · SÉRIE DO CREDO"),
     ("O colega do laboratório", "colega-ref", (0.15, 0.02, 0.85, 0.514),
      "Caricatura do Gustavo, como o autor pediu: franja escura, barba cheia, olhos que viram meia-lua no sorriso. "
@@ -138,7 +140,7 @@ P = [
   "Contador e divisão das frases: nota 1."),
  ("03", "c03-corredor-terco", None, "Abertura", "(contando um causo) Na faculdade, o colega do Davi vê o terço e solta:",
   "NA <b>FACULDADE</b>", "",
-  "Corredor da faculdade, luz de fim de tarde. O Davi com a mão direita no bolso e o terço de madeira pendurado para fora, a esquerda na alça da mochila; o colega, de jaleco e estetoscópio, aponta o terço com a caneta azul na mão direita, a esquerda na alça da mochila.",
+  "Corredor da faculdade, luz de fim de tarde. Os dois de jaleco: o do Davi aberto, com as mangas puxadas e sem estetoscópio. O Davi com a mão direita no bolso e o terço de madeira pendurado para fora, a esquerda na alça da mochila; o colega, de jaleco e estetoscópio, aponta o terço com a caneta azul na mão direita, a esquerda na alça da mochila.",
   "A câmera aproxima devagar dos dois.", "Burburinho de corredor.", "clipe", "", ""),
  ("04", "c04-colega-cetico", None, "Abertura", "(cético) “Você acredita mesmo num Deus que nunca viu?”",
   "NUM DEUS QUE <b>NUNCA VIU?</b>", '<div class="balao" style="left:14%;top:7%">VOCÊ ACREDITA MESMO<br>NUM DEUS QUE NUNCA VIU?</div>',
@@ -227,7 +229,7 @@ P = [
   "Ele estende o celular e desvia o olhar.", "Plim curto de notificação; o grilo volta por um instante.", "clipe", "", "Humor: nota 11."),
  ("17", "c17-tv-tempestade", None, "Fechamento", "(cético) “Se Deus é Pai e todo-poderoso, por que o mundo está desse jeito?” (sorrindo) O Davi sorriu: essa é a próxima frase do Credo.",
   "A PRÓXIMA FRASE <b>DO CREDO</b>",
-  '<div class="balao" style="left:4%;top:35%">SE DEUS É PAI<br>E TODO-PODEROSO, POR QUE<br>O MUNDO ESTÁ DESSE JEITO?</div>'
+  '<div class="balao" style="left:46%;top:33%">SE DEUS É PAI<br>E TODO-PODEROSO,<br>POR QUE O MUNDO<br>ESTÁ DESSE JEITO?</div>'
   '<div class="prox">PRÓXIMA FRASE<b>“Criador do céu e da terra”</b><i>2/13</i></div><div class="car" style="top:57%;left:74%">CATECISMO 309</div>',
   "Lanchonete da faculdade: o colega ergue o indicador direito, a mão esquerda na cintura; o Davi, ao lado, sorri de canto. Atrás, na TV da parede, um noticiário de tempestade sobre a cidade (sem texto na imagem). Balão do colega com a pergunta; depois o cartão PRÓXIMA FRASE · “CRIADOR DO CÉU E DA TERRA” · 2/13.",
   "Zoom lento no sorriso do Davi; o cartão entra deslizando.", "Plim da pergunta; um acorde de suspense curto, que fica no ar.", "clipe", "",
@@ -239,7 +241,7 @@ P = [
   "Aproximação lenta, luz quente.", "Sino de “moral da história” (padrão da série).", "imagem", "", ""),
  ("19", "c19-bordao", None, "Bordão e logo", "(sorrindo) E foi assim que eu aprendi. E agora você também.",
   "E AGORA <b>VOCÊ TAMBÉM</b>", "",
-  "O Davi no corredor da faculdade, ao entardecer, mão direita no peito. Fecho na regra nova do autor (07/12): mão no peito em “E foi assim que eu aprendi. E agora”; em “você”, a MESMA mão direita sai do peito e aponta para a câmera; “também” já apontando e parado; a imagem congela no FIM de “também” (conferir_congela.py). Depois, o cartão da logo desenhada em linha.",
+  "O Davi de jaleco no corredor da faculdade, ao entardecer, mão direita no peito. Fecho na regra nova do autor (07/12): mão no peito em “E foi assim que eu aprendi. E agora”; em “você”, a MESMA mão direita sai do peito e aponta para a câmera; “também” já apontando e parado; a imagem congela no FIM de “também” (conferir_congela.py). Depois, o cartão da logo desenhada em linha.",
   "Mão direita no peito; em “você”, a mesma mão aponta para a câmera, para e congela.", "Record scratch no congelamento, encostado no Amém do cartão; Amém com o sino único.", "clipe", "congela",
   "Fecho atualizado: nota 2."),
 ]
@@ -316,7 +318,8 @@ notas = """
 <p><span class="feito">FEITO</span>O PDF do Gustavo ainda dizia “congela em ‘E agora’”. Pela regra do autor de 07/12, a mão fica no peito até “E agora”, aponta em “você” com a mesma mão e a imagem congela no fim de “também”.</p></li>
 <li><h4>O colega: estetoscópio, curso e óculos</h4>
 <p>O colega é a caricatura do Gustavo e veio de jaleco com estetoscópio. Sem óculos: o Leandro já usa, e os dois ficariam parecidos. O rascunho dá ao Davi o curso de engenharia; a narração não fala de curso nenhum, diz “na faculdade”.</p>
-<p><span class="feito">DECIDIDO: A</span><b>A:</b> o Davi estuda medicina também (ou outro curso da saúde): muda uma linha do elenco, nada nas imagens. <b>B:</b> manter engenharia; o encontro acontece no corredor da faculdade, que é comum aos cursos. <b>C:</b> tirar o estetoscópio (refazer 4 cenas e a referência no Canva, sem custo de fal.ai).</p></li>
+<p><span class="feito">DECIDIDO: A</span>Pedido do autor depois da decisão (“tem que caracterizar ele também”): o Davi ganhou jaleco nas seis cenas da faculdade (planos 3, 5, 16a, 16b, 17 e 19), versão com as mangas puxadas, escolhida entre duas; na missa, no teatro e nas metáforas, a roupa de sempre.</p>
+<p><b>A:</b> o Davi estuda medicina também (ou outro curso da saúde): muda uma linha do elenco, nada nas imagens. <b>B:</b> manter engenharia; o encontro acontece no corredor da faculdade, que é comum aos cursos. <b>C:</b> tirar o estetoscópio (refazer 4 cenas e a referência no Canva, sem custo de fal.ai).</p></li>
 <li><h4>Plano 10: Hb 11,6 → Hb 1,1-2</h4>
 <p>A frase é “crê porque Deus falou”. Hb 1,1-2 diz exatamente isso, e o Catecismo (n. 65) cita: <q>Muitas vezes e de muitos modos falou Deus antigamente aos nossos pais, pelos Profetas.</q> <q>Nestes dias, que são os últimos, falou-nos pelo seu Filho</q>. Hb 11,6 trata da fé necessária para agradar a Deus; casa menos com o slide. <span class="feito">FEITO</span>Rodapé: <b>CATECISMO 36 · 50 · HB 1,1-2</b>.</p></li>
 <li><h4>Plano 15: a cruz e a ressurreição</h4>

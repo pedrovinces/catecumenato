@@ -15,8 +15,9 @@ do link é do próprio Gustavo). Outros toques de humor aprovados, sem narraçã
 Davi estuda medicina. Notas de revisão completas no storyboard (`docs/credo01-storyboard.html`).
 
 Elenco (ids do Canva em `roteiro/elenco-credo.json`):
-- Davi: protagonista da série, uns 20 anos, estudante de medicina, crismado, "católico de domingo". Camisa xadrez verde e azul aberta sobre
-  camiseta creme, mochila azul-marinho, terço de madeira no bolso. Diz o bordão.
+- Davi: protagonista da série, uns 20 anos, estudante de medicina, crismado, "católico de domingo". Na faculdade, jaleco branco aberto com
+  as mangas puxadas e crachá azul, sem estetoscópio, por cima da camisa xadrez verde e azul e da camiseta creme; na missa e no teatro, sem o
+  jaleco. Mochila azul-marinho, terço de madeira no bolso. Diz o bordão.
 - O colega do laboratório: caricatura do Gustavo (pedido do autor: "O de jaleco faz igual esse daqui"; "Quero o
   amigo mais parecido!"). Jaleco, estetoscópio, barba cheia, olhos que viram meia-lua no sorriso; sem óculos.
 - O padre da missa (plano 1): padre novo, diferente dos episódios anteriores (pedido do autor: "Outro padre").

@@ -375,6 +375,12 @@ O vatican.va está bloqueado pela rede deste ambiente. Nunca citar número do Ca
   a Priscila chora e o Leandro estende o lenço sem parar de falar, gag fixa da série; plano 16 dividido em 16a e 16b,
   com "Mas pediu o link do catecumenato. Pra um amigo. E soltou outra:" (o link era ideia do Gustavo). No plano 10, o
   rodapé ganhou HB 1,1-2 (Catecismo 65). Duração estimada: 1:46.
+- Davi de jaleco (autor, 12/12: "se o Davi é estudante de medicina, tem que caracterizar ele também"; opção A e versão
+  v2): nas cenas da faculdade (planos 3, 5, 16a, 16b, 17 e 19) ele usa jaleco branco ABERTO com as mangas puxadas até o
+  meio do antebraço, crachá azul-claro sem texto e NADA de estetoscópio (o estetoscópio é marca do colega), com a camisa
+  xadrez e a camiseta creme à vista. Na missa, no teatro e nas metáforas, a roupa de sempre. Referência no Canva:
+  `davi_jaleco` em roteiro/elenco-credo.json. As cenas foram refeitas como edição das anteriores (cena antiga + referência
+  nova + colega), o que manteve enquadramento, poses e o colega; repetir assim nos próximos episódios.
 - Elenco novo (ids do Canva em `roteiro/elenco-credo.json`; imagens em `assets/img/credo01/`): Davi (protagonista e
   bordão), o colega do laboratório (caricatura do Gustavo, pedida pelo autor; versão v4b) e um padre novo. Priscila e
   Leandro voltam do Ep. 04. Fotos e recortes do Gustavo (pessoa real) ficam fora do git: só no scratchpad e no Canva.
