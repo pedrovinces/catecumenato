@@ -8,7 +8,7 @@ apenas nomes de variáveis e onde cada coisa mora.
 
 | Serviço | Na nuvem, hoje | Na VPS |
 |---|---|---|
-| fal.ai (clipes Kling, trilha ElevenLabs Music, sonoplastia MMAudio, efeitos ElevenLabs SFX, voz Chatterbox HD) | Segredo de rede do ambiente: o proxy da nuvem põe o cabeçalho `Authorization` nas chamadas a `api.fal.ai` e `queue.fal.run`. Não há variável de ambiente nem `.env`; os scripts mandam o texto fixo `Key proxy-injected` e o proxy troca pela chave. | Variável `FAL_KEY`. `fal_clipes.py` já a lê. `foley_ia.py`, `sfx_ia.py`, `trilha_ia.py`, `voz_chatter.py` e os testes `assets/audio/ep05/nomes-sintese/tts.py` e `sts.py` ainda têm o texto fixo e serão recusados pelo fal.ai até lerem `FAL_KEY` (ver seção 5). A chave guardada na nuvem não é legível de dentro da sessão: copiar a que você guardou ou criar outra no painel do fal.ai. |
+| fal.ai (clipes Kling, trilha ElevenLabs Music, sonoplastia MMAudio, efeitos ElevenLabs SFX, voz Chatterbox HD) | Segredo de rede do ambiente: o proxy da nuvem põe o cabeçalho `Authorization` nas chamadas a `api.fal.ai` e `queue.fal.run`. Não há variável de ambiente nem `.env`; os scripts mandam o texto fixo `Key proxy-injected` e o proxy troca pela chave. | Variável `FAL_KEY`, lida por todos os scripts que chamam o fal.ai desde 12/12 (`fal_clipes.py`, `foley_ia.py`, `sfx_ia.py`, `trilha_ia.py`, `voz_chatter.py` e os testes `assets/audio/ep05/nomes-sintese/tts.py` e `sts.py`). Sem ela, eles mandam o texto fixo, como na nuvem. A chave guardada na nuvem não é legível de dentro da sessão: copiar a que você guardou ou criar outra no painel do fal.ai. |
 | Google Drive | Variável `DRIVE_PONTE` (URL do app da Web do Apps Script, com `?chave=`), lida por `drive_sync.py` e `drive_enviar.py`; código da ponte em `scripts/drive_ponte.gs`. Opcionais que o código lê: `DRIVE_HOST` (padrão `www.googleapis.com`) e `DRIVE_TOKEN` (token avulso de 1 hora). `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` e `GOOGLE_REFRESH_TOKEN` existem no código, mas essa opção foi recusada. Reserva: conector Google Drive do claude.ai (até 10 MB por arquivo). | Copiar o valor de `DRIVE_PONTE` das variáveis do ambiente "catecumenato" (configurações do ambiente no claude.ai) ou da implantação do Apps Script para `~/.config/narrador-catolico/ambiente`. Teste sem enviar nada: `python3 -I scripts/drive_enviar.py listar`. |
 | Canva | Conector do claude.ai (ferramentas `mcp__Canva__*`), autorizado na conta; sem chave nem variável. A permissão de uso está em `../.claude/settings.json` (raiz do repositório). Nenhum script fala com o Canva: gerar, editar e exportar passa pelo Claude; o PNG exportado é baixado com `curl` do link temporário. | Os conectores do claude.ai acompanham o Claude Code quando ele entra com a conta do claude.ai (login da assinatura). Com login por chave de API eles não aparecem, e as imagens de cena teriam de ser feitas no Canva pelo navegador. |
 | Narração | 1) gravação do autor (m4a do celular) tratada por `voz_estudio.py` (local); 2) Chatterbox HD pelo fal.ai (`voz_chatter.py`, mesma chave do fal.ai), com a referência fixa `assets/voz/referencia-narrador.mp3` (no Git); 3) opcional e local: Resemble Enhance (`voz_ia.py`, modelo baixado sozinho para `~/.cache/narrador-catolico/resemble-enhance`, 681 MB); 4) voz-guia robótica com espeak-ng + MBROLA (`guia_espeak.py`); 5) tempos de palavra opcionais com faster-whisper (`tempos_whisper.py`). O OmniVoice (`/home/user/vs-env`) não existe mais nesta máquina e não serve para episódio publicado (licença não comercial). | Igual, com `FAL_KEY`. |
@@ -24,7 +24,7 @@ sessões do Claude. Rodando `npx hyperframes` à mão na VPS, exportar as duas a
 | ffmpeg e ffprobe | 6.1.1 (a mesma da VPS) | corte, mixagem final, versão leve, medições | já instalado |
 | Node e npm | 22.23 e 10.9 | Remotion, tsx, Playwright | `npm ci` |
 | Pacotes npm (`package.json`) | remotion e @remotion/* 4.0.546, react 19.2.0, zod 3.25.76, delaunator 5; tsx 4.20.6, typescript 5.9.3 | montagem, render, capa, linha do tempo | `npm ci` |
-| Playwright | 1.63.0, **fora do package.json** (na nuvem vem instalado) | PDFs do storyboard (`storyboard_pdf.cjs`), conferência de quadros (`storyboard_quadros.cjs`), slides do telão (`slides_telao.py`) | `instalar-vps.sh` instala sem gravar no package.json |
+| Playwright | 1.63.0, em `devDependencies` desde 12/12 | PDFs do storyboard (`storyboard_pdf.cjs`), conferência de quadros (`storyboard_quadros.cjs`), slides do telão (`slides_telao.py`, que aponta o `node_modules` do projeto para o ajudante que grava em `/tmp`) | `npm ci`; o Chromium dele com `npx playwright install --with-deps chromium` |
 | Navegador do Remotion | chrome-headless-shell em `/opt/pw-browsers` (caminho fixo em `remotion.config.ts` e `scripts/config-render.ts`, depois de `CHROMIUM`) | render | `npx remotion browser ensure` (o caminho fixo é ignorado quando não existe) ou `CHROMIUM` |
 | Python | 3.13 aqui, 3.12 na VPS | scripts de som, imagem, Drive e fal.ai | ambiente virtual com `requirements.txt` (resolvido para 3.12 em 12/12) |
 | Grupo pesado opcional | torch 2.15 (CPU), resemble-enhance 0.0.1, faster-whisper 1.2.1 | `voz_ia.py`, `tempos_whisper.py` | `instalar-vps.sh --ia` |
@@ -66,7 +66,7 @@ Todo passo que chama o fal.ai (3, 4 e 6) continua exigindo a autorização prév
 | Item | Onde, na nuvem | Tamanho | Cópia no Drive | Como chega à VPS |
 |---|---|---|---|---|
 | Gravações originais do autor (m4a) | `assets/audio/<ep>/narracao-bruta*.m4a` e envios do chat da sessão | 2 a 3 MB cada | sim, `Áudio bruto` de cada episódio | baixar do Drive |
-| Narrações tratadas que os roteiros usam (wav) | `assets/audio/` e `assets/audio/ep02` a `ep05` | 168 MB (as existentes) | não | ver seção 5, item 4 |
+| Narrações tratadas que os roteiros usam (wav) | `assets/audio/` e `assets/audio/ep02` a `ep05` | 206 MB enviados | sim desde 12/12, subpasta `Áudio tratado` de cada episódio (tabela abaixo) | baixar do Drive para a mesma pasta, com o mesmo nome |
 | Versões anteriores da narração, trilhas e guias antigas (`fundo.wav`, `narracao-guia*.wav`) | `assets/audio/` | cerca de 550 MB | não | regeneráveis (`fundo.py`, `guia_espeak.py`) ou dispensáveis |
 | Tomadas sintetizadas dos nomes do casal (Ep. 04) | `assets/audio/ep05/nomes-sintese/` | 3,7 MB | não | os dois `.py` entram no Git; os áudios ficam |
 | Cópias com cor igualada | `assets/cor/` | 336 MB | não | `python3 -I scripts/igualar_cor.py <cod>` |
@@ -85,19 +85,38 @@ Todo passo que chama o fal.ai (3, 4 e 6) continua exigindo a autorização prév
 Imagens de cena (`assets/img/`, 682 MB), clipes (`assets/video/`, 555 MB), trilhas por cena (`assets/trilha/`) e
 efeitos (`assets/sfx/`, exceto a música licenciada) já estão no Git. `.claude/settings.local.json` não existe.
 
-## 5. O que muda na VPS (pendências em 12/12)
+### Narrações tratadas no Drive (enviadas em 12/12)
 
-1. **Chave do fal.ai**: trocar o texto fixo `Key proxy-injected` por `FAL_KEY` (com o texto fixo como reserva, para
-   a nuvem continuar igual) em `foley_ia.py`, `sfx_ia.py`, `trilha_ia.py`, `voz_chatter.py`, `tts.py` e `sts.py`.
-2. **Caminho fixo**: `scripts/storyboard_ep05.py` aponta para `/home/user/catecumenato/narrador-catolico`; em outra
-   pasta, ele não acha os arquivos.
-3. **Playwright fora do package.json**: todo `npm ci` o apaga; reinstalar com a linha indicada no `instalar-vps.sh`
-   ou declará-lo em `devDependencies`.
-4. **Narrações ausentes nesta máquina**: os roteiros do ep. 3 (partes 1 e 2, códigos ep03 e ep04) apontam para
-   `narracao-chatter.wav` e `narracao-chatter-1.3x.wav`, que não estão aqui nem no Drive (busca por nome em 12/12);
-   o `assets/audio/ep06/` do Ep. 5 (montado em outra sessão) também não. As narrações tratadas do ep. 2 e do Ep. 04
-   de Natal existem aqui e não achei cópia delas no Drive.
-5. **Disco**: cada render deixa `/tmp/remotion-webpack-bundle-*` (cerca de 1 GB); o `final.sh` apaga as de mais de
+Cada arquivo foi com o nome que tem no repositório; na VPS, baixar para a pasta indicada sem renomear.
+
+| Episódio | Subpasta `Áudio tratado` (id) | Arquivos | Pasta na VPS |
+|---|---|---|---|
+| Ep. 01 | `1s8Ms9H4LY6DPJelP-USDBT9az28PAer1` | `narracao-1.25x.wav`, `narracao-guia.wav`, `fundo.wav` (a trilha do ep. 1, que não está no Git) | `assets/audio/` |
+| Ep. 02 | `1Ryo6PhYorRL53OpmPjLL_dk3ytFbfbB6` | `narracao-ia-1.2x.wav`, `narracao-ia.wav`, `narracao-guia-v2.wav` | `assets/audio/ep02/` |
+| Ep. 03 (Parte 1), código ep03 | `12F3JfcGZi8xYUIjgP1z2dnBErxjHO4Wd` | `narracao-1.3x.wav`, `narracao.wav`, `narracao-guia.wav` | `assets/audio/ep03/` |
+| Ep. 03 (Parte 2), código ep04 | `10p0IMszwFDxTmgb_MR_fYmgkXyuH6RoE` | `narracao-1.3x.wav`, `narracao.wav`, `narracao-guia.wav` | `assets/audio/ep04/` |
+| Ep. 04 (Natal), código ep05 | `19CdeKEyJM00pqBXlMBAOqRC7sUWPUDpp` | `narracao-nomes-A-1.3x.wav`, `narracao-nomes-A.wav` | `assets/audio/ep05/` |
+
+- Ep. 03, partes 1 e 2: os roteiros apontam para `narracao-chatter*.wav`, que não existem nesta máquina. Foram as
+  narrações anteriores ao Chatterbox (`narracao.wav` e `-1.3x`, em `original_anterior` e `narracao_anterior` no
+  roteiro), enviadas no lugar delas: com essas, `voz_chatter.py` refaz a versão Chatterbox (US$ 0,02 por minuto, com autorização) ou o roteiro
+  volta a apontar para elas.
+- Ep. 04 (Natal): não foram a narração base, a versão Chatterbox nem a voz-guia, todas de 07/12, anteriores à troca
+  de nomes (09/12), com o nome antigo do casal. O vídeo usa apenas as duas versões "nomes-A".
+
+## 5. O que muda na VPS
+
+Resolvido em 12/12: `FAL_KEY` em todos os scripts do fal.ai; `scripts/storyboard_ep05.py` sem caminho fixo (lê as
+imagens de `assets/img/ep05/` e, as que aparecem apenas no storyboard, de `assets/img/ep05/storyboard/`; conferido:
+nenhuma imagem do HTML gerado difere do storyboard publicado); Playwright no `package.json`; narrações tratadas no Drive.
+
+Continua pendente:
+1. **Narrações que não existem nesta máquina**: as versões Chatterbox do ep. 3 (partes 1 e 2) e todo o
+   `assets/audio/ep06/` do Ep. 5, montado em outra sessão.
+2. **Storyboard do Ep. 04 (Natal) atrás do roteiro**: gerado de novo hoje, o HTML sairia com o texto atual de
+   `docs/ep05-roteiro.md` ("pro", "pra" e o respiro sem narração no lugar da fala do lenço), diferente do HTML e dos
+   PDFs publicados. Ficou como estava.
+3. **Disco**: cada render deixa `/tmp/remotion-webpack-bundle-*` (cerca de 1 GB); o `final.sh` apaga as de mais de
    1 hora, os renders avulsos não.
 
 ## 6. Primeiros passos na VPS

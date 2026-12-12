@@ -13,6 +13,7 @@ e o selo recortado dela. No vídeo, o Remotion faz o mesmo sobre o clipe (o tel�
 import base64
 import io
 import json
+import os
 import pathlib
 import subprocess
 import sys
@@ -125,7 +126,10 @@ def main():
     await p.goto('file://' + j.html, { waitUntil: 'networkidle' }); await p.evaluate(() => document.fonts.ready);
     await p.screenshot({ path: j.png }); await p.close(); }
   await b.close(); })();""", encoding="utf-8")
-    subprocess.run(["node", str(js), json.dumps(trabalhos)], check=True, cwd=RAIZ)
+    # o fotografar.js mora em /tmp: o Node procura o playwright a partir de lá, então apontamos o node_modules do projeto
+    caminhos = [str(RAIZ / "node_modules"), os.environ.get("NODE_PATH", "")]
+    subprocess.run(["node", str(js), json.dumps(trabalhos)], check=True, cwd=RAIZ,
+                   env={**os.environ, "NODE_PATH": os.pathsep.join(c for c in caminhos if c)})
     for nome, (cena, _) in SLIDES.items():
         slide = Image.open(tmp / f"{nome}.png")
         slide.save(saida / f"{nome}.png")

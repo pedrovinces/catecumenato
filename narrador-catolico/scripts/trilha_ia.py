@@ -18,6 +18,7 @@ Depois: no roteiro, "audio.trilha": "trilha/<cod>-cenas.wav" e "audio.trilhaNive
 """
 import base64
 import json
+import os
 import pathlib
 import re
 import subprocess
@@ -33,7 +34,7 @@ from scipy.ndimage import uniform_filter1d
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 FILA = "https://queue.fal.run"
 MODELO = "elevenlabs/music/v2.5"
-H = {"Authorization": "Key proxy-injected", "Content-Type": "application/json"}  # o proxy do ambiente injeta a chave
+H = {"Authorization": f"Key {os.environ.get('FAL_KEY') or 'proxy-injected'}", "Content-Type": "application/json"}  # FAL_KEY fora da nuvem; na nuvem o proxy injeta a chave
 SR = 48000
 MIN_MS = 3000
 

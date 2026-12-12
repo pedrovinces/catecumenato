@@ -367,7 +367,13 @@ O vatican.va está bloqueado pela rede deste ambiente. Nunca citar número do Ca
 Inventário de credenciais (apenas nomes de variáveis), programas, fluxo e arquivos fora do Git em `docs/migracao-vps.md`.
 Instalação numa máquina Ubuntu 24.04 sem pip: `bash scripts/instalar-vps.sh [--ia]` (apt, ambiente virtual com
 `requirements.txt`, `npm ci`, Playwright, navegador do Remotion, fontes). Fora da nuvem não há proxy que injete a
-chave do fal.ai: a chave vai em `FAL_KEY`. Scripts de uso único da sessão na nuvem guardados em `rascunhos-sessao/`.
+chave do fal.ai: todos os scripts do fal.ai leem `FAL_KEY` e, sem ela, mandam o texto fixo que o proxy da nuvem troca.
+O Playwright está em `devDependencies`. Scripts de uso único da sessão na nuvem guardados em `rascunhos-sessao/`.
+- Narrações tratadas (wav fora do Git) ficam também no Drive, na subpasta `Áudio tratado` de cada episódio, com o nome
+  do repositório (ids na seção 4 de `docs/migracao-vps.md`). Narração tratada nova: enviar para lá na hora, como o resto.
+  Áudio com o nome antigo do casal não sobe (por isso a base, o Chatterbox e a guia do Ep. 04, de 07/12, ficaram fora).
+- `scripts/storyboard_ep05.py` lê as imagens de `assets/img/ep05/` e, as que aparecem apenas no storyboard (retratos e
+  teatro com slide), de `assets/img/ep05/storyboard/`.
 
 ## Série "O Credo, frase por frase" (código credo01 em diante, a partir de 12/12)
 

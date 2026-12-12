@@ -3,6 +3,7 @@
 com a voz do próprio autor (12 s da narração do Ep. 4) como referência. 9 chamadas."""
 import base64
 import json
+import os
 import pathlib
 import sys
 import time
@@ -13,7 +14,7 @@ import requests
 AQUI = pathlib.Path(__file__).resolve().parent
 FILA = "https://queue.fal.run"
 MODELO = "fal-ai/chatterbox/text-to-speech/multilingual"
-H = {"Authorization": "Key proxy-injected", "Content-Type": "application/json"}
+H = {"Authorization": f"Key {os.environ.get('FAL_KEY') or 'proxy-injected'}", "Content-Type": "application/json"}  # FAL_KEY fora da nuvem; na nuvem o proxy injeta a chave
 
 FRASES = {
     "f1": "Até o tio largou o pavê. Aí a madrinha dele, a Priscila, largou o garfo.",

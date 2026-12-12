@@ -10,6 +10,7 @@ src/sfx-disponiveis.json. Custo: US$ 0,001 por segundo. A página do modelo diz 
 """
 import base64
 import json
+import os
 import pathlib
 import subprocess
 import sys
@@ -24,7 +25,7 @@ from scipy.ndimage import uniform_filter1d
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 FILA = "https://queue.fal.run"
 MODELO = "fal-ai/mmaudio-v2"
-H = {"Authorization": "Key proxy-injected", "Content-Type": "application/json"}
+H = {"Authorization": f"Key {os.environ.get('FAL_KEY') or 'proxy-injected'}", "Content-Type": "application/json"}  # FAL_KEY fora da nuvem; na nuvem o proxy injeta a chave
 SR = 48000
 NEG = "music, melody, singing, speech, voice, talking, narration"
 

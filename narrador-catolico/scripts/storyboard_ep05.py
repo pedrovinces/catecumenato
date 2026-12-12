@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Uso: python3 -I scripts/storyboard_ep05.py <pasta com canva/ (PNGs dos planos) e ../casal/canva/>
+"""Uso: python3 -I scripts/storyboard_ep05.py [pasta com imagens que substituem as do repositório]
 
 Gera docs/ep05-storyboard.html (Ep. 04 · Natal) com as imagens reais dos planos, no visual do storyboard do ep. 3."""
 import base64
@@ -11,10 +11,19 @@ import sys
 
 from PIL import Image
 
-RAIZ = pathlib.Path("/home/user/catecumenato/narrador-catolico")
-S = pathlib.Path(sys.argv[1])  # scratchpad/ep05
-IMG = S / "final"  # canva + logo nas camisas (estampa_logo.py) + slides no telão (slides_telao.py)
-CASAL = S.parent / "casal" / "canva"
+RAIZ = pathlib.Path(__file__).resolve().parent.parent
+# Imagens: as de cena em assets/img/ep05/ (Canva + logo nas camisas); as que aparecem apenas no storyboard (retratos do
+# elenco e teatro com o slide colado no telão por slides_telao.py) em assets/img/ep05/storyboard/. Uma pasta passada
+# como argumento tem prioridade sobre as duas.
+PASTAS = [pathlib.Path(a) for a in sys.argv[1:2]] + [RAIZ / "assets/img/ep05", RAIZ / "assets/img/ep05/storyboard"]
+
+
+def imagem(nome: str) -> pathlib.Path:
+    for pasta in PASTAS:
+        if (pasta / nome).exists():
+            return pasta / nome
+    sys.exit(f"imagem {nome} não encontrada em: " + ", ".join(map(str, PASTAS)))
+
 
 css = (RAIZ / "docs/ep03-04-storyboard.html").read_text(encoding="utf-8")
 css = css[css.find("<style>") + 7: css.find("</style>")]
@@ -48,13 +57,13 @@ elenco = [
      "O mesmo dos ep. 3. Faz a pergunta que abre o episódio (“Se Jesus é Deus, pra que virar bebê?”), põe o Menino na manjedoura à meia-noite e diz o bordão.", "REFERÊNCIA PRONTA"),
     ("A mãe do Lucas", RAIZ / "assets/img/ep03/s01-mae-chamando.png", (0.15, 0.0, 0.95, 0.5),
      "A dona da casa, ao fundo da ceia. Sem avental na noite de Natal.", "REFERÊNCIA PRONTA"),
-    ("Priscila, a madrinha", IMG / "esposa-D.png", (0.0, 0.05, 1.0, 0.76),
+    ("Priscila, a madrinha", imagem("esposa-D.png"), (0.0, 0.05, 1.0, 0.76),
      "Coordena o catecumenato da paróquia com o marido. Muito emocionada: sempre chora nos temas sensíveis. Larga o garfo e responde à pergunta do Lucas. Na formação, segura o passador de slides.", "ESCOLHIDA (D) · MAIS CHEINHA, MESMO ROSTO (30/11)"),
-    ("Leandro, o padrinho", IMG / "marido-G.png", (0.0, 0.05, 1.0, 0.76),
+    ("Leandro, o padrinho", imagem("marido-G.png"), (0.0, 0.05, 1.0, 0.76),
      "Coordena o catecumenato com a Priscila. Pega o Menino do presépio e o põe ao lado do crucifixo. De óculos na formação, sem óculos em casa. Os dois com a logo do Catecumenato na camisa. Na formação, sempre tem um lenço para a Priscila. Meia cabeça mais alto que ela.", "ESCOLHIDO (G) · MAIS MORENO E UM POUCO MAIS FORTE (30/11)"),
-    ("O tio do pavê", IMG / "tio-ref.png", (0.1, 0.02, 0.9, 0.5),
+    ("O tio do pavê", imagem("tio-ref.png"), (0.1, 0.02, 0.9, 0.5),
      "Gorro de Papai Noel, bigode grisalho, polo verde. Faz a piada “inédita” de todo ano e, no fim, fica sem piada.", "NOVO"),
-    ("Jesus", IMG / "s07-jesus-prega.png", (0.15, 0.05, 0.85, 0.42),
+    ("Jesus", imagem("s07-jesus-prega.png"), (0.15, 0.05, 0.85, 0.42),
      "O mesmo do ep. 2 e do ep. 3. Prega o Reino e leva a cruz por vontade própria, sereno, sem sangue.", "REFERÊNCIA PRONTA"),
 ]
 html_elenco = "\n".join(
@@ -188,7 +197,7 @@ for n, ((img, bl, fala, leg, extra, natela, mov, som, tipo, cls), (ini, d)) in e
         cards.append(f'<div class="bloco-titulo" id="b{bi}"><h3>{e(bl)}</h3><span>{mmss(ini)}</span></div>')
     reuso = f' <span class="reuso">(mesma imagem do plano {vistos[img]})</span>' if img in vistos else ""
     vistos.setdefault(img, n)
-    src = b64(IMG / f"{img}.png", 360, 640)
+    src = b64(imagem(f"{img}.png"), 360, 640)
     tipo_txt = {"clipe": "clipe animado", "imagem": "imagem com movimento", "grafico": "gráfico"}[tipo]
     quadro = (f'<div class="quadro {cls}"><img class="foto" alt="{e(img)}" src="{src}">{extra}'
               f'<div class="leg">{leg}</div></div>')

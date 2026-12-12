@@ -11,7 +11,6 @@ cd "$(dirname "$0")/.."
 IA=0
 [ "${1:-}" = "--ia" ] && IA=1
 VENV="${NARRADOR_VENV:-$HOME/.venvs/narrador}"
-PLAYWRIGHT_VERSAO=1.63.0   # a mesma da sessão na nuvem (storyboard_pdf.cjs e slides_telao.py usam)
 
 echo "== 1/5 pacotes do sistema"
 sudo apt-get update -qq
@@ -28,11 +27,8 @@ if [ "$IA" = 1 ]; then
   "$VENV/bin/pip" install -q --no-deps resemble-enhance==0.0.1
 fi
 
-echo "== 3/5 pacotes do Node (Remotion etc.)"
+echo "== 3/5 pacotes do Node (Remotion, Playwright etc.)"
 npm ci --no-audit --no-fund
-# O Playwright não está no package.json (na nuvem ele vem instalado). Todo "npm ci" apaga esta instalação:
-# depois de um npm ci, rode de novo a linha abaixo.
-npm install --no-save --no-audit --no-fund "playwright@$PLAYWRIGHT_VERSAO"
 
 echo "== 4/5 navegadores"
 # Chromium do Playwright com as bibliotecas do sistema (pede sudo); o Remotion baixa o navegador dele.

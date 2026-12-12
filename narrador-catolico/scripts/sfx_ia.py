@@ -11,6 +11,7 @@ e o nome entra em src/sfx-disponiveis.json.
 Custo: US$ 0,002 por segundo pedido. Regra do autor: NADA no fal.ai sem autorização prévia (ver CLAUDE.md).
 """
 import json
+import os
 import pathlib
 import subprocess
 import sys
@@ -24,7 +25,7 @@ from scipy.io import wavfile
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 FILA = "https://queue.fal.run"
 MODELO = "fal-ai/elevenlabs/sound-effects/v2"
-H = {"Authorization": "Key proxy-injected", "Content-Type": "application/json"}
+H = {"Authorization": f"Key {os.environ.get('FAL_KEY') or 'proxy-injected'}", "Content-Type": "application/json"}  # FAL_KEY fora da nuvem; na nuvem o proxy injeta a chave
 SR = 48000
 
 

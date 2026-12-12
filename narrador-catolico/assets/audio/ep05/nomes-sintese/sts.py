@@ -1,10 +1,10 @@
 """3 chamadas ao Chatterbox HD speech-to-speech (parte do teste A autorizado): timbre da voz do autor sobre as tomadas escolhidas."""
-import base64, json, pathlib, subprocess, time
+import base64, json, os, pathlib, subprocess, time
 from concurrent.futures import ThreadPoolExecutor
 import requests
 AQUI = pathlib.Path(__file__).resolve().parent
 FILA = "https://queue.fal.run"; MODELO = "resemble-ai/chatterboxhd/speech-to-speech"
-H = {"Authorization": "Key proxy-injected", "Content-Type": "application/json"}
+H = {"Authorization": f"Key {os.environ.get('FAL_KEY') or 'proxy-injected'}", "Content-Type": "application/json"}  # FAL_KEY fora da nuvem; na nuvem o proxy injeta a chave
 ESCOLHA = {"f1": ("tts-f1-c.wav", 2.07, 4.68), "f2": ("tts-f2-a.wav", 0.89, 2.74), "f3": ("tts-f3-c.wav", 0.12, 1.53)}
 uri = lambda p: "data:audio/mpeg;base64," + base64.b64encode(p.read_bytes()).decode()
 REF = uri(AQUI / "ref-autor.mp3")
