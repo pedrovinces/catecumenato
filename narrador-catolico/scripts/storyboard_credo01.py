@@ -37,6 +37,8 @@ css += """
 .quadro .prox i { font-style: normal; color: #fff; background: rgba(150,22,18,0.92); padding: 0 4px; }
 .reuso { font-size: 11px; font-weight: 700; color: var(--apagado); }
 .pessoa .fotos img { object-position: 50% 30%; }
+.ficha dd.narr { font-family: var(--sans); font-size: 15.5px; font-weight: 600; line-height: 1.45; color: var(--creme); background: rgba(235,203,134,0.08); border-left: 3px solid var(--ouro); border-radius: 4px; padding: 6px 9px; }
+.ficha dd.narr em { font-style: italic; font-weight: 500; color: var(--apagado); font-size: 12.5px; }
 .nota-plano { font-size: 12px; font-weight: 700; color: #F2C14E; }
 .notas { counter-reset: nota; list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 12px; }
 .notas li { background: var(--noite-2); border: 1px solid var(--linha); border-left: 3px solid #A8832E; border-radius: 10px; padding: 12px 14px; }
@@ -81,7 +83,7 @@ def b64(nome, larg, alt=None, recorte=None, efeito=None):
 # (nome, imagem, recorte (x0, y0, x1, y1) na proporção 4:5, texto, estado)
 elenco = [
     ("Davi", "davi-ref", (0.15, 0.02, 0.85, 0.514),
-     "Protagonista da série do Credo. Uns 20 anos, crismado, “católico de domingo”: reza o Credo no automático. "
+     "Protagonista da série do Credo. Uns 20 anos, estudante de medicina, crismado, “católico de domingo”: reza o Credo no automático. "
      "Camisa xadrez verde e azul aberta sobre camiseta creme, mochila azul-marinho, terço de madeira no bolso, cabelo crespo curto. "
      "Faz o caminho da série inteira e diz o bordão.", "NOVO · SÉRIE DO CREDO"),
     ("O colega do laboratório", "colega-ref", (0.15, 0.02, 0.85, 0.514),
@@ -124,10 +126,10 @@ P = [
   "Missa de domingo: o padre novo no altar, de casula verde, mãos postas; a assembleia reza o Credo em ritmo acelerado. No meio dela, o Davi, mãos juntas no automático, olha o relógio da parede. Cronômetro correndo no canto.",
   "Imagem acelerada; o povo fala rápido; os olhos do Davi vão ao relógio.", "Murmúrio de reza acelerado, voz levemente afinada.", "clipe", "", ""),
  ("02", "c01-missa", "sepia-grafico", "Gancho", "(devagar) Mas sabe o que está dizendo? Hoje: a primeira frase.",
-  "FRASE POR FRASE · <b>1/12</b>",
-  '<div class="contador">1/12</div><div class="tit" style="top:16%">O CREDO,<br><b>FRASE POR FRASE</b></div>'
+  "FRASE POR FRASE · <b>1/13</b>",
+  '<div class="contador">1/13</div><div class="tit" style="top:16%">O CREDO,<br><b>FRASE POR FRASE</b></div>'
   '<div class="credo-l"><b>Creio em Deus Pai todo-poderoso,</b><br>criador do céu e da terra.<br>E em Jesus Cristo, seu único Filho,<br>nosso Senhor…</div>',
-  "Tudo para: a missa congela em sépia. Título da série em serifa, O CREDO, FRASE POR FRASE, e o contador 1/12. O texto do Credo entra apagado e a primeira frase acende.",
+  "Tudo para: a missa congela em sépia. Título da série em serifa, O CREDO, FRASE POR FRASE, e o contador 1/13. O texto do Credo entra apagado e a primeira frase acende.",
   "Congelamento curto em sépia (efeito da série); as linhas do Credo sobem e a primeira acende em dourado.", "Record scratch; a trilha começa, leve.", "grafico", "congela",
   "Contador e divisão das frases: nota 1."),
  ("03", "c03-corredor-terco", None, "Abertura", "(contando um causo) Na faculdade, o colega do Davi vê o terço e solta:",
@@ -185,9 +187,9 @@ P = [
   "Os selos entram e somem; a última frase acende em dourado.", "Sino suave na última frase.", "grafico", "", "Número do Catecismo trocado: nota 8."),
  ("13a", "c13a-jesus-monte", None, "3. Pai", "(caloroso) Pai: Pai de um Filho eterno. (intrigado) Eterno? (cúmplice) Guarda essa pergunta.",
   "PAI DE UM <b>FILHO ETERNO</b>",
-  '<div class="interrog"><span>?</span><small>ARTIGO 2</small></div><div class="car" style="top:88%">CATECISMO 238–240</div>',
-  "Jesus reza ao Pai no alto do monte, ao pôr do sol sobre o lago, olhos no céu e mãos abertas. Na palavra “Eterno?”, um ponto de interrogação dourado fica pendurado no canto com a etiqueta “ARTIGO 2” (o gancho fica aberto).",
-  "Jesus ergue os olhos ao céu; o “?” balança e fica.", "Trilha calorosa; um plim no “Eterno?”.", "clipe", "", "Etiqueta do “?”: nota 1."),
+  '<div class="interrog"><span>?</span><small>EP. 3</small></div><div class="car" style="top:88%">CATECISMO 238–240</div>',
+  "Jesus reza ao Pai no alto do monte, ao pôr do sol sobre o lago, olhos no céu e mãos abertas. Na palavra “Eterno?”, um ponto de interrogação dourado fica pendurado no canto com a etiqueta “EP. 3” (o gancho fica aberto: o Filho eterno é o assunto de “E em Jesus Cristo, seu único Filho”).",
+  "Jesus ergue os olhos ao céu; o “?” balança e fica.", "Trilha calorosa; um plim no “Eterno?”.", "clipe", "", "Contador da série: nota 1."),
  ("13b", "c13b-pai-nosso", None, "3. Pai", "E, por Jesus, Pai nosso também. (cúmplice) Não patrão. Não juiz de plantão. (sorrindo) Pai.",
   "NÃO PATRÃO. <b>PAI.</b>",
   '<div class="car verm" style="top:4%;left:56%">PATRÃO?</div><div class="x" style="left:26%;top:2.3%">✕</div>'
@@ -203,10 +205,10 @@ P = [
   "NÃO FOI <b>UM RAIO</b>", '<div class="x grande" style="left:36%;top:36%">✕</div><div class="car" style="top:6%">CATECISMO 270</div>',
   "Um raio violeta cai numa planície de pedra, sob tempestade, e leva um X vermelho.",
   "O raio congela e rebobina.", "Trovão cortado no meio.", "clipe", "", ""),
- ("15b", "c15b-cruz", None, "4. Todo-Poderoso", "(devagar) Foi a cruz.",
-  "FOI <b>A CRUZ</b>", '<div class="car" style="top:88%">1COR 1,24-25 · CATECISMO 272</div>',
-  "A cruz ao entardecer, serena, sem sangue e sem a placa do título; o sol baixo ao fundo.",
-  "A câmera sobe devagar até a cruz.", "Silêncio e um sino grave.", "clipe", "", "Ressurreição: nota 5."),
+ ("15b", "c15b-cruz", None, "4. Todo-Poderoso", "(devagar) Foi a cruz. E o túmulo vazio.",
+  "A CRUZ. <b>E O TÚMULO VAZIO.</b>", '<div class="car" style="top:88%">1COR 1,24-25 · CATECISMO 272</div>',
+  "A cruz ao entardecer, serena, sem sangue e sem a placa do título; o sol baixo ao fundo. Em “túmulo vazio”, a luz do amanhecer cresce atrás da cruz.",
+  "A câmera sobe devagar até a cruz.", "Silêncio e um sino grave; em “túmulo vazio”, um acorde que abre.", "clipe", "", "Ressurreição incluída: nota 5."),
  ("16", "c16-coca-cabeca", None, "Fechamento", "(sorriso na voz) O Davi respondeu ao colega. (seco) Ele não se converteu. Mas soltou outra:",
   "ELE NÃO <b>SE CONVERTEU</b>", '<div class="balao vazio" style="left:60%;top:6%">cri, cri…</div>',
   "De volta ao corredor: o Davi explica com as duas mãos abertas; o colega coça a cabeça com a mão direita, a esquerda na alça da mochila.",
@@ -214,8 +216,8 @@ P = [
  ("17", "c17-tv-tempestade", None, "Fechamento", "(cético) “Se Deus é Pai e todo-poderoso, por que o mundo está desse jeito?” (sorrindo) O Davi sorriu: essa é a próxima frase do Credo.",
   "A PRÓXIMA FRASE <b>DO CREDO</b>",
   '<div class="balao" style="left:4%;top:35%">SE DEUS É PAI<br>E TODO-PODEROSO, POR QUE<br>O MUNDO ESTÁ DESSE JEITO?</div>'
-  '<div class="prox">PRÓXIMA FRASE<b>“Criador do céu e da terra”</b><i>2/12</i></div><div class="car" style="top:57%;left:74%">CATECISMO 309</div>',
-  "Lanchonete da faculdade: o colega ergue o indicador direito, a mão esquerda na cintura; o Davi, ao lado, sorri de canto. Atrás, na TV da parede, um noticiário de tempestade sobre a cidade (sem texto na imagem). Balão do colega com a pergunta; depois o cartão PRÓXIMA FRASE · “CRIADOR DO CÉU E DA TERRA” · 2/12.",
+  '<div class="prox">PRÓXIMA FRASE<b>“Criador do céu e da terra”</b><i>2/13</i></div><div class="car" style="top:57%;left:74%">CATECISMO 309</div>',
+  "Lanchonete da faculdade: o colega ergue o indicador direito, a mão esquerda na cintura; o Davi, ao lado, sorri de canto. Atrás, na TV da parede, um noticiário de tempestade sobre a cidade (sem texto na imagem). Balão do colega com a pergunta; depois o cartão PRÓXIMA FRASE · “CRIADOR DO CÉU E DA TERRA” · 2/13.",
   "Zoom lento no sorriso do Davi; o cartão entra deslizando.", "Plim da pergunta; um acorde de suspense curto, que fica no ar.", "clipe", "",
   "Cenário e contador: notas 1 e 10."),
  ("18", "c15b-cruz", "escuro", "Fechamento", "Moral da história: quem diz “creio” não está chutando. (caloroso) Está respondendo a um Pai que falou primeiro.",
@@ -263,6 +265,10 @@ for p, (ini, d) in zip(P, tempos):
 html_tempo = "".join(
     f'<a href="#b{i}" style="flex:{d:.2f};background:{cores[bl]}">{e(bl)}<span>{mmss(ini)}</span></a>' for i, (bl, ini, d) in enumerate(blocos))
 
+def narr_html(fala):
+    return re.sub(r"\(([^)]+)\)", r"<em>(\1)</em>", e(fala))
+
+
 vistos = {}
 cards = []
 bloco_atual = None
@@ -281,14 +287,14 @@ for (num, img, ef, bl, fala, leg, extra, natela, mov, som, tipo, cls, nota), (in
     cards.append(
         f'<article class="plano">{quadro}<div><div class="cab"><span class="num">{num}</span><span class="hora">{mmss(ini)} a {mmss(ini + d)}</span>'
         f'<span class="tipo {tipo}">{tipo_txt}</span>{reuso}</div>'
-        f'<p class="fala">{e(fala)}</p><dl class="ficha"><dt>Na tela</dt><dd>{e(natela)}</dd><dt>Movimento</dt><dd>{e(mov)}</dd>'
+        f'<dl class="ficha"><dt>Narração</dt><dd class="narr">{narr_html(fala)}</dd><dt>Na tela</dt><dd>{e(natela)}</dd><dt>Movimento</dt><dd>{e(mov)}</dd>'
         f'<dt>Som</dt><dd>{e(som)}</dd></dl>{nota_html}</div></article>')
 
 # ---------- notas de revisão ----------
 notas = """
 <li><h4>Contador “1/12” e a etiqueta “ARTIGO 2” (planos 2, 13a e 17)</h4>
 <p>O Catecismo (n. 191) diz que <q>é costume enumerar doze artigos do Credo</q>, e o título do Artigo 1 é <q>Creio em Deus Pai todo-poderoso, Criador do céu e da terra</q>. Se “Criador do céu e da terra” vira o Ep. 2, o primeiro artigo ocupa dois episódios e a série passa a ter 13, não 12. E a etiqueta “ARTIGO 2” no “?” do plano 13a cairia no Ep. 3.</p>
-<p><span class="decide">DECIDIR</span>Três caminhos:</p>
+<p><span class="feito">DECIDIDO: A</span>A série conta frases: 13 episódios, contador 1/13, 2/13…; o “?” do plano 13a leva “EP. 3”. Os caminhos considerados:</p>
 <ul>
 <li><b>A (recomendado):</b> a série conta frases, não artigos (o título já é “frase por frase”): contador 1/13, 2/13…; o “?” leva “EP. 3” ou “VEM AÍ”. Nada mais muda.</li>
 <li><b>B:</b> 12 episódios = 12 artigos: o Ep. 1 incorpora “Criador do céu e da terra” e a pergunta do colega no plano 17 precisa abrir outro tema. Muda o roteiro.</li>
@@ -298,12 +304,12 @@ notas = """
 <p><span class="feito">FEITO</span>O PDF do Gustavo ainda dizia “congela em ‘E agora’”. Pela regra do autor de 07/12, a mão fica no peito até “E agora”, aponta em “você” com a mesma mão e a imagem congela no fim de “também”.</p></li>
 <li><h4>O colega: estetoscópio, curso e óculos</h4>
 <p>O colega é a caricatura do Gustavo e veio de jaleco com estetoscópio. Sem óculos: o Leandro já usa, e os dois ficariam parecidos. O rascunho dá ao Davi o curso de engenharia; a narração não fala de curso nenhum, diz “na faculdade”.</p>
-<p><span class="decide">DECIDIR</span><b>A (recomendado):</b> o Davi estuda medicina também (ou outro curso da saúde): muda uma linha do elenco, nada nas imagens. <b>B:</b> manter engenharia; o encontro acontece no corredor da faculdade, que é comum aos cursos. <b>C:</b> tirar o estetoscópio (refazer 4 cenas e a referência no Canva, sem custo de fal.ai).</p></li>
+<p><span class="feito">DECIDIDO: A</span><b>A:</b> o Davi estuda medicina também (ou outro curso da saúde): muda uma linha do elenco, nada nas imagens. <b>B:</b> manter engenharia; o encontro acontece no corredor da faculdade, que é comum aos cursos. <b>C:</b> tirar o estetoscópio (refazer 4 cenas e a referência no Canva, sem custo de fal.ai).</p></li>
 <li><h4>Plano 10: Hb 11,6 → Hb 1,1-2</h4>
 <p>A frase é “crê porque Deus falou”. Hb 1,1-2 diz exatamente isso, e o Catecismo (n. 65) cita: <q>Muitas vezes e de muitos modos falou Deus antigamente aos nossos pais, pelos Profetas.</q> <q>Nestes dias, que são os últimos, falou-nos pelo seu Filho</q>. Hb 11,6 trata da fé necessária para agradar a Deus; casa menos com o slide. Sugestão: no rodapé, <b>CATECISMO 36 · 50 · HB 1,1-2</b>.</p></li>
 <li><h4>Plano 15: a cruz e a ressurreição</h4>
 <p>O Catecismo (n. 272) diz que o Pai mostrou a sua onipotência <q>na humilhação voluntária e na ressurreição de seu Filho</q>, <q>pelas quais venceu o mal</q>. A narração para na cruz.</p>
-<p><span class="decide">DECIDIR</span><b>A:</b> “Foi a cruz. | E o túmulo vazio.” (+4 palavras, cerca de 1 s; a imagem da cruz segue e a luz do amanhecer entra no fim). <b>B:</b> manter como está e deixar a ressurreição para o episódio do artigo dela.</p></li>
+<p><span class="feito">DECIDIDO: A</span><b>A:</b> “Foi a cruz. | E o túmulo vazio.” (+4 palavras, cerca de 1 s; a imagem da cruz segue e a luz do amanhecer entra no fim). <b>B:</b> manter como está e deixar a ressurreição para o episódio do artigo dela.</p></li>
 <li><h4>Plano 9: a frase de Santo Agostinho</h4>
 <p>A tradução do Gustavo é outra versão do mesmo trecho das Confissões (I,1). A do Catecismo (n. 30) é: <q>nos fizeste para Ti e o nosso coração não descansa enquanto não repousar em Ti</q>. As duas servem; como a frase na tela é a do Gustavo, o rótulo ficou só “CONFISSÕES I,1” (com “CATECISMO 30” o leitor acharia outras palavras lá).</p></li>
 <li><h4>Plano 8: “a razão já chega a Deus”</h4>
@@ -344,7 +350,7 @@ pagina = f"""<meta charset="utf-8">
   <header>
     <div class="olho">Narrador Católico · O Credo, frase por frase · Ep. 01</div>
     <h1>Creio em Deus <span>Pai Todo-Poderoso</span></h1>
-    <p class="lead">Num intervalo da faculdade, o colega pergunta ao Davi se ele acredita mesmo num Deus que nunca viu. Ele trava. No domingo, leva a pergunta à Priscila e ao Leandro, no catecumenato, e a resposta vem palavra por palavra: Creio · em Deus · Pai · Todo-Poderoso. Roteiro e planos do Gustavo; elenco novo e imagens de cena geradas no Canva e conferidas uma a uma (pessoas, braços, mãos, qual mão segura o quê). Os textos da tela entram na montagem.</p>
+    <p class="lead">Num intervalo da faculdade, o colega pergunta ao Davi se ele acredita mesmo num Deus que nunca viu. Ele trava. No domingo, leva a pergunta à Priscila e ao Leandro, no catecumenato, e a resposta vem palavra por palavra: Creio · em Deus · Pai · Todo-Poderoso. Roteiro e planos do Gustavo; elenco novo e imagens de cena geradas no Canva e conferidas uma a uma (pessoas, braços, mãos, qual mão segura o quê). Os textos da tela entram na montagem. A narração está em cada plano (linha “Narração”) e inteira, com as rubricas, logo depois dos planos.</p>
     <div class="ficha-ep">
       <span class="chip">Duração estimada <b>{mmss(DUR)}</b> no ritmo da série</span>
       <span class="chip">Rascunho: <b>2:08</b> em ritmo natural</span>
@@ -365,20 +371,20 @@ pagina = f"""<meta charset="utf-8">
     <div class="tempo-legenda"><span>0:00</span><span>{mmss(DUR)}</span></div>
     <div class="planos">{''.join(cards)}</div>
   </section>
+  <section class="quebra" id="narracao">
+    <div class="olho">Narração completa para gravar</div>
+    <p class="lead">O texto do Gustavo com as rubricas e as decisões do autor de 12/12. Ritmo natural, como nos episódios anteriores; depois eu acelero e sincronizo a legenda. | = respiro curto · ‖ = respiro longo.</p>
+    <article class="roteiro"><h3>Credo · Ep. 01 · “Creio em Deus Pai Todo-Poderoso”</h3>{html_rot}</article>
+  </section>
   <section class="quebra" id="notas">
     <div class="olho">Notas de revisão</div>
     <p class="lead">Todos os números do Catecismo foram conferidos no texto oficial (vatican.va), com as frases entre aspas copiadas de lá. Em amarelo, o que espera decisão antes da gravação; em verde, o que já foi aplicado.</p>
     <ol class="notas">{notas}</ol>
   </section>
-  <section class="quebra" id="narracao">
-    <div class="olho">Narração completa para gravar</div>
-    <p class="lead">O texto exato do Gustavo, com as rubricas (as sugestões das notas ainda não entraram). Ritmo natural, como nos episódios anteriores; depois eu acelero e sincronizo a legenda. | = respiro curto · ‖ = respiro longo.</p>
-    <article class="roteiro"><h3>Credo · Ep. 01 · “Creio em Deus Pai Todo-Poderoso”</h3>{html_rot}</article>
-  </section>
   <section class="quebra" id="producao">
     <div class="olho">Produção</div>
     <ol class="passos-prod">
-      <li>O autor (com o Gustavo) decide as notas 1, 3 e 5 e aprova o storyboard, ou pede ajuste em qualquer plano.</li>
+      <li>O autor aprova o storyboard (notas 1, 3 e 5 decididas em 12/12) ou pede ajuste em qualquer plano.</li>
       <li>Gravação da narração com as rubricas; o áudio vem para mim.</li>
       <li>Com o áudio sincronizado, os 18 clipes no fal.ai no tempo de cada fala, só depois da autorização do autor (estimativa: entre US$ 13 e US$ 25, de 5 a 10 s por clipe, a cerca de US$ 0,14/s), mais trilha e sonoplastia, também com autorização.</li>
       <li>Montagem no mesmo motor dos episódios anteriores: legenda karaokê, carimbos, sépia, contador da série, slides no telão, logo na camisa da Priscila e do Leandro, fecho padrão com o congelamento conferido; prévia para o autor aprovar.</li>

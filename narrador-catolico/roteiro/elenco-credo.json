@@ -2,7 +2,7 @@
   "_comentario": "Série 'O Credo, frase por frase' (código credo01 em diante). Ids de mídia do Canva (generate-image) e design de trabalho com as imagens em resolução cheia (1536x2720). PNGs aprovados em assets/img/credo01/. Fotos e recortes do Gustavo (pessoa real) ficam fora do git.",
   "design_trabalho": "DAHdiSYiliw",
   "elenco": {
-    "davi": {"canva": "MAHdiXiWqmI", "arquivo": "assets/img/credo01/davi-ref.png", "nota": "Protagonista da série. Camisa xadrez verde e azul aberta sobre camiseta creme, mochila azul-marinho, terço de madeira no bolso."},
+    "davi": {"canva": "MAHdiXiWqmI", "arquivo": "assets/img/credo01/davi-ref.png", "nota": "Protagonista da série, estudante de medicina. Camisa xadrez verde e azul aberta sobre camiseta creme, mochila azul-marinho, terço de madeira no bolso."},
     "colega": {"canva": "MAHdiqk4FcA", "arquivo": "assets/img/credo01/colega-ref.png", "nota": "Caricatura do Gustavo (versão v4b, escolhida entre 9). Jaleco, estetoscópio, camisa preta, calça cáqui, mochila preta num ombro. Sem óculos. No prompt: olhos de tamanho normal, que viram meia-lua no sorriso (NÃO arregalados, NÃO olhos redondos grandes): 'olhos grandes e expressivos' apaga a semelhança."},
     "padre": {"canva": "MAHdiSLWTs8", "arquivo": "assets/img/credo01/padre-ref.png", "nota": "Padre novo da série, diferente dos episódios anteriores. Casula verde (Tempo Comum)."}
   },

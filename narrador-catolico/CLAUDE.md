@@ -367,8 +367,9 @@ O vatican.va está bloqueado pela rede deste ambiente. Nunca citar número do Ca
 - Roteiro e planos de partida: PDF do Gustavo (colaborador do autor). Ep. 01 "Creio em Deus Pai Todo-Poderoso":
   `docs/credo01-roteiro.md` (texto dele, sem mudança de palavra), `docs/credo01-storyboard.html` gerado por
   `scripts/storyboard_credo01.py`, PDFs por `node scripts/storyboard_pdf.cjs <html> <celular.pdf> <A4.pdf>`
-  (celular 412 × 915, um plano por página). Notas de revisão com decisões pendentes do autor na seção "Notas de
-  revisão" do storyboard (contador 1/12 x 13 episódios, curso do Davi, ressurreição no plano 15).
+  (celular 412 × 915, um plano por página). Decisões do autor em 12/12: a série conta frases, não
+  artigos (13 episódios; contador 1/13, 2/13...; o "?" do plano 13 leva "EP. 3"), o Davi estuda medicina e o plano 15
+  termina em "Foi a cruz. E o túmulo vazio." (Catecismo 272).
 - Elenco novo (ids do Canva em `roteiro/elenco-credo.json`; imagens em `assets/img/credo01/`): Davi (protagonista e
   bordão), o colega do laboratório (caricatura do Gustavo, pedida pelo autor; versão v4b) e um padre novo. Priscila e
   Leandro voltam do Ep. 04. Fotos e recortes do Gustavo (pessoa real) ficam fora do git: só no scratchpad e no Canva.
