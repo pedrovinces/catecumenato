@@ -361,3 +361,22 @@ O vatican.va está bloqueado pela rede deste ambiente. Nunca citar número do Ca
 - Ep. 1: `docs/ep01-storyboard.html`. Os quadros são frames reais do vídeo final.
 - PDF de celular: páginas de 412 × 915, um plano por página e nenhum cartão partido.
 - Todo HTML de storyboard começa com `<meta charset="utf-8">`. Sem isso, o PDF sai com os acentos trocados.
+
+## Série "O Credo, frase por frase" (código credo01 em diante, a partir de 12/12)
+
+- Roteiro e planos de partida: PDF do Gustavo (colaborador do autor). Ep. 01 "Creio em Deus Pai Todo-Poderoso":
+  `docs/credo01-roteiro.md` (texto dele, sem mudança de palavra), `docs/credo01-storyboard.html` gerado por
+  `scripts/storyboard_credo01.py`, PDFs por `node scripts/storyboard_pdf.cjs <html> <celular.pdf> <A4.pdf>`
+  (celular 412 × 915, um plano por página). Notas de revisão com decisões pendentes do autor na seção "Notas de
+  revisão" do storyboard (contador 1/12 x 13 episódios, curso do Davi, ressurreição no plano 15).
+- Elenco novo (ids do Canva em `roteiro/elenco-credo.json`; imagens em `assets/img/credo01/`): Davi (protagonista e
+  bordão), o colega do laboratório (caricatura do Gustavo, pedida pelo autor; versão v4b) e um padre novo. Priscila e
+  Leandro voltam do Ep. 04. Fotos e recortes do Gustavo (pessoa real) ficam fora do git: só no scratchpad e no Canva.
+- Prompt do colega: "olhos grandes e expressivos" apaga a semelhança com o Gustavo (os olhos dele viram meia-lua no
+  sorriso). Escrever "olhos de tamanho normal (NÃO arregalados, NÃO olhos redondos grandes)". Sem óculos (o Leandro
+  usa). Jaleco, estetoscópio, camisa preta, calça cáqui, mochila preta num ombro.
+- Catecismo: conferido no vatican.va (texto oficial em português) pelo agente de busca em 12/12; números e trechos
+  literais na seção de fontes do storyboard.
+- Drive: pasta da série `Série O Credo, frase por frase` (id `1kguKsGwSGEJBGCYULHjFdv_o24tMMEoS`) na raiz do projeto,
+  com uma subpasta por episódio: `Episódio 01 - Creio em Deus Pai Todo-Poderoso` (id `1jJyw8xvQBOef1zZmgNsWJlofyxqyFUZJ`).
+  Nos nomes de arquivo, `Credo Ep. 01 - ...` (rótulo em `roteiro/drive-pastas.json`, chave `credo01`).

@@ -77,5 +77,15 @@
    "narracao-bruta.m4a": "Ep. 05 - Narração (gravação final, 06-12).m4a"
   },
   "legenda": "docs/ep06-legenda-instagram.md"
+ },
+ "credo01": {
+  "rotulo": "Credo Ep. 01",
+  "serie": "1kguKsGwSGEJBGCYULHjFdv_o24tMMEoS",
+  "pasta": "1jJyw8xvQBOef1zZmgNsWJlofyxqyFUZJ",
+  "pasta_storyboard": "1jJyw8xvQBOef1zZmgNsWJlofyxqyFUZJ",
+  "storyboard": {
+   "docs/credo01-storyboard-celular.pdf": "Credo Ep. 01 - Storyboard (celular).pdf",
+   "docs/credo01-storyboard.pdf": "Credo Ep. 01 - Storyboard (A4).pdf"
+  }
  }
 }

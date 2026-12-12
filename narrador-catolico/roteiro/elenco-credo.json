@@ -1,0 +1,34 @@
+{
+  "_comentario": "Série 'O Credo, frase por frase' (código credo01 em diante). Ids de mídia do Canva (generate-image) e design de trabalho com as imagens em resolução cheia (1536x2720). PNGs aprovados em assets/img/credo01/. Fotos e recortes do Gustavo (pessoa real) ficam fora do git.",
+  "design_trabalho": "DAHdiSYiliw",
+  "elenco": {
+    "davi": {"canva": "MAHdiXiWqmI", "arquivo": "assets/img/credo01/davi-ref.png", "nota": "Protagonista da série. Camisa xadrez verde e azul aberta sobre camiseta creme, mochila azul-marinho, terço de madeira no bolso."},
+    "colega": {"canva": "MAHdiqk4FcA", "arquivo": "assets/img/credo01/colega-ref.png", "nota": "Caricatura do Gustavo (versão v4b, escolhida entre 9). Jaleco, estetoscópio, camisa preta, calça cáqui, mochila preta num ombro. Sem óculos. No prompt: olhos de tamanho normal, que viram meia-lua no sorriso (NÃO arregalados, NÃO olhos redondos grandes): 'olhos grandes e expressivos' apaga a semelhança."},
+    "padre": {"canva": "MAHdiSLWTs8", "arquivo": "assets/img/credo01/padre-ref.png", "nota": "Padre novo da série, diferente dos episódios anteriores. Casula verde (Tempo Comum)."}
+  },
+  "versoes_descartadas_do_colega": {"v1": "MAHdiYHyl9c", "v2a": "MAHdiXlq2Ms", "v2b": "MAHdiSNHCao", "v3a": "MAHdigW5knw", "v3b": "MAHdiraKkHw", "v4a": "MAHdiljwzUI"},
+  "cenas_credo01": {
+    "c01-missa": "MAHdiZG0mk8",
+    "c03-corredor-terco": "MAHdikfiy1I",
+    "c04-colega-cetico": "MAHdivHHGps",
+    "c05-davi-travou": "MAHdicKd5VU",
+    "c06-teatro-davi": "MAHdiilIqtY",
+    "c07-chute-escuro": "MAHdidCBMoc",
+    "c08a-universo": "MAHdinZC6wU",
+    "c08b-davi-luz": "MAHdipGtRmA",
+    "c08c-tomas": "MAHdihQoNGk",
+    "c09-agostinho": "MAHdimzBAsw",
+    "c10-teatro-plateia": "MAHdilAv4t0",
+    "c11-sarca": "MAHdii-mAjY",
+    "c13a-jesus-monte": "MAHdipf9RN0",
+    "c13b-pai-nosso": "MAHdilw15S8",
+    "c14-anunciacao": "MAHdiphiQYU",
+    "c15a-raio": "MAHdio5Ft9I",
+    "c15b-cruz": "MAHdin7ebz4",
+    "c16-coca-cabeca": "MAHdind-DzA",
+    "c17-tv-tempestade": "MAHditvuA5A",
+    "c19-bordao": "MAHdiibi-fs"
+  },
+  "cenas_descartadas": {"c13b-pai-nosso v1 (um par de mãos a mais)": "MAHdikbZvg0"},
+  "conferencia": "Todas as cenas conferidas em resolução cheia em 12/12: contagem de pessoas, braços e mãos, e qual mão segura o quê (ver fichas do storyboard)."
+}
