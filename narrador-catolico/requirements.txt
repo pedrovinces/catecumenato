@@ -1,0 +1,13 @@
+# Pacotes Python do fluxo de episódio (versões em uso na sessão na nuvem em 12/12/2026).
+# Instalação num ambiente virtual (a VPS não tem pip no sistema): bash scripts/instalar-vps.sh
+# Quem usa cada um (scripts/): numpy e scipy em quase todos; librosa em sincronizar, refinar_tempos e voz_estudio;
+# pyloudnorm no mixar; soundfile no sino_realce e voz_locutor; pillow nos storyboards, estampa e slides;
+# opencv no logo_no_clipe e retemporizar; requests nos que chamam o fal.ai.
+numpy==2.3.4
+scipy==1.16.3
+librosa==0.11.0
+pyloudnorm==0.1.1
+soundfile==0.14.0
+pillow==13.0.0
+opencv-python-headless==5.1.0.95
+requests==2.34.2

@@ -1,0 +1,16 @@
+# Grupo pesado e opcional (mais de 1 GB), apenas para scripts/voz_ia.py (realce Resemble Enhance, usado na narração
+# do ep. 2) e scripts/tempos_whisper.py (tempos de palavra pelo faster-whisper). O fluxo padrão de hoje
+# (voz_estudio, Chatterbox HD no fal.ai, final.sh) não precisa dele.
+# Instalação: bash scripts/instalar-vps.sh --ia (o resemble-enhance entra depois, com --no-deps, como pede o voz_ia.py).
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0+cpu
+torchaudio==2.11.1+cpu
+faster-whisper==1.2.1
+PyYAML==6.0.3
+omegaconf==2.4.0
+resampy==0.4.3
+matplotlib==3.10.7
+pandas==3.0.5
+rich==15.0.0
+tabulate==0.10.0
+tqdm==4.70.1

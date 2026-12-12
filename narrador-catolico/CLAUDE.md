@@ -362,6 +362,13 @@ O vatican.va está bloqueado pela rede deste ambiente. Nunca citar número do Ca
 - PDF de celular: páginas de 412 × 915, um plano por página e nenhum cartão partido.
 - Todo HTML de storyboard começa com `<meta charset="utf-8">`. Sem isso, o PDF sai com os acentos trocados.
 
+## Migração para a VPS do autor (12/12)
+
+Inventário de credenciais (apenas nomes de variáveis), programas, fluxo e arquivos fora do Git em `docs/migracao-vps.md`.
+Instalação numa máquina Ubuntu 24.04 sem pip: `bash scripts/instalar-vps.sh [--ia]` (apt, ambiente virtual com
+`requirements.txt`, `npm ci`, Playwright, navegador do Remotion, fontes). Fora da nuvem não há proxy que injete a
+chave do fal.ai: a chave vai em `FAL_KEY`. Scripts de uso único da sessão na nuvem guardados em `rascunhos-sessao/`.
+
 ## Série "O Credo, frase por frase" (código credo01 em diante, a partir de 12/12)
 
 - Roteiro e planos de partida: PDF do Gustavo (colaborador do autor). Ep. 01 "Creio em Deus Pai Todo-Poderoso":
