@@ -1,688 +1,688 @@
 {
- "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
- "estilo": "High-end 3D animated feature film. Smooth, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
- "negativo": "blur, distortion, low quality, morphing face, changing identity, extra fingers, deformed hands, flicker, text, subtitles, watermark, scene cut, camera shake, extra arms, extra limbs, third arm, duplicated hands, extra people, halo appearing, sign on the cross, person walking in front of the screen",
- "nota": "Credo Ep. 01. Clipes com cerca de 50% de folga sobre o tempo estimado da fala (a narração ainda não foi gravada). Planos sem clipe: 02, 09, 12 (usa o c11-sarca), 18 (usa a imagem da cruz), 05 e 13c (imagem com movimento).",
- "clipes": [
-  {
-   "id": "c01-missa",
-   "duracao": 5,
-   "nota": "Plano 01. O Credo se reza de pé: ninguém se ajoelha nem senta; o padre fica de mãos postas atrás do altar. Imagem acelerada e cronômetro no Remotion.",
-   "direcao": {
-    "personagens": {
-     "THE STUDENT": "the young Black man with short curly twisted hair in the CENTER foreground, green and navy plaid shirt over a cream T-shirt, standing in the pew",
-     "THE PRIEST": "the young priest in a green chasuble over a white alb standing behind the altar in the BACKGROUND, LEFT of center"
+  "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+  "estilo": "High-end 3D animated feature film. Smooth, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
+  "negativo": "blur, distortion, low quality, morphing face, changing identity, extra fingers, deformed hands, flicker, text, subtitles, watermark, scene cut, camera shake, extra arms, extra limbs, third arm, duplicated hands, extra people, halo appearing, sign on the cross, person walking in front of the screen",
+  "nota": "Credo Ep. 01. Clipes com cerca de 50% de folga sobre o tempo estimado da fala (a narração ainda não foi gravada). Planos sem clipe: 02, 09, 12 (usa o c11-sarca), 18 (usa a imagem da cruz), 05 e 13c (imagem com movimento).",
+  "clipes": [
+    {
+      "id": "c01-missa",
+      "duracao": 5,
+      "nota": "Plano 01. O Credo se reza de pé: ninguém se ajoelha nem senta; o padre fica de mãos postas atrás do altar. Imagem acelerada e cronômetro no Remotion.",
+      "direcao": {
+        "personagens": {
+          "THE STUDENT": "the young Black man with short curly twisted hair in the CENTER foreground, green and navy plaid shirt over a cream T-shirt, standing in the pew",
+          "THE PRIEST": "the young priest in a green chasuble over a white alb standing behind the altar in the BACKGROUND, LEFT of center"
+        },
+        "quadro_inicial": "Sunday Mass in a small bright church; the congregation stands in the wooden pews reciting the Creed, eyes closed, hands joined; THE STUDENT clasps both hands in front of his chest, eyes turned up to the round wall clock at the upper RIGHT; THE PRIEST stands behind the altar with both palms joined at his chest; a crucifix on the wall above the altar, two lit candles and white flowers on the altar, a statue of Our Lady in a niche on the right wall",
+        "batidas": [
+          {
+            "de": 0,
+            "ate": 1.5,
+            "acao": "The congregation and THE PRIEST move their lips very fast reciting the prayer together, keeping both hands joined and their bodies still; THE STUDENT keeps both hands clasped and stares at the clock."
+          },
+          {
+            "de": 1.5,
+            "ate": 2.5,
+            "acao": "THE STUDENT lowers his eyes from the clock to the front for one moment, lips moving fast, both hands still clasped in front of his chest."
+          },
+          {
+            "de": 2.5,
+            "ate": 5,
+            "acao": "THE STUDENT turns his eyes back up to the clock with a small smug smile while the congregation keeps reciting fast; the thin red pointer of the clock races around the dial."
+          }
+        ],
+        "quadro_final": "THE STUDENT looks up at the clock with a small smug smile, both hands clasped in front of his chest; everyone else standing and praying with joined hands",
+        "fixo": [
+          "everyone stays standing: nobody kneels, sits or walks",
+          "THE PRIEST stays behind the altar with both palms joined, arms not raised",
+          "the crucifix, candles, flowers and statue stay as in the image"
+        ],
+        "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip",
+        "pessoas": "A full congregation of about twenty people standing in the pews exactly as in the image, plus the priest at the altar"
+      }
     },
-    "quadro_inicial": "Sunday Mass in a small bright church; the congregation stands in the wooden pews reciting the Creed, eyes closed, hands joined; THE STUDENT clasps both hands in front of his chest, eyes turned up to the round wall clock at the upper RIGHT; THE PRIEST stands behind the altar with both palms joined at his chest; a crucifix on the wall above the altar, two lit candles and white flowers on the altar, a statue of Our Lady in a niche on the right wall",
-    "batidas": [
-     {
-      "de": 0,
-      "ate": 1.5,
-      "acao": "The congregation and THE PRIEST move their lips very fast reciting the prayer together, keeping both hands joined and their bodies still; THE STUDENT keeps both hands clasped and stares at the clock."
-     },
-     {
-      "de": 1.5,
-      "ate": 2.5,
-      "acao": "THE STUDENT lowers his eyes from the clock to the front for one moment, lips moving fast, both hands still clasped in front of his chest."
-     },
-     {
-      "de": 2.5,
-      "ate": 5,
-      "acao": "THE STUDENT turns his eyes back up to the clock with a small smug smile while the congregation keeps reciting fast; the thin red pointer of the clock races around the dial."
-     }
-    ],
-    "quadro_final": "THE STUDENT looks up at the clock with a small smug smile, both hands clasped in front of his chest; everyone else standing and praying with joined hands",
-    "fixo": [
-     "everyone stays standing: nobody kneels, sits or walks",
-     "THE PRIEST stays behind the altar with both palms joined, arms not raised",
-     "the crucifix, candles, flowers and statue stay as in the image"
-    ],
-    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip",
-    "pessoas": "A full congregation of about twenty people standing in the pews exactly as in the image, plus the priest at the altar"
-   }
-  },
-  {
-   "id": "c03-corredor-terco",
-   "duracao": 6,
-   "nota": "Plano 03. A câmera aproxima devagar.",
-   "direcao": {
-    "personagens": {
-     "THE STUDENT": "the young Black man with short curly twisted hair, open white lab coat with the sleeves pushed up, green and navy plaid shirt over a cream T-shirt, navy backpack, standing on the LEFT of the frame",
-     "THE COLLEAGUE": "the bearded young man with short dark hair, white lab coat, black shirt, black stethoscope around his neck, khaki trousers, black backpack, standing on the RIGHT of the frame"
+    {
+      "id": "c03-corredor-terco",
+      "duracao": 6,
+      "nota": "Plano 03. A câmera aproxima devagar.",
+      "direcao": {
+        "personagens": {
+          "THE STUDENT": "the young Black man with short curly twisted hair, open white lab coat with the sleeves pushed up, green and navy plaid shirt over a cream T-shirt, navy backpack, standing on the LEFT of the frame",
+          "THE COLLEAGUE": "the bearded young man with short dark hair, white lab coat, black shirt, black stethoscope around his neck, khaki trousers, black backpack, standing on the RIGHT of the frame"
+        },
+        "quadro_inicial": "University corridor in warm late-afternoon light; THE STUDENT has his right hand in the right front pocket of his jeans with a wooden rosary hanging out of the pocket, its small wooden crucifix dangling by his right thigh, and his left hand closed on the front of his lab coat at chest height; THE COLLEAGUE holds a blue pen in his right hand, pointing it at the rosary, and his left hand grips the strap of his backpack on his left shoulder; they look at each other with amused smiles",
+        "batidas": [
+          {
+            "de": 0,
+            "ate": 1.5,
+            "acao": "Both hold the pose and smile at each other, breathing and blinking."
+          },
+          {
+            "de": 1.5,
+            "ate": 3.5,
+            "acao": "THE COLLEAGUE taps the air twice toward the rosary with the blue pen in his right hand, grinning, his left hand still on the backpack strap."
+          },
+          {
+            "de": 3.5,
+            "ate": 6,
+            "acao": "THE COLLEAGUE raises his eyebrows and opens his mouth to speak, his right hand holding the pen still toward the rosary; THE STUDENT keeps his right hand in the pocket and his left hand on the lab coat, smiling."
+          }
+        ],
+        "quadro_final": "THE COLLEAGUE points the blue pen in his right hand at the rosary, mouth open mid-sentence; THE STUDENT smiling with his right hand in his pocket",
+        "fixo": [
+          "THE STUDENT keeps his right hand in his pocket and his left hand on his lab coat for the whole clip",
+          "the wooden rosary keeps its beads and its small crucifix, hanging from THE STUDENT's right pocket",
+          "THE STUDENT has a light-blue badge clipped to his lab coat and no stethoscope"
+        ],
+        "camera": "Slow, steady push in toward the two men, ending on a medium shot of both from the waist up; no pan, no tilt, no cut"
+      }
     },
-    "quadro_inicial": "University corridor in warm late-afternoon light; THE STUDENT has his right hand in the right front pocket of his jeans with a wooden rosary hanging out of the pocket, its small wooden crucifix dangling by his right thigh, and his left hand closed on the front of his lab coat at chest height; THE COLLEAGUE holds a blue pen in his right hand, pointing it at the rosary, and his left hand grips the strap of his backpack on his left shoulder; they look at each other with amused smiles",
-    "batidas": [
-     {
-      "de": 0,
-      "ate": 1.5,
-      "acao": "Both hold the pose and smile at each other, breathing and blinking."
-     },
-     {
-      "de": 1.5,
-      "ate": 3.5,
-      "acao": "THE COLLEAGUE taps the air twice toward the rosary with the blue pen in his right hand, grinning, his left hand still on the backpack strap."
-     },
-     {
-      "de": 3.5,
-      "ate": 6,
-      "acao": "THE COLLEAGUE raises his eyebrows and opens his mouth to speak, his right hand holding the pen still toward the rosary; THE STUDENT keeps his right hand in the pocket and his left hand on the lab coat, smiling."
-     }
-    ],
-    "quadro_final": "THE COLLEAGUE points the blue pen in his right hand at the rosary, mouth open mid-sentence; THE STUDENT smiling with his right hand in his pocket",
-    "fixo": [
-     "THE STUDENT keeps his right hand in his pocket and his left hand on his lab coat for the whole clip",
-     "the wooden rosary keeps its beads and its small crucifix, hanging from THE STUDENT's right pocket",
-     "THE STUDENT has a light-blue badge clipped to his lab coat and no stethoscope"
-    ],
-    "camera": "Slow, steady push in toward the two men, ending on a medium shot of both from the waist up; no pan, no tilt, no cut"
-   }
-  },
-  {
-   "id": "c04-colega-cetico",
-   "duracao": 5,
-   "nota": "Plano 04. O terço de cima fica livre para o balão.",
-   "direcao": {
-    "personagens": {
-     "THE COLLEAGUE": "the bearded young man with short dark hair, white lab coat, black shirt, black stethoscope around his neck, khaki trousers, black backpack, alone in the CENTER of the frame"
+    {
+      "id": "c04-colega-cetico",
+      "duracao": 5,
+      "nota": "Plano 04. O terço de cima fica livre para o balão.",
+      "direcao": {
+        "personagens": {
+          "THE COLLEAGUE": "the bearded young man with short dark hair, white lab coat, black shirt, black stethoscope around his neck, khaki trousers, black backpack, alone in the CENTER of the frame"
+        },
+        "quadro_inicial": "THE COLLEAGUE stands in a softly blurred university corridor with both arms crossed over his chest, right forearm over the left, a blue pen in his breast pocket; his right eyebrow is raised and he wears a skeptical half smile",
+        "batidas": [
+          {
+            "de": 0,
+            "ate": 1.5,
+            "acao": "THE COLLEAGUE keeps his right forearm crossed over his left arm and his skeptical half smile, breathing and blinking."
+          },
+          {
+            "de": 1.5,
+            "ate": 3,
+            "acao": "THE COLLEAGUE raises his right eyebrow higher and tilts his head toward his left shoulder, keeping both arms crossed."
+          },
+          {
+            "de": 3,
+            "ate": 5,
+            "acao": "THE COLLEAGUE moves his lips asking a question with a teasing smirk, head still tilted, his right and left arms still crossed over his chest."
+          }
+        ],
+        "quadro_final": "THE COLLEAGUE with his head tilted toward his left shoulder, right eyebrow raised, teasing smirk, both arms crossed",
+        "fixo": [
+          "both arms stay crossed for the whole clip",
+          "the stethoscope and the pen stay in place"
+        ],
+        "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+      }
     },
-    "quadro_inicial": "THE COLLEAGUE stands in a softly blurred university corridor with both arms crossed over his chest, right forearm over the left, a blue pen in his breast pocket; his right eyebrow is raised and he wears a skeptical half smile",
-    "batidas": [
-     {
-      "de": 0,
-      "ate": 1.5,
-      "acao": "THE COLLEAGUE keeps his right forearm crossed over his left arm and his skeptical half smile, breathing and blinking."
-     },
-     {
-      "de": 1.5,
-      "ate": 3,
-      "acao": "THE COLLEAGUE raises his right eyebrow higher and tilts his head toward his left shoulder, keeping both arms crossed."
-     },
-     {
-      "de": 3,
-      "ate": 5,
-      "acao": "THE COLLEAGUE moves his lips asking a question with a teasing smirk, head still tilted, his right and left arms still crossed over his chest."
-     }
-    ],
-    "quadro_final": "THE COLLEAGUE with his head tilted toward his left shoulder, right eyebrow raised, teasing smirk, both arms crossed",
-    "fixo": [
-     "both arms stay crossed for the whole clip",
-     "the stethoscope and the pen stay in place"
-    ],
-    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
-   }
-  },
-  {
-   "id": "c06-teatro-davi",
-   "duracao": 8,
-   "nota": "Plano 06. Câmera parada: o slide é colado no telão depois (slide_no_clipe.py). Refeito: na 1a versão a plateia acenava e surgia um braço solto no canto direito (0,5 a 3,5 s).",
-   "direcao": {
-    "personagens": {
-     "THE STUDENT": "the young man seen from behind in the CENTER-LEFT foreground walking down the aisle, plaid shirt, jeans, navy backpack, a wooden rosary hanging from his back pocket",
-     "THE MAN": "the man with glasses on the stage, LEFT of center, red T-shirt and jeans, holding a microphone",
-     "THE WOMAN": "the curly-haired woman on the stage, RIGHT of center, red T-shirt and black skirt"
+    {
+      "id": "c06-teatro-davi",
+      "duracao": 8,
+      "nota": "Plano 06. Câmera parada: o slide é colado no telão depois (slide_no_clipe.py). Refeito: na 1a versão a plateia acenava e surgia um braço solto no canto direito (0,5 a 3,5 s).",
+      "direcao": {
+        "personagens": {
+          "THE STUDENT": "the young man seen from behind in the CENTER-LEFT foreground walking down the aisle, plaid shirt, jeans, navy backpack, a wooden rosary hanging from his back pocket",
+          "THE MAN": "the man with glasses on the stage, LEFT of center, red T-shirt and jeans, holding a microphone",
+          "THE WOMAN": "the curly-haired woman on the stage, RIGHT of center, red T-shirt and black skirt"
+        },
+        "quadro_inicial": "Parish theater; THE STUDENT walks away from the camera, mid-stride; on the stage THE MAN holds the microphone in his right hand near his mouth and his left arm hangs at his side; THE WOMAN waves her raised right hand toward THE STUDENT and her left arm hangs at her side; a plain white projection screen on the back wall; a statue of Our Lady at the right edge of the stage; two people seated on the right",
+        "batidas": [
+          {
+            "de": 0,
+            "ate": 4,
+            "acao": "THE STUDENT walks four calm steps straight down the aisle away from the camera toward the stage, his right and left arms swinging at his sides; THE WOMAN waves her right hand side to side, smiling."
+          },
+          {
+            "de": 4,
+            "ate": 6,
+            "acao": "THE STUDENT stops in the aisle and looks up at the stage; THE WOMAN lowers her right hand to her side; THE MAN smiles and speaks into the microphone in his right hand."
+          },
+          {
+            "de": 6,
+            "ate": 8,
+            "acao": "THE STUDENT stands still in the aisle with his right and left arms at his sides; THE WOMAN smiles at THE STUDENT with her right and left arms at her sides."
+          }
+        ],
+        "quadro_final": "THE STUDENT standing in the aisle facing the stage; THE MAN speaking into the microphone in his right hand; THE WOMAN smiling with both arms down",
+        "fixo": [
+          "the projection screen stays plain white and empty; nobody walks in front of it",
+          "THE MAN and THE WOMAN stay in their places on the stage",
+          "the two seated audience members keep their right and left arms down, without raising a hand or waving",
+          "the red T-shirts stay plain"
+        ],
+        "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip",
+        "pessoas": "Exactly 5 people in the shot: THE STUDENT, THE MAN, THE WOMAN and the two audience members seated on the right"
+      }
     },
-    "quadro_inicial": "Parish theater; THE STUDENT walks away from the camera, mid-stride; on the stage THE MAN holds the microphone in his right hand near his mouth and his left arm hangs at his side; THE WOMAN waves her raised right hand toward THE STUDENT and her left arm hangs at her side; a plain white projection screen on the back wall; a statue of Our Lady at the right edge of the stage; two people seated on the right",
-    "batidas": [
-     {
-      "de": 0,
-      "ate": 4,
-      "acao": "THE STUDENT walks four calm steps straight down the aisle away from the camera toward the stage, his right and left arms swinging at his sides; THE WOMAN waves her right hand side to side, smiling."
-     },
-     {
-      "de": 4,
-      "ate": 6,
-      "acao": "THE STUDENT stops in the aisle and looks up at the stage; THE WOMAN lowers her right hand to her side; THE MAN smiles and speaks into the microphone in his right hand."
-     },
-     {
-      "de": 6,
-      "ate": 8,
-      "acao": "THE STUDENT stands still in the aisle with his right and left arms at his sides; THE WOMAN smiles at THE STUDENT with her right and left arms at her sides."
-     }
-    ],
-    "quadro_final": "THE STUDENT standing in the aisle facing the stage; THE MAN speaking into the microphone in his right hand; THE WOMAN smiling with both arms down",
-    "fixo": [
-     "the projection screen stays plain white and empty; nobody walks in front of it",
-     "THE MAN and THE WOMAN stay in their places on the stage",
-     "the two seated audience members keep their right and left arms down, without raising a hand or waving",
-     "the red T-shirts stay plain"
-    ],
-    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip",
-    "pessoas": "Exactly 5 people in the shot: THE STUDENT, THE MAN, THE WOMAN and the two audience members seated on the right"
-   }
-  },
-  {
-   "id": "c07-chute-escuro",
-   "duracao": 6,
-   "nota": "Plano 07. O chute sai torto; o X vermelho entra no Remotion.",
-   "direcao": {
-    "personagens": {
-     "THE STUDENT": "the blindfolded young man in the CENTER-LEFT of the frame, black blindfold over his eyes, cream T-shirt, jeans, white sneakers"
+    {
+      "id": "c07-chute-escuro",
+      "duracao": 6,
+      "nota": "Plano 07. O chute sai torto; o X vermelho entra no Remotion.",
+      "direcao": {
+        "personagens": {
+          "THE STUDENT": "the blindfolded young man in the CENTER-LEFT of the frame, black blindfold over his eyes, cream T-shirt, jeans, white sneakers"
+        },
+        "quadro_inicial": "A dark empty room lit by a single spotlight from above; THE STUDENT stands on his right foot with his left leg raised high in front of him just after kicking, his right arm stretched out low to the left and his left arm stretched out to the right for balance, gritting his teeth; a white ball flies away toward the upper RIGHT corner",
+        "batidas": [
+          {
+            "de": 0,
+            "ate": 1,
+            "acao": "The white ball keeps flying toward the upper right corner and leaves the frame; THE STUDENT holds his kicking pose on his right foot."
+          },
+          {
+            "de": 1,
+            "ate": 3,
+            "acao": "THE STUDENT wobbles and hops twice on his right foot, waving his right arm and left arm to keep his balance, then puts his left foot down on the floor."
+          },
+          {
+            "de": 3,
+            "ate": 6,
+            "acao": "THE STUDENT stands on both feet, still blindfolded, turns his head to the left and then to the right searching for the ball, and shrugs both shoulders with his right and left arms opening at his sides."
+          }
+        ],
+        "quadro_final": "THE STUDENT standing blindfolded on both feet, shrugging, both arms open at his sides; the ball gone from the frame",
+        "fixo": [
+          "the blindfold stays over his eyes",
+          "the room stays dark with the single spotlight"
+        ],
+        "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+      }
     },
-    "quadro_inicial": "A dark empty room lit by a single spotlight from above; THE STUDENT stands on his right foot with his left leg raised high in front of him just after kicking, his right arm stretched out low to the left and his left arm stretched out to the right for balance, gritting his teeth; a white ball flies away toward the upper RIGHT corner",
-    "batidas": [
-     {
-      "de": 0,
-      "ate": 1,
-      "acao": "The white ball keeps flying toward the upper right corner and leaves the frame; THE STUDENT holds his kicking pose on his right foot."
-     },
-     {
-      "de": 1,
-      "ate": 3,
-      "acao": "THE STUDENT wobbles and hops twice on his right foot, waving his right arm and left arm to keep his balance, then puts his left foot down on the floor."
-     },
-     {
-      "de": 3,
-      "ate": 6,
-      "acao": "THE STUDENT stands on both feet, still blindfolded, turns his head to the left and then to the right searching for the ball, and shrugs both shoulders with his right and left arms opening at his sides."
-     }
-    ],
-    "quadro_final": "THE STUDENT standing blindfolded on both feet, shrugging, both arms open at his sides; the ball gone from the frame",
-    "fixo": [
-     "the blindfold stays over his eyes",
-     "the room stays dark with the single spotlight"
-    ],
-    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
-   }
-  },
-  {
-   "id": "c08a-universo",
-   "duracao": 6,
-   "nota": "Plano 08a. Sem inclinar a câmera para cima (mostraria céu que não está na imagem).",
-   "direcao": {
-    "personagens": {
-     "THE GALAXY": "the bright spiral galaxy in the CENTER of the starry night sky above dark mountains in the foreground"
+    {
+      "id": "c08a-universo",
+      "duracao": 6,
+      "nota": "Plano 08a. Sem inclinar a câmera para cima (mostraria céu que não está na imagem).",
+      "direcao": {
+        "personagens": {
+          "THE GALAXY": "the bright spiral galaxy in the CENTER of the starry night sky above dark mountains in the foreground"
+        },
+        "quadro_inicial": "A deep blue starry sky with the Milky Way band across the top and a large spiral galaxy in the center; snowy mountain peaks with mist at the bottom",
+        "batidas": [
+          {
+            "de": 0,
+            "ate": 3,
+            "acao": "THE GALAXY turns slowly clockwise around its glowing core while the stars around it twinkle."
+          },
+          {
+            "de": 3,
+            "ate": 6,
+            "acao": "THE GALAXY keeps turning slowly clockwise; thin mist drifts between the mountain peaks in the foreground and the stars keep twinkling."
+          }
+        ],
+        "quadro_final": "THE GALAXY in the center, turned a few degrees clockwise, stars twinkling over the misty mountains",
+        "fixo": [
+          "the mountains do not move",
+          "no people, no text"
+        ],
+        "camera": "Very slow, steady push in toward the core of the galaxy; no pan, no tilt, no cut"
+      }
     },
-    "quadro_inicial": "A deep blue starry sky with the Milky Way band across the top and a large spiral galaxy in the center; snowy mountain peaks with mist at the bottom",
-    "batidas": [
-     {
-      "de": 0,
-      "ate": 3,
-      "acao": "THE GALAXY turns slowly clockwise around its glowing core while the stars around it twinkle."
-     },
-     {
-      "de": 3,
-      "ate": 6,
-      "acao": "THE GALAXY keeps turning slowly clockwise; thin mist drifts between the mountain peaks in the foreground and the stars keep twinkling."
-     }
-    ],
-    "quadro_final": "THE GALAXY in the center, turned a few degrees clockwise, stars twinkling over the misty mountains",
-    "fixo": [
-     "the mountains do not move",
-     "no people, no text"
-    ],
-    "camera": "Very slow, steady push in toward the core of the galaxy; no pan, no tilt, no cut"
-   }
-  },
-  {
-   "id": "c08b-davi-luz",
-   "duracao": 9,
-   "nota": "Plano 08b. Três pulsos de luz para as três palavras (consciência, verdade, amor).",
-   "direcao": {
-    "personagens": {
-     "THE STUDENT": "the young Black man with short curly twisted hair seen in profile facing LEFT, CENTER of the frame, eyes closed, dark plaid shirt, a warm golden light glowing in the center of his chest"
+    {
+      "id": "c08b-davi-luz",
+      "duracao": 9,
+      "nota": "Plano 08b. Três pulsos de luz para as três palavras (consciência, verdade, amor).",
+      "direcao": {
+        "personagens": {
+          "THE STUDENT": "the young Black man with short curly twisted hair seen in profile facing LEFT, CENTER of the frame, eyes closed, dark plaid shirt, a warm golden light glowing in the center of his chest"
+        },
+        "quadro_inicial": "A dark background with floating golden particles; THE STUDENT stands in profile facing left, chin raised, eyes closed, a peaceful face; a flame-shaped golden light glows on the left side of his chest",
+        "batidas": [
+          {
+            "de": 0,
+            "ate": 3,
+            "acao": "THE STUDENT breathes in calmly with his eyes closed while the light in his chest pulses brighter once and settles."
+          },
+          {
+            "de": 3,
+            "ate": 6,
+            "acao": "The light in THE STUDENT's chest pulses brighter a second time and golden particles rise from it toward his face."
+          },
+          {
+            "de": 6,
+            "ate": 9,
+            "acao": "The light in THE STUDENT's chest pulses brighter a third time and stays bright; a faint peaceful smile appears on THE STUDENT's face, eyes still closed."
+          }
+        ],
+        "quadro_final": "THE STUDENT in profile, eyes closed, faint smile, the golden light in his chest glowing bright",
+        "fixo": [
+          "THE STUDENT's head and body stay in profile facing left",
+          "his eyes stay closed"
+        ],
+        "camera": "Slow, steady push in toward the light in his chest; no pan, no tilt, no cut"
+      }
     },
-    "quadro_inicial": "A dark background with floating golden particles; THE STUDENT stands in profile facing left, chin raised, eyes closed, a peaceful face; a flame-shaped golden light glows on the left side of his chest",
-    "batidas": [
-     {
-      "de": 0,
-      "ate": 3,
-      "acao": "THE STUDENT breathes in calmly with his eyes closed while the light in his chest pulses brighter once and settles."
-     },
-     {
-      "de": 3,
-      "ate": 6,
-      "acao": "The light in THE STUDENT's chest pulses brighter a second time and golden particles rise from it toward his face."
-     },
-     {
-      "de": 6,
-      "ate": 9,
-      "acao": "The light in THE STUDENT's chest pulses brighter a third time and stays bright; a faint peaceful smile appears on THE STUDENT's face, eyes still closed."
-     }
-    ],
-    "quadro_final": "THE STUDENT in profile, eyes closed, faint smile, the golden light in his chest glowing bright",
-    "fixo": [
-     "THE STUDENT's head and body stay in profile facing left",
-     "his eyes stay closed"
-    ],
-    "camera": "Slow, steady push in toward the light in his chest; no pan, no tilt, no cut"
-   }
-  },
-  {
-   "id": "c08c-tomas",
-   "duracao": 5,
-   "nota": "Plano 08c. São Tomás de Aquino: cinco dedos = cinco vias. A mão NÃO acena.",
-   "direcao": {
-    "personagens": {
-     "THE FRIAR": "the round-faced tonsured Dominican friar in the CENTER of the frame, white habit and scapular with a golden sun emblem on the chest, black cloak, rope belt, in a medieval library"
+    {
+      "id": "c08c-tomas",
+      "duracao": 5,
+      "nota": "Plano 08c. São Tomás de Aquino: cinco dedos = cinco vias. A mão NÃO acena.",
+      "direcao": {
+        "personagens": {
+          "THE FRIAR": "the round-faced tonsured Dominican friar in the CENTER of the frame, white habit and scapular with a golden sun emblem on the chest, black cloak, rope belt, in a medieval library"
+        },
+        "quadro_inicial": "THE FRIAR stands smiling at the camera with his right hand raised open beside his head, palm forward and five fingers spread; his left arm holds a brown leather book against his left hip; a lit candle and an open manuscript on the desk at the RIGHT",
+        "batidas": [
+          {
+            "de": 0,
+            "ate": 2,
+            "acao": "THE FRIAR holds his right hand raised and still with the five fingers spread, smiling at the camera."
+          },
+          {
+            "de": 2,
+            "ate": 3.5,
+            "acao": "THE FRIAR nods once with a knowing smile, his right hand still raised and still with five fingers spread, his left arm holding the book."
+          },
+          {
+            "de": 3.5,
+            "ate": 5,
+            "acao": "THE FRIAR keeps his right hand raised and still with five fingers spread and raises his eyebrows playfully; the candle flame flickers."
+          }
+        ],
+        "quadro_final": "THE FRIAR smiling with his right hand raised still, palm forward, five fingers spread, the book under his left arm",
+        "fixo": [
+          "his right hand does not wave and does not move side to side: it stays raised with exactly five fingers spread",
+          "the golden sun emblem and the habit stay the same",
+          "the book stays under his left arm"
+        ],
+        "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+      }
     },
-    "quadro_inicial": "THE FRIAR stands smiling at the camera with his right hand raised open beside his head, palm forward and five fingers spread; his left arm holds a brown leather book against his left hip; a lit candle and an open manuscript on the desk at the RIGHT",
-    "batidas": [
-     {
-      "de": 0,
-      "ate": 2,
-      "acao": "THE FRIAR holds his right hand raised and still with the five fingers spread, smiling at the camera."
-     },
-     {
-      "de": 2,
-      "ate": 3.5,
-      "acao": "THE FRIAR nods once with a knowing smile, his right hand still raised and still with five fingers spread, his left arm holding the book."
-     },
-     {
-      "de": 3.5,
-      "ate": 5,
-      "acao": "THE FRIAR keeps his right hand raised and still with five fingers spread and raises his eyebrows playfully; the candle flame flickers."
-     }
-    ],
-    "quadro_final": "THE FRIAR smiling with his right hand raised still, palm forward, five fingers spread, the book under his left arm",
-    "fixo": [
-     "his right hand does not wave and does not move side to side: it stays raised with exactly five fingers spread",
-     "the golden sun emblem and the habit stay the same",
-     "the book stays under his left arm"
-    ],
-    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
-   }
-  },
-  {
-   "id": "c10-teatro-plateia",
-   "duracao": 10,
-   "nota": "Plano 10. Câmera parada: os slides entram no telão depois.",
-   "direcao": {
-    "personagens": {
-     "THE MAN": "the man with glasses on the stage at the LEFT, red T-shirt, holding a microphone",
-     "THE WOMAN": "the curly-haired woman on the stage at the RIGHT, red T-shirt and black skirt, holding a slide clicker",
-     "THE STUDENT": "the young man seen from behind in the front row at the bottom CENTER-LEFT, curly hair, green and navy plaid shirt"
+    {
+      "id": "c10-teatro-plateia",
+      "duracao": 10,
+      "nota": "Plano 10. Câmera parada: os slides entram no telão depois.",
+      "direcao": {
+        "personagens": {
+          "THE MAN": "the man with glasses on the stage at the LEFT, red T-shirt, holding a microphone",
+          "THE WOMAN": "the curly-haired woman on the stage at the RIGHT, red T-shirt and black skirt, holding a slide clicker",
+          "THE STUDENT": "the young man seen from behind in the front row at the bottom CENTER-LEFT, curly hair, green and navy plaid shirt"
+        },
+        "quadro_inicial": "Parish theater seen from behind the audience; a large plain white projection screen fills the upper part of the frame; THE MAN holds the microphone in his right hand at his mouth and opens his left hand toward the screen; THE WOMAN points the clicker in her right hand at the screen and rests her left hand at her waist; a statue of Our Lady at the right edge of the stage; the audience sits in red seats, seen from behind",
+        "batidas": [
+          {
+            "de": 0,
+            "ate": 3,
+            "acao": "THE MAN speaks into the microphone in his right hand, smiling at the audience, his left hand open toward the screen."
+          },
+          {
+            "de": 3,
+            "ate": 4,
+            "acao": "THE WOMAN presses the clicker in her right hand once, pointing it at the screen."
+          },
+          {
+            "de": 4,
+            "ate": 7,
+            "acao": "THE WOMAN turns her head to look at the screen and back to the audience, smiling; THE MAN keeps speaking into the microphone in his right hand."
+          },
+          {
+            "de": 7,
+            "ate": 8,
+            "acao": "THE WOMAN presses the clicker in her right hand a second time, pointing it at the screen."
+          },
+          {
+            "de": 8,
+            "ate": 10,
+            "acao": "THE MAN keeps speaking with his left hand open toward the screen; THE STUDENT tilts his head to the right, listening."
+          }
+        ],
+        "quadro_final": "THE MAN speaking into the microphone with his left hand open toward the screen; THE WOMAN pointing the clicker in her right hand at the screen",
+        "fixo": [
+          "the projection screen stays plain white and empty; nobody walks in front of it",
+          "the audience stays seated",
+          "THE MAN and THE WOMAN stay in their places on the stage",
+          "the red T-shirts stay plain"
+        ],
+        "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip",
+        "pessoas": "THE MAN and THE WOMAN on the stage and the seated audience seen from behind exactly as in the image, with the same number of people"
+      }
     },
-    "quadro_inicial": "Parish theater seen from behind the audience; a large plain white projection screen fills the upper part of the frame; THE MAN holds the microphone in his right hand at his mouth and opens his left hand toward the screen; THE WOMAN points the clicker in her right hand at the screen and rests her left hand at her waist; a statue of Our Lady at the right edge of the stage; the audience sits in red seats, seen from behind",
-    "batidas": [
-     {
-      "de": 0,
-      "ate": 3,
-      "acao": "THE MAN speaks into the microphone in his right hand, smiling at the audience, his left hand open toward the screen."
-     },
-     {
-      "de": 3,
-      "ate": 4,
-      "acao": "THE WOMAN presses the clicker in her right hand once, pointing it at the screen."
-     },
-     {
-      "de": 4,
-      "ate": 7,
-      "acao": "THE WOMAN turns her head to look at the screen and back to the audience, smiling; THE MAN keeps speaking into the microphone in his right hand."
-     },
-     {
-      "de": 7,
-      "ate": 8,
-      "acao": "THE WOMAN presses the clicker in her right hand a second time, pointing it at the screen."
-     },
-     {
-      "de": 8,
-      "ate": 10,
-      "acao": "THE MAN keeps speaking with his left hand open toward the screen; THE STUDENT tilts his head to the right, listening."
-     }
-    ],
-    "quadro_final": "THE MAN speaking into the microphone with his left hand open toward the screen; THE WOMAN pointing the clicker in her right hand at the screen",
-    "fixo": [
-     "the projection screen stays plain white and empty; nobody walks in front of it",
-     "the audience stays seated",
-     "THE MAN and THE WOMAN stay in their places on the stage",
-     "the red T-shirts stay plain"
-    ],
-    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip",
-    "pessoas": "THE MAN and THE WOMAN on the stage and the seated audience seen from behind exactly as in the image, with the same number of people"
-   }
-  },
-  {
-   "id": "c11-sarca",
-   "duracao": 8,
-   "nota": "Plano 11. Ex 3,2: a sarça arde e não se consome; Ex 3,5-6: Moisés descalço, cobre o rosto.",
-   "direcao": {
-    "personagens": {
-     "MOSES": "the old bearded man with long white hair kneeling barefoot on the LEFT of the frame, brown cloak over a beige tunic"
+    {
+      "id": "c11-sarca",
+      "duracao": 8,
+      "nota": "Plano 11. Ex 3,2: a sarça arde e não se consome; Ex 3,5-6: Moisés descalço, cobre o rosto.",
+      "direcao": {
+        "personagens": {
+          "MOSES": "the old bearded man with long white hair kneeling barefoot on the LEFT of the frame, brown cloak over a beige tunic"
+        },
+        "quadro_inicial": "Desert mountains at dusk; a bush burns with tall bright flames on the RIGHT, its green leaves visible inside the fire; MOSES kneels facing the bush, his right hand raised to his brow shading his eyes and his left hand on his chest; his sandals lie on the ground beside him and his wooden staff lies on the ground in front",
+        "batidas": [
+          {
+            "de": 0,
+            "ate": 4,
+            "acao": "The flames dance high around the bush while every branch and green leaf stays whole and unburnt; embers float up into the sky; MOSES stays kneeling, right hand at his brow."
+          },
+          {
+            "de": 4,
+            "ate": 8,
+            "acao": "MOSES slowly bows his head lower in awe, his right hand still at his brow and his left hand on his chest; the flames keep dancing and the bush stays green and unburnt."
+          }
+        ],
+        "quadro_final": "MOSES kneeling with his head bowed, right hand at his brow, left hand on his chest; the bush burning and still green",
+        "fixo": [
+          "the bush is not consumed: no branch blackens, no leaf burns or falls",
+          "the sandals and the staff stay on the ground",
+          "MOSES stays kneeling and barefoot"
+        ],
+        "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+      }
     },
-    "quadro_inicial": "Desert mountains at dusk; a bush burns with tall bright flames on the RIGHT, its green leaves visible inside the fire; MOSES kneels facing the bush, his right hand raised to his brow shading his eyes and his left hand on his chest; his sandals lie on the ground beside him and his wooden staff lies on the ground in front",
-    "batidas": [
-     {
-      "de": 0,
-      "ate": 4,
-      "acao": "The flames dance high around the bush while every branch and green leaf stays whole and unburnt; embers float up into the sky; MOSES stays kneeling, right hand at his brow."
-     },
-     {
-      "de": 4,
-      "ate": 8,
-      "acao": "MOSES slowly bows his head lower in awe, his right hand still at his brow and his left hand on his chest; the flames keep dancing and the bush stays green and unburnt."
-     }
-    ],
-    "quadro_final": "MOSES kneeling with his head bowed, right hand at his brow, left hand on his chest; the bush burning and still green",
-    "fixo": [
-     "the bush is not consumed: no branch blackens, no leaf burns or falls",
-     "the sandals and the staff stay on the ground",
-     "MOSES stays kneeling and barefoot"
-    ],
-    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
-   }
-  },
-  {
-   "id": "c13a-jesus-monte",
-   "duracao": 5,
-   "nota": "Plano 13a. Jesus reza ao Pai.",
-   "direcao": {
-    "personagens": {
-     "JESUS": "the bearded man with long wavy brown hair kneeling on a rock in the CENTER of the frame, cream robe, brown mantle, rope belt"
+    {
+      "id": "c13a-jesus-monte",
+      "duracao": 5,
+      "nota": "Plano 13a. Jesus reza ao Pai.",
+      "direcao": {
+        "personagens": {
+          "JESUS": "the bearded man with long wavy brown hair kneeling on a rock in the CENTER of the frame, cream robe, brown mantle, rope belt"
+        },
+        "quadro_inicial": "A hilltop above a lake at sunset; JESUS kneels on the rock, face turned up to the sky, both hands open at chest height with the palms up, praying",
+        "batidas": [
+          {
+            "de": 0,
+            "ate": 2.5,
+            "acao": "JESUS keeps both hands open with the palms up and his eyes on the sky, his lips moving softly in prayer; the breeze stirs his hair and mantle."
+          },
+          {
+            "de": 2.5,
+            "ate": 5,
+            "acao": "JESUS smiles gently at the sky, both hands still open with the palms up; the sun glitters on the lake."
+          }
+        ],
+        "quadro_final": "JESUS kneeling, face turned up to the sky with a gentle smile, both hands open with the palms up",
+        "fixo": [
+          "both hands stay open in place",
+          "no halo appears",
+          "JESUS stays kneeling on the rock"
+        ],
+        "camera": "Very slow, steady push in toward JESUS; no pan, no tilt, no cut"
+      }
     },
-    "quadro_inicial": "A hilltop above a lake at sunset; JESUS kneels on the rock, face turned up to the sky, both hands open at chest height with the palms up, praying",
-    "batidas": [
-     {
-      "de": 0,
-      "ate": 2.5,
-      "acao": "JESUS keeps both hands open with the palms up and his eyes on the sky, his lips moving softly in prayer; the breeze stirs his hair and mantle."
-     },
-     {
-      "de": 2.5,
-      "ate": 5,
-      "acao": "JESUS smiles gently at the sky, both hands still open with the palms up; the sun glitters on the lake."
-     }
-    ],
-    "quadro_final": "JESUS kneeling, face turned up to the sky with a gentle smile, both hands open with the palms up",
-    "fixo": [
-     "both hands stay open in place",
-     "no halo appears",
-     "JESUS stays kneeling on the rock"
-    ],
-    "camera": "Very slow, steady push in toward JESUS; no pan, no tilt, no cut"
-   }
-  },
-  {
-   "id": "c13b-pai-nosso",
-   "duracao": 7,
-   "nota": "Plano 13b. Jesus ensina o Pai-Nosso (Mt 6,9).",
-   "direcao": {
-    "personagens": {
-     "JESUS": "the bearded man with long wavy brown hair seated on a rock in the CENTER background, cream robe, brown mantle",
-     "THE DISCIPLE ON THE LEFT": "the bearded disciple with a striped headband at the LEFT edge, hands joined",
-     "THE DISCIPLE ON THE RIGHT": "the curly-haired young disciple at the RIGHT edge, hands joined"
+    {
+      "id": "c13b-pai-nosso",
+      "duracao": 7,
+      "nota": "Plano 13b. Jesus ensina o Pai-Nosso (Mt 6,9).",
+      "direcao": {
+        "personagens": {
+          "JESUS": "the bearded man with long wavy brown hair seated on a rock in the CENTER background, cream robe, brown mantle",
+          "THE DISCIPLE ON THE LEFT": "the bearded disciple with a striped headband at the LEFT edge, hands joined",
+          "THE DISCIPLE ON THE RIGHT": "the curly-haired young disciple at the RIGHT edge, hands joined"
+        },
+        "quadro_inicial": "A hilltop above a lake at sunset; JESUS sits on a rock teaching, his right index finger pointing up to the sky and his left hand open with the palm up; four disciples sit around him with their hands joined in prayer: THE DISCIPLE ON THE LEFT, THE DISCIPLE ON THE RIGHT and two disciples seen from behind in the foreground",
+        "batidas": [
+          {
+            "de": 0,
+            "ate": 3,
+            "acao": "JESUS speaks warmly to the disciples, keeping his right index finger pointing up and his left hand open, looking at THE DISCIPLE ON THE LEFT."
+          },
+          {
+            "de": 3,
+            "ate": 5,
+            "acao": "JESUS turns his head to look at THE DISCIPLE ON THE RIGHT and keeps speaking, right index finger still pointing up."
+          },
+          {
+            "de": 5,
+            "ate": 7,
+            "acao": "THE DISCIPLE ON THE LEFT and THE DISCIPLE ON THE RIGHT nod slowly, keeping their hands joined; JESUS smiles."
+          }
+        ],
+        "quadro_final": "JESUS smiling with his right index finger pointing up and his left hand open; the four disciples with hands joined",
+        "fixo": [
+          "exactly four disciples, all keep their hands joined in prayer",
+          "the two disciples in the foreground stay still, seen from behind",
+          "JESUS stays seated on the rock",
+          "no halo appears"
+        ],
+        "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip",
+        "pessoas": "Exactly 5 people in the shot: JESUS and four disciples (THE DISCIPLE ON THE LEFT, THE DISCIPLE ON THE RIGHT and two disciples seen from behind in the foreground)"
+      }
     },
-    "quadro_inicial": "A hilltop above a lake at sunset; JESUS sits on a rock teaching, his right index finger pointing up to the sky and his left hand open with the palm up; four disciples sit around him with their hands joined in prayer: THE DISCIPLE ON THE LEFT, THE DISCIPLE ON THE RIGHT and two disciples seen from behind in the foreground",
-    "batidas": [
-     {
-      "de": 0,
-      "ate": 3,
-      "acao": "JESUS speaks warmly to the disciples, keeping his right index finger pointing up and his left hand open, looking at THE DISCIPLE ON THE LEFT."
-     },
-     {
-      "de": 3,
-      "ate": 5,
-      "acao": "JESUS turns his head to look at THE DISCIPLE ON THE RIGHT and keeps speaking, right index finger still pointing up."
-     },
-     {
-      "de": 5,
-      "ate": 7,
-      "acao": "THE DISCIPLE ON THE LEFT and THE DISCIPLE ON THE RIGHT nod slowly, keeping their hands joined; JESUS smiles."
-     }
-    ],
-    "quadro_final": "JESUS smiling with his right index finger pointing up and his left hand open; the four disciples with hands joined",
-    "fixo": [
-     "exactly four disciples, all keep their hands joined in prayer",
-     "the two disciples in the foreground stay still, seen from behind",
-     "JESUS stays seated on the rock",
-     "no halo appears"
-    ],
-    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip",
-    "pessoas": "Exactly 5 people in the shot: JESUS and four disciples (THE DISCIPLE ON THE LEFT, THE DISCIPLE ON THE RIGHT and two disciples seen from behind in the foreground)"
-   }
-  },
-  {
-   "id": "c14-anunciacao",
-   "duracao": 8,
-   "nota": "Plano 14. Lc 1,26-38. Maria humilde, de joelhos, consente inclinando a cabeça.",
-   "direcao": {
-    "personagens": {
-     "THE ANGEL": "the angel Gabriel with two large white wings standing on the LEFT, white robe with golden trim, holding a white lily",
-     "THE VIRGIN MARY": "the young woman with a blue veil over a cream dress kneeling on a low wooden kneeler on the RIGHT"
+    {
+      "id": "c14-anunciacao",
+      "duracao": 8,
+      "nota": "Plano 14. Lc 1,26-38. Maria humilde, de joelhos, consente inclinando a cabeça.",
+      "direcao": {
+        "personagens": {
+          "THE ANGEL": "the angel Gabriel with two large white wings standing on the LEFT, white robe with golden trim, holding a white lily",
+          "THE VIRGIN MARY": "the young woman with a blue veil over a cream dress kneeling on a low wooden kneeler on the RIGHT"
+        },
+        "quadro_inicial": "A simple stone room in Nazareth with an arched window; THE ANGEL holds a white lily in his right hand at the LEFT side of the frame and extends his open left hand toward THE VIRGIN MARY; THE VIRGIN MARY kneels with both hands crossed on her chest, looking up at THE ANGEL; warm light streams in from the window",
+        "batidas": [
+          {
+            "de": 0,
+            "ate": 3,
+            "acao": "THE ANGEL speaks gently to THE VIRGIN MARY with a kind smile, his left hand open toward her and the lily still in his right hand; the light from the window grows brighter."
+          },
+          {
+            "de": 3,
+            "ate": 6,
+            "acao": "THE VIRGIN MARY listens and slowly bows her head in humble consent, both hands crossed on her chest."
+          },
+          {
+            "de": 6,
+            "ate": 8,
+            "acao": "THE VIRGIN MARY raises her eyes again to THE ANGEL with a serene face; golden dust sparkles in the brighter window light."
+          }
+        ],
+        "quadro_final": "THE VIRGIN MARY kneeling with both hands crossed on her chest, serene, looking at THE ANGEL; THE ANGEL with his left hand open toward her and the lily in his right hand",
+        "fixo": [
+          "THE ANGEL keeps exactly two wings, with the feathers stirring gently",
+          "THE VIRGIN MARY stays kneeling with her blue veil on her head",
+          "the lily stays in THE ANGEL's right hand"
+        ],
+        "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+      }
     },
-    "quadro_inicial": "A simple stone room in Nazareth with an arched window; THE ANGEL holds a white lily in his right hand at the LEFT side of the frame and extends his open left hand toward THE VIRGIN MARY; THE VIRGIN MARY kneels with both hands crossed on her chest, looking up at THE ANGEL; warm light streams in from the window",
-    "batidas": [
-     {
-      "de": 0,
-      "ate": 3,
-      "acao": "THE ANGEL speaks gently to THE VIRGIN MARY with a kind smile, his left hand open toward her and the lily still in his right hand; the light from the window grows brighter."
-     },
-     {
-      "de": 3,
-      "ate": 6,
-      "acao": "THE VIRGIN MARY listens and slowly bows her head in humble consent, both hands crossed on her chest."
-     },
-     {
-      "de": 6,
-      "ate": 8,
-      "acao": "THE VIRGIN MARY raises her eyes again to THE ANGEL with a serene face; golden dust sparkles in the brighter window light."
-     }
-    ],
-    "quadro_final": "THE VIRGIN MARY kneeling with both hands crossed on her chest, serene, looking at THE ANGEL; THE ANGEL with his left hand open toward her and the lily in his right hand",
-    "fixo": [
-     "THE ANGEL keeps exactly two wings, with the feathers stirring gently",
-     "THE VIRGIN MARY stays kneeling with her blue veil on her head",
-     "the lily stays in THE ANGEL's right hand"
-    ],
-    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
-   }
-  },
-  {
-   "id": "c15a-raio",
-   "duracao": 10,
-   "nota": "Plano 15a. O congelamento e o rebobinar do raio são feitos no Remotion.",
-   "direcao": {
-    "personagens": {
-     "THE LIGHTNING BOLT": "the violet lightning bolt striking the rocky plain in the CENTER of the frame under dark purple storm clouds"
+    {
+      "id": "c15a-raio",
+      "duracao": 10,
+      "nota": "Plano 15a. O congelamento e o rebobinar do raio são feitos no Remotion.",
+      "direcao": {
+        "personagens": {
+          "THE LIGHTNING BOLT": "the violet lightning bolt striking the rocky plain in the CENTER of the frame under dark purple storm clouds"
+        },
+        "quadro_inicial": "A dark rocky plain under churning purple storm clouds; THE LIGHTNING BOLT strikes the ground in the center with a burst of light; rain falls in the distance on the right",
+        "batidas": [
+          {
+            "de": 0,
+            "ate": 1.5,
+            "acao": "THE LIGHTNING BOLT flickers bright three times at the same spot, its branches crackling across the sky."
+          },
+          {
+            "de": 1.5,
+            "ate": 6,
+            "acao": "THE LIGHTNING BOLT fades out; the storm clouds churn and roll while rain keeps falling on the right."
+          },
+          {
+            "de": 6,
+            "ate": 7,
+            "acao": "THE LIGHTNING BOLT strikes again at the same spot in the center with a flash of violet light."
+          },
+          {
+            "de": 7,
+            "ate": 10,
+            "acao": "THE LIGHTNING BOLT fades out again and the storm clouds keep churning over the dark plain."
+          }
+        ],
+        "quadro_final": "The dark rocky plain under churning purple clouds, a faint glow where THE LIGHTNING BOLT struck",
+        "fixo": [
+          "the rocks on the plain do not move",
+          "no people, no text"
+        ],
+        "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+      }
     },
-    "quadro_inicial": "A dark rocky plain under churning purple storm clouds; THE LIGHTNING BOLT strikes the ground in the center with a burst of light; rain falls in the distance on the right",
-    "batidas": [
-     {
-      "de": 0,
-      "ate": 1.5,
-      "acao": "THE LIGHTNING BOLT flickers bright three times at the same spot, its branches crackling across the sky."
-     },
-     {
-      "de": 1.5,
-      "ate": 6,
-      "acao": "THE LIGHTNING BOLT fades out; the storm clouds churn and roll while rain keeps falling on the right."
-     },
-     {
-      "de": 6,
-      "ate": 7,
-      "acao": "THE LIGHTNING BOLT strikes again at the same spot in the center with a flash of violet light."
-     },
-     {
-      "de": 7,
-      "ate": 10,
-      "acao": "THE LIGHTNING BOLT fades out again and the storm clouds keep churning over the dark plain."
-     }
-    ],
-    "quadro_final": "The dark rocky plain under churning purple clouds, a faint glow where THE LIGHTNING BOLT struck",
-    "fixo": [
-     "the rocks on the plain do not move",
-     "no people, no text"
-    ],
-    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
-   }
-  },
-  {
-   "id": "c15b-cruz",
-   "duracao": 5,
-   "nota": "Plano 15b (versão moderada aprovada em 13/12). Jesus já morto: imóvel. A luz do amanhecer prepara o 'túmulo vazio'.",
-   "direcao": {
-    "personagens": {
-     "JESUS": "the crucified man on the wooden cross in the CENTER of the frame, crown of thorns, head bowed to his right, eyes closed, white loincloth"
+    {
+      "id": "c15b-cruz",
+      "duracao": 5,
+      "nota": "Plano 15b (versão moderada aprovada em 13/12). Jesus já morto: imóvel. A luz do amanhecer prepara o 'túmulo vazio'.",
+      "direcao": {
+        "personagens": {
+          "JESUS": "the crucified man on the wooden cross in the CENTER of the frame, crown of thorns, head bowed to his right, eyes closed, white loincloth"
+        },
+        "quadro_inicial": "A wooden cross on a rocky hilltop at sunset, with dark clouds above and the low sun at the RIGHT; JESUS hangs dead on the cross, head bowed, eyes closed, nails in both hands and through both feet, thin lines of blood on his forehead, hands and feet, scourge marks on his chest",
+        "batidas": [
+          {
+            "de": 0,
+            "ate": 2.5,
+            "acao": "JESUS stays completely motionless on the cross, dead, eyes closed; the clouds drift slowly behind the cross."
+          },
+          {
+            "de": 2.5,
+            "ate": 5,
+            "acao": "JESUS stays completely motionless; a warm golden light grows brighter behind the cross, as at dawn, spreading through the clouds."
+          }
+        ],
+        "quadro_final": "JESUS motionless on the cross, head bowed, eyes closed, with a warm golden light glowing behind the cross",
+        "fixo": [
+          "JESUS does not breathe, blink or move at all",
+          "no new blood appears and the wounds stay exactly as in the image",
+          "no sign or plaque appears on the cross",
+          "the cross and the rocks do not move"
+        ],
+        "camera": "Very slow, steady push in toward the upper body of JESUS; no pan, no tilt, no cut"
+      },
+      "estilo": "Realistic cinematic painting exactly in the style of the image. Keep exactly the same figure, face, wounds, cross, sky and setting as the image. One continuous shot, no cuts, no text."
     },
-    "quadro_inicial": "A wooden cross on a rocky hilltop at sunset, with dark clouds above and the low sun at the RIGHT; JESUS hangs dead on the cross, head bowed, eyes closed, nails in both hands and through both feet, thin lines of blood on his forehead, hands and feet, scourge marks on his chest",
-    "batidas": [
-     {
-      "de": 0,
-      "ate": 2.5,
-      "acao": "JESUS stays completely motionless on the cross, dead, eyes closed; the clouds drift slowly behind the cross."
-     },
-     {
-      "de": 2.5,
-      "ate": 5,
-      "acao": "JESUS stays completely motionless; a warm golden light grows brighter behind the cross, as at dawn, spreading through the clouds."
-     }
-    ],
-    "quadro_final": "JESUS motionless on the cross, head bowed, eyes closed, with a warm golden light glowing behind the cross",
-    "fixo": [
-     "JESUS does not breathe, blink or move at all",
-     "no new blood appears and the wounds stay exactly as in the image",
-     "no sign or plaque appears on the cross",
-     "the cross and the rocks do not move"
-    ],
-    "camera": "Very slow, steady push in toward the upper body of JESUS; no pan, no tilt, no cut"
-   },
-   "estilo": "Realistic cinematic painting exactly in the style of the image. Keep exactly the same figure, face, wounds, cross, sky and setting as the image. One continuous shot, no cuts, no text."
-  },
-  {
-   "id": "c16-coca-cabeca",
-   "duracao": 5,
-   "nota": "Plano 16a.",
-   "direcao": {
-    "personagens": {
-     "THE STUDENT": "the young Black man with short curly twisted hair, open white lab coat with the sleeves pushed up, green and navy plaid shirt over a cream T-shirt, navy backpack, standing on the LEFT of the frame",
-     "THE COLLEAGUE": "the bearded young man with short dark hair, white lab coat, black shirt, black stethoscope around his neck, khaki trousers, black backpack, standing on the RIGHT of the frame"
+    {
+      "id": "c16-coca-cabeca",
+      "duracao": 5,
+      "nota": "Plano 16a.",
+      "direcao": {
+        "personagens": {
+          "THE STUDENT": "the young Black man with short curly twisted hair, open white lab coat with the sleeves pushed up, green and navy plaid shirt over a cream T-shirt, navy backpack, standing on the LEFT of the frame",
+          "THE COLLEAGUE": "the bearded young man with short dark hair, white lab coat, black shirt, black stethoscope around his neck, khaki trousers, black backpack, standing on the RIGHT of the frame"
+        },
+        "quadro_inicial": "University corridor in warm light; THE STUDENT explains with both hands open in front of his waist, palms up, smiling; THE COLLEAGUE scratches the top of his head with his right hand, frowning, and his left hand grips the strap of his backpack on his left shoulder",
+        "batidas": [
+          {
+            "de": 0,
+            "ate": 2.5,
+            "acao": "THE STUDENT talks with a smile, keeping both hands open in front of his waist; THE COLLEAGUE scratches his head with the fingers of his right hand, eyes looking up."
+          },
+          {
+            "de": 2.5,
+            "ate": 5,
+            "acao": "THE COLLEAGUE purses his lips and keeps scratching his head with his right hand, thinking; THE STUDENT stops talking and waits with both hands still open."
+          }
+        ],
+        "quadro_final": "THE COLLEAGUE thinking with his right hand on top of his head; THE STUDENT waiting with both hands open, palms up",
+        "fixo": [
+          "THE STUDENT keeps both hands open in front of his waist",
+          "THE COLLEAGUE's left hand stays on the backpack strap",
+          "THE STUDENT has a light-blue badge on his lab coat and no stethoscope"
+        ],
+        "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+      }
     },
-    "quadro_inicial": "University corridor in warm light; THE STUDENT explains with both hands open in front of his waist, palms up, smiling; THE COLLEAGUE scratches the top of his head with his right hand, frowning, and his left hand grips the strap of his backpack on his left shoulder",
-    "batidas": [
-     {
-      "de": 0,
-      "ate": 2.5,
-      "acao": "THE STUDENT talks with a smile, keeping both hands open in front of his waist; THE COLLEAGUE scratches his head with the fingers of his right hand, eyes looking up."
-     },
-     {
-      "de": 2.5,
-      "ate": 5,
-      "acao": "THE COLLEAGUE purses his lips and keeps scratching his head with his right hand, thinking; THE STUDENT stops talking and waits with both hands still open."
-     }
-    ],
-    "quadro_final": "THE COLLEAGUE thinking with his right hand on top of his head; THE STUDENT waiting with both hands open, palms up",
-    "fixo": [
-     "THE STUDENT keeps both hands open in front of his waist",
-     "THE COLLEAGUE's left hand stays on the backpack strap",
-     "THE STUDENT has a light-blue badge on his lab coat and no stethoscope"
-    ],
-    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
-   }
-  },
-  {
-   "id": "c16b-link",
-   "duracao": 6,
-   "nota": "Plano 16b.",
-   "direcao": {
-    "personagens": {
-     "THE STUDENT": "the young Black man with short curly twisted hair, open white lab coat with the sleeves pushed up, green and navy plaid shirt over a cream T-shirt, navy backpack, standing on the LEFT of the frame",
-     "THE COLLEAGUE": "the bearded young man with short dark hair, white lab coat, black shirt, black stethoscope around his neck, khaki trousers, black backpack, standing on the RIGHT of the frame"
+    {
+      "id": "c16b-link",
+      "duracao": 6,
+      "nota": "Plano 16b.",
+      "direcao": {
+        "personagens": {
+          "THE STUDENT": "the young Black man with short curly twisted hair, open white lab coat with the sleeves pushed up, green and navy plaid shirt over a cream T-shirt, navy backpack, standing on the LEFT of the frame",
+          "THE COLLEAGUE": "the bearded young man with short dark hair, white lab coat, black shirt, black stethoscope around his neck, khaki trousers, black backpack, standing on the RIGHT of the frame"
+        },
+        "quadro_inicial": "University corridor with blue lockers on the right; THE STUDENT holds his backpack strap at his right shoulder with his right hand, his left arm hangs at his side, a wooden rosary hangs from his left pocket; THE COLLEAGUE holds a black smartphone in his right hand with the screen turned toward THE STUDENT, and his left hand grips the strap of his backpack on his left shoulder; THE COLLEAGUE wears an awkward grin and THE STUDENT a knowing smile",
+        "batidas": [
+          {
+            "de": 0,
+            "ate": 2.5,
+            "acao": "THE COLLEAGUE pushes the smartphone in his right hand about ten centimeters closer to THE STUDENT and looks away to the side with an awkward grin."
+          },
+          {
+            "de": 2.5,
+            "ate": 4.5,
+            "acao": "THE STUDENT glances down at the phone and back at THE COLLEAGUE with a sly smile, his right hand keeps holding the strap."
+          },
+          {
+            "de": 4.5,
+            "ate": 6,
+            "acao": "THE COLLEAGUE keeps holding the phone out in his right hand, eyes still turned away, grinning; THE STUDENT smiles."
+          }
+        ],
+        "quadro_final": "THE COLLEAGUE holding the phone out to THE STUDENT in his right hand, looking away with an awkward grin; THE STUDENT smiling",
+        "fixo": [
+          "THE STUDENT's right hand stays on his backpack strap",
+          "THE COLLEAGUE's left hand stays on his backpack strap",
+          "the phone screen shows no readable text",
+          "the rosary keeps its beads and crucifix"
+        ],
+        "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+      }
     },
-    "quadro_inicial": "University corridor with blue lockers on the right; THE STUDENT holds his backpack strap at his right shoulder with his right hand, his left arm hangs at his side, a wooden rosary hangs from his left pocket; THE COLLEAGUE holds a black smartphone in his right hand with the screen turned toward THE STUDENT, and his left hand grips the strap of his backpack on his left shoulder; THE COLLEAGUE wears an awkward grin and THE STUDENT a knowing smile",
-    "batidas": [
-     {
-      "de": 0,
-      "ate": 2.5,
-      "acao": "THE COLLEAGUE pushes the smartphone in his right hand about ten centimeters closer to THE STUDENT and looks away to the side with an awkward grin."
-     },
-     {
-      "de": 2.5,
-      "ate": 4.5,
-      "acao": "THE STUDENT glances down at the phone and back at THE COLLEAGUE with a sly smile, his right hand keeps holding the strap."
-     },
-     {
-      "de": 4.5,
-      "ate": 6,
-      "acao": "THE COLLEAGUE keeps holding the phone out in his right hand, eyes still turned away, grinning; THE STUDENT smiles."
-     }
-    ],
-    "quadro_final": "THE COLLEAGUE holding the phone out to THE STUDENT in his right hand, looking away with an awkward grin; THE STUDENT smiling",
-    "fixo": [
-     "THE STUDENT's right hand stays on his backpack strap",
-     "THE COLLEAGUE's left hand stays on his backpack strap",
-     "the phone screen shows no readable text",
-     "the rosary keeps its beads and crucifix"
-    ],
-    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
-   }
-  },
-  {
-   "id": "c17-tv-tempestade",
-   "duracao": 12,
-   "nota": "Plano 17. Zoom lento no sorriso do Davi.",
-   "direcao": {
-    "personagens": {
-     "THE COLLEAGUE": "the bearded young man with short dark hair, white lab coat, black shirt, black stethoscope around his neck, khaki trousers, black backpack, standing on the LEFT of the frame",
-     "THE STUDENT": "the young Black man with short curly twisted hair, open white lab coat with the sleeves pushed up, green and navy plaid shirt over a cream T-shirt, navy backpack, standing on the RIGHT of the frame"
+    {
+      "id": "c17-tv-tempestade",
+      "duracao": 12,
+      "nota": "Plano 17. Zoom lento no sorriso do Davi.",
+      "direcao": {
+        "personagens": {
+          "THE COLLEAGUE": "the bearded young man with short dark hair, white lab coat, black shirt, black stethoscope around his neck, khaki trousers, black backpack, standing on the LEFT of the frame",
+          "THE STUDENT": "the young Black man with short curly twisted hair, open white lab coat with the sleeves pushed up, green and navy plaid shirt over a cream T-shirt, navy backpack, standing on the RIGHT of the frame"
+        },
+        "quadro_inicial": "A university cafeteria; a wall TV behind them shows a news image of a lightning storm over a city; THE COLLEAGUE raises his right index finger at chest height and rests his left hand on his left hip; THE STUDENT stands with his right arm at his side and his left hand on his backpack strap, smiling sideways at THE COLLEAGUE",
+        "batidas": [
+          {
+            "de": 0,
+            "ate": 5,
+            "acao": "THE COLLEAGUE speaks with a skeptical look, moving his raised right index finger up and down twice for emphasis, his left hand on his hip; lightning flashes on the TV screen."
+          },
+          {
+            "de": 5,
+            "ate": 8,
+            "acao": "THE COLLEAGUE finishes and keeps his right index finger raised; THE STUDENT turns his face toward the camera."
+          },
+          {
+            "de": 8,
+            "ate": 12,
+            "acao": "THE STUDENT smiles a confident, knowing smile at the camera; lightning flashes again on the TV screen."
+          }
+        ],
+        "quadro_final": "THE STUDENT smiling confidently at the camera; THE COLLEAGUE with his right index finger raised and left hand on his hip",
+        "fixo": [
+          "THE STUDENT's left hand stays on his backpack strap and his right arm stays at his side",
+          "the TV shows only the storm image, without text"
+        ],
+        "camera": "Slow, steady push in toward the face of THE STUDENT on the right; no pan, no tilt, no cut"
+      }
     },
-    "quadro_inicial": "A university cafeteria; a wall TV behind them shows a news image of a lightning storm over a city; THE COLLEAGUE raises his right index finger at chest height and rests his left hand on his left hip; THE STUDENT stands with his right arm at his side and his left hand on his backpack strap, smiling sideways at THE COLLEAGUE",
-    "batidas": [
-     {
-      "de": 0,
-      "ate": 5,
-      "acao": "THE COLLEAGUE speaks with a skeptical look, moving his raised right index finger up and down twice for emphasis, his left hand on his hip; lightning flashes on the TV screen."
-     },
-     {
-      "de": 5,
-      "ate": 8,
-      "acao": "THE COLLEAGUE finishes and keeps his right index finger raised; THE STUDENT turns his face toward the camera."
-     },
-     {
-      "de": 8,
-      "ate": 12,
-      "acao": "THE STUDENT smiles a confident, knowing smile at the camera; lightning flashes again on the TV screen."
-     }
-    ],
-    "quadro_final": "THE STUDENT smiling confidently at the camera; THE COLLEAGUE with his right index finger raised and left hand on his hip",
-    "fixo": [
-     "THE STUDENT's left hand stays on his backpack strap and his right arm stays at his side",
-     "the TV shows only the storm image, without text"
-    ],
-    "camera": "Slow, steady push in toward the face of THE STUDENT on the right; no pan, no tilt, no cut"
-   }
-  },
-  {
-   "id": "c19-bordao",
-   "duracao": 8,
-   "nota": "Plano 19, bordão (regra de 07/12): mão no peito até 'E agora', aponta em 'você', parado em 'também'; conferir_congela.py decide o trecho. Refeito: na 1a versão ele fez sinal de joia (polegar para cima) em vez de apontar.",
-   "direcao": {
-    "personagens": {
-     "THE STUDENT": "the young Black man with short curly twisted hair, open white lab coat with the sleeves pushed up, green and navy plaid shirt over a cream T-shirt, navy backpack, standing in the CENTER of the frame in a campus walkway at sunset"
-    },
-    "quadro_inicial": "THE STUDENT faces the camera with a warm smile, his right hand laid flat on the center of his chest with the fingers together, his left arm hanging at his side; a light-blue badge on his lab coat",
-    "batidas": [
-     {
-      "de": 0,
-      "ate": 3.5,
-      "acao": "THE STUDENT keeps his right hand flat on his chest and smiles warmly at the camera, breathing and blinking."
-     },
-     {
-      "de": 3.5,
-      "ate": 4.8,
-      "acao": "THE STUDENT moves that same right hand off his chest and points his right index finger straight at the camera, the other three fingers and the thumb curled into his palm, in one smooth movement; it is a pointing gesture, NOT a thumbs-up."
-     },
-     {
-      "de": 4.8,
-      "ate": 8,
-      "acao": "THE STUDENT holds his right index finger pointing at the camera, completely still, smiling."
-     }
-    ],
-    "quadro_final": "THE STUDENT pointing his right index finger straight at the camera, the other right fingers curled into the palm, hand still, smiling warmly",
-    "fixo": [
-     "his left arm stays hanging at his side",
-     "he uses only his right hand"
-    ],
-    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
-   }
+    {
+      "id": "c19-bordao",
+      "duracao": 8,
+      "nota": "Plano 19, bordão (regra de 07/12): mão no peito até 'E agora', aponta em 'você', parado em 'também'; conferir_congela.py decide o trecho. Refeito: na 1a versão ele fez sinal de joia (polegar para cima) em vez de apontar.",
+      "direcao": {
+        "personagens": {
+          "THE STUDENT": "the young Black man with short curly twisted hair, open white lab coat with the sleeves pushed up, green and navy plaid shirt over a cream T-shirt, navy backpack, standing in the CENTER of the frame in a campus walkway at sunset"
+        },
+        "quadro_inicial": "THE STUDENT faces the camera with a warm smile, his right hand laid flat on the center of his chest with the fingers together, his left arm hanging at his side; a light-blue badge on his lab coat",
+        "batidas": [
+          {
+            "de": 0,
+            "ate": 3.5,
+            "acao": "THE STUDENT keeps his right hand flat on his chest and smiles warmly at the camera, breathing and blinking."
+          },
+          {
+            "de": 3.5,
+            "ate": 4.8,
+            "acao": "THE STUDENT moves that same right hand off his chest and points his right index finger straight at the camera, the other three fingers and the thumb curled into his palm, in one smooth movement; it is a pointing gesture, NOT a thumbs-up."
+          },
+          {
+            "de": 4.8,
+            "ate": 8,
+            "acao": "THE STUDENT holds his right index finger pointing at the camera, completely still, smiling."
+          }
+        ],
+        "quadro_final": "THE STUDENT pointing his right index finger straight at the camera, the other right fingers curled into the palm, hand still, smiling warmly",
+        "fixo": [
+          "his left arm stays hanging at his side",
+          "he uses only his right hand"
+        ],
+        "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+      }
+    }
+  ],
+  "conferencia": {
+    "_quando": "13/12, 19 clipes gerados (US$ 14,28), 6 quadros por clipe conferidos; plano 6 com zoom na plateia. Em 13/12 o autor autorizou refazer c06 e c19 (US$ 0,86) e decidiu o resto.",
+    "c03-corredor-terco": "a partir de 2,4 s a caneta do colega encosta no terço e o levanta até o fim; o autor manteve assim (13/12, opção A)",
+    "c06-teatro-davi": "1a versão: plateia acena e braço solto no canto direito de 0,5 a 3,5 s. 2a versão (13/12) repetiu o defeito; corrigido sem custo em limpo/c06-teatro-davi.mp4: plateia e beira do palco à direita coladas do quadro 0 e canto esquerdo (braço de manga cinza a partir de 4 s) colado do quadro de 3 s. Usar 'limpo/c06-teatro-davi' no plano.",
+    "c08b-davi-luz": "de 5 a 7,5 s a luz sobe do peito como uma chama até o rosto e solta fumaça; usar de 0 a 5 s (decisão do autor, 13/12)",
+    "c11-sarca": "o fogo diminui depois de 6 s (folhas sempre verdes); Moisés cobre o rosto (Ex 3,6)",
+    "c16b-link": "rosto do colega borrado no movimento (1 a 2 s); usar de 2 s em diante (decisão do autor, 13/12)",
+    "c17-tv-tempestade": "o colega sai do quadro com a aproximação, como planejado",
+    "c19-bordao": "1a versão: sinal de joia em vez de apontar. 2a versão (13/12) aprovada na conferência: aponta com o indicador entre 4,2 e 4,5 s e fica parado até o fim"
   }
- ],
- "conferencia": {
-  "_quando": "13/12, 19 clipes gerados (US$ 14,28), 6 quadros por clipe conferidos; plano 6 com zoom na plateia.",
-  "c03-corredor-terco": "a partir de 2,4 s a caneta do colega encosta no terço e o levanta até o fim (decisão do autor)",
-  "c06-teatro-davi": "1a versão: plateia acena e braço solto no canto direito de 0,5 a 3,5 s",
-  "c08b-davi-luz": "de 5 a 7,5 s a luz sobe do peito como uma chama até o rosto e solta fumaça; usar de 0 a 5 s",
-  "c11-sarca": "o fogo diminui depois de 6 s (folhas sempre verdes); Moisés cobre o rosto (Ex 3,6)",
-  "c16b-link": "rosto do colega borrado no movimento (1 a 2 s); usar de 2 s em diante",
-  "c17-tv-tempestade": "o colega sai do quadro com a aproximação, como planejado",
-  "c19-bordao": "1a versão: sinal de joia em vez de apontar"
- }
 }
