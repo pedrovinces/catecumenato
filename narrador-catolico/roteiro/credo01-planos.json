@@ -1,0 +1,161 @@
+{
+ "_comentario": "Planos do Credo · Ep. 01, montados em 13/12 sobre a voz-guia (sem a narração real); com a gravação, os cortes acompanham as palavras sozinhos. telao/c06 e telao/c10: slide colado no telão (scripts/slides_credo01.py); o c06 parte do limpo/c06 (plateia corrigida, sem acenos). corte/c08b: só de 0 a 5 s (depois a luz vira chama com fumaça); corte/c16b: de 2 s em diante (rosto borrado antes). c05, c09 e c13c são imagens paradas com aproximação lenta. O trecho do bordão sai do scripts/conferir_congela.py depois da narração real.",
+ "planos": [
+  {
+   "id": "c01-missa",
+   "cena": "gancho"
+  },
+  {
+   "id": "c03-corredor-terco",
+   "cena": "abertura"
+  },
+  {
+   "id": "c04-colega-cetico",
+   "cena": "abertura",
+   "palavra": "Você acredita",
+   "deslocamento": -3
+  },
+  {
+   "id": "c05-davi-travou",
+   "cena": "abertura",
+   "palavra": "O Davi travou",
+   "deslocamento": -3
+  },
+  {
+   "id": "telao/c06-teatro-davi",
+   "cena": "abertura",
+   "palavra": "No domingo",
+   "deslocamento": -3
+  },
+  {
+   "id": "c07-chute-escuro",
+   "cena": "creio"
+  },
+  {
+   "id": "c08a-universo",
+   "cena": "creio",
+   "palavra": "A razão",
+   "deslocamento": -3
+  },
+  {
+   "id": "corte/c08b-davi-luz",
+   "cena": "creio",
+   "palavra": "e olha para dentro",
+   "deslocamento": -3
+  },
+  {
+   "id": "c08c-tomas",
+   "cena": "creio",
+   "palavra": "São Tomás",
+   "deslocamento": -3
+  },
+  {
+   "id": "c09-agostinho",
+   "cena": "creio",
+   "palavra": "Santo Agostinho",
+   "deslocamento": -3
+  },
+  {
+   "id": "telao/c10-teatro-plateia",
+   "cena": "creio",
+   "palavra": "A Igreja ensina",
+   "deslocamento": -3
+  },
+  {
+   "id": "c11-sarca",
+   "cena": "emdeus"
+  },
+  {
+   "id": "c11-sarca",
+   "chave": "c11-sarca-b",
+   "cena": "emdeus",
+   "palavra": "Sem começo",
+   "deslocamento": -3,
+   "trecho": 1.0,
+   "camera": {
+    "de": {
+     "z": 1.12
+    },
+    "para": {
+     "z": 1.3,
+     "y": 60
+    }
+   }
+  },
+  {
+   "id": "c13a-jesus-monte",
+   "cena": "pai"
+  },
+  {
+   "id": "c13b-pai-nosso",
+   "cena": "pai",
+   "palavra": "E, por Jesus",
+   "deslocamento": -3
+  },
+  {
+   "id": "c13c-priscila-chora",
+   "cena": "pai",
+   "palavra": "Pai",
+   "ocorrencia": 4,
+   "ancora": "fim",
+   "deslocamento": 6
+  },
+  {
+   "id": "c14-anunciacao",
+   "cena": "poderoso"
+  },
+  {
+   "id": "c15a-raio",
+   "cena": "poderoso",
+   "palavra": "Mas repara",
+   "deslocamento": -3
+  },
+  {
+   "id": "c15b-cruz",
+   "cena": "poderoso",
+   "palavra": "Foi a cruz",
+   "deslocamento": -3
+  },
+  {
+   "id": "c16-coca-cabeca",
+   "cena": "fechamento"
+  },
+  {
+   "id": "corte/c16b-link",
+   "cena": "fechamento",
+   "palavra": "Mas pediu",
+   "deslocamento": -3
+  },
+  {
+   "id": "c17-tv-tempestade",
+   "cena": "fechamento",
+   "palavra": "Se Deus é Pai",
+   "deslocamento": -3
+  },
+  {
+   "id": "c15b-cruz",
+   "chave": "c15b-cruz-b",
+   "cena": "fechamento",
+   "palavra": "Moral da história",
+   "deslocamento": -3,
+   "trecho": 1.0,
+   "camera": {
+    "de": {
+     "z": 1.15,
+     "y": 80
+    },
+    "para": {
+     "z": 1.3,
+     "y": 120
+    }
+   }
+  },
+  {
+   "id": "corte/c19-bordao",
+   "cena": "fecho",
+   "palavra": "E foi assim",
+   "deslocamento": -6,
+   "trecho": 1.9
+  }
+ ]
+}

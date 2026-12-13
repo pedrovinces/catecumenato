@@ -1,0 +1,331 @@
+{
+  "episodio": 1,
+  "codigo": "credo01",
+  "slug": "credo01-creio-em-deus-pai",
+  "titulo": "Creio em Deus Pai Todo-Poderoso",
+  "handle": "@narradorcatolico",
+  "serie": "O Credo, frase por frase",
+  "capa": {
+    "titulo": "Creio em Deus Pai Todo-Poderoso",
+    "episodio": "O CREDO · 1/13",
+    "imagem": "c06-teatro-davi",
+    "enquadre": {
+      "escala": 1.06,
+      "x": 0,
+      "y": 120
+    },
+    "cores": []
+  },
+  "audio": {
+    "narracao": "audio/credo01/narracao-guia.wav",
+    "guia": "audio/credo01/narracao-guia.wav",
+    "voz": "estudio"
+  },
+  "legenda": {
+    "destaque": "exata",
+    "minPalavras": 2,
+    "maxPalavras": 4
+  },
+  "glossario": [
+    "Davi",
+    "Priscila",
+    "Leandro",
+    "catecumenato",
+    "Agostinho",
+    "Tomás",
+    "Aquino",
+    "Moisés"
+  ],
+  "pronuncia": {},
+  "cenas": [
+    {
+      "id": "gancho",
+      "cor": "sepia",
+      "cauda": 0.5,
+      "selo": {
+        "cor": "O CREDO · EP. 01",
+        "tempo": ""
+      },
+      "locucao": "(desafio) Você reza o Credo todo domingo. [pausa] (rápido) Sem respirar. [pausa] (devagar) Mas sabe o que está dizendo? [pausa] Hoje: [pausa] a primeira frase.",
+      "gatilhos": [
+        {
+          "palavra": "Sem respirar",
+          "evento": "recorde"
+        },
+        {
+          "palavra": "Mas sabe",
+          "evento": "congela",
+          "duracao": 20,
+          "semLimite": true
+        }
+      ],
+      "textos": [
+        {
+          "conteudo": "O CREDO,\n{FRASE POR FRASE}",
+          "entrada": "pop",
+          "palavra": "Mas sabe",
+          "posicao": "titulo",
+          "y": 560
+        }
+      ]
+    },
+    {
+      "id": "abertura",
+      "cor": "sepia",
+      "cauda": 0.5,
+      "locucao": "(contando um causo) Na faculdade, [pausa] o colega do Davi vê o terço [pausa] e solta: [pausa] (cético) \"Você acredita mesmo num Deus que nunca viu?\" [pausa] (seco) O Davi travou. [pausa] (cúmplice) No domingo, levou a pergunta à Priscila e ao Leandro, [pausa] que coordenam o catecumenato da paróquia.",
+      "gatilhos": [
+        {
+          "palavra": "Você acredita",
+          "evento": "pergunta"
+        },
+        {
+          "palavra": "O Davi travou",
+          "evento": "congela",
+          "ate": "No domingo",
+          "semLimite": true
+        },
+        {
+          "palavra": "O Davi travou",
+          "evento": "travou"
+        }
+      ],
+      "textos": []
+    },
+    {
+      "id": "creio",
+      "cor": "sepia",
+      "cauda": 0.5,
+      "selo": {
+        "cor": "1 · CREIO",
+        "tempo": ""
+      },
+      "locucao": "(firme) Primeiro: [pausa] \"creio\" não é \"acho\". [pausa] Fé não é chute no escuro. [pausa] (maravilhado) A razão já chega a Deus: [pausa] olha a ordem do universo, [pausa] e olha para dentro: [pausa] a consciência, [pausa] a sede de verdade, [pausa] o desejo de um amor que não acaba. [pausa] (cúmplice) São Tomás de Aquino contou cinco caminhos. [pausa] (devagar) Santo Agostinho resumiu: [pausa] \"Fizeste-nos para ti, [pausa] e inquieto está o nosso coração [pausa] enquanto não repousa em ti.\" [pausa] (firme) A Igreja ensina: [pausa] a razão pode conhecer Deus com certeza. [pausa] E a fé vai além: [pausa] crê porque Deus falou.",
+      "gatilhos": [
+        {
+          "palavra": "não é \"acho\"",
+          "evento": "acho"
+        },
+        {
+          "palavra": "chute no escuro",
+          "evento": "chute"
+        },
+        {
+          "palavra": "a consciência",
+          "evento": "i1"
+        },
+        {
+          "palavra": "a sede de verdade",
+          "evento": "i2"
+        },
+        {
+          "palavra": "o desejo",
+          "evento": "i3"
+        },
+        {
+          "palavra": "cinco caminhos",
+          "evento": "vias"
+        },
+        {
+          "palavra": "crê porque",
+          "evento": "fe"
+        }
+      ],
+      "textos": [
+        {
+          "conteudo": "“CREIO” NÃO É\n{“ACHO”}",
+          "entrada": "pop",
+          "palavra": "Primeiro",
+          "ate": "A razão",
+          "posicao": "titulo",
+          "y": 1000
+        },
+        {
+          "conteudo": "“FIZESTE-NOS PARA TI,\nE INQUIETO ESTÁ O NOSSO CORAÇÃO\n{ENQUANTO NÃO REPOUSA EM TI}”",
+          "entrada": "fade",
+          "palavra": "Fizeste-nos",
+          "ate": "A Igreja",
+          "posicao": "titulo",
+          "y": 520
+        }
+      ]
+    },
+    {
+      "id": "emdeus",
+      "cor": "sepia",
+      "cauda": 0.5,
+      "selo": {
+        "cor": "2 · EM DEUS",
+        "tempo": ""
+      },
+      "locucao": "(solene) Em Deus: [pausa] um só. [pausa] Que se apresentou a Moisés assim: [pausa] (devagar) \"Eu sou aquele que sou.\" [pausa] Sem começo, [pausa] sem fim, [pausa] sem precisar de nada. [pausa] (caloroso) E São João completa: [pausa] Deus é amor.",
+      "gatilhos": [],
+      "textos": [
+        {
+          "conteudo": "“EU SOU\n{AQUELE QUE SOU}”",
+          "entrada": "pop",
+          "palavra": "Eu sou aquele",
+          "ate": "Sem começo",
+          "posicao": "titulo",
+          "y": 560
+        },
+        {
+          "conteudo": "ETERNO · INFINITO\n{AUTOSSUFICIENTE}",
+          "entrada": "pop",
+          "palavra": "Sem começo",
+          "ate": "E São João",
+          "posicao": "titulo",
+          "y": 800
+        },
+        {
+          "conteudo": "DEUS É\n{AMOR}",
+          "entrada": "impacto",
+          "palavra": "Deus é amor",
+          "posicao": "titulo",
+          "y": 800
+        }
+      ]
+    },
+    {
+      "id": "pai",
+      "cor": "sepia",
+      "cauda": 2.0,
+      "selo": {
+        "cor": "3 · PAI",
+        "tempo": ""
+      },
+      "locucao": "(caloroso) Pai: [pausa] Pai de um Filho eterno. [pausa] (intrigado) Eterno? [pausa] (cúmplice) Guarda essa pergunta. [pausa] E, por Jesus, [pausa] Pai nosso também. [pausa] (cúmplice) Não patrão. [pausa] Não juiz de plantão. [pausa] (sorrindo) Pai.",
+      "gatilhos": [
+        {
+          "palavra": "Eterno?",
+          "evento": "eterno"
+        },
+        {
+          "palavra": "Não patrão",
+          "evento": "patrao"
+        },
+        {
+          "palavra": "Não juiz",
+          "evento": "juiz"
+        },
+        {
+          "palavra": "Pai",
+          "ocorrencia": 4,
+          "evento": "pai"
+        },
+        {
+          "palavra": "Pai",
+          "ocorrencia": 4,
+          "ancora": "fim",
+          "deslocamento": 8,
+          "evento": "snif"
+        }
+      ],
+      "textos": []
+    },
+    {
+      "id": "poderoso",
+      "cor": "sepia",
+      "cauda": 0.5,
+      "selo": {
+        "cor": "4 · TODO-PODEROSO",
+        "tempo": ""
+      },
+      "locucao": "(firme) Todo-poderoso: [pausa] o único atributo de Deus que o Credo nomeia. [pausa] \"Para Deus nada é impossível.\" [pausa] (sério) Mas repara: [pausa] é o poder de um Pai, [pausa] poder de quem ama. [pausa] E o maior sinal dele [pausa] não foi um raio. [pausa] (devagar) Foi a cruz. [pausa] E o túmulo vazio.",
+      "gatilhos": [
+        {
+          "palavra": "não foi um raio",
+          "evento": "raio",
+          "ancora": "fim"
+        }
+      ],
+      "textos": [
+        {
+          "conteudo": "“PARA DEUS\n{NADA É IMPOSSÍVEL}”",
+          "entrada": "pop",
+          "palavra": "Para Deus",
+          "ate": "Mas repara",
+          "posicao": "titulo",
+          "y": 520
+        }
+      ]
+    },
+    {
+      "id": "fechamento",
+      "cor": "sepia",
+      "cauda": 0.5,
+      "locucao": "(sorriso na voz) O Davi respondeu ao colega. [pausa] (seco) Ele não se converteu. [pausa] Mas pediu o link do catecumenato. [pausa] (seco) Pra um amigo. [pausa] E soltou outra: [pausa] (cético) \"Se Deus é Pai e todo-poderoso, [pausa] por que o mundo está desse jeito?\" [pausa] (sorrindo) O Davi sorriu: [pausa] essa é a próxima frase do Credo. [pausa longa] Moral da história: [pausa] quem diz \"creio\" não está chutando. [pausa] (caloroso) Está respondendo a um Pai [pausa] que falou primeiro.",
+      "gatilhos": [
+        {
+          "palavra": "Ele não se converteu",
+          "evento": "cri"
+        },
+        {
+          "palavra": "Mas pediu",
+          "evento": "link"
+        },
+        {
+          "palavra": "Se Deus é Pai",
+          "evento": "pergunta"
+        },
+        {
+          "palavra": "essa é a próxima",
+          "evento": "proxima"
+        }
+      ],
+      "textos": [
+        {
+          "conteudo": "MORAL DA HISTÓRIA",
+          "entrada": "carimbo",
+          "palavra": "Moral da história",
+          "ate": "Está respondendo",
+          "posicao": "carimbo",
+          "y": 860
+        },
+        {
+          "conteudo": "QUEM DIZ {“CREIO”}\nNÃO ESTÁ {CHUTANDO}",
+          "entrada": "pop",
+          "palavra": "quem diz",
+          "ate": "Está respondendo",
+          "posicao": "titulo",
+          "y": 1000
+        },
+        {
+          "conteudo": "UM PAI QUE\n{FALOU PRIMEIRO}",
+          "entrada": "pop",
+          "palavra": "Está respondendo",
+          "posicao": "titulo",
+          "y": 1000
+        }
+      ]
+    },
+    {
+      "id": "fecho",
+      "cor": "sepia",
+      "cauda": 5.3,
+      "locucao": "(sorrindo) E foi assim que eu aprendi. [pausa] E agora você também.",
+      "gatilhos": [
+        {
+          "palavra": "também",
+          "evento": "congela",
+          "ancora": "fim",
+          "duracao": 7.5,
+          "semLimite": true
+        }
+      ],
+      "textos": [
+        {
+          "conteudo": "SIGA @narradorcatolico",
+          "entrada": "pop",
+          "palavra": "E agora você também",
+          "ancora": "fim",
+          "deslocamento": 3,
+          "posicao": "assinatura"
+        }
+      ]
+    }
+  ],
+  "notas": [
+    "Montado em 13/12 sobre a voz-guia (eSpeak), a pedido do autor ('faz a montagem final e me dá uma prévia de tudo, sem o áudio'), antes da gravação. Texto do Gustavo sem mudança de palavra (docs/credo01-roteiro.md). Quando a gravação chegar, os cortes acompanham as palavras sozinhos."
+  ]
+}

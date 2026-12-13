@@ -58,7 +58,7 @@ export const Cena = z.object({
 
 export const Roteiro = z.object({
   episodio: z.number().int(),
-  codigo: z.string().regex(/^ep\d{2,}$/),
+  codigo: z.string().regex(/^(ep|credo)\d{2,}$/),
   slug: z.string(),
   titulo: z.string(),
   handle: z.string().startsWith("@"),
