@@ -16,6 +16,10 @@ Todo clipe novo leva, em roteiro/<cod>-clipes.json, um bloco "direcao" no lugar 
     "camera": "Static, locked-off camera: no zoom, no pan, no cut."
   }
 
+Opcionais: "pessoas" na direção, a contagem escrita quando a cena tem gente sem rótulo (assembleia, plateia, discípulos;
+sem ela o prompt diz "Exactly N people" com N = rótulos e apagaria o resto); "estilo" no clipe, que substitui o do
+episódio (a cruz realista do Credo Ep. 01, imóvel, não pode receber "breathing, blinking").
+
 Por que cada parte (guia de prompt do Kling 3.0 no blog do fal, fev. 2026, https://blog.fal.ai/kling-3-0-prompting-guide):
 - direção de cena, não lista de objetos; personagens apresentados no começo com rótulo único e constante (nada de
   "he"/"she" soltos nem sinônimos), para o modelo saber quem faz o quê;
@@ -132,7 +136,9 @@ def montar(c: dict, plano: dict) -> str:
     n = len(pers)
     partes = []
     elenco = "; ".join(f"{r} is {desc}" for r, desc in pers.items())
-    if n > 1:
+    if d.get("pessoas"):  # cena com gente além dos rótulos (assembleia, plateia, discípulos): a contagem vem escrita
+        partes.append(f"{d['pessoas'].rstrip('.')}. {elenco}. Use these names consistently.")
+    elif n > 1:
         partes.append(f"Exactly {n} people in the shot. {elenco}. Use these names consistently.")
     else:
         partes.append(f"{elenco}.")
@@ -142,12 +148,14 @@ def montar(c: dict, plano: dict) -> str:
         partes.append(f"From {float(b['de']):g} s to {fim}: {b['acao'].rstrip('.')}.")
     partes.append(f"Final pose, held still until the last frame: {d['quadro_final'].rstrip('.')}.")
     fixo = list(d.get("fixo", []))
-    if n > 1:
+    if d.get("pessoas"):
+        fixo.append("nobody appears or disappears and nobody gains an extra arm or hand")
+    elif n > 1:
         fixo.append("no other people, arms or hands appear")
     if fixo:
         partes.append("Throughout the clip: " + "; ".join(x.rstrip(".") for x in fixo) + ".")
     partes.append(d["camera"].rstrip(".") + ".")
-    partes.append(plano.get("estilo", ""))
+    partes.append(c.get("estilo", plano.get("estilo", "")))  # "estilo" no clipe substitui o do episódio
     return " ".join(p for p in partes if p).strip()
 
 
