@@ -2,12 +2,35 @@
   "_comentario": "Série 'O Credo, frase por frase' (código credo01 em diante). Ids de mídia do Canva (generate-image) e design de trabalho com as imagens em resolução cheia (1536x2720). PNGs aprovados em assets/img/credo01/. Fotos e recortes do Gustavo (pessoa real) ficam fora do git.",
   "design_trabalho": "DAHdiSYiliw",
   "elenco": {
-    "davi": {"canva": "MAHdiXiWqmI", "arquivo": "assets/img/credo01/davi-ref.png", "nota": "Protagonista da série, estudante de medicina. Camisa xadrez verde e azul aberta sobre camiseta creme, mochila azul-marinho, terço de madeira no bolso. Roupa da missa e do teatro."},
-    "davi_jaleco": {"canva": "MAHdi0SZqjk", "arquivo": "assets/img/credo01/davi-jaleco-ref.png", "nota": "Davi na faculdade (pedido do autor, 12/12; versão v2 escolhida entre duas): jaleco branco aberto com as mangas puxadas até o meio do antebraço, crachá azul-claro sem texto, SEM estetoscópio, camisa xadrez e camiseta creme à vista. A v1 (mangas compridas) é MAHdi8u3Sic."},
-    "colega": {"canva": "MAHdiqk4FcA", "arquivo": "assets/img/credo01/colega-ref.png", "nota": "Caricatura do Gustavo (versão v4b, escolhida entre 9). Jaleco, estetoscópio, camisa preta, calça cáqui, mochila preta num ombro. Sem óculos. No prompt: olhos de tamanho normal, que viram meia-lua no sorriso (NÃO arregalados, NÃO olhos redondos grandes): 'olhos grandes e expressivos' apaga a semelhança."},
-    "padre": {"canva": "MAHdiSLWTs8", "arquivo": "assets/img/credo01/padre-ref.png", "nota": "Padre novo da série, diferente dos episódios anteriores. Casula verde (Tempo Comum)."}
+    "davi": {
+      "canva": "MAHdiXiWqmI",
+      "arquivo": "assets/img/credo01/davi-ref.png",
+      "nota": "Protagonista da série, estudante de medicina. Camisa xadrez verde e azul aberta sobre camiseta creme, mochila azul-marinho, terço de madeira no bolso. Roupa da missa e do teatro."
+    },
+    "davi_jaleco": {
+      "canva": "MAHdi0SZqjk",
+      "arquivo": "assets/img/credo01/davi-jaleco-ref.png",
+      "nota": "Davi na faculdade (pedido do autor, 12/12; versão v2 escolhida entre duas): jaleco branco aberto com as mangas puxadas até o meio do antebraço, crachá azul-claro sem texto, SEM estetoscópio, camisa xadrez e camiseta creme à vista. A v1 (mangas compridas) é MAHdi8u3Sic."
+    },
+    "colega": {
+      "canva": "MAHdiqk4FcA",
+      "arquivo": "assets/img/credo01/colega-ref.png",
+      "nota": "Caricatura do Gustavo (versão v4b, escolhida entre 9). Jaleco, estetoscópio, camisa preta, calça cáqui, mochila preta num ombro. Sem óculos. No prompt: olhos de tamanho normal, que viram meia-lua no sorriso (NÃO arregalados, NÃO olhos redondos grandes): 'olhos grandes e expressivos' apaga a semelhança."
+    },
+    "padre": {
+      "canva": "MAHdiSLWTs8",
+      "arquivo": "assets/img/credo01/padre-ref.png",
+      "nota": "Padre novo da série, diferente dos episódios anteriores. Casula verde (Tempo Comum)."
+    }
   },
-  "versoes_descartadas_do_colega": {"v1": "MAHdiYHyl9c", "v2a": "MAHdiXlq2Ms", "v2b": "MAHdiSNHCao", "v3a": "MAHdigW5knw", "v3b": "MAHdiraKkHw", "v4a": "MAHdiljwzUI"},
+  "versoes_descartadas_do_colega": {
+    "v1": "MAHdiYHyl9c",
+    "v2a": "MAHdiXlq2Ms",
+    "v2b": "MAHdiSNHCao",
+    "v3a": "MAHdigW5knw",
+    "v3b": "MAHdiraKkHw",
+    "v4a": "MAHdiljwzUI"
+  },
   "cenas_credo01": {
     "c01-missa": "MAHdiZG0mk8",
     "c03-corredor-terco": "MAHdi5K0CA0",
@@ -26,12 +49,22 @@
     "c13c-priscila-chora": "MAHdi2x8ZOI",
     "c14-anunciacao": "MAHdiphiQYU",
     "c15a-raio": "MAHdio5Ft9I",
-    "c15b-cruz": "MAHdin7ebz4",
+    "c15b-cruz": "MAHdkIQpO0s",
     "c16-coca-cabeca": "MAHdizz40_A",
     "c16b-link": "MAHdi9MJb1c",
     "c17-tv-tempestade": "MAHdi9qPU5M",
     "c19-bordao": "MAHdi5OF6gQ"
   },
-  "cenas_descartadas": {"c03-corredor-terco (Davi sem jaleco)": "MAHdikfiy1I", "c05-davi-travou (Davi sem jaleco)": "MAHdicKd5VU", "c16-coca-cabeca (Davi sem jaleco)": "MAHdind-DzA", "c16b-link (Davi sem jaleco)": "MAHdi1XYUWg", "c17-tv-tempestade (Davi sem jaleco)": "MAHditvuA5A", "c19-bordao (Davi sem jaleco)": "MAHdiibi-fs", "c13b-pai-nosso v1 (um par de mãos a mais)": "MAHdikbZvg0"},
+  "cenas_descartadas": {
+    "c03-corredor-terco (Davi sem jaleco)": "MAHdikfiy1I",
+    "c05-davi-travou (Davi sem jaleco)": "MAHdicKd5VU",
+    "c16-coca-cabeca (Davi sem jaleco)": "MAHdind-DzA",
+    "c16b-link (Davi sem jaleco)": "MAHdi1XYUWg",
+    "c17-tv-tempestade (Davi sem jaleco)": "MAHditvuA5A",
+    "c19-bordao (Davi sem jaleco)": "MAHdiibi-fs",
+    "c13b-pai-nosso v1 (um par de mãos a mais)": "MAHdikbZvg0",
+    "c15b-cruz v1 (serena, sem sangue; o autor pediu mais cruento em 13/12)": "MAHdin7ebz4",
+    "c15b-cruz v2 forte (sangue em excesso e cravo dos pés malfeito; o autor escolheu a moderada em 13/12)": "MAHdkDflfRk"
+  },
   "conferencia": "Todas as cenas conferidas em resolução cheia em 12/12: contagem de pessoas, braços e mãos, e qual mão segura o quê (ver fichas do storyboard)."
 }

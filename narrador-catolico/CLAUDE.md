@@ -394,6 +394,11 @@ O Playwright está em `devDependencies`. Scripts de uso único da sessão na nuv
   xadrez e a camiseta creme à vista. Na missa, no teatro e nas metáforas, a roupa de sempre. Referência no Canva:
   `davi_jaleco` em roteiro/elenco-credo.json. As cenas foram refeitas como edição das anteriores (cena antiga + referência
   nova + colega), o que manteve enquadramento, poses e o colega; repetir assim nos próximos episódios.
+- Cruz (plano 15b, retomada no 18), autor em 13/12: "Jesus na cruz deve ser mais cruento, tá muito tranquilo". Escolheu a
+  versão MODERADA (coroa de espinhos com fios de sangue na testa, cravos nas mãos e nos pés com um fio de sangue cada,
+  marcas de açoite no peito, cabeça caída, sem sorriso) e aceitou que o Jesus da cruz fique mais realista que o resto do
+  episódio. A versão forte (sangue escorrendo pela madeira, céu de tempestade) foi recusada. Nada de Jesus sereno e
+  sorridente na cruz nos próximos episódios.
 - Elenco novo (ids do Canva em `roteiro/elenco-credo.json`; imagens em `assets/img/credo01/`): Davi (protagonista e
   bordão), o colega do laboratório (caricatura do Gustavo, pedida pelo autor; versão v4b) e um padre novo. Priscila e
   Leandro voltam do Ep. 04. Fotos e recortes do Gustavo (pessoa real) ficam fora do git: só no scratchpad e no Canva.
