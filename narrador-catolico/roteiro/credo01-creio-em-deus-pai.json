@@ -275,12 +275,12 @@
       ],
       "textos": [
         {
-          "conteudo": "MORAL DA HISTÓRIA",
-          "entrada": "carimbo",
+          "conteudo": "{MORAL DA HISTÓRIA}",
+          "entrada": "pop",
           "palavra": "Moral da história",
           "ate": "Está respondendo",
-          "posicao": "carimbo",
-          "y": 860
+          "posicao": "titulo",
+          "y": 830
         },
         {
           "conteudo": "QUEM DIZ {“CREIO”}\nNÃO ESTÁ {CHUTANDO}",
