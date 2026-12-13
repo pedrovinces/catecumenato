@@ -114,7 +114,7 @@
   {
    "id": "c06-teatro-davi",
    "duracao": 8,
-   "nota": "Plano 06. Câmera parada: o slide é colado no telão depois (slide_no_clipe.py).",
+   "nota": "Plano 06. Câmera parada: o slide é colado no telão depois (slide_no_clipe.py). Refeito: na 1a versão a plateia acenava e surgia um braço solto no canto direito (0,5 a 3,5 s).",
    "direcao": {
     "personagens": {
      "THE STUDENT": "the young man seen from behind in the CENTER-LEFT foreground walking down the aisle, plaid shirt, jeans, navy backpack, a wooden rosary hanging from his back pocket",
@@ -143,7 +143,7 @@
     "fixo": [
      "the projection screen stays plain white and empty; nobody walks in front of it",
      "THE MAN and THE WOMAN stay in their places on the stage",
-     "the two seated people stay still",
+     "the two seated audience members keep their right and left arms down, without raising a hand or waving",
      "the red T-shirts stay plain"
     ],
     "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip",
@@ -643,7 +643,7 @@
   {
    "id": "c19-bordao",
    "duracao": 8,
-   "nota": "Plano 19, bordão (regra de 07/12): mão no peito até 'E agora', aponta em 'você', parado em 'também'; conferir_congela.py decide o trecho.",
+   "nota": "Plano 19, bordão (regra de 07/12): mão no peito até 'E agora', aponta em 'você', parado em 'também'; conferir_congela.py decide o trecho. Refeito: na 1a versão ele fez sinal de joia (polegar para cima) em vez de apontar.",
    "direcao": {
     "personagens": {
      "THE STUDENT": "the young Black man with short curly twisted hair, open white lab coat with the sleeves pushed up, green and navy plaid shirt over a cream T-shirt, navy backpack, standing in the CENTER of the frame in a campus walkway at sunset"
@@ -658,7 +658,7 @@
      {
       "de": 3.5,
       "ate": 4.8,
-      "acao": "THE STUDENT moves that same right hand off his chest and points his right index finger straight at the camera, thumb up, in one smooth movement."
+      "acao": "THE STUDENT moves that same right hand off his chest and points his right index finger straight at the camera, the other three fingers and the thumb curled into his palm, in one smooth movement; it is a pointing gesture, NOT a thumbs-up."
      },
      {
       "de": 4.8,
@@ -666,7 +666,7 @@
       "acao": "THE STUDENT holds his right index finger pointing at the camera, completely still, smiling."
      }
     ],
-    "quadro_final": "THE STUDENT pointing his right index finger straight at the camera, hand still, smiling warmly",
+    "quadro_final": "THE STUDENT pointing his right index finger straight at the camera, the other right fingers curled into the palm, hand still, smiling warmly",
     "fixo": [
      "his left arm stays hanging at his side",
      "he uses only his right hand"
@@ -674,5 +674,15 @@
     "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
    }
   }
- ]
+ ],
+ "conferencia": {
+  "_quando": "13/12, 19 clipes gerados (US$ 14,28), 6 quadros por clipe conferidos; plano 6 com zoom na plateia.",
+  "c03-corredor-terco": "a partir de 2,4 s a caneta do colega encosta no terço e o levanta até o fim (decisão do autor)",
+  "c06-teatro-davi": "1a versão: plateia acena e braço solto no canto direito de 0,5 a 3,5 s",
+  "c08b-davi-luz": "de 5 a 7,5 s a luz sobe do peito como uma chama até o rosto e solta fumaça; usar de 0 a 5 s",
+  "c11-sarca": "o fogo diminui depois de 6 s (folhas sempre verdes); Moisés cobre o rosto (Ex 3,6)",
+  "c16b-link": "rosto do colega borrado no movimento (1 a 2 s); usar de 2 s em diante",
+  "c17-tv-tempestade": "o colega sai do quadro com a aproximação, como planejado",
+  "c19-bordao": "1a versão: sinal de joia em vez de apontar"
+ }
 }
