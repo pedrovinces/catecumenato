@@ -36,6 +36,15 @@ topo de `scripts/prompt_clipe.py`); o `fal_clipes.py` monta o prompt, confere e 
 - Imagens de cena (Canva): mesma disciplina no texto (quem, onde no quadro, qual mão segura o quê, contagem de
   pessoas, o que não pode aparecer).
 
+## "O que falta?": quadro de status (pedido do autor, 14/12)
+
+Quando o autor perguntar o que falta, entregar um bloco por VÍDEO em construção com: roteiro, storyboard, narração
+(texto e gravação), imagens, clipes, montagem, legenda, capas, o que já está no Drive e as pendências de decisão dele.
+Conferir antes (listar as pastas do Drive pela ponte, `docs/`, `roteiro/`, `out/`, `assets/audio/`), nunca de cabeça.
+Cada parte de um episódio em partes é um vídeo próprio, com narração, legenda, capas, vídeo e brutos na pasta da
+parte (o storyboard comum fica na pasta do episódio). Série do Credo: lançamento depois, com 3 episódios em dias
+seguidos; não agendar o Ep. 01 sozinho.
+
 ## Entrega no Google Drive (pedido do autor)
 
 ### Envio automático, sem o autor pedir (regra do autor, 28/11)
