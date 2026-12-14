@@ -410,3 +410,28 @@ O Playwright está em `devDependencies`. Scripts de uso único da sessão na nuv
 - Drive: pasta da série `Série O Credo, frase por frase` (id `1kguKsGwSGEJBGCYULHjFdv_o24tMMEoS`) na raiz do projeto,
   com uma subpasta por episódio: `Episódio 01 - Creio em Deus Pai Todo-Poderoso` (id `1jJyw8xvQBOef1zZmgNsWJlofyxqyFUZJ`).
   Nos nomes de arquivo, `Credo Ep. 01 - ...` (rótulo em `roteiro/drive-pastas.json`, chave `credo01`).
+
+## Ep. 06 em duas partes: "Sinais da Eucaristia no Antigo Testamento" (códigos ep07 e ep08, a partir de 14/12)
+
+- Texto do autor (14/12), preservado palavra por palavra. Decisões dele no mesmo dia: duas partes; sem personagem fixo
+  (narração direta com cenas bíblicas); apenas o maná e Elias como sinais. Parte 1 = `ep07` ("O esboço a lápis":
+  tipologia); parte 2 = `ep08` ("O pão que veio antes": maná, Ex 16, e o pão de Elias, 1Rs 19). Para o autor e no Drive:
+  "Ep. 06 (Parte 1)" e "Ep. 06 (Parte 2)".
+- Arquivos: `docs/ep07-roteiro.md`, `docs/ep08-roteiro.md`, `scripts/storyboard_ep07.py` (gera
+  `docs/ep07-08-storyboard.html` com as duas partes; os nomes das imagens levam a pasta, ex.: "ep07/e03-cavalete",
+  "ep06/p22-consagracao"), PDFs com `node scripts/storyboard_pdf.cjs`. Imagens em `assets/img/ep07/` e `assets/img/ep08/`;
+  ids do Canva em `roteiro/ep07-imagens-canva.json` (páginas 44 a 68 do design de trabalho DAHdiSYiliw).
+- À espera do autor (notas em amarelo no storyboard): as frases de ligação entre as partes; quem diz o bordão (proposta:
+  o Lucas, que abre a parte 1 entediado com a Bíblia e fecha as duas); os títulos; a redação de Ex 16,4 e Jo 6,51 (a dele
+  não é a da Ave-Maria nem a do lecionário); "maná quer dizer 'que é isto?'" (a origem do nome não está no texto bíblico
+  lido); "pão assado sobre pedras" (Ave-Maria e lecionário: "debaixo da cinza"); os toques de humor.
+- O Catecismo NÃO apresenta o pão de Elias como figura da Eucaristia: a ligação vem da liturgia (19º Domingo do Tempo
+  Comum, ano B: 1Rs 19,4-8 com Jo 6,41-51) e de São João Paulo II, Ecclesia de Eucharistia 61. Maná e Eucaristia:
+  Catecismo 1094. Mar Vermelho e Batismo: 1221. Tipologia: 128 a 130 (a frase de Santo Agostinho está na nota 110 do
+  129, com "oculto" e "patente").
+- Elenco novo: Elias (referência no Canva MAHdtWegTZM; uns 50 anos, cabelo preto grisalho, barba escura, túnica de pelo,
+  cinto de couro) e o anjo (jovem, cabelo castanho curto, túnica branca, asas, sem auréola em anel).
+- Drive: `Episódio 06 - Sinais da Eucaristia` (id `18a20rK0UZccySoy18akdXS4afMGXidsB`), com
+  `Parte 1 - O esboço a lápis` (id `1cd0JAvxW9VB8QyhWtbSJd3YxZHw6qRvL`) e `Parte 2 - O pão que veio antes`
+  (id `1qI3w5FFYbt5jHjajS5csxzd4C3P4AyBd`). O storyboard fica na pasta do episódio; narração e brutos, na de cada parte.
+  Se o autor trocar os títulos, renomear as pastas com `drive_enviar.py renomear`.

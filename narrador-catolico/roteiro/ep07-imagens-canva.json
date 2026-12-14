@@ -1,0 +1,49 @@
+{
+  "_comentario": "Ep. 06 em duas partes (códigos ep07 e ep08), 'Sinais da Eucaristia no Antigo Testamento'. Ids de mídia do Canva (generate-image, 9:16) e páginas 44 a 68 do design de trabalho, de onde saem os PNGs em resolução cheia (1536x2720). Geradas e conferidas em 14/12 (pessoas, braços e mãos contados; nenhuma refeita).",
+  "design_trabalho": "DAHdiSYiliw",
+  "referencias": {
+    "lucas": "MAHcKnmxedc",
+    "jesus": "MAHdipf9RN0",
+    "moises": "MAHdii-mAjY",
+    "elias": "MAHdtWegTZM"
+  },
+  "ep07": {
+    "e01-lucas-tedio": "MAHdtcRJulY",
+    "e03-cavalete": "MAHdta8nac8",
+    "e05-biblia": "MAHdteWxzwI",
+    "e07-sombra": "MAHdtY9d8YM",
+    "e10-mar-vermelho": "MAHdtUmyl5s",
+    "e10b-batismo": "MAHdtesepLg",
+    "e11-sinai": "MAHdtRhQcLU",
+    "e12a-cordeiro": "MAHdtd54TKU",
+    "e12b-profeta": "MAHdtR2Ykmg",
+    "e12c-rei": "MAHdtcZkfzg",
+    "e13-cristo": "MAHdtaeXBkg",
+    "e15-bordao": "MAHdtbDEWpc"
+  },
+  "ep08": {
+    "m02-deserto": "MAHdtb8xH5M",
+    "m03-murmuram": "MAHdtVFQi90",
+    "m04-ceu": "MAHdtbb6W94",
+    "m05-mana": "MAHdtc5xpDU",
+    "m06-que-e-isto": "MAHdtdq9hec",
+    "m07-colhendo": "MAHdtYYCN6M",
+    "m08-cafarnaum": "MAHdtZvK7Ss",
+    "l10-elias-foge": "MAHdteSfkvY",
+    "l11-elias-arvore": "MAHdtWegTZM",
+    "l12-anjo": "MAHdtWmY61Y",
+    "l13-pao": "MAHdtfADWUk",
+    "l14-dorme": "MAHdtRlaJ-I",
+    "l16-horeb": "MAHdteBpUf0"
+  },
+  "reusos": {
+    "credo01/c09-agostinho": "parte 1, plano 8",
+    "ep06/p22-consagracao": "parte 1, planos 11b e 14b; parte 2, planos 01b e 18",
+    "ep06/p24-comunhao": "parte 2, plano 09b"
+  },
+  "observacoes": {
+    "e12c-rei": "o braço esquerdo de Samuel passa por trás da cabeça do Davi e a mão descansa no ombro dele (duas mãos de Samuel, conferido); no clipe, descrever os dois braços e manter o esquerdo parado",
+    "m03-murmuram": "o cajado de Moisés fica apoiado no ombro, sem mão segurando: as duas mãos dele estão erguidas",
+    "l12-anjo e l14-dorme": "no l12 Elias está de lado, no l14 de barriga para cima; o plano 15 da parte 2 reusa o l12"
+  }
+}
