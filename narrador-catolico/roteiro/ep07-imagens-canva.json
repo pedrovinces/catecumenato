@@ -19,7 +19,8 @@
     "e12b-profeta": "MAHdtR2Ykmg",
     "e12c-rei": "MAHdtcZkfzg",
     "e13-cristo": "MAHdtaeXBkg",
-    "e15-bordao": "MAHdtbDEWpc"
+    "e15-bordao": "MAHdtbDEWpc",
+    "e09b-sermao": "MAHduL6y5lQ"
   },
   "ep08": {
     "m02-deserto": "MAHdtb8xH5M",
@@ -34,7 +35,8 @@
     "l12-anjo": "MAHdtWmY61Y",
     "l13-pao": "MAHdtfADWUk",
     "l14-dorme": "MAHdtRlaJ-I",
-    "l16-horeb": "MAHdteBpUf0"
+    "l16-horeb": "MAHdteBpUf0",
+    "t20-templo": "MAHduGTz9SE"
   },
   "reusos": {
     "credo01/c09-agostinho": "parte 1, plano 8",
@@ -45,5 +47,6 @@
     "e12c-rei": "o braço esquerdo de Samuel passa por trás da cabeça do Davi e a mão descansa no ombro dele (duas mãos de Samuel, conferido); no clipe, descrever os dois braços e manter o esquerdo parado",
     "m03-murmuram": "o cajado de Moisés fica apoiado no ombro, sem mão segurando: as duas mãos dele estão erguidas",
     "l12-anjo e l14-dorme": "no l12 Elias está de lado, no l14 de barriga para cima; o plano 15 da parte 2 reusa o l12"
-  }
+  },
+  "_acrescimos_14_12": "Sugestões do colaborador (áudio enviado pelo autor): e09b-sermao (página 69 do design de trabalho; parte 1, plano 09b, Mt 5,17) e t20-templo (página 70; parte 2, plano 18b, Hb 10,11). Conferidas em resolução cheia: Jesus com duas mãos (direita erguida, esquerda sobre o joelho); sacerdote com duas mãos (esquerda na testa, direita na borda do altar). Reusos novos na parte 2: credo01/c15b-cruz (18c), ep06/p22-consagracao (18d), ep06/p12-adoracao (18e)."
 }

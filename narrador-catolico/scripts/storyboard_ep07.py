@@ -177,6 +177,20 @@ P1 = [
   '<div class="meio" style="left:12%;top:46%">ANTIGO</div><div class="meio ouro" style="left:64%;top:46%">NOVO</div><div class="meio" style="left:43%;top:46%">↔</div>',
   "A Bíblia de novo: ANTIGO sobre a página azul, NOVO sobre a página dourada e uma seta de mão dupla entre as duas.",
   "A seta pulsa de um lado para o outro; as duas luzes se misturam sobre a fita.", "Dois toques, um em cada lado.", "grafico", "", ""),
+ ("09b", "ep07/e09b-sermao", None, "Tipologia",
+  "(firme) O próprio Jesus avisou, no Sermão da Montanha: (devagar) “Não julgueis que vim abolir a Lei ou os profetas. Não vim para os abolir, mas sim para levá-los à perfeição.”",
+  "LEVAR À <b>PERFEIÇÃO</b>",
+  '<div class="selo" style="left:8%;top:5%">ACRÉSCIMO · NOTA 12</div><div class="car" style="top:88%">MATEUS 5,17 · CATECISMO 577</div>',
+  "Encosta sobre o mar da Galileia. Jesus sentado numa pedra, a mão direita erguida, a esquerda aberta sobre o joelho; a multidão na relva, de costas. PERFEIÇÃO em dourado.",
+  "Jesus baixa devagar a mão direita; vento na relva. Câmera parada.", "Vento; a multidão se cala.", "clipe", "",
+  "Plano novo (áudio de 14/12). Redação da Bíblia Ave-Maria."),
+ ("09c", "ep07/e03-cavalete", None, "Tipologia",
+  "(sorrindo) Ou seja: Jesus não passou a borracha no esboço. Ele pintou o quadro.",
+  "ELE <b>PINTOU</b> O QUADRO",
+  '<div class="selo" style="left:8%;top:5%">ACRÉSCIMO · NOTA 12</div><div class="balao" style="left:52%;top:16%">BORRACHA ✕</div>',
+  "O cavalete do plano 3 de novo. Uma borracha entra pelo canto, treme sobre o esboço e sai de cena, dispensada, com um X vermelho; o pincel termina de colorir o quadro.",
+  "A borracha entra, hesita e é empurrada para fora pelo pincel; a cor toma a tela inteira.", "Rangido de borracha, um “não” de buzina curta e o pincel deslizando.", "grafico", "",
+  "Humor leve de montagem; a frase é nova (a aprovar)."),
  ("10", "ep07/e10-mar-vermelho", "lapis", "As figuras",
   "(maravilhado) E quantas coisas foram desenhadas assim, antes de acontecerem de verdade. A passagem pelo mar Vermelho",
   "O <b>MAR VERMELHO</b>", '<div class="meio" style="left:8%;top:6%">FIGURA</div>',
@@ -342,7 +356,7 @@ P2 = [
  ("16", "ep08/l16-horeb", None, "2º sinal · O pão de Elias",
   "(impressionado) E o texto diz algo impressionante: com a força daquele único alimento, Elias caminhou quarenta dias e quarenta noites até chegar ao monte de Deus.",
   "<b>40 DIAS</b> E 40 NOITES",
-  '<div class="crono">DIA 40</div><div class="car" style="top:88%">1 REIS 19,8</div>',
+  '<div class="crono">DIA 40</div><div class="selo" style="left:8%;top:5%">1 REFEIÇÃO · 40 DIAS</div><div class="car" style="top:88%">1 REIS 19,8</div>',
   "Elias de costas, pequeno, caminhando firme por uma trilha sinuosa rumo a um monte enorme com o cume dourado pelo sol; o cajado na mão direita, o braço esquerdo solto; a fila de pegadas atrás dele. Contador de dias no canto.",
   "Ele caminha; o contador corre de DIA 1 a DIA 40 e o céu alterna dia e noite.", "Passos firmes; a trilha cresce.", "clipe", "", ""),
  ("17", "ep08/l13-pao", None, "A Eucaristia",
@@ -356,6 +370,34 @@ P2 = [
   "O pão redondo vira a hóstia elevada pelo padre no altar (reuso do Ep. 05), no mesmo lugar do quadro.",
   "Fusão do pão para a hóstia; depois a câmera abre até os fiéis de joelhos.", "Sino de consagração.", "imagem", "",
   "Por que a encíclica e não o Catecismo: nota 8."),
+ ("18b", "ep08/t20-templo", None, "Levado à perfeição",
+  "E tem mais um esboço: os sacrifícios do Templo. Todo dia, o sacerdote repetia os mesmos sacrifícios. (sorrindo) Sem folga, sem feriado.",
+  "TODO DIA, <b>OS MESMOS</b> SACRIFÍCIOS",
+  '<div class="selo" style="left:8%;top:5%">ACRÉSCIMO · NOTA 12</div><div class="meio" style="left:8%;top:11%">FIGURA · OS SACRIFÍCIOS</div><div class="balao" style="left:50%;top:20%">PRÓXIMO…</div><div class="car" style="top:88%">HEBREUS 10,11</div>',
+  "Pátio do Templo. À direita, o sacerdote cansado: a mão esquerda na testa, a direita na borda do altar com o fogo aceso. À esquerda, uma fila que some pelo portão, cada pessoa com um cordeirinho no colo. Nenhum animal ferido.",
+  "Ele enxuga a testa; a fila dá um passo; a fumaça sobe. Câmera parada.", "Balidos, fogo e um suspiro comprido.", "clipe", "",
+  "Plano novo. O humor fica aqui e para antes da cruz."),
+ ("18c", "credo01/c15b-cruz", None, "Levado à perfeição",
+  "(sério, devagar) Jesus levou tudo isso à perfeição: um único sacrifício, na cruz, uma vez para sempre.",
+  "<b>UMA VEZ</b> PARA SEMPRE",
+  '<div class="meio ouro" style="left:8%;top:6%">REALIDADE · A CRUZ</div><div class="car" style="top:88%">HEBREUS 10,10-12 · CATECISMO 614</div>',
+  "A cruz ao pôr do sol (a imagem aprovada do Credo · Ep. 01, versão moderada). Sem balão, sem selo de humor. UMA VEZ PARA SEMPRE entra devagar, em dourado.",
+  "Câmera sobe devagar do pé da cruz até o rosto; as nuvens se movem.", "A trilha para; uma nota grave e longa. Silêncio de um segundo antes da frase seguinte.", "imagem", "",
+  "Catecismo 614: “Este sacrifício de Cristo é único, leva à perfeição e ultrapassa todos os sacrifícios.”"),
+ ("18d", "ep06/p22-consagracao", None, "Levado à perfeição",
+  "(firme) Por isso, na missa, Jesus não morre de novo. Não é um sacrifício novo, nem um complemento: é o mesmo sacrifício da cruz, tornado presente no altar, sem derramamento de sangue.",
+  "O <b>MESMO</b> SACRIFÍCIO",
+  '<div class="meio" style="left:8%;top:6%"><s>DE NOVO</s> · <s>OUTRO</s> · <s>COMPLEMENTO</s></div><div class="meio ouro" style="left:8%;top:12%">O MESMO · TORNADO PRESENTE</div><div class="car" style="top:88%">CATECISMO 1366 · 1367</div>',
+  "A consagração (reuso). DE NOVO, OUTRO e COMPLEMENTO entram e são riscadas no tempo da fala; por último acende O MESMO · TORNADO PRESENTE.",
+  "Fusão da cruz para a hóstia, no mesmo ponto do quadro.", "Sino de consagração; a trilha volta baixa.", "grafico", "",
+  "Catecismo 1367: “de modo incruento”. Nota 12."),
+ ("18e", "ep06/p12-adoracao", None, "Levado à perfeição",
+  "(olhando para quem assiste) E repara: não é um símbolo, nem uma simples lembrança. (devagar) É Ele mesmo: presença real.",
+  "É ELE MESMO: <b>PRESENÇA REAL</b>",
+  '<div class="meio" style="left:30%;top:5%"><s>SÍMBOLO</s></div><div class="meio" style="left:30%;top:10%"><s>SIMPLES LEMBRANÇA</s></div><div class="car" style="top:88%">CATECISMO 1374</div>',
+  "A capela do sacrário do Ep. 05 (reuso): a lâmpada e as velas acesas, dois jovens de joelhos diante do sacrário dourado. SÍMBOLO e SIMPLES LEMBRANÇA entram riscadas; a luz do sacrário cresce em “É Ele mesmo”.",
+  "Câmera aproxima devagar do sacrário; as chamas das velas oscilam.", "Silêncio de capela; uma nota aguda e limpa em “presença real”.", "imagem", "",
+  "Catecismo 1374: “verdadeira, real e substancialmente”, o corpo, o sangue, a alma e a divindade de Jesus Cristo."),
  ("19", "ep07/e15-bordao", None, "Bordão e logo", "(sorrindo) E foi assim que eu aprendi. E agora você também.",
   "E AGORA <b>VOCÊ TAMBÉM</b>", "",
   "O Lucas no quarto (a mesma imagem da parte 1): mão direita no peito, a esquerda sobre a Bíblia. Aponta em “você” com a mesma mão; congela no fim de “também”; cartão da logo com o Amém.",
@@ -371,7 +413,7 @@ def palavras(t):
 RITMO, CAUDA = 444 / 144.0, 5.3  # palavras por segundo do Ep. 04 já acelerado (1,3x); cauda do cartão final
 cores = {"Gancho": "#7A2E22", "O esboço": "#6B5418", "Tipologia": "#3E2A5C", "As figuras": "#1E4E6B",
          "Gancho para a parte 2": "#1E6B5A", "Retomada": "#7A2E22", "1º sinal · O maná": "#6B5418",
-         "2º sinal · O pão de Elias": "#3E2A5C", "A Eucaristia": "#1E6B3A", "Bordão e logo": "#5C3A1A"}
+         "2º sinal · O pão de Elias": "#3E2A5C", "A Eucaristia": "#1E6B3A", "Levado à perfeição": "#8A3A1E", "Bordão e logo": "#5C3A1A"}
 
 
 def mmss(x):
@@ -483,11 +525,21 @@ notas = """
 <li><h4>Parte 2, plano 18: Elias e a Eucaristia</h4>
 <p>O Catecismo <b>não</b> apresenta o pão de Elias como figura da Eucaristia (procurei em todas as páginas; a palavra “maná” aparece nos números 1094 e 1334, e Elias em outros contextos). A ligação é sustentada por duas fontes conferidas: a <b>liturgia</b> do 19º Domingo do Tempo Comum, ano B, que lê 1Rs 19,4-8 junto com Jo 6,41-51, e <b>São João Paulo II</b>, Ecclesia de Eucharistia, n. 61: <q>temos a Eucaristia e, na sua presença, podemos ouvir no fundo do coração, como que dirigidas a nós, as mesmas palavras que ouviu o profeta Elias: «Levanta-te e come, porque ainda tens um caminho longo a percorrer»</q>. Por isso o carimbo cita a encíclica. A sua narração não atribui nada ao Catecismo: nada a mudar.</p></li>
 <li><h4>Toques de humor</h4>
-<p><span class="decide">DECIDIR</span>Quatro, todos de montagem (sem custo): o Lucas com o balão de sono (parte 1, plano 1); o povo com o balão CADÊ A COMIDA? e um ronco de barriga (parte 2, plano 3); Elias roncando com o selo + 5 MINUTINHOS e o anjo de mãos na cintura (plano 14). A narração não muda. Se achar que o tema pede mais sobriedade, saem os balões e ficam as imagens.</p></li>
+<p><span class="decide">DECIDIR</span>Depois do seu pedido (“não esqueça do humor leve”), entraram mais três: a borracha dispensada pelo pincel (parte 1, plano 09c, com frase nova), o selo 1 REFEIÇÃO · 40 DIAS (parte 2, plano 16) e o sacerdote do Templo com a fila de cordeirinhos e o “Sem folga, sem feriado” (plano 18b). Na cruz, na missa e no sacrário (planos 18c, 18d e 18e) não há piada. Os anteriores, todos de montagem (sem custo): o Lucas com o balão de sono (parte 1, plano 1); o povo com o balão CADÊ A COMIDA? e um ronco de barriga (parte 2, plano 3); Elias roncando com o selo + 5 MINUTINHOS e o anjo de mãos na cintura (plano 14). A narração não muda. Se achar que o tema pede mais sobriedade, saem os balões e ficam as imagens.</p></li>
 <li><h4>Parte 1, planos 11b e 12: as referências</h4>
 <p>“Israel já anunciava a Igreja”: o Catecismo 762 diz que, pela sua eleição, <q>Israel deve ser o sinal da reunião futura de todas as nações</q>. Cordeiro: n. 608 (<q>o cordeiro pascal, símbolo da redenção de Israel na primeira Páscoa</q>; a nota remete a Ex 12,3-14). Profeta e rei: n. 436 (eram ungidos os reis, os sacerdotes e, <q>em raros casos</q>, os profetas; Jesus realiza a <q>tríplice função de sacerdote, profeta e rei</q>). Mar Vermelho e Batismo: n. 1221 (<q>É sobretudo a travessia do Mar Vermelho […] que anuncia a libertação operada pelo Baptismo</q>).</p></li>
 <li><h4>Imagens e reusos</h4>
-<p><span class="feito">FEITO</span>25 imagens novas no Canva (12 na parte 1, 13 na parte 2), conferidas uma a uma em resolução cheia: quantas pessoas, quantos braços e mãos, qual mão segura o quê, nenhum texto na imagem. Reusos: Santo Agostinho (Credo · Ep. 01) e a consagração e a comunhão do Ep. 05, que têm o Thiago e a Clara de costas ou de lado. Se preferir uma missa sem personagens de outro episódio, são 2 imagens novas no Canva.</p></li>
+<p><span class="feito">FEITO</span>27 imagens novas no Canva (13 na parte 1, 14 na parte 2; as duas últimas, o Sermão da Montanha e o Templo, vieram com os acréscimos da nota 12), conferidas uma a uma em resolução cheia: quantas pessoas, quantos braços e mãos, qual mão segura o quê, nenhum texto na imagem. Reusos: Santo Agostinho (Credo · Ep. 01) e a consagração e a comunhão do Ep. 05, que têm o Thiago e a Clara de costas ou de lado. Se preferir uma missa sem personagens de outro episódio, são 2 imagens novas no Canva.</p></li>
+<li><h4>Acréscimos de 14/12: as sugestões do áudio</h4>
+<p><span class="decide">DECIDIR</span>Ouvi o áudio e coloquei no episódio os quatro pontos que ele pede. O texto destes planos é meu (o do resto continua o seu, palavra por palavra): leia e troque o que quiser antes de gravar.</p>
+<ul>
+<li><b>“Não vim abolir a Lei, mas levá-la à perfeição”</b> (parte 1, plano 09b). Mt 5,17 na Bíblia Ave-Maria: <q>Não julgueis que vim abolir a Lei ou os profetas. Não vim para os abolir, mas sim para levá-los à perfeição.</q> O Catecismo 577 cita o mesmo versículo. Em seguida, a frase nova do plano 09c: “Jesus não passou a borracha no esboço. Ele pintou o quadro.”</li>
+<li><b>Os sacrifícios do Templo levados à perfeição pelo sacrifício único da cruz</b> (parte 2, planos 18b e 18c). Hb 10,11-12: <q>todo sacerdote se ocupa diariamente com o seu ministério e repete inúmeras vezes os mesmos sacrifícios que, todavia, não conseguem apagar os pecados, Cristo ofereceu pelos pecados um único sacrifício</q>. Hb 10,10: <q>uma vez para sempre</q>. Catecismo 614: <q>Este sacrifício de Cristo é único, leva à perfeição e ultrapassa todos os sacrifícios.</q></li>
+<li><b>Não morre de novo; não é um sacrifício novo nem um complemento; é atualizado de forma incruenta</b> (plano 18d). Catecismo 1366: a Eucaristia <q>representa (torna presente) o sacrifício da cruz</q>. 1367: <q>O sacrifício de Cristo e o sacrifício da Eucaristia são um único sacrifício</q>; o mesmo Cristo que se ofereceu <q>de modo cruento sobre o altar da cruz, agora está contido e é imolado de modo incruento</q>. Na narração, “incruento” virou “sem derramamento de sangue”, para quem nunca ouviu a palavra; se preferir o termo, ele cabe.</li>
+<li><b>Presença real, não simbólica</b> (plano 18e). Catecismo 1374: estão <q>contidos, verdadeira, real e substancialmente, o corpo e o sangue, conjuntamente com a alma e a divindade de nosso Senhor Jesus Cristo</q>.</li>
+</ul>
+<p>Três cuidados de redação. <b>Primeiro:</b> no áudio ele diz que a Eucaristia “não representa” Jesus e “não é uma coisa espiritual”. O Catecismo usa justamente “representa (torna presente)” e chama a Eucaristia de memorial (1330, 1366); por isso escrevi “não é um símbolo, nem uma simples lembrança”, que diz o que ele quis dizer sem contradizer o texto oficial. <b>Segundo:</b> “peso eterno e infinito” ficou “uma vez para sempre” (Hb 10,10; Hb 9,12 fala em <q>redenção eterna</q>); “infinito” não está nos textos que li. <b>Terceiro:</b> você tinha escolhido “apenas maná e Elias”. Os sacrifícios do Templo não entraram como terceiro sinal: são o fecho que amarra os dois à cruz e à missa. Se preferir sem o Templo, sai o plano 18b e o 18c começa em “Jesus levou tudo isso à perfeição”.</p>
+<p>Com os acréscimos, a parte 1 ganhou cerca de 12 segundos e a parte 2, cerca de 28; as duas continuam abaixo dos 3 minutos do Shorts.</p></li>
 """
 
 SLUG = "Sinais da Eucaristia no Antigo Testamento"
@@ -505,10 +557,10 @@ pagina = f"""<meta charset="utf-8">
     <div class="ficha-ep">
       <span class="chip">Parte 1: <b>{mmss(A['dur'])}</b> · {A['planos']} planos · {A['total']} palavras</span>
       <span class="chip">Parte 2: <b>{mmss(B['dur'])}</b> · {B['planos']} planos · {B['total']} palavras</span>
-      <span class="chip"><b>25</b> imagens novas · <b>3</b> reusos</span>
+      <span class="chip"><b>27</b> imagens novas · <b>5</b> reusos</span>
       <span class="chip">Bordão: <b>Lucas</b> (a decidir)</span>
       <span class="chip">Fecho: congela no fim de <b>“também”</b></span>
-      <span class="chip">Notas com decisão: <b>1, 2, 3, 5, 6, 7 e 9</b></span>
+      <span class="chip">Notas com decisão: <b>1, 2, 3, 5, 6, 7, 9 e 12</b></span>
     </div>
   </header>
   <section id="elenco">
@@ -522,14 +574,14 @@ pagina = f"""<meta charset="utf-8">
     <div class="planos">{A['cards']}</div>
   </section>
   <section class="quebra parte-sep" id="parte2">
-    <div class="parte-cab"><h2><small>EP. 06 · PARTE 2</small>O pão que veio antes</h2><p class="lead" style="margin-top:4px">Dois sinais da Eucaristia no Antigo Testamento. O maná: pão do alto, de graça, todos os dias, até Jesus dizer em Cafarnaum “Eu sou o pão vivo descido do céu”. E o pão de Elias: um alimento pequeno que sustenta quarenta dias de caminhada.</p></div>
+    <div class="parte-cab"><h2><small>EP. 06 · PARTE 2</small>O pão que veio antes</h2><p class="lead" style="margin-top:4px">Dois sinais da Eucaristia no Antigo Testamento. O maná: pão do alto, de graça, todos os dias, até Jesus dizer em Cafarnaum “Eu sou o pão vivo descido do céu”. E o pão de Elias: um alimento pequeno que sustenta quarenta dias de caminhada. No fim, o que as figuras anunciavam: o sacrifício único da cruz, tornado presente na missa, e a presença real.</p></div>
     <div class="tempo">{B['tempo']}</div>
     <div class="tempo-legenda"><span>0:00</span><span>{mmss(B['dur'])}</span></div>
     <div class="planos">{B['cards']}</div>
   </section>
   <section class="quebra" id="narracao">
     <div class="olho">Narração completa para gravar</div>
-    <p class="lead">O seu texto com as rubricas, dividido nas duas partes (mudanças na nota 1). Ritmo natural, como nos episódios anteriores; depois eu acelero e sincronizo a legenda. As duas partes cabem numa gravação única ou em duas, como preferir. | = respiro curto · ‖ = respiro longo.</p>
+    <p class="lead">O seu texto com as rubricas, dividido nas duas partes (mudanças na nota 1), mais os acréscimos da nota 12: duas frases no fim do bloco Tipologia da parte 1 e o bloco Levado à perfeição da parte 2. Ritmo natural, como nos episódios anteriores; depois eu acelero e sincronizo a legenda. As duas partes cabem numa gravação única ou em duas, como preferir. | = respiro curto · ‖ = respiro longo.</p>
     <article class="roteiro"><h3>Ep. 06 · Parte 1 · “O esboço a lápis”</h3>{roteiro_html("docs/ep07-roteiro.md")}</article>
     <article class="roteiro" style="margin-top:18px"><h3>Ep. 06 · Parte 2 · “O pão que veio antes”</h3>{roteiro_html("docs/ep08-roteiro.md")}</article>
   </section>
@@ -541,13 +593,13 @@ pagina = f"""<meta charset="utf-8">
   <section class="quebra" id="producao">
     <div class="olho">Produção</div>
     <ol class="passos-prod">
-      <li>O autor aprova o storyboard e responde às notas em amarelo (1, 2, 3, 5, 6, 7 e 9), ou pede ajuste em qualquer plano.</li>
+      <li>O autor aprova o storyboard e responde às notas em amarelo (1, 2, 3, 5, 6, 7, 9 e 12), ou pede ajuste em qualquer plano.</li>
       <li>Gravação da narração com as rubricas; o áudio vem para mim.</li>
       <li>Clipes no fal.ai, apenas depois da autorização do autor: {A['clipes']} na parte 1 e {B['clipes']} na parte 2 ({A['clipes'] + B['clipes']} no total; o do bordão serve às duas). Estimativa: entre US$ {(A['clipes'] + B['clipes']) * 5 * 0.14:.0f} e US$ {(A['clipes'] + B['clipes']) * 10 * 0.14:.0f}, de 5 a 10 s por clipe, a cerca de US$ 0,14/s. Trilha e sonoplastia, também com autorização.</li>
       <li>Montagem no mesmo motor dos episódios anteriores: legenda karaokê, carimbos, sépia, efeito “do lápis à cor”, fecho padrão com o congelamento conferido; prévia de cada parte para o autor aprovar.</li>
     </ol>
   </section>
-  <p class="fontes">Fontes conferidas em 14/12. Catecismo da Igreja Católica (texto oficial em português, vatican.va): n. 128, 129 e 130 (tipologia; o adágio de Santo Agostinho na nota 110 do n. 129), 436 (reis, sacerdotes e profetas ungidos; a tríplice função de Jesus), 608 (o cordeiro pascal), 762 (Israel, sinal da reunião futura de todas as nações), 1094 (as figuras; “o maná do deserto prefigurava a Eucaristia”), 1221 (a travessia do mar Vermelho e o Batismo), 1334 (o maná e o pão da Palavra de Deus). Bíblia (Ave-Maria, bibliaonline.com.br): Ex 16,4.14.15.31; Jo 6,32.49.51.59; 1Rs 19,4-8; 1Cor 10,1-4. Lecionário do 19º Domingo do Tempo Comum, ano B (1Rs 19,4-8; Jo 6,41-51), lido na Liturgia Diária da Canção Nova. São João Paulo II, Ecclesia de Eucharistia (2003), n. 61, e Bento XVI, homilia de Corpus Christi de 22/05/2008 (vatican.va). Não conferido: a origem do nome “maná” e as traduções CNBB e Jerusalém (notas 5, 6 e 7).</p>
+  <p class="fontes">Fontes conferidas em 14/12. Catecismo da Igreja Católica (texto oficial em português, vatican.va): n. 128, 129 e 130 (tipologia; o adágio de Santo Agostinho na nota 110 do n. 129), 436 (reis, sacerdotes e profetas ungidos; a tríplice função de Jesus), 608 (o cordeiro pascal), 762 (Israel, sinal da reunião futura de todas as nações), 1094 (as figuras; “o maná do deserto prefigurava a Eucaristia”), 1221 (a travessia do mar Vermelho e o Batismo), 1334 (o maná e o pão da Palavra de Deus); para os acréscimos da nota 12: 577 (Mt 5,17), 614 (o sacrifício único), 1366 e 1367 (o mesmo sacrifício, tornado presente, de modo incruento) e 1374 (a presença real). Bíblia (Ave-Maria, bibliaonline.com.br): Ex 16,4.14.15.31; Jo 6,32.49.51.59; 1Rs 19,4-8; 1Cor 10,1-4; Mt 5,17; Hb 7,27; Hb 9,12; Hb 10,1.10-12.14. Lecionário do 19º Domingo do Tempo Comum, ano B (1Rs 19,4-8; Jo 6,41-51), lido na Liturgia Diária da Canção Nova. São João Paulo II, Ecclesia de Eucharistia (2003), n. 61, e Bento XVI, homilia de Corpus Christi de 22/05/2008 (vatican.va). Não conferido: a origem do nome “maná” e as traduções CNBB e Jerusalém (notas 5, 6 e 7).</p>
 </div>
 """
 (RAIZ / "docs/ep07-08-storyboard.html").write_text(pagina, encoding="utf-8")

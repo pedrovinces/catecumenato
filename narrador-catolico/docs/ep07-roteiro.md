@@ -19,6 +19,13 @@ e fecha as duas partes com o bordão; no meio, narração direta sobre cenas bí
 Fecho: regra do autor de 07/12. Mão no peito em "E foi assim que eu aprendi. E agora"; aponta em "você" com a mesma
 mão (a direita); congela no FIM de "também".
 
+Acréscimo de 14/12 (sugestão do colaborador, em áudio enviado pelo autor: "Ouve esse áudio e acrescenta as sugestões
+dele. Não esqueça do humor leve."): a frase de Jesus no Sermão da Montanha, Mt 5,17, na redação da Ave-Maria ("Não
+julgueis que vim abolir a Lei ou os profetas. Não vim para os abolir, mas sim para levá-los à perfeição."; o
+Catecismo 577 cita o mesmo versículo), seguida de uma frase nova de humor leve que retoma o esboço ("Jesus não passou
+a borracha no esboço. Ele pintou o quadro."). As outras sugestões dele (o sacrifício único e a presença real)
+entraram no fim da parte 2.
+
 Conferido em 14/12 no texto oficial do Catecismo (vatican.va) e na Bíblia Ave-Maria: Catecismo 128 (tipologia:
 "prefigurações do que o mesmo Deus realizou na plenitude dos tempos"), 129 (o adágio; o corpo do parágrafo diz
 "Segundo um velho adágio" e a nota 110 dá a fonte: Santo Agostinho, Quaestiones in Heptateuchum 2, 73; as palavras do
@@ -47,6 +54,8 @@ A Igreja dá um nome a isso: | tipologia. | Tipo quer dizer figura, | esboço, |
 (devagar) É como uma sombra que chega antes da pessoa: | a sombra não é a pessoa, | mas já revela que ela está vindo. ‖
 (solene) Há uma frase que a tradição cristã repete desde os primeiros séculos: | o Novo Testamento está escondido no Antigo, | e o Antigo se torna claro no Novo. |
 (cúmplice) Ou seja: | um explica o outro. | Nenhum dos dois se entende sozinho.
+(firme) O próprio Jesus avisou, | no Sermão da Montanha: | (devagar) “Não julgueis que vim abolir a Lei ou os profetas. | Não vim para os abolir, | mas sim para levá-los à perfeição.” |
+(sorrindo) Ou seja: | Jesus não passou a borracha no esboço. | Ele pintou o quadro.
 
 [AS FIGURAS]
 (tom: maravilhado, em crescendo)

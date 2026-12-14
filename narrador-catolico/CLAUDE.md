@@ -421,6 +421,16 @@ O Playwright está em `devDependencies`. Scripts de uso único da sessão na nuv
   `docs/ep07-08-storyboard.html` com as duas partes; os nomes das imagens levam a pasta, ex.: "ep07/e03-cavalete",
   "ep06/p22-consagracao"), PDFs com `node scripts/storyboard_pdf.cjs`. Imagens em `assets/img/ep07/` e `assets/img/ep08/`;
   ids do Canva em `roteiro/ep07-imagens-canva.json` (páginas 44 a 68 do design de trabalho DAHdiSYiliw).
+- Acréscimos de 14/12 (áudio de um colaborador, enviado pelo autor: "acrescenta as sugestões dele. Não esqueça do
+  humor leve"), com texto meu, a aprovar (nota 12 do storyboard): parte 1, planos 09b (Sermão da Montanha, Mt 5,17
+  na Ave-Maria: "Não vim para os abolir, mas sim para levá-los à perfeição"; Catecismo 577) e 09c ("Jesus não passou
+  a borracha no esboço. Ele pintou o quadro."); parte 2, bloco "Levado à perfeição" antes do bordão: 18b (sacrifícios
+  do Templo, Hb 10,11, com humor), 18c (a cruz, "uma vez para sempre", Hb 10,10-12 e Catecismo 614), 18d (a missa: o
+  mesmo sacrifício, tornado presente, sem derramamento de sangue; Catecismo 1366 e 1367) e 18e (presença real, 1374).
+  Sem piada na cruz, na missa e no sacrário. Não escrever "a Eucaristia não representa" nem "não é espiritual": o
+  Catecismo diz "representa (torna presente)" e chama a Eucaristia de memorial; ficou "não é um símbolo, nem uma
+  simples lembrança". Imagens novas: ep07/e09b-sermao e ep08/t20-templo (páginas 69 e 70 do design de trabalho).
+  Estimativa atual: parte 1 com 1:48, parte 2 com 2:34.
 - À espera do autor (notas em amarelo no storyboard): as frases de ligação entre as partes; quem diz o bordão (proposta:
   o Lucas, que abre a parte 1 entediado com a Bíblia e fecha as duas); os títulos; a redação de Ex 16,4 e Jo 6,51 (a dele
   não é a da Ave-Maria nem a do lecionário); "maná quer dizer 'que é isto?'" (a origem do nome não está no texto bíblico

@@ -40,6 +40,26 @@ Conferido em 14/12 (Bíblia Ave-Maria, lecionário e vatican.va):
   Elias: «Levanta-te e come, porque ainda tens um caminho longo a percorrer»". Por isso o carimbo do plano 18 cita a
   encíclica, e não o Catecismo.
 
+Acréscimo de 14/12 (sugestão do colaborador, em áudio enviado pelo autor): bloco novo "Levado à perfeição", antes do
+bordão, com texto meu a aprovar pelo autor. O que o colaborador pediu: os sacrifícios dos judeus no Templo levados à
+perfeição pelo sacrifício único de Jesus na cruz; a Eucaristia atualiza esse sacrifício de forma incruenta; Jesus não
+morre de novo, não é um novo sacrifício nem um complemento; não é coisa simbólica, é presença real. Conferido:
+- Hb 10,11-12 (Ave-Maria): "todo sacerdote se ocupa diariamente com o seu ministério e repete inúmeras vezes os mesmos
+  sacrifícios que, todavia, não conseguem apagar os pecados, Cristo ofereceu pelos pecados um único sacrifício". Hb
+  10,10: "santificados uma vez para sempre, pela oblação do corpo de Jesus Cristo". Hb 7,27: "isso o fez de uma só vez
+  para sempre, oferecendo-se a si mesmo". Hb 9,12: "uma redenção eterna". Hb 10,1: "A Lei, por ser apenas a sombra dos
+  bens futuros" (a mesma imagem da sombra usada na parte 1).
+- Catecismo 614: "Este sacrifício de Cristo é único, leva à perfeição e ultrapassa todos os sacrifícios."
+- Catecismo 1366: a Eucaristia é um sacrifício "porque representa (torna presente) o sacrifício da cruz, porque é dele
+  o memorial e porque aplica o seu fruto". 1367: "O sacrifício de Cristo e o sacrifício da Eucaristia são um único
+  sacrifício"; "aquele mesmo Cristo, que a Si mesmo Se ofereceu outrora de modo cruento sobre o altar da cruz, agora
+  está contido e é imolado de modo incruento". Na narração, "incruento" virou "sem derramamento de sangue".
+- Catecismo 1374: na Eucaristia estão "contidos, verdadeira, real e substancialmente, o corpo e o sangue,
+  conjuntamente com a alma e a divindade de nosso Senhor Jesus Cristo".
+- Cuidado de redação: o colaborador disse "não é uma coisa espiritual"; o Catecismo não usa essa oposição, e a
+  Eucaristia É memorial (1330, 1366). Por isso a frase ficou "não é um símbolo, nem uma simples lembrança".
+- "Peso eterno e infinito": ficou "uma vez para sempre" (Hb 10,10); "infinito" não está nos textos lidos.
+
 | = respiro curto · ‖ = respiro longo · (entre parênteses) = rubrica, não se lê.
 
 ```
@@ -74,6 +94,13 @@ O anjo voltou, | tocou nele outra vez e disse: | (firme) “Levanta-te e come, |
 (tom: olhando para quem assiste)
 Perceba o detalhe. | Não era só um pão: | era um pão que sustentava o impossível. | Um pão que dava para quarenta dias de caminhada. |
 (devagar, caloroso) É exatamente isso que a Eucaristia faz com a gente: | um alimento pequeno, | simples, | que sustenta uma vida inteira de caminhada. ‖
+
+[LEVADO À PERFEIÇÃO]
+(tom: contando, com um sorriso)
+E tem mais um esboço: | os sacrifícios do Templo. | Todo dia, | o sacerdote repetia os mesmos sacrifícios. | (sorrindo) Sem folga, | sem feriado. |
+(sério, devagar) Jesus levou tudo isso à perfeição: | um único sacrifício, | na cruz, | uma vez para sempre. ‖
+(firme) Por isso, na missa, | Jesus não morre de novo. | Não é um sacrifício novo, | nem um complemento: | é o mesmo sacrifício da cruz, | tornado presente no altar, | sem derramamento de sangue. ‖
+(olhando para quem assiste) E repara: | não é um símbolo, | nem uma simples lembrança. | (devagar) É Ele mesmo: | presença real. ‖
 
 [BORDÃO]
 (tom: sorrindo, mão no peito)
