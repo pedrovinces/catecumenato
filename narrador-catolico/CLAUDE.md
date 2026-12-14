@@ -38,12 +38,14 @@ topo de `scripts/prompt_clipe.py`); o `fal_clipes.py` monta o prompt, confere e 
 
 ## "O que falta?": quadro de status (pedido do autor, 14/12)
 
-Quando o autor perguntar o que falta, entregar um bloco por VÍDEO em construção com: roteiro, storyboard, narração
-(texto e gravação), imagens, clipes, montagem, legenda, capas, o que já está no Drive e as pendências de decisão dele.
-Conferir antes (listar as pastas do Drive pela ponte, `docs/`, `roteiro/`, `out/`, `assets/audio/`), nunca de cabeça.
+Quando o autor perguntar o que falta, responder POR EPISÓDIO, em texto corrido curto: "Episódio tal: já está pronto
+isso e isso; falta isso e isso". Nunca em tabela por elemento (narração, gravação, clipes...): ele recusou esse
+formato em 14/12. Episódio publicado ou sem pendência leva uma linha. Conferir antes (listar as pastas do Drive pela
+ponte, `docs/`, `roteiro/`, `out/`, `assets/audio/`), nunca de cabeça.
 Cada parte de um episódio em partes é um vídeo próprio, com narração, legenda, capas, vídeo e brutos na pasta da
 parte (o storyboard comum fica na pasta do episódio). Série do Credo: lançamento depois, com 3 episódios em dias
-seguidos; não agendar o Ep. 01 sozinho.
+seguidos; não agendar o Ep. 01 sozinho. Situação em 14/12: Ep. 04 (Natal) pronto, sobe no domingo da semana que vem
+(dia e hora a confirmar); Ep. 05 publicado; Ep. 06 (duas partes) e Credo em discussão.
 
 ## Entrega no Google Drive (pedido do autor)
 
@@ -270,8 +272,8 @@ Vale para todo episódio novo; nos já feitos, aplicado nos ep. 2 e 3 (partes 1 
   congelamento; o raspão fica encostado no Amém do cartão (0,1 s antes) e o autor aprovou assim.
 - Antes (29/11 a 07/12), o congelamento entrava em "E agora", com a imagem já parada em "você". Assim ficam os
   ep. 2 e 3 parte 1 (já publicados) e o ep. 3 parte 2 (publica em 08/12): não mexer (autor, 07/12: "A partir dos
-  próximos segue essa normativa"). O Ep. 5 (código ep06), montado em outra sessão, ainda está com o congela em
-  "E agora" (deslocamento 13): trocar para a regra nova antes de fechar.
+  próximos segue essa normativa"). O Ep. 5 (código ep06) foi publicado com o congela em
+  "E agora" (autor, 14/12: "já foi publicado", sem pendências): não mexer.
 - E nunca no meio do gesto (autor, 29/11: "está congelando antes dele apontar"; a mão do Lucas congelou borrada). O
   gesto do bordão tem de estar assentado no quadro congelado. Conferir SEMPRE com
   `python3 -I scripts/conferir_congela.py <cod>` depois da linha do tempo: ele lê o gatilho do roteiro, mede o

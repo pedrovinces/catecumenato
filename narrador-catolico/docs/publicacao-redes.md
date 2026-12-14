@@ -41,8 +41,9 @@ pelo navegador em que ele entra com a própria conta (caminho escolhido: "1").
 - Dias e horários: A DEFINIR.
 - Ordem dos vídeos: Ep. 02, Ep. 03 parte 1, Ep. 03 parte 2 (autor, 07/12: os dois primeiros já publicados; a parte 2
   vai em 08/12).
-- Ep. 04 (Natal): NÃO PUBLICAR (autor, 02/12: "o ep 4 ainda não deve subir"). Fica fora da agenda até o autor liberar
-  por escrito no chat.
+- Ep. 04 (Natal): LIBERADO pelo autor em 14/12 ("ele vai subir semana que vem, no domingo"). Dia exato a confirmar
+  com ele (domingo 20/12 ou domingo 27/12) e a hora. Antes (02/12) estava bloqueado.
+- Ep. 05 (Os 7 erros na missa): já publicado (informado pelo autor em 14/12); sem pendências.
 - YouTube, público "feito para crianças": NÃO (autor, 06/12).
 - Rótulo de conteúdo feito com IA (imagens e animação por IA; narração recriada pelo Chatterbox com a voz do próprio
   autor, dizendo o texto que ele gravou): NENHUM, em nenhuma rede (autor, 06/12). Antes: A DEFINIR (sugestão: marcar no Instagram e no TikTok; no YouTube a
@@ -57,7 +58,8 @@ pelo navegador em que ele entra com a própria conta (caminho escolhido: "1").
 | 1 | Ep. 02 · O papa nunca erra? | 2:09 | publicado (informado pelo autor em 07/12) | a conferir | a conferir | a conferir |
 | 2 | Ep. 03 (Parte 1) · A culpa é da serpente? | 1:48 | publicado (informado pelo autor em 07/12) | a conferir | a conferir | a conferir |
 | 3 | Ep. 03 (Parte 2) · Como se confessar (sem dar branco) | 1:57 | 08/12 (autor, 07/12); hora a confirmar | a conferir | a conferir | a conferir |
-| 4 | Ep. 04 · Natal · O motivo de tudo isso | 2:15 | NÃO PUBLICAR | bloqueado | bloqueado | bloqueado |
+| 4 | Ep. 05 · Os 7 erros na missa | | publicado (informado pelo autor em 14/12) | a conferir | a conferir | a conferir |
+| 5 | Ep. 04 · Natal · O motivo de tudo isso | 2:15 | domingo da semana que vem (autor, 14/12): 20/12 ou 27/12, a confirmar; hora a confirmar | a agendar | a agendar | a agendar |
 
 Shorts no YouTube: até 3 minutos. O Ep. 04 com a narração real ficou com 2:15.
 "a conferir": o autor disse em 07/12 que publicou, sem dizer as redes nem os links; preencher quando a sessão do Mac
@@ -91,7 +93,8 @@ ou o autor confirmar.
 
 ### Ep. 04 · Natal · O motivo de tudo isso
 
-- NÃO PUBLICAR até o autor liberar no chat (02/12). Não agendar, nem como rascunho, em nenhuma rede.
+- Liberado pelo autor em 14/12 para o domingo da semana que vem; agendar depois de confirmar com ele o dia (20/12
+  ou 27/12) e a hora.
 - Vídeo final aprovado pelo autor em 07/12 (narração real, fecho novo: aponta em "você", congela no fim de
   "também"): https://drive.google.com/file/d/1j0jKsTHX0-YqR1aAbK5_uE8pt4xIrixW/view. Capa e legenda na pasta
   "Episódio 04 - Natal" do Drive (id 1kj8sp6kT_-o0glhNFa8yZlvl80lyYyYQ).
