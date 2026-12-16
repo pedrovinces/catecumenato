@@ -1,0 +1,2267 @@
+{
+ "fonte": "narracao-alinhada+pausas a 1.3x",
+ "metodo": "DTW de MFCC contra a faixa-guia + encaixe nas bordas de silêncio",
+ "gerado": "2026-12-16T19:07:12",
+ "duracao": 93.8508,
+ "cenas": [
+  {
+   "id": "gancho",
+   "inicio": 0.1923,
+   "fim": 6.7846
+  },
+  {
+   "id": "esboco",
+   "inicio": 7.1769,
+   "fim": 19.8692
+  },
+  {
+   "id": "tipologia",
+   "inicio": 20.2154,
+   "fim": 60.5154
+  },
+  {
+   "id": "figuras",
+   "inicio": 61.0077,
+   "fim": 78.0923
+  },
+  {
+   "id": "parte2",
+   "inicio": 78.6154,
+   "fim": 90.5231
+  },
+  {
+   "id": "fecho",
+   "inicio": 90.9231,
+   "fim": 93.3908
+  }
+ ],
+ "palavras": [
+  {
+   "cena": "gancho",
+   "i": 0,
+   "texto": "Quando",
+   "inicio": 0.1923,
+   "fim": 0.4146
+  },
+  {
+   "cena": "gancho",
+   "i": 1,
+   "texto": "abrimos",
+   "inicio": 0.4146,
+   "fim": 0.7731
+  },
+  {
+   "cena": "gancho",
+   "i": 2,
+   "texto": "a",
+   "inicio": 0.7731,
+   "fim": 0.8115
+  },
+  {
+   "cena": "gancho",
+   "i": 3,
+   "texto": "Bíblia,",
+   "inicio": 0.8046,
+   "fim": 1.1331
+  },
+  {
+   "cena": "gancho",
+   "i": 4,
+   "texto": "muita",
+   "inicio": 1.3808,
+   "fim": 1.5846
+  },
+  {
+   "cena": "gancho",
+   "i": 5,
+   "texto": "gente",
+   "inicio": 1.5846,
+   "fim": 1.7631
+  },
+  {
+   "cena": "gancho",
+   "i": 6,
+   "texto": "pensa",
+   "inicio": 1.7631,
+   "fim": 1.9492
+  },
+  {
+   "cena": "gancho",
+   "i": 7,
+   "texto": "que",
+   "inicio": 1.9492,
+   "fim": 2.0423
+  },
+  {
+   "cena": "gancho",
+   "i": 8,
+   "texto": "o",
+   "inicio": 2.0423,
+   "fim": 2.0808
+  },
+  {
+   "cena": "gancho",
+   "i": 9,
+   "texto": "Antigo",
+   "inicio": 2.0662,
+   "fim": 2.2823
+  },
+  {
+   "cena": "gancho",
+   "i": 10,
+   "texto": "Testamento",
+   "inicio": 2.2823,
+   "fim": 2.7238
+  },
+  {
+   "cena": "gancho",
+   "i": 11,
+   "texto": "é",
+   "inicio": 2.7238,
+   "fim": 2.7815
+  },
+  {
+   "cena": "gancho",
+   "i": 12,
+   "texto": "só",
+   "inicio": 2.7815,
+   "fim": 3.0038
+  },
+  {
+   "cena": "gancho",
+   "i": 13,
+   "texto": "um",
+   "inicio": 3.0038,
+   "fim": 3.0423
+  },
+  {
+   "cena": "gancho",
+   "i": 14,
+   "texto": "livro",
+   "inicio": 3.0292,
+   "fim": 3.2854
+  },
+  {
+   "cena": "gancho",
+   "i": 15,
+   "texto": "de",
+   "inicio": 3.2854,
+   "fim": 3.3915
+  },
+  {
+   "cena": "gancho",
+   "i": 16,
+   "texto": "histórias",
+   "inicio": 3.3915,
+   "fim": 3.8615
+  },
+  {
+   "cena": "gancho",
+   "i": 17,
+   "texto": "antigas,",
+   "inicio": 3.8615,
+   "fim": 4.2392
+  },
+  {
+   "cena": "gancho",
+   "i": 18,
+   "texto": "que",
+   "inicio": 4.2946,
+   "fim": 4.3877
+  },
+  {
+   "cena": "gancho",
+   "i": 19,
+   "texto": "não",
+   "inicio": 4.3877,
+   "fim": 4.4877
+  },
+  {
+   "cena": "gancho",
+   "i": 20,
+   "texto": "têm",
+   "inicio": 4.4877,
+   "fim": 4.5677
+  },
+  {
+   "cena": "gancho",
+   "i": 21,
+   "texto": "nada",
+   "inicio": 4.5677,
+   "fim": 4.7862
+  },
+  {
+   "cena": "gancho",
+   "i": 22,
+   "texto": "a",
+   "inicio": 4.7862,
+   "fim": 4.8246
+  },
+  {
+   "cena": "gancho",
+   "i": 23,
+   "texto": "ver",
+   "inicio": 4.8177,
+   "fim": 5.0315
+  },
+  {
+   "cena": "gancho",
+   "i": 24,
+   "texto": "com",
+   "inicio": 5.0315,
+   "fim": 5.1262
+  },
+  {
+   "cena": "gancho",
+   "i": 25,
+   "texto": "a",
+   "inicio": 5.1262,
+   "fim": 5.1646
+  },
+  {
+   "cena": "gancho",
+   "i": 26,
+   "texto": "nossa",
+   "inicio": 5.1554,
+   "fim": 5.3931
+  },
+  {
+   "cena": "gancho",
+   "i": 27,
+   "texto": "vida.",
+   "inicio": 5.3931,
+   "fim": 5.6846
+  },
+  {
+   "cena": "gancho",
+   "i": 28,
+   "texto": "Mas",
+   "inicio": 6.0,
+   "fim": 6.1785
+  },
+  {
+   "cena": "gancho",
+   "i": 29,
+   "texto": "não",
+   "inicio": 6.1785,
+   "fim": 6.3469
+  },
+  {
+   "cena": "gancho",
+   "i": 30,
+   "texto": "é",
+   "inicio": 6.3469,
+   "fim": 6.3892
+  },
+  {
+   "cena": "gancho",
+   "i": 31,
+   "texto": "assim.",
+   "inicio": 6.3892,
+   "fim": 6.7846
+  },
+  {
+   "cena": "esboco",
+   "i": 0,
+   "texto": "O",
+   "inicio": 7.1769,
+   "fim": 7.2154
+  },
+  {
+   "cena": "esboco",
+   "i": 1,
+   "texto": "Antigo",
+   "inicio": 7.2092,
+   "fim": 7.3715
+  },
+  {
+   "cena": "esboco",
+   "i": 2,
+   "texto": "Testamento",
+   "inicio": 7.3715,
+   "fim": 7.8438
+  },
+  {
+   "cena": "esboco",
+   "i": 3,
+   "texto": "é",
+   "inicio": 7.8438,
+   "fim": 7.9277
+  },
+  {
+   "cena": "esboco",
+   "i": 4,
+   "texto": "como",
+   "inicio": 7.9277,
+   "fim": 8.1423
+  },
+  {
+   "cena": "esboco",
+   "i": 5,
+   "texto": "o",
+   "inicio": 8.1423,
+   "fim": 8.1938
+  },
+  {
+   "cena": "esboco",
+   "i": 6,
+   "texto": "esboço",
+   "inicio": 8.1938,
+   "fim": 8.6354
+  },
+  {
+   "cena": "esboco",
+   "i": 7,
+   "texto": "a",
+   "inicio": 8.6354,
+   "fim": 8.7608
+  },
+  {
+   "cena": "esboco",
+   "i": 8,
+   "texto": "lápis",
+   "inicio": 8.7608,
+   "fim": 9.0892
+  },
+  {
+   "cena": "esboco",
+   "i": 9,
+   "texto": "de",
+   "inicio": 9.0892,
+   "fim": 9.1423
+  },
+  {
+   "cena": "esboco",
+   "i": 10,
+   "texto": "um",
+   "inicio": 9.1423,
+   "fim": 9.1954
+  },
+  {
+   "cena": "esboco",
+   "i": 11,
+   "texto": "quadro:",
+   "inicio": 9.1954,
+   "fim": 9.6
+  },
+  {
+   "cena": "esboco",
+   "i": 12,
+   "texto": "alguém",
+   "inicio": 9.8692,
+   "fim": 10.0908
+  },
+  {
+   "cena": "esboco",
+   "i": 13,
+   "texto": "desenha",
+   "inicio": 10.0908,
+   "fim": 10.4392
+  },
+  {
+   "cena": "esboco",
+   "i": 14,
+   "texto": "primeiro",
+   "inicio": 10.4392,
+   "fim": 10.6585
+  },
+  {
+   "cena": "esboco",
+   "i": 15,
+   "texto": "as",
+   "inicio": 10.6585,
+   "fim": 10.8169
+  },
+  {
+   "cena": "esboco",
+   "i": 16,
+   "texto": "linhas,",
+   "inicio": 10.8169,
+   "fim": 11.2569
+  },
+  {
+   "cena": "esboco",
+   "i": 17,
+   "texto": "e",
+   "inicio": 11.2915,
+   "fim": 11.3585
+  },
+  {
+   "cena": "esboco",
+   "i": 18,
+   "texto": "depois",
+   "inicio": 11.3585,
+   "fim": 11.6585
+  },
+  {
+   "cena": "esboco",
+   "i": 19,
+   "texto": "as",
+   "inicio": 11.6585,
+   "fim": 11.7892
+  },
+  {
+   "cena": "esboco",
+   "i": 20,
+   "texto": "cores",
+   "inicio": 11.7892,
+   "fim": 12.0462
+  },
+  {
+   "cena": "esboco",
+   "i": 21,
+   "texto": "vêm",
+   "inicio": 12.0462,
+   "fim": 12.2154
+  },
+  {
+   "cena": "esboco",
+   "i": 22,
+   "texto": "completar",
+   "inicio": 12.2154,
+   "fim": 12.7969
+  },
+  {
+   "cena": "esboco",
+   "i": 23,
+   "texto": "tudo.",
+   "inicio": 12.7969,
+   "fim": 13.1231
+  },
+  {
+   "cena": "esboco",
+   "i": 24,
+   "texto": "Deus",
+   "inicio": 13.5692,
+   "fim": 13.7323
+  },
+  {
+   "cena": "esboco",
+   "i": 25,
+   "texto": "fez",
+   "inicio": 13.7323,
+   "fim": 13.9454
+  },
+  {
+   "cena": "esboco",
+   "i": 26,
+   "texto": "exatamente",
+   "inicio": 13.9454,
+   "fim": 14.5808
+  },
+  {
+   "cena": "esboco",
+   "i": 27,
+   "texto": "isso.",
+   "inicio": 14.5808,
+   "fim": 14.8
+  },
+  {
+   "cena": "esboco",
+   "i": 28,
+   "texto": "Antes",
+   "inicio": 15.0923,
+   "fim": 15.25
+  },
+  {
+   "cena": "esboco",
+   "i": 29,
+   "texto": "de",
+   "inicio": 15.25,
+   "fim": 15.3338
+  },
+  {
+   "cena": "esboco",
+   "i": 30,
+   "texto": "enviar",
+   "inicio": 15.3338,
+   "fim": 15.6669
+  },
+  {
+   "cena": "esboco",
+   "i": 31,
+   "texto": "o",
+   "inicio": 15.6669,
+   "fim": 15.7054
+  },
+  {
+   "cena": "esboco",
+   "i": 32,
+   "texto": "presente,",
+   "inicio": 15.6938,
+   "fim": 16.2462
+  },
+  {
+   "cena": "esboco",
+   "i": 33,
+   "texto": "Ele",
+   "inicio": 16.4692,
+   "fim": 16.6123
+  },
+  {
+   "cena": "esboco",
+   "i": 34,
+   "texto": "mandou",
+   "inicio": 16.6123,
+   "fim": 16.8554
+  },
+  {
+   "cena": "esboco",
+   "i": 35,
+   "texto": "o",
+   "inicio": 16.8554,
+   "fim": 16.9369
+  },
+  {
+   "cena": "esboco",
+   "i": 36,
+   "texto": "aviso.",
+   "inicio": 16.9369,
+   "fim": 17.3846
+  },
+  {
+   "cena": "esboco",
+   "i": 37,
+   "texto": "Antes",
+   "inicio": 17.6923,
+   "fim": 17.9154
+  },
+  {
+   "cena": "esboco",
+   "i": 38,
+   "texto": "de",
+   "inicio": 17.9154,
+   "fim": 18.0085
+  },
+  {
+   "cena": "esboco",
+   "i": 39,
+   "texto": "dar",
+   "inicio": 18.0085,
+   "fim": 18.1977
+  },
+  {
+   "cena": "esboco",
+   "i": 40,
+   "texto": "a",
+   "inicio": 18.1977,
+   "fim": 18.2815
+  },
+  {
+   "cena": "esboco",
+   "i": 41,
+   "texto": "realidade,",
+   "inicio": 18.2815,
+   "fim": 18.8846
+  },
+  {
+   "cena": "esboco",
+   "i": 42,
+   "texto": "Ele",
+   "inicio": 18.9285,
+   "fim": 19.0608
+  },
+  {
+   "cena": "esboco",
+   "i": 43,
+   "texto": "desenhou",
+   "inicio": 19.0608,
+   "fim": 19.4038
+  },
+  {
+   "cena": "esboco",
+   "i": 44,
+   "texto": "a",
+   "inicio": 19.4038,
+   "fim": 19.4423
+  },
+  {
+   "cena": "esboco",
+   "i": 45,
+   "texto": "figura.",
+   "inicio": 19.4338,
+   "fim": 19.8692
+  },
+  {
+   "cena": "tipologia",
+   "i": 0,
+   "texto": "A",
+   "inicio": 20.2154,
+   "fim": 20.2538
+  },
+  {
+   "cena": "tipologia",
+   "i": 1,
+   "texto": "Igreja",
+   "inicio": 20.2385,
+   "fim": 20.51
+  },
+  {
+   "cena": "tipologia",
+   "i": 2,
+   "texto": "dá",
+   "inicio": 20.51,
+   "fim": 20.6469
+  },
+  {
+   "cena": "tipologia",
+   "i": 3,
+   "texto": "um",
+   "inicio": 20.6469,
+   "fim": 20.7346
+  },
+  {
+   "cena": "tipologia",
+   "i": 4,
+   "texto": "nome",
+   "inicio": 20.7346,
+   "fim": 20.9015
+  },
+  {
+   "cena": "tipologia",
+   "i": 5,
+   "texto": "a",
+   "inicio": 20.9015,
+   "fim": 20.9808
+  },
+  {
+   "cena": "tipologia",
+   "i": 6,
+   "texto": "isso:",
+   "inicio": 20.9808,
+   "fim": 21.2846
+  },
+  {
+   "cena": "tipologia",
+   "i": 7,
+   "texto": "tipologia.",
+   "inicio": 21.4077,
+   "fim": 22.1615
+  },
+  {
+   "cena": "tipologia",
+   "i": 8,
+   "texto": "Tipo",
+   "inicio": 22.4538,
+   "fim": 22.7162
+  },
+  {
+   "cena": "tipologia",
+   "i": 9,
+   "texto": "quer",
+   "inicio": 22.7162,
+   "fim": 22.8877
+  },
+  {
+   "cena": "tipologia",
+   "i": 10,
+   "texto": "dizer",
+   "inicio": 22.8877,
+   "fim": 23.0715
+  },
+  {
+   "cena": "tipologia",
+   "i": 11,
+   "texto": "figura,",
+   "inicio": 23.0715,
+   "fim": 23.5023
+  },
+  {
+   "cena": "tipologia",
+   "i": 12,
+   "texto": "esboço,",
+   "inicio": 23.6315,
+   "fim": 24.1708
+  },
+  {
+   "cena": "tipologia",
+   "i": 13,
+   "texto": "sinal.",
+   "inicio": 24.2731,
+   "fim": 24.7462
+  },
+  {
+   "cena": "tipologia",
+   "i": 14,
+   "texto": "É",
+   "inicio": 24.9923,
+   "fim": 25.0308
+  },
+  {
+   "cena": "tipologia",
+   "i": 15,
+   "texto": "quando",
+   "inicio": 25.0185,
+   "fim": 25.1585
+  },
+  {
+   "cena": "tipologia",
+   "i": 16,
+   "texto": "uma",
+   "inicio": 25.1585,
+   "fim": 25.3008
+  },
+  {
+   "cena": "tipologia",
+   "i": 17,
+   "texto": "pessoa,",
+   "inicio": 25.3008,
+   "fim": 25.4346
+  },
+  {
+   "cena": "tipologia",
+   "i": 18,
+   "texto": "um",
+   "inicio": 25.7369,
+   "fim": 25.8062
+  },
+  {
+   "cena": "tipologia",
+   "i": 19,
+   "texto": "objeto",
+   "inicio": 25.8062,
+   "fim": 26.3415
+  },
+  {
+   "cena": "tipologia",
+   "i": 20,
+   "texto": "ou",
+   "inicio": 26.4338,
+   "fim": 26.5138
+  },
+  {
+   "cena": "tipologia",
+   "i": 21,
+   "texto": "um",
+   "inicio": 26.5138,
+   "fim": 26.5715
+  },
+  {
+   "cena": "tipologia",
+   "i": 22,
+   "texto": "acontecimento",
+   "inicio": 26.5715,
+   "fim": 27.2777
+  },
+  {
+   "cena": "tipologia",
+   "i": 23,
+   "texto": "do",
+   "inicio": 27.2777,
+   "fim": 27.3323
+  },
+  {
+   "cena": "tipologia",
+   "i": 24,
+   "texto": "Antigo",
+   "inicio": 27.3323,
+   "fim": 27.5508
+  },
+  {
+   "cena": "tipologia",
+   "i": 25,
+   "texto": "Testamento",
+   "inicio": 27.5508,
+   "fim": 28.1769
+  },
+  {
+   "cena": "tipologia",
+   "i": 26,
+   "texto": "antecipa",
+   "inicio": 28.3923,
+   "fim": 28.9808
+  },
+  {
+   "cena": "tipologia",
+   "i": 27,
+   "texto": "algo",
+   "inicio": 28.9808,
+   "fim": 29.2177
+  },
+  {
+   "cena": "tipologia",
+   "i": 28,
+   "texto": "que",
+   "inicio": 29.2177,
+   "fim": 29.5038
+  },
+  {
+   "cena": "tipologia",
+   "i": 29,
+   "texto": "só",
+   "inicio": 29.5038,
+   "fim": 29.7477
+  },
+  {
+   "cena": "tipologia",
+   "i": 30,
+   "texto": "vai",
+   "inicio": 29.7477,
+   "fim": 29.9408
+  },
+  {
+   "cena": "tipologia",
+   "i": 31,
+   "texto": "aparecer",
+   "inicio": 29.9408,
+   "fim": 30.5338
+  },
+  {
+   "cena": "tipologia",
+   "i": 32,
+   "texto": "inteiro",
+   "inicio": 30.5338,
+   "fim": 30.8769
+  },
+  {
+   "cena": "tipologia",
+   "i": 33,
+   "texto": "no",
+   "inicio": 30.8769,
+   "fim": 30.97
+  },
+  {
+   "cena": "tipologia",
+   "i": 34,
+   "texto": "Novo.",
+   "inicio": 30.97,
+   "fim": 31.2308
+  },
+  {
+   "cena": "tipologia",
+   "i": 35,
+   "texto": "É",
+   "inicio": 31.6385,
+   "fim": 31.7062
+  },
+  {
+   "cena": "tipologia",
+   "i": 36,
+   "texto": "como",
+   "inicio": 31.7062,
+   "fim": 31.9038
+  },
+  {
+   "cena": "tipologia",
+   "i": 37,
+   "texto": "uma",
+   "inicio": 31.9038,
+   "fim": 32.0369
+  },
+  {
+   "cena": "tipologia",
+   "i": 38,
+   "texto": "sombra",
+   "inicio": 32.0369,
+   "fim": 32.3538
+  },
+  {
+   "cena": "tipologia",
+   "i": 39,
+   "texto": "que",
+   "inicio": 32.3538,
+   "fim": 32.4715
+  },
+  {
+   "cena": "tipologia",
+   "i": 40,
+   "texto": "chega",
+   "inicio": 32.4715,
+   "fim": 32.6915
+  },
+  {
+   "cena": "tipologia",
+   "i": 41,
+   "texto": "antes",
+   "inicio": 32.6915,
+   "fim": 33.0454
+  },
+  {
+   "cena": "tipologia",
+   "i": 42,
+   "texto": "da",
+   "inicio": 33.0454,
+   "fim": 33.1523
+  },
+  {
+   "cena": "tipologia",
+   "i": 43,
+   "texto": "pessoa:",
+   "inicio": 33.1523,
+   "fim": 33.7154
+  },
+  {
+   "cena": "tipologia",
+   "i": 44,
+   "texto": "a",
+   "inicio": 34.0308,
+   "fim": 34.1346
+  },
+  {
+   "cena": "tipologia",
+   "i": 45,
+   "texto": "sombra",
+   "inicio": 34.1346,
+   "fim": 34.5838
+  },
+  {
+   "cena": "tipologia",
+   "i": 46,
+   "texto": "não",
+   "inicio": 34.5838,
+   "fim": 34.74
+  },
+  {
+   "cena": "tipologia",
+   "i": 47,
+   "texto": "é",
+   "inicio": 34.74,
+   "fim": 34.8369
+  },
+  {
+   "cena": "tipologia",
+   "i": 48,
+   "texto": "a",
+   "inicio": 34.8369,
+   "fim": 34.9562
+  },
+  {
+   "cena": "tipologia",
+   "i": 49,
+   "texto": "pessoa,",
+   "inicio": 34.9562,
+   "fim": 35.3692
+  },
+  {
+   "cena": "tipologia",
+   "i": 50,
+   "texto": "mas",
+   "inicio": 35.6692,
+   "fim": 35.8308
+  },
+  {
+   "cena": "tipologia",
+   "i": 51,
+   "texto": "já",
+   "inicio": 35.8308,
+   "fim": 35.9977
+  },
+  {
+   "cena": "tipologia",
+   "i": 52,
+   "texto": "revela",
+   "inicio": 35.9977,
+   "fim": 36.3777
+  },
+  {
+   "cena": "tipologia",
+   "i": 53,
+   "texto": "que",
+   "inicio": 36.3777,
+   "fim": 36.4823
+  },
+  {
+   "cena": "tipologia",
+   "i": 54,
+   "texto": "ela",
+   "inicio": 36.4823,
+   "fim": 36.5646
+  },
+  {
+   "cena": "tipologia",
+   "i": 55,
+   "texto": "está",
+   "inicio": 36.5646,
+   "fim": 36.7769
+  },
+  {
+   "cena": "tipologia",
+   "i": 56,
+   "texto": "vindo.",
+   "inicio": 36.7769,
+   "fim": 37.0462
+  },
+  {
+   "cena": "tipologia",
+   "i": 57,
+   "texto": "Há",
+   "inicio": 37.4,
+   "fim": 37.4946
+  },
+  {
+   "cena": "tipologia",
+   "i": 58,
+   "texto": "uma",
+   "inicio": 37.4946,
+   "fim": 37.6277
+  },
+  {
+   "cena": "tipologia",
+   "i": 59,
+   "texto": "frase",
+   "inicio": 37.6277,
+   "fim": 37.9408
+  },
+  {
+   "cena": "tipologia",
+   "i": 60,
+   "texto": "que",
+   "inicio": 37.9408,
+   "fim": 38.0777
+  },
+  {
+   "cena": "tipologia",
+   "i": 61,
+   "texto": "a",
+   "inicio": 38.0777,
+   "fim": 38.1269
+  },
+  {
+   "cena": "tipologia",
+   "i": 62,
+   "texto": "tradição",
+   "inicio": 38.1269,
+   "fim": 38.5177
+  },
+  {
+   "cena": "tipologia",
+   "i": 63,
+   "texto": "cristã",
+   "inicio": 38.5177,
+   "fim": 38.8446
+  },
+  {
+   "cena": "tipologia",
+   "i": 64,
+   "texto": "repete",
+   "inicio": 38.8446,
+   "fim": 39.2846
+  },
+  {
+   "cena": "tipologia",
+   "i": 65,
+   "texto": "desde",
+   "inicio": 39.4615,
+   "fim": 39.7108
+  },
+  {
+   "cena": "tipologia",
+   "i": 66,
+   "texto": "os",
+   "inicio": 39.7108,
+   "fim": 39.8231
+  },
+  {
+   "cena": "tipologia",
+   "i": 67,
+   "texto": "primeiros",
+   "inicio": 39.8231,
+   "fim": 40.18
+  },
+  {
+   "cena": "tipologia",
+   "i": 68,
+   "texto": "séculos:",
+   "inicio": 40.18,
+   "fim": 40.7462
+  },
+  {
+   "cena": "tipologia",
+   "i": 69,
+   "texto": "o",
+   "inicio": 41.1077,
+   "fim": 41.2577
+  },
+  {
+   "cena": "tipologia",
+   "i": 70,
+   "texto": "Novo",
+   "inicio": 41.2577,
+   "fim": 41.5054
+  },
+  {
+   "cena": "tipologia",
+   "i": 71,
+   "texto": "Testamento",
+   "inicio": 41.5054,
+   "fim": 41.9731
+  },
+  {
+   "cena": "tipologia",
+   "i": 72,
+   "texto": "está",
+   "inicio": 41.9731,
+   "fim": 42.1423
+  },
+  {
+   "cena": "tipologia",
+   "i": 73,
+   "texto": "escondido",
+   "inicio": 42.1423,
+   "fim": 42.65
+  },
+  {
+   "cena": "tipologia",
+   "i": 74,
+   "texto": "no",
+   "inicio": 42.65,
+   "fim": 42.7446
+  },
+  {
+   "cena": "tipologia",
+   "i": 75,
+   "texto": "Antigo,",
+   "inicio": 42.7446,
+   "fim": 43.1538
+  },
+  {
+   "cena": "tipologia",
+   "i": 76,
+   "texto": "e",
+   "inicio": 43.4385,
+   "fim": 43.5077
+  },
+  {
+   "cena": "tipologia",
+   "i": 77,
+   "texto": "o",
+   "inicio": 43.5077,
+   "fim": 43.5831
+  },
+  {
+   "cena": "tipologia",
+   "i": 78,
+   "texto": "Antigo",
+   "inicio": 43.5831,
+   "fim": 44.0477
+  },
+  {
+   "cena": "tipologia",
+   "i": 79,
+   "texto": "se",
+   "inicio": 44.0477,
+   "fim": 44.1754
+  },
+  {
+   "cena": "tipologia",
+   "i": 80,
+   "texto": "torna",
+   "inicio": 44.1754,
+   "fim": 44.4469
+  },
+  {
+   "cena": "tipologia",
+   "i": 81,
+   "texto": "claro",
+   "inicio": 44.4469,
+   "fim": 44.8138
+  },
+  {
+   "cena": "tipologia",
+   "i": 82,
+   "texto": "no",
+   "inicio": 44.8138,
+   "fim": 44.9392
+  },
+  {
+   "cena": "tipologia",
+   "i": 83,
+   "texto": "Novo.",
+   "inicio": 44.9392,
+   "fim": 45.2846
+  },
+  {
+   "cena": "tipologia",
+   "i": 84,
+   "texto": "Ou",
+   "inicio": 45.5154,
+   "fim": 45.6346
+  },
+  {
+   "cena": "tipologia",
+   "i": 85,
+   "texto": "seja:",
+   "inicio": 45.6346,
+   "fim": 45.9462
+  },
+  {
+   "cena": "tipologia",
+   "i": 86,
+   "texto": "um",
+   "inicio": 46.0692,
+   "fim": 46.1477
+  },
+  {
+   "cena": "tipologia",
+   "i": 87,
+   "texto": "explica",
+   "inicio": 46.1477,
+   "fim": 46.6177
+  },
+  {
+   "cena": "tipologia",
+   "i": 88,
+   "texto": "o",
+   "inicio": 46.6177,
+   "fim": 46.6562
+  },
+  {
+   "cena": "tipologia",
+   "i": 89,
+   "texto": "outro.",
+   "inicio": 46.6469,
+   "fim": 46.9154
+  },
+  {
+   "cena": "tipologia",
+   "i": 90,
+   "texto": "Nenhum",
+   "inicio": 47.1385,
+   "fim": 47.3677
+  },
+  {
+   "cena": "tipologia",
+   "i": 91,
+   "texto": "dos",
+   "inicio": 47.3677,
+   "fim": 47.5477
+  },
+  {
+   "cena": "tipologia",
+   "i": 92,
+   "texto": "dois",
+   "inicio": 47.5477,
+   "fim": 47.7885
+  },
+  {
+   "cena": "tipologia",
+   "i": 93,
+   "texto": "se",
+   "inicio": 47.7885,
+   "fim": 47.8892
+  },
+  {
+   "cena": "tipologia",
+   "i": 94,
+   "texto": "entende",
+   "inicio": 47.8892,
+   "fim": 48.2508
+  },
+  {
+   "cena": "tipologia",
+   "i": 95,
+   "texto": "sozinho.",
+   "inicio": 48.2508,
+   "fim": 48.6692
+  },
+  {
+   "cena": "tipologia",
+   "i": 96,
+   "texto": "O",
+   "inicio": 48.9692,
+   "fim": 49.0346
+  },
+  {
+   "cena": "tipologia",
+   "i": 97,
+   "texto": "próprio",
+   "inicio": 49.0346,
+   "fim": 49.3762
+  },
+  {
+   "cena": "tipologia",
+   "i": 98,
+   "texto": "Jesus",
+   "inicio": 49.3762,
+   "fim": 49.5954
+  },
+  {
+   "cena": "tipologia",
+   "i": 99,
+   "texto": "avisou,",
+   "inicio": 49.5954,
+   "fim": 50.0569
+  },
+  {
+   "cena": "tipologia",
+   "i": 100,
+   "texto": "no",
+   "inicio": 50.1046,
+   "fim": 50.1431
+  },
+  {
+   "cena": "tipologia",
+   "i": 101,
+   "texto": "Sermão",
+   "inicio": 50.1246,
+   "fim": 50.1969
+  },
+  {
+   "cena": "tipologia",
+   "i": 102,
+   "texto": "da",
+   "inicio": 50.1969,
+   "fim": 50.3031
+  },
+  {
+   "cena": "tipologia",
+   "i": 103,
+   "texto": "Montanha:",
+   "inicio": 50.3031,
+   "fim": 50.8615
+  },
+  {
+   "cena": "tipologia",
+   "i": 104,
+   "texto": "\"Não",
+   "inicio": 51.2231,
+   "fim": 51.38
+  },
+  {
+   "cena": "tipologia",
+   "i": 105,
+   "texto": "julgueis",
+   "inicio": 51.38,
+   "fim": 51.8338
+  },
+  {
+   "cena": "tipologia",
+   "i": 106,
+   "texto": "que",
+   "inicio": 51.8338,
+   "fim": 51.9485
+  },
+  {
+   "cena": "tipologia",
+   "i": 107,
+   "texto": "vim",
+   "inicio": 51.9485,
+   "fim": 52.0085
+  },
+  {
+   "cena": "tipologia",
+   "i": 108,
+   "texto": "abolir",
+   "inicio": 52.0085,
+   "fim": 52.4085
+  },
+  {
+   "cena": "tipologia",
+   "i": 109,
+   "texto": "a",
+   "inicio": 52.4085,
+   "fim": 52.4846
+  },
+  {
+   "cena": "tipologia",
+   "i": 110,
+   "texto": "Lei",
+   "inicio": 52.4846,
+   "fim": 52.7492
+  },
+  {
+   "cena": "tipologia",
+   "i": 111,
+   "texto": "ou",
+   "inicio": 52.7492,
+   "fim": 52.9192
+  },
+  {
+   "cena": "tipologia",
+   "i": 112,
+   "texto": "os",
+   "inicio": 52.9192,
+   "fim": 53.0738
+  },
+  {
+   "cena": "tipologia",
+   "i": 113,
+   "texto": "profetas.",
+   "inicio": 53.0738,
+   "fim": 53.6923
+  },
+  {
+   "cena": "tipologia",
+   "i": 114,
+   "texto": "Não",
+   "inicio": 54.0,
+   "fim": 54.1654
+  },
+  {
+   "cena": "tipologia",
+   "i": 115,
+   "texto": "vim",
+   "inicio": 54.1654,
+   "fim": 54.3692
+  },
+  {
+   "cena": "tipologia",
+   "i": 116,
+   "texto": "para",
+   "inicio": 54.3692,
+   "fim": 54.5054
+  },
+  {
+   "cena": "tipologia",
+   "i": 117,
+   "texto": "os",
+   "inicio": 54.5054,
+   "fim": 54.6092
+  },
+  {
+   "cena": "tipologia",
+   "i": 118,
+   "texto": "abolir,",
+   "inicio": 54.6092,
+   "fim": 55.0154
+  },
+  {
+   "cena": "tipologia",
+   "i": 119,
+   "texto": "mas",
+   "inicio": 55.2077,
+   "fim": 55.3592
+  },
+  {
+   "cena": "tipologia",
+   "i": 120,
+   "texto": "sim",
+   "inicio": 55.3592,
+   "fim": 55.5331
+  },
+  {
+   "cena": "tipologia",
+   "i": 121,
+   "texto": "para",
+   "inicio": 55.5331,
+   "fim": 55.6946
+  },
+  {
+   "cena": "tipologia",
+   "i": 122,
+   "texto": "levá-los",
+   "inicio": 55.6946,
+   "fim": 56.1423
+  },
+  {
+   "cena": "tipologia",
+   "i": 123,
+   "texto": "à",
+   "inicio": 56.1423,
+   "fim": 56.2046
+  },
+  {
+   "cena": "tipologia",
+   "i": 124,
+   "texto": "perfeição.\"",
+   "inicio": 56.2046,
+   "fim": 56.6846
+  },
+  {
+   "cena": "tipologia",
+   "i": 125,
+   "texto": "Ou",
+   "inicio": 57.0462,
+   "fim": 57.1369
+  },
+  {
+   "cena": "tipologia",
+   "i": 126,
+   "texto": "seja:",
+   "inicio": 57.1369,
+   "fim": 57.4462
+  },
+  {
+   "cena": "tipologia",
+   "i": 127,
+   "texto": "Jesus",
+   "inicio": 57.5846,
+   "fim": 57.8662
+  },
+  {
+   "cena": "tipologia",
+   "i": 128,
+   "texto": "não",
+   "inicio": 57.8662,
+   "fim": 57.9992
+  },
+  {
+   "cena": "tipologia",
+   "i": 129,
+   "texto": "passou",
+   "inicio": 57.9992,
+   "fim": 58.3023
+  },
+  {
+   "cena": "tipologia",
+   "i": 130,
+   "texto": "a",
+   "inicio": 58.3023,
+   "fim": 58.3762
+  },
+  {
+   "cena": "tipologia",
+   "i": 131,
+   "texto": "borracha",
+   "inicio": 58.3762,
+   "fim": 58.7331
+  },
+  {
+   "cena": "tipologia",
+   "i": 132,
+   "texto": "no",
+   "inicio": 58.7331,
+   "fim": 58.7946
+  },
+  {
+   "cena": "tipologia",
+   "i": 133,
+   "texto": "esboço.",
+   "inicio": 58.7946,
+   "fim": 59.2462
+  },
+  {
+   "cena": "tipologia",
+   "i": 134,
+   "texto": "Ele",
+   "inicio": 59.4692,
+   "fim": 59.6154
+  },
+  {
+   "cena": "tipologia",
+   "i": 135,
+   "texto": "pintou",
+   "inicio": 59.6154,
+   "fim": 60.0608
+  },
+  {
+   "cena": "tipologia",
+   "i": 136,
+   "texto": "o",
+   "inicio": 60.0608,
+   "fim": 60.1415
+  },
+  {
+   "cena": "tipologia",
+   "i": 137,
+   "texto": "quadro.",
+   "inicio": 60.1415,
+   "fim": 60.5154
+  },
+  {
+   "cena": "figuras",
+   "i": 0,
+   "texto": "E",
+   "inicio": 61.0077,
+   "fim": 61.1023
+  },
+  {
+   "cena": "figuras",
+   "i": 1,
+   "texto": "quantas",
+   "inicio": 61.1023,
+   "fim": 61.6492
+  },
+  {
+   "cena": "figuras",
+   "i": 2,
+   "texto": "coisas",
+   "inicio": 61.6492,
+   "fim": 62.0108
+  },
+  {
+   "cena": "figuras",
+   "i": 3,
+   "texto": "foram",
+   "inicio": 62.0108,
+   "fim": 62.2177
+  },
+  {
+   "cena": "figuras",
+   "i": 4,
+   "texto": "desenhadas",
+   "inicio": 62.2177,
+   "fim": 62.6846
+  },
+  {
+   "cena": "figuras",
+   "i": 5,
+   "texto": "assim,",
+   "inicio": 62.6846,
+   "fim": 63.0077
+  },
+  {
+   "cena": "figuras",
+   "i": 6,
+   "texto": "antes",
+   "inicio": 63.2231,
+   "fim": 63.4885
+  },
+  {
+   "cena": "figuras",
+   "i": 7,
+   "texto": "de",
+   "inicio": 63.4885,
+   "fim": 63.5754
+  },
+  {
+   "cena": "figuras",
+   "i": 8,
+   "texto": "acontecerem",
+   "inicio": 63.5754,
+   "fim": 64.0231
+  },
+  {
+   "cena": "figuras",
+   "i": 9,
+   "texto": "de",
+   "inicio": 64.0231,
+   "fim": 64.0715
+  },
+  {
+   "cena": "figuras",
+   "i": 10,
+   "texto": "verdade.",
+   "inicio": 64.0715,
+   "fim": 64.5231
+  },
+  {
+   "cena": "figuras",
+   "i": 11,
+   "texto": "A",
+   "inicio": 64.8462,
+   "fim": 64.9062
+  },
+  {
+   "cena": "figuras",
+   "i": 12,
+   "texto": "passagem",
+   "inicio": 64.9062,
+   "fim": 65.3069
+  },
+  {
+   "cena": "figuras",
+   "i": 13,
+   "texto": "pelo",
+   "inicio": 65.3069,
+   "fim": 65.4308
+  },
+  {
+   "cena": "figuras",
+   "i": 14,
+   "texto": "mar",
+   "inicio": 65.4308,
+   "fim": 65.5823
+  },
+  {
+   "cena": "figuras",
+   "i": 15,
+   "texto": "Vermelho",
+   "inicio": 65.5823,
+   "fim": 66.0308
+  },
+  {
+   "cena": "figuras",
+   "i": 16,
+   "texto": "já",
+   "inicio": 66.1846,
+   "fim": 66.2485
+  },
+  {
+   "cena": "figuras",
+   "i": 17,
+   "texto": "anunciava",
+   "inicio": 66.2485,
+   "fim": 66.6385
+  },
+  {
+   "cena": "figuras",
+   "i": 18,
+   "texto": "o",
+   "inicio": 66.6385,
+   "fim": 66.7038
+  },
+  {
+   "cena": "figuras",
+   "i": 19,
+   "texto": "Batismo.",
+   "inicio": 66.7038,
+   "fim": 67.1769
+  },
+  {
+   "cena": "figuras",
+   "i": 20,
+   "texto": "O",
+   "inicio": 67.5462,
+   "fim": 67.6246
+  },
+  {
+   "cena": "figuras",
+   "i": 21,
+   "texto": "povo",
+   "inicio": 67.6246,
+   "fim": 67.9346
+  },
+  {
+   "cena": "figuras",
+   "i": 22,
+   "texto": "escolhido",
+   "inicio": 67.9346,
+   "fim": 68.2715
+  },
+  {
+   "cena": "figuras",
+   "i": 23,
+   "texto": "de",
+   "inicio": 68.2715,
+   "fim": 68.3669
+  },
+  {
+   "cena": "figuras",
+   "i": 24,
+   "texto": "Israel",
+   "inicio": 68.3669,
+   "fim": 68.9
+  },
+  {
+   "cena": "figuras",
+   "i": 25,
+   "texto": "já",
+   "inicio": 69.1846,
+   "fim": 69.2915
+  },
+  {
+   "cena": "figuras",
+   "i": 26,
+   "texto": "anunciava",
+   "inicio": 69.2915,
+   "fim": 69.7315
+  },
+  {
+   "cena": "figuras",
+   "i": 27,
+   "texto": "a",
+   "inicio": 69.7315,
+   "fim": 69.8123
+  },
+  {
+   "cena": "figuras",
+   "i": 28,
+   "texto": "Igreja.",
+   "inicio": 69.8123,
+   "fim": 70.2
+  },
+  {
+   "cena": "figuras",
+   "i": 29,
+   "texto": "O",
+   "inicio": 70.5154,
+   "fim": 70.5577
+  },
+  {
+   "cena": "figuras",
+   "i": 30,
+   "texto": "cordeiro",
+   "inicio": 70.5577,
+   "fim": 70.9231
+  },
+  {
+   "cena": "figuras",
+   "i": 31,
+   "texto": "imolado",
+   "inicio": 70.9231,
+   "fim": 71.3231
+  },
+  {
+   "cena": "figuras",
+   "i": 32,
+   "texto": "na",
+   "inicio": 71.3231,
+   "fim": 71.4331
+  },
+  {
+   "cena": "figuras",
+   "i": 33,
+   "texto": "Páscoa,",
+   "inicio": 71.4331,
+   "fim": 71.8077
+  },
+  {
+   "cena": "figuras",
+   "i": 34,
+   "texto": "o",
+   "inicio": 71.9846,
+   "fim": 72.0585
+  },
+  {
+   "cena": "figuras",
+   "i": 35,
+   "texto": "profeta",
+   "inicio": 72.0585,
+   "fim": 72.44
+  },
+  {
+   "cena": "figuras",
+   "i": 36,
+   "texto": "que",
+   "inicio": 72.44,
+   "fim": 72.5677
+  },
+  {
+   "cena": "figuras",
+   "i": 37,
+   "texto": "falava",
+   "inicio": 72.5677,
+   "fim": 72.8685
+  },
+  {
+   "cena": "figuras",
+   "i": 38,
+   "texto": "em",
+   "inicio": 72.8685,
+   "fim": 73.0077
+  },
+  {
+   "cena": "figuras",
+   "i": 39,
+   "texto": "nome",
+   "inicio": 73.0077,
+   "fim": 73.1
+  },
+  {
+   "cena": "figuras",
+   "i": 40,
+   "texto": "de",
+   "inicio": 73.1,
+   "fim": 73.1585
+  },
+  {
+   "cena": "figuras",
+   "i": 41,
+   "texto": "Deus,",
+   "inicio": 73.1585,
+   "fim": 73.5077
+  },
+  {
+   "cena": "figuras",
+   "i": 42,
+   "texto": "o",
+   "inicio": 73.7385,
+   "fim": 73.82
+  },
+  {
+   "cena": "figuras",
+   "i": 43,
+   "texto": "rei",
+   "inicio": 73.82,
+   "fim": 73.9562
+  },
+  {
+   "cena": "figuras",
+   "i": 44,
+   "texto": "ungido",
+   "inicio": 73.9562,
+   "fim": 74.2808
+  },
+  {
+   "cena": "figuras",
+   "i": 45,
+   "texto": "com",
+   "inicio": 74.2808,
+   "fim": 74.3892
+  },
+  {
+   "cena": "figuras",
+   "i": 46,
+   "texto": "óleo:",
+   "inicio": 74.3892,
+   "fim": 74.8231
+  },
+  {
+   "cena": "figuras",
+   "i": 47,
+   "texto": "todos",
+   "inicio": 75.2692,
+   "fim": 75.5762
+  },
+  {
+   "cena": "figuras",
+   "i": 48,
+   "texto": "apontavam",
+   "inicio": 75.5762,
+   "fim": 76.0885
+  },
+  {
+   "cena": "figuras",
+   "i": 49,
+   "texto": "para",
+   "inicio": 76.0885,
+   "fim": 76.2915
+  },
+  {
+   "cena": "figuras",
+   "i": 50,
+   "texto": "Jesus",
+   "inicio": 76.2915,
+   "fim": 76.6123
+  },
+  {
+   "cena": "figuras",
+   "i": 51,
+   "texto": "Cristo,",
+   "inicio": 76.6123,
+   "fim": 76.9538
+  },
+  {
+   "cena": "figuras",
+   "i": 52,
+   "texto": "o",
+   "inicio": 77.1769,
+   "fim": 77.3962
+  },
+  {
+   "cena": "figuras",
+   "i": 53,
+   "texto": "centro",
+   "inicio": 77.3962,
+   "fim": 77.7769
+  },
+  {
+   "cena": "figuras",
+   "i": 54,
+   "texto": "de",
+   "inicio": 77.7769,
+   "fim": 77.8792
+  },
+  {
+   "cena": "figuras",
+   "i": 55,
+   "texto": "tudo.",
+   "inicio": 77.8792,
+   "fim": 78.0923
+  },
+  {
+   "cena": "parte2",
+   "i": 0,
+   "texto": "Nós",
+   "inicio": 78.6154,
+   "fim": 78.7662
+  },
+  {
+   "cena": "parte2",
+   "i": 1,
+   "texto": "vamos",
+   "inicio": 78.7662,
+   "fim": 78.9885
+  },
+  {
+   "cena": "parte2",
+   "i": 2,
+   "texto": "olhar",
+   "inicio": 78.9885,
+   "fim": 79.2769
+  },
+  {
+   "cena": "parte2",
+   "i": 3,
+   "texto": "para",
+   "inicio": 79.4769,
+   "fim": 79.7608
+  },
+  {
+   "cena": "parte2",
+   "i": 4,
+   "texto": "uma",
+   "inicio": 79.7608,
+   "fim": 79.8846
+  },
+  {
+   "cena": "parte2",
+   "i": 5,
+   "texto": "dessas",
+   "inicio": 79.8846,
+   "fim": 80.1515
+  },
+  {
+   "cena": "parte2",
+   "i": 6,
+   "texto": "figuras.",
+   "inicio": 80.1515,
+   "fim": 80.5615
+  },
+  {
+   "cena": "parte2",
+   "i": 7,
+   "texto": "Uma",
+   "inicio": 80.7846,
+   "fim": 80.8823
+  },
+  {
+   "cena": "parte2",
+   "i": 8,
+   "texto": "das",
+   "inicio": 80.8823,
+   "fim": 81.1177
+  },
+  {
+   "cena": "parte2",
+   "i": 9,
+   "texto": "mais",
+   "inicio": 81.1177,
+   "fim": 81.4315
+  },
+  {
+   "cena": "parte2",
+   "i": 10,
+   "texto": "bonitas.",
+   "inicio": 81.4315,
+   "fim": 81.9923
+  },
+  {
+   "cena": "parte2",
+   "i": 11,
+   "texto": "E,",
+   "inicio": 82.3923,
+   "fim": 82.6208
+  },
+  {
+   "cena": "parte2",
+   "i": 12,
+   "texto": "ao",
+   "inicio": 82.6208,
+   "fim": 82.7354
+  },
+  {
+   "cena": "parte2",
+   "i": 13,
+   "texto": "mesmo",
+   "inicio": 82.7354,
+   "fim": 82.9954
+  },
+  {
+   "cena": "parte2",
+   "i": 14,
+   "texto": "tempo,",
+   "inicio": 82.9954,
+   "fim": 83.4369
+  },
+  {
+   "cena": "parte2",
+   "i": 15,
+   "texto": "uma",
+   "inicio": 83.4515,
+   "fim": 83.5554
+  },
+  {
+   "cena": "parte2",
+   "i": 16,
+   "texto": "das",
+   "inicio": 83.5554,
+   "fim": 83.7615
+  },
+  {
+   "cena": "parte2",
+   "i": 17,
+   "texto": "mais",
+   "inicio": 83.7615,
+   "fim": 84.0008
+  },
+  {
+   "cena": "parte2",
+   "i": 18,
+   "texto": "escondidas.",
+   "inicio": 84.0008,
+   "fim": 84.5769
+  },
+  {
+   "cena": "parte2",
+   "i": 19,
+   "texto": "Na",
+   "inicio": 84.9,
+   "fim": 84.9831
+  },
+  {
+   "cena": "parte2",
+   "i": 20,
+   "texto": "parte",
+   "inicio": 84.9831,
+   "fim": 85.2192
+  },
+  {
+   "cena": "parte2",
+   "i": 21,
+   "texto": "2,",
+   "inicio": 85.2192,
+   "fim": 85.5462
+  },
+  {
+   "cena": "parte2",
+   "i": 22,
+   "texto": "nós",
+   "inicio": 85.6769,
+   "fim": 85.7631
+  },
+  {
+   "cena": "parte2",
+   "i": 23,
+   "texto": "vamos",
+   "inicio": 85.7631,
+   "fim": 85.8892
+  },
+  {
+   "cena": "parte2",
+   "i": 24,
+   "texto": "procurar,",
+   "inicio": 85.8892,
+   "fim": 86.2554
+  },
+  {
+   "cena": "parte2",
+   "i": 25,
+   "texto": "dentro",
+   "inicio": 86.54,
+   "fim": 86.7223
+  },
+  {
+   "cena": "parte2",
+   "i": 26,
+   "texto": "do",
+   "inicio": 86.7223,
+   "fim": 86.7792
+  },
+  {
+   "cena": "parte2",
+   "i": 27,
+   "texto": "Antigo",
+   "inicio": 86.7792,
+   "fim": 87.0892
+  },
+  {
+   "cena": "parte2",
+   "i": 28,
+   "texto": "Testamento,",
+   "inicio": 87.0892,
+   "fim": 87.7385
+  },
+  {
+   "cena": "parte2",
+   "i": 29,
+   "texto": "os",
+   "inicio": 87.9769,
+   "fim": 88.2362
+  },
+  {
+   "cena": "parte2",
+   "i": 30,
+   "texto": "sinais",
+   "inicio": 88.2362,
+   "fim": 88.6392
+  },
+  {
+   "cena": "parte2",
+   "i": 31,
+   "texto": "que",
+   "inicio": 88.6392,
+   "fim": 88.7446
+  },
+  {
+   "cena": "parte2",
+   "i": 32,
+   "texto": "apontam",
+   "inicio": 88.7446,
+   "fim": 89.2538
+  },
+  {
+   "cena": "parte2",
+   "i": 33,
+   "texto": "para",
+   "inicio": 89.4846,
+   "fim": 89.8292
+  },
+  {
+   "cena": "parte2",
+   "i": 34,
+   "texto": "a",
+   "inicio": 89.8292,
+   "fim": 89.8915
+  },
+  {
+   "cena": "parte2",
+   "i": 35,
+   "texto": "Eucaristia.",
+   "inicio": 89.8915,
+   "fim": 90.5231
+  },
+  {
+   "cena": "fecho",
+   "i": 0,
+   "texto": "E",
+   "inicio": 90.9231,
+   "fim": 90.9769
+  },
+  {
+   "cena": "fecho",
+   "i": 1,
+   "texto": "foi",
+   "inicio": 90.9769,
+   "fim": 91.1315
+  },
+  {
+   "cena": "fecho",
+   "i": 2,
+   "texto": "assim",
+   "inicio": 91.1315,
+   "fim": 91.3723
+  },
+  {
+   "cena": "fecho",
+   "i": 3,
+   "texto": "que",
+   "inicio": 91.3723,
+   "fim": 91.4108
+  },
+  {
+   "cena": "fecho",
+   "i": 4,
+   "texto": "eu",
+   "inicio": 91.3962,
+   "fim": 91.4477
+  },
+  {
+   "cena": "fecho",
+   "i": 5,
+   "texto": "aprendi.",
+   "inicio": 91.4477,
+   "fim": 91.9538
+  },
+  {
+   "cena": "fecho",
+   "i": 6,
+   "texto": "E",
+   "inicio": 92.2154,
+   "fim": 92.2538
+  },
+  {
+   "cena": "fecho",
+   "i": 7,
+   "texto": "agora",
+   "inicio": 92.2538,
+   "fim": 92.4877
+  },
+  {
+   "cena": "fecho",
+   "i": 8,
+   "texto": "você",
+   "inicio": 92.4877,
+   "fim": 92.6923
+  },
+  {
+   "cena": "fecho",
+   "i": 9,
+   "texto": "também.",
+   "inicio": 92.8923,
+   "fim": 93.3908
+  }
+ ],
+ "ausentes": []
+}

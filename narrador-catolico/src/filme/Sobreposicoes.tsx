@@ -17,6 +17,7 @@ import { AnexoEp04, GraficosEp04 } from "./GraficosEp04";
 import { GraficosEp05 } from "./GraficosEp05";
 import { GraficosEp06 } from "./GraficosEp06";
 import { GraficosCredo01 } from "./GraficosCredo01";
+import { GraficosEp07 } from "./GraficosEp07";
 
 const CREME = "#F6EBD3";
 const OURO = "#EBCB86";
@@ -352,7 +353,7 @@ export const Sobreposicoes: React.FC<{ planos: PlanoQ[]; janelas: Janela[]; codi
   const opSelo = Math.min(
     interpolate(f, [4, 12], [0, 1], clamp),
     interpolate(f, [cena.duracao - 8, cena.duracao], [1, 0], clamp),
-    codigo === "ep02" || codigo === "ep03" || codigo === "ep04" || codigo === "ep05" || codigo === "credo01" ? interpolate(f, [84, 96], [1, 0], clamp) : 1, // do ep. 2 em diante o rótulo sai em 3 s: os rostos ficam no alto
+    codigo === "ep02" || codigo === "ep03" || codigo === "ep04" || codigo === "ep05" || codigo === "credo01" || codigo === "ep07" || codigo === "ep08" ? interpolate(f, [84, 96], [1, 0], clamp) : 1, // do ep. 2 em diante o rótulo sai em 3 s: os rostos ficam no alto
   );
   const tituloNaTela = cena.textos.some((t) => t.posicao === "titulo" && t.entrada !== "impacto" && t.y === undefined && f >= t.inicio && f < t.fim);
   const opVeu = temSelo || tituloNaTela ? (tituloNaTela ? 1 : 0.55) : 0;
@@ -418,6 +419,7 @@ export const Sobreposicoes: React.FC<{ planos: PlanoQ[]; janelas: Janela[]; codi
       {codigo === "ep05" && <GraficosEp05 />}
       {codigo === "ep06" && <GraficosEp06 />}
       {codigo === "credo01" && <GraficosCredo01 />}
+      {(codigo === "ep07" || codigo === "ep08") && <GraficosEp07 />}
       {cena.textos.map((t, i) => (
         <TextoFilme key={i} t={t} f={f} cor={cena.cor} temSelo={temSelo} vinhetaExterna={vinhetaExterna} />
       ))}

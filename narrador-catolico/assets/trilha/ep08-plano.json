@@ -1,0 +1,342 @@
+{
+ "chunks": [
+  {
+   "text": "",
+   "duration_ms": 9733,
+   "positive_styles": [
+    "orchestral score for an animated biblical family movie, small chamber orchestra with harp, oboe and soft choir pads, warm storytelling underscore",
+    "one clear, memorable main theme that will return throughout the whole piece",
+    "gentle curious strings, pencil sketching, inviting"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 9200,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "desert journey, oboe melody over warm low strings, storytelling",
+    "then comic grumbling, bassoon and pizzicato, a hungry crowd complaining"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 3833,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "solemn and majestic, soft choir pad, heavens opening"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 14067,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "morning wonder, delicate harp and celesta, sparkling"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 14467,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "anticipation, sustained strings, reverent"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 4233,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "warm and firm, gentle horn"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 13700,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "quiet and intimate, low strings, tired and lonely"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 6467,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "tender hope, soft harp and high strings, an angel's touch"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 7200,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "light comic wink, sleepy bassoon"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 6967,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "determined journey, steady rhythm in the strings, growing"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 12100,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "warm devotional strings, flowing and continuous"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 7700,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "light comic busy routine, pizzicato, a tired priest at work"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 5833,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "grave and solemn, low strings and soft choir, reverent sorrow"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 9533,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "sacred and reverent, soft choir and organ-like strings"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 6600,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "intimate adoration, quiet harp and high strings, luminous"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 8000,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "uplifting warm conclusion, full gentle orchestra, continuous to the end"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "rap",
+    "heavy drums",
+    "electric guitar",
+    "EDM",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses"
+   ]
+  }
+ ]
+}

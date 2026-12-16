@@ -1,0 +1,62 @@
+{
+  "e01-lucas-tedio": {
+    "request_id": "01a28047-1ea2-75d3-9a01-f387201e1992",
+    "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+    "duracao": 6,
+    "prompt": "THE BOY is the teenage boy with messy dark brown hair and a grey hoodie sitting at a wooden desk in the CENTER of the frame, an open Bible in front of him. The image is the first frame: THE BOY rests his right cheek on his right palm, right elbow on the desk; his left hand lies flat on the right page of the open Bible; eyes half closed, mouth slightly open, bored; a desk lamp on at the LEFT, a crucifix on the wall at the upper RIGHT, a bookshelf behind him. From 0 s to 2 s: THE BOY keeps his cheek on his right palm and blinks slowly twice, eyelids heavy. From 2 s to 3.8 s: THE BOY opens his mouth in one long yawn, his head still resting on his right palm. From 3.8 s to the end of the clip: THE BOY closes his mouth and lets his eyes droop half closed, his left hand still flat on the Bible page. Final pose, held still until the last frame: THE BOY with his right cheek on his right palm, eyes half closed, bored, left hand flat on the open Bible. Throughout the clip: the Bible stays open on the desk; no page turns; his left hand stays on the Bible page; the lamp, crucifix and bookshelf stay as in the image. Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip. High-end 3D animated feature film. Smooth, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
+    "enviado": "2026-12-16 19:14:34",
+    "url": "https://v3b.fal.media/files/b/0ab6b059/P6MiXx_HHtOba9V86DRYx_output.mp4",
+    "arquivo": "assets/video/ep07/e01-lucas-tedio.mp4",
+    "concluido": "2026-12-16 19:16:25"
+  },
+  "e07-sombra": {
+    "request_id": "01a28047-2441-73c3-9ec8-2f58f96e06e3",
+    "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+    "duracao": 5,
+    "prompt": "No visible people at all: only a shadow. THE SHADOW is the long dark shadow of a person in a robe on the cobblestone street in the CENTER foreground, cast from someone standing out of frame at the RIGHT. Use these names consistently. The image is the first frame: An empty cobblestone street of an ancient village at sunset; stone houses and a wooden door at the LEFT, a stone wall at the RIGHT; THE SHADOW stretches across the street toward the camera; no person is visible. From 0 s to 2.5 s: THE SHADOW slides slowly forward along the cobblestones toward the camera, growing longer, as if the unseen person takes one step. From 2.5 s to the end of the clip: THE SHADOW slides forward again with a second step and stops; the warm sunlight flickers softly on the stones. Final pose, held still until the last frame: THE SHADOW, longer than at the start, lying still across the street; still no person in the frame. Throughout the clip: no person ever appears in the frame; the houses, door, pots and wall stay as in the image; nobody appears or disappears and nobody gains an extra arm or hand. Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip. High-end 3D animated feature film. Smooth, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
+    "enviado": "2026-12-16 19:14:35",
+    "url": "https://v3b.fal.media/files/b/0ab6b059/27qBAknIBeIQfa8_tfpQV_output.mp4",
+    "arquivo": "assets/video/ep07/e07-sombra.mp4",
+    "concluido": "2026-12-16 19:16:27"
+  },
+  "c09-agostinho": {
+    "request_id": "01a28047-298b-7cf2-a557-8f84d61481fa",
+    "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+    "duracao": 6,
+    "prompt": "THE SAINT is the grey-haired bearded man in a dark brown monk's habit with a silver cross, sitting at a wooden desk in the CENTER of the frame. The image is the first frame: THE SAINT writes with a white quill in his right hand on an open book; his left hand rests flat on the left page; a lit candle and an inkwell on the desk at the LEFT; an arched window with a night sky at the upper RIGHT. From 0 s to 3 s: THE SAINT moves the quill in his right hand across the page, writing one line from left to right. From 3 s to 4.2 s: THE SAINT lifts the quill two centimeters off the page and dips its tip into the inkwell with his right hand. From 4.2 s to the end of the clip: THE SAINT brings the quill back to the page and writes again with his right hand; the candle flame flickers. Final pose, held still until the last frame: THE SAINT writing in the book with the quill in his right hand, his left hand flat on the left page. Throughout the clip: his left hand stays on the book; the candle, inkwell and window stay in place. Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip. High-end 3D animated feature film. Smooth, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
+    "enviado": "2026-12-16 19:14:37",
+    "url": "https://v3b.fal.media/files/b/0ab6b05a/wjt387U-VbjcCj_pCN2Zh_output.mp4",
+    "arquivo": "assets/video/ep07/c09-agostinho.mp4",
+    "concluido": "2026-12-16 19:16:38"
+  },
+  "e09b-sermao": {
+    "request_id": "01a28047-2f26-7e60-b46c-f1966a9906f4",
+    "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+    "duracao": 6,
+    "prompt": "Jesus plus the seated crowd of about ten people exactly as in the image. JESUS is the man with long wavy brown hair and a beard in a cream robe and a brown mantle, sitting on a rock in the CENTER of the frame; THE CROWD is the people sitting on the grass in the foreground, seen from behind, LEFT and RIGHT, a small child in the middle. Use these names consistently. The image is the first frame: JESUS sits on a rock on a green hillside above the Sea of Galilee, his right hand raised to shoulder height with the index finger pointing up, his left hand open, palm up, resting on his left knee; THE CROWD sits listening. From 0 s to 2.5 s: JESUS speaks with a calm smile, keeping his right index finger raised; THE CROWD sits still and listens. From 2.5 s to 4 s: JESUS lowers his right hand slowly and opens it, palm up, toward THE CROWD. From 4 s to the end of the clip: JESUS keeps speaking, both hands still; the grass and the people's headscarves sway in the breeze. Final pose, held still until the last frame: JESUS seated, his right hand open toward THE CROWD at chest height, his left hand open on his left knee, speaking calmly. Throughout the clip: THE CROWD stays seated and still, heads turned to JESUS; the sea and the hills stay as in the image; nobody appears or disappears and nobody gains an extra arm or hand. Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip. High-end 3D animated feature film. Smooth, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
+    "enviado": "2026-12-16 19:14:38",
+    "url": "https://v3b.fal.media/files/b/0ab6b05a/LJpGnNiph1KbN1kbS_KY__output.mp4",
+    "arquivo": "assets/video/ep07/e09b-sermao.mp4",
+    "concluido": "2026-12-16 19:16:40"
+  },
+  "e13-cristo": {
+    "request_id": "01a28047-34ba-7022-9e09-2e04bcefbe3c",
+    "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+    "duracao": 4,
+    "prompt": "JESUS is the man with long wavy brown hair and a beard in a white robe with a beige mantle, standing in the CENTER of the frame on a hill at sunset. The image is the first frame: JESUS stands facing the camera, both arms held open at waist height, palms up; the sun setting over the sea behind him at the RIGHT. From 0 s to 2 s: JESUS looks into the camera with a gentle smile, his right and left arms held open, palms up. From 2 s to the end of the clip: JESUS spreads his right and left arms ten degrees wider in one slow movement while the golden light behind him grows brighter. Final pose, held still until the last frame: JESUS facing the camera, both arms open wide at waist height, palms up, smiling gently. Throughout the clip: his feet stay in place: he does not walk; the landscape stays as in the image. Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip. High-end 3D animated feature film. Smooth, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
+    "enviado": "2026-12-16 19:14:40",
+    "url": "https://v3b.fal.media/files/b/0ab6b059/0xNdH4R638qMHFC8SdcDr_output.mp4",
+    "arquivo": "assets/video/ep07/e13-cristo.mp4",
+    "concluido": "2026-12-16 19:16:43"
+  },
+  "e15-bordao": {
+    "request_id": "01a2804a-e76b-7b50-9598-2b805c5a025f",
+    "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+    "duracao": 6,
+    "prompt": "THE BOY is the teenage boy with messy dark brown hair and a grey hoodie sitting at a wooden desk in the CENTER of the frame, an open Bible in front of him. The image is the first frame: THE BOY faces the camera with a warm smile, his right hand laid flat on the center of his chest; his left hand rests flat on the right page of the open Bible. From 0 s to 3 s: THE BOY keeps his right hand flat on his chest and smiles warmly at the camera, breathing and blinking. From 3 s to 4 s: THE BOY moves that same right hand off his chest and stretches his right arm forward, aiming his extended right index finger straight at the camera lens, the right thumb and the other three right fingers folded tight into the palm, in one smooth movement. From 4 s to the end of the clip: THE BOY holds his right index finger pointing at the camera, completely still, smiling. Final pose, held still until the last frame: THE BOY pointing his right index finger straight at the camera, the other right fingers curled into the palm, hand still, smiling warmly; his left hand on the Bible. Throughout the clip: his left hand stays flat on the Bible page; he uses only his right hand; the Bible stays open. Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip. High-end 3D animated feature film. Smooth, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
+    "enviado": "2026-12-16 19:18:42",
+    "url": "https://v3b.fal.media/files/b/0ab6b076/XFMju_zmpFre4FmAO9scA_output.mp4",
+    "arquivo": "assets/video/ep07/e15-bordao.mp4",
+    "concluido": "2026-12-16 19:21:08"
+  }
+}

@@ -1,0 +1,315 @@
+{
+  "episodio": 8,
+  "codigo": "ep08",
+  "slug": "ep08-o-pao-que-veio-antes",
+  "titulo": "O pão que veio antes",
+  "handle": "@narradorcatolico",
+  "capa": {
+    "titulo": "O pão que veio antes",
+    "episodio": "EP. 06 · PARTE 2",
+    "imagem": "m05-mana",
+    "enquadre": {
+      "escala": 1.0,
+      "x": 0,
+      "y": 0
+    },
+    "cores": []
+  },
+  "audio": {
+    "narracao": "audio/ep08/narracao-chatter-1.3x.wav",
+    "original": "audio/ep08/narracao-chatter.wav",
+    "guia": "audio/ep08/narracao-guia.wav",
+    "voz": "estudio",
+    "original_anterior": "audio/ep08/narracao.wav",
+    "narracao_anterior": "audio/ep08/narracao-1.3x.wav",
+    "trilha": "trilha/ep08-cenas.wav",
+    "trilhaNivel": -8
+  },
+  "legenda": {
+    "destaque": "exata",
+    "minPalavras": 2,
+    "maxPalavras": 4
+  },
+  "glossario": [
+    "Eucaristia",
+    "Êxodo",
+    "Moisés",
+    "maná",
+    "Cafarnaum",
+    "Elias",
+    "Templo"
+  ],
+  "pronuncia": {},
+  "cenas": [
+    {
+      "id": "retomada",
+      "cor": "sepia",
+      "cauda": 0.8,
+      "selo": {
+        "cor": "EP. 06 · PARTE 2",
+        "tempo": ""
+      },
+      "locucao": "(retomando a conversa) Na parte 1, a gente viu: [pausa] o Antigo Testamento é o esboço a lápis; [pausa] o Novo traz as cores. [pausa] (convite) Hoje nós vamos procurar, [pausa] dentro do Antigo Testamento, [pausa] os sinais que apontam para a Eucaristia.",
+      "gatilhos": [
+        {
+          "palavra": "esboço a lápis",
+          "evento": "lapis"
+        },
+        {
+          "palavra": "o Novo traz",
+          "evento": "cores"
+        },
+        {
+          "palavra": "a Eucaristia",
+          "evento": "congela",
+          "ancora": "fim",
+          "duracao": 20,
+          "semLimite": true
+        }
+      ],
+      "textos": [
+        {
+          "conteudo": "SINAIS DA EUCARISTIA\n{O PÃO QUE VEIO ANTES}",
+          "entrada": "pop",
+          "palavra": "a Eucaristia",
+          "ancora": "fim",
+          "posicao": "titulo",
+          "y": 620
+        }
+      ]
+    },
+    {
+      "id": "mana",
+      "cor": "sepia",
+      "cauda": 0.6,
+      "selo": {
+        "cor": "1º SINAL · O MANÁ",
+        "tempo": ""
+      },
+      "locucao": "(contando a história) O primeiro sinal aparece logo no caminho do Êxodo. [pausa] O povo de Israel atravessou o mar [pausa] e entrou no deserto. [pausa] (seco) E o deserto não dá comida. [pausa] Ali, com fome, [pausa] o povo começou a murmurar contra Moisés. [pausa] (solene) E Deus respondeu: [pausa] \"Eis que vou fazer chover pão do céu sobre vós.\" [pausa longa] (maravilhado) Toda manhã, [pausa] o chão amanhecia coberto de pequenos grãos brancos. [pausa] O povo olhava aquilo e perguntava: [pausa] (curioso) \"Que é isto?\", [pausa] e daí veio o nome maná, [pausa] que quer dizer justamente [pausa] \"que é isto?\". [pausa] (caloroso) Era um pão que vinha do alto, [pausa] dado de graça, [pausa] todos os dias, [pausa] para sustentar o povo durante a caminhada. [pausa longa] (cúmplice) Guarde essa imagem. [pausa] Porque séculos depois, [pausa] numa sinagoga de Cafarnaum, [pausa] Jesus vai olhar para aquela mesma história e dizer: [pausa] (devagar, solene) \"Eu sou o pão vivo descido do céu. [pausa] Quem comer deste pão viverá para sempre. [pausa] E o pão que eu darei [pausa] é a minha carne para a vida do mundo.\" [pausa longa] (firme) O maná alimentava por um dia. [pausa] O pão de Jesus alimenta para sempre.",
+      "gatilhos": [
+        {
+          "palavra": "murmurar",
+          "evento": "cade"
+        },
+        {
+          "palavra": "Que é isto",
+          "evento": "pergunta"
+        },
+        {
+          "palavra": "o nome maná",
+          "evento": "mana"
+        },
+        {
+          "palavra": "do alto",
+          "evento": "g1"
+        },
+        {
+          "palavra": "de graça",
+          "evento": "g2"
+        },
+        {
+          "palavra": "todos os dias",
+          "evento": "g3"
+        },
+        {
+          "palavra": "séculos depois",
+          "evento": "seculos"
+        },
+        {
+          "palavra": "por um dia",
+          "evento": "umdia"
+        },
+        {
+          "palavra": "para sempre",
+          "ocorrencia": 2,
+          "evento": "sempre"
+        }
+      ],
+      "textos": [
+        {
+          "conteudo": "“VOU FAZER CHOVER\n{PÃO DO CÉU}”",
+          "entrada": "pop",
+          "palavra": "Eis que",
+          "ate": "Toda manhã",
+          "posicao": "titulo",
+          "y": 520
+        },
+        {
+          "conteudo": "“EU SOU O\n{PÃO VIVO}\nDESCIDO DO CÉU”",
+          "entrada": "fade",
+          "palavra": "Eu sou",
+          "ate": "O maná",
+          "posicao": "titulo",
+          "y": 470
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "elias",
+      "cor": "sepia",
+      "cauda": 0.6,
+      "selo": {
+        "cor": "2º SINAL · O PÃO DE ELIAS",
+        "tempo": ""
+      },
+      "locucao": "(mais baixo, íntimo) O segundo sinal é mais silencioso. [pausa] Elias era um profeta de Deus, [pausa] e por causa disso vivia sendo perseguido. [pausa] Fugiu para o deserto, [pausa] sentou-se debaixo de uma árvore [pausa] e pediu para morrer. [pausa] (devagar) Ele estava no limite. [pausa] Sem força, [pausa] sem companhia, [pausa] sem futuro. [pausa longa] (suave) Foi então que um anjo o tocou e disse: [pausa] \"Levanta-te e come\". [pausa] Elias abriu os olhos e viu, [pausa] ali ao lado, [pausa] um pão assado sobre pedras [pausa] e uma jarra de água. [pausa] (seco, sorrindo) Comeu, [pausa] bebeu [pausa] e deitou-se de novo. [pausa] O anjo voltou, [pausa] tocou nele outra vez e disse: [pausa] (firme) \"Levanta-te e come, [pausa] porque tens um longo caminho a percorrer\". [pausa longa] (impressionado) E o texto diz algo impressionante: [pausa] com a força daquele único alimento, [pausa] Elias caminhou quarenta dias e quarenta noites [pausa] até chegar ao monte de Deus.",
+      "gatilhos": [
+        {
+          "palavra": "Sem força",
+          "evento": "s1"
+        },
+        {
+          "palavra": "sem companhia",
+          "evento": "s2"
+        },
+        {
+          "palavra": "sem futuro",
+          "evento": "s3"
+        },
+        {
+          "palavra": "Levanta-te e come",
+          "evento": "levanta"
+        },
+        {
+          "palavra": "deitou-se de novo",
+          "evento": "zzz"
+        },
+        {
+          "palavra": "Levanta-te e come",
+          "ocorrencia": 2,
+          "evento": "levanta2"
+        },
+        {
+          "palavra": "quarenta dias",
+          "evento": "dias"
+        },
+        {
+          "palavra": "até chegar",
+          "evento": "dias40"
+        }
+      ],
+      "textos": []
+    },
+    {
+      "id": "eucaristia",
+      "cor": "sepia",
+      "cauda": 0.6,
+      "selo": null,
+      "locucao": "(olhando para quem assiste) Perceba o detalhe. [pausa] Não era só um pão: [pausa] era um pão que sustentava o impossível. [pausa] Um pão que dava para quarenta dias de caminhada. [pausa] (devagar, caloroso) É exatamente isso que a Eucaristia faz com a gente: [pausa] um alimento pequeno, [pausa] simples, [pausa] que sustenta uma vida inteira de caminhada.",
+      "gatilhos": [],
+      "textos": [
+        {
+          "conteudo": "SUSTENTAVA O\n{IMPOSSÍVEL}",
+          "entrada": "pop",
+          "palavra": "o impossível",
+          "ate": "É exatamente",
+          "posicao": "titulo",
+          "y": 1000
+        },
+        {
+          "conteudo": "UMA {VIDA INTEIRA}\nDE CAMINHADA",
+          "entrada": "pop",
+          "palavra": "uma vida inteira",
+          "posicao": "titulo",
+          "y": 1000
+        }
+      ]
+    },
+    {
+      "id": "perfeicao",
+      "cor": "sepia",
+      "cauda": 0.8,
+      "selo": {
+        "cor": "LEVADO À PERFEIÇÃO",
+        "tempo": ""
+      },
+      "locucao": "(contando, com um sorriso) E tem mais um esboço: [pausa] os sacrifícios do Templo. [pausa] Todo dia, [pausa] o sacerdote repetia os mesmos sacrifícios. [pausa] (sorrindo) Sem folga, [pausa] sem feriado. [pausa] (sério, devagar) Jesus levou tudo isso à perfeição: [pausa] um único sacrifício, [pausa] na cruz, [pausa] uma vez para sempre. [pausa longa] (firme) Por isso, na missa, [pausa] Jesus não morre de novo. [pausa] Não é um sacrifício novo, [pausa] nem um complemento: [pausa] é o mesmo sacrifício da cruz, [pausa] tornado presente no altar, [pausa] sem derramamento de sangue. [pausa longa] (olhando para quem assiste) E repara: [pausa] não é um símbolo, [pausa] nem uma simples lembrança. [pausa] (devagar) É Ele mesmo: [pausa] presença real.",
+      "gatilhos": [
+        {
+          "palavra": "Sem folga",
+          "evento": "folga"
+        },
+        {
+          "palavra": "morre de novo",
+          "evento": "x1"
+        },
+        {
+          "palavra": "sacrifício novo",
+          "evento": "x2"
+        },
+        {
+          "palavra": "complemento",
+          "evento": "x3"
+        },
+        {
+          "palavra": "é o mesmo",
+          "evento": "mesmo"
+        },
+        {
+          "palavra": "um símbolo",
+          "evento": "y1"
+        },
+        {
+          "palavra": "simples lembrança",
+          "evento": "y2"
+        }
+      ],
+      "textos": [
+        {
+          "conteudo": "{UMA VEZ}\nPARA SEMPRE",
+          "entrada": "fade",
+          "palavra": "uma vez para sempre",
+          "ate": "Por isso",
+          "posicao": "titulo",
+          "y": 1000
+        },
+        {
+          "conteudo": "É ELE MESMO:\n{PRESENÇA REAL}",
+          "entrada": "pop",
+          "palavra": "presença real",
+          "posicao": "titulo",
+          "y": 1000
+        }
+      ]
+    },
+    {
+      "id": "fecho",
+      "cor": "sepia",
+      "cauda": 5.3,
+      "locucao": "(sorrindo) E foi assim que eu aprendi. [pausa] E agora você também.",
+      "gatilhos": [
+        {
+          "palavra": "também",
+          "evento": "congela",
+          "ancora": "fim",
+          "duracao": 7.5,
+          "semLimite": true
+        }
+      ],
+      "textos": [
+        {
+          "conteudo": "SIGA @narradorcatolico",
+          "entrada": "pop",
+          "palavra": "E agora você também",
+          "ancora": "fim",
+          "deslocamento": 3,
+          "posicao": "assinatura"
+        }
+      ],
+      "sfx": [
+        {
+          "arquivo": "vinheta-amen-realce",
+          "gatilho": "E agora você também",
+          "volume": 0,
+          "ancora": "fim",
+          "deslocamento": 3
+        }
+      ]
+    }
+  ],
+  "notas": [
+    "Ep. 06 (Parte 2), código ep08. Narração do autor recebida em 16/12 (texto do roteiro com os acréscimos de 14/12)."
+  ]
+}

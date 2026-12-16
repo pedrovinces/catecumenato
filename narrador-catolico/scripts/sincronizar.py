@@ -98,15 +98,29 @@ def main():
     yr, _ = librosa.load(RAIZ / "assets" / roteiro["audio"]["narracao"], sr=SR, mono=True)
 
     fg, fr = feats(yg), feats(yr)
-    custo, caminho_dtw = librosa.sequence.dtw(X=fg, Y=fr, metric="euclidean", backtrack=True)
+    # a matriz do DTW tem guia x narração quadros: com ~3 min de cada lado passa do limite de 7 GB do servidor
+    # (16/12, Ep. 06 parte 2). Acima de 1,2e8 células, compara em passos de 20 ms (média de 2 quadros).
+    k = 2 if fg.shape[1] * fr.shape[1] > 1.2e8 else 1
+    def dizima(m):
+        n = m.shape[1] // k * k
+        return m[:, :n].reshape(m.shape[0], -1, k).mean(axis=2) if k > 1 else m
+    custo, caminho_dtw = librosa.sequence.dtw(X=dizima(fg).astype(np.float32), Y=dizima(fr).astype(np.float32), metric="euclidean", backtrack=True)
+    custo = np.array([[float(custo[-1, -1]) * k]])  # só o custo total é usado adiante; libera a matriz
     caminho_dtw = caminho_dtw[::-1]
     # para cada quadro da guia, o quadro médio correspondente na narração
     mapa = np.zeros(fg.shape[1])
     soma = np.zeros(fg.shape[1])
     for ig, ir in caminho_dtw:
-        mapa[ig] += ir
-        soma[ig] += 1
+        for s in range(k):
+            if ig * k + s < len(mapa):
+                mapa[ig * k + s] += ir * k + s
+                soma[ig * k + s] += 1
     mapa = mapa / np.maximum(soma, 1)
+    if (soma == 0).any():
+        ok = np.nonzero(soma)[0]
+        mapa = np.interp(np.arange(len(mapa)), ok, mapa[ok])
+    if k > 1:
+        print(f"DTW em passos de {10 * k} ms (áudio longo)")
     passo = HOP / SR
 
     def leva(t: float) -> float:

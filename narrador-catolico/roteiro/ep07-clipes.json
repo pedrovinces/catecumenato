@@ -1,0 +1,209 @@
+{
+ "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+ "estilo": "High-end 3D animated feature film. Smooth, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
+ "negativo": "blur, distortion, low quality, morphing face, changing identity, extra fingers, deformed hands, flicker, text, subtitles, watermark, scene cut, camera shake, extra arms, extra limbs, third arm, duplicated hands, extra people",
+ "nota": "Ep. 06 (Parte 1). Clipes medidos sobre a narração real de 16/12 (o Remotion desacelera até 68% quando o plano é mais longo). Autorizados pelo autor em 16/12 ('Está autorizado'). Planos curtos da montagem das figuras (e10b, e11, e12a-c) ficam como imagem com movimento; o mar Vermelho e o Sinai ficam no efeito do lápis à cor.",
+ "clipes": [
+  {
+   "id": "e01-lucas-tedio",
+   "duracao": 6,
+   "nota": "Parte 1, plano 01 (7,7 s; o clipe toca a ~78%). Bocejo e olhos pesados; nada de livro fechando.",
+   "direcao": {
+    "personagens": {
+     "THE BOY": "the teenage boy with messy dark brown hair and a grey hoodie sitting at a wooden desk in the CENTER of the frame, an open Bible in front of him"
+    },
+    "quadro_inicial": "THE BOY rests his right cheek on his right palm, right elbow on the desk; his left hand lies flat on the right page of the open Bible; eyes half closed, mouth slightly open, bored; a desk lamp on at the LEFT, a crucifix on the wall at the upper RIGHT, a bookshelf behind him",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 2.0,
+      "acao": "THE BOY keeps his cheek on his right palm and blinks slowly twice, eyelids heavy."
+     },
+     {
+      "de": 2.0,
+      "ate": 3.8,
+      "acao": "THE BOY opens his mouth in one long yawn, his head still resting on his right palm."
+     },
+     {
+      "de": 3.8,
+      "ate": 6.0,
+      "acao": "THE BOY closes his mouth and lets his eyes droop half closed, his left hand still flat on the Bible page."
+     }
+    ],
+    "quadro_final": "THE BOY with his right cheek on his right palm, eyes half closed, bored, left hand flat on the open Bible",
+    "fixo": [
+     "the Bible stays open on the desk; no page turns",
+     "his left hand stays on the Bible page",
+     "the lamp, crucifix and bookshelf stay as in the image"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "e07-sombra",
+   "duracao": 5,
+   "nota": "Parte 1, plano 07 (5,8 s). Ninguém entra no quadro: só a sombra cresce.",
+   "direcao": {
+    "personagens": {
+     "THE SHADOW": "the long dark shadow of a person in a robe on the cobblestone street in the CENTER foreground, cast from someone standing out of frame at the RIGHT"
+    },
+    "quadro_inicial": "An empty cobblestone street of an ancient village at sunset; stone houses and a wooden door at the LEFT, a stone wall at the RIGHT; THE SHADOW stretches across the street toward the camera; no person is visible",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 2.5,
+      "acao": "THE SHADOW slides slowly forward along the cobblestones toward the camera, growing longer, as if the unseen person takes one step."
+     },
+     {
+      "de": 2.5,
+      "ate": 5.0,
+      "acao": "THE SHADOW slides forward again with a second step and stops; the warm sunlight flickers softly on the stones."
+     }
+    ],
+    "quadro_final": "THE SHADOW, longer than at the start, lying still across the street; still no person in the frame",
+    "fixo": [
+     "no person ever appears in the frame",
+     "the houses, door, pots and wall stay as in the image"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip",
+    "pessoas": "No visible people at all: only a shadow"
+   }
+  },
+  {
+   "id": "c09-agostinho",
+   "duracao": 6,
+   "nota": "Parte 1, plano 08 (8,1 s; toca a ~74%). Imagem do Credo Ep. 01.",
+   "direcao": {
+    "personagens": {
+     "THE SAINT": "the grey-haired bearded man in a dark brown monk's habit with a silver cross, sitting at a wooden desk in the CENTER of the frame"
+    },
+    "quadro_inicial": "THE SAINT writes with a white quill in his right hand on an open book; his left hand rests flat on the left page; a lit candle and an inkwell on the desk at the LEFT; an arched window with a night sky at the upper RIGHT",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 3.0,
+      "acao": "THE SAINT moves the quill in his right hand across the page, writing one line from left to right."
+     },
+     {
+      "de": 3.0,
+      "ate": 4.2,
+      "acao": "THE SAINT lifts the quill two centimeters off the page and dips its tip into the inkwell with his right hand."
+     },
+     {
+      "de": 4.2,
+      "ate": 6.0,
+      "acao": "THE SAINT brings the quill back to the page and writes again with his right hand; the candle flame flickers."
+     }
+    ],
+    "quadro_final": "THE SAINT writing in the book with the quill in his right hand, his left hand flat on the left page",
+    "fixo": [
+     "his left hand stays on the book",
+     "the candle, inkwell and window stay in place"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "e09b-sermao",
+   "duracao": 6,
+   "nota": "Parte 1, plano 09b (8,1 s; toca a ~74%). Sermão da Montanha, Mt 5,17.",
+   "direcao": {
+    "personagens": {
+     "JESUS": "the man with long wavy brown hair and a beard in a cream robe and a brown mantle, sitting on a rock in the CENTER of the frame",
+     "THE CROWD": "the people sitting on the grass in the foreground, seen from behind, LEFT and RIGHT, a small child in the middle"
+    },
+    "quadro_inicial": "JESUS sits on a rock on a green hillside above the Sea of Galilee, his right hand raised to shoulder height with the index finger pointing up, his left hand open, palm up, resting on his left knee; THE CROWD sits listening",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 2.5,
+      "acao": "JESUS speaks with a calm smile, keeping his right index finger raised; THE CROWD sits still and listens."
+     },
+     {
+      "de": 2.5,
+      "ate": 4.0,
+      "acao": "JESUS lowers his right hand slowly and opens it, palm up, toward THE CROWD."
+     },
+     {
+      "de": 4.0,
+      "ate": 6.0,
+      "acao": "JESUS keeps speaking, both hands still; the grass and the people's headscarves sway in the breeze."
+     }
+    ],
+    "quadro_final": "JESUS seated, his right hand open toward THE CROWD at chest height, his left hand open on his left knee, speaking calmly",
+    "fixo": [
+     "THE CROWD stays seated and still, heads turned to JESUS",
+     "the sea and the hills stay as in the image"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip",
+    "pessoas": "Jesus plus the seated crowd of about ten people exactly as in the image"
+   }
+  },
+  {
+   "id": "e13-cristo",
+   "duracao": 4,
+   "nota": "Parte 1, plano 13 (3,5 s).",
+   "direcao": {
+    "personagens": {
+     "JESUS": "the man with long wavy brown hair and a beard in a white robe with a beige mantle, standing in the CENTER of the frame on a hill at sunset"
+    },
+    "quadro_inicial": "JESUS stands facing the camera, both arms held open at waist height, palms up; the sun setting over the sea behind him at the RIGHT",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 2.0,
+      "acao": "JESUS looks into the camera with a gentle smile, his right and left arms held open, palms up."
+     },
+     {
+      "de": 2.0,
+      "ate": 4.0,
+      "acao": "JESUS spreads his right and left arms ten degrees wider in one slow movement while the golden light behind him grows brighter."
+     }
+    ],
+    "quadro_final": "JESUS facing the camera, both arms open wide at waist height, palms up, smiling gently",
+    "fixo": [
+     "his feet stay in place: he does not walk",
+     "the landscape stays as in the image"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "e15-bordao",
+   "duracao": 6,
+   "nota": "Bordão das duas partes (regra de 07/12): mão no peito até 'E agora', aponta em 'você' com a MESMA mão direita, parado em 'também'; conferir_congela.py decide o trecho. A cópia vai para assets/video/ep08/. 1ª tentativa (16/12) saiu com joinha em vez de apontar: guardada em e15-bordao-joinha.mp4; refeito com negativo_extra e cfg 0,7.",
+   "direcao": {
+    "personagens": {
+     "THE BOY": "the teenage boy with messy dark brown hair and a grey hoodie sitting at a wooden desk in the CENTER of the frame, an open Bible in front of him"
+    },
+    "quadro_inicial": "THE BOY faces the camera with a warm smile, his right hand laid flat on the center of his chest; his left hand rests flat on the right page of the open Bible",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 3.0,
+      "acao": "THE BOY keeps his right hand flat on his chest and smiles warmly at the camera, breathing and blinking."
+     },
+     {
+      "de": 3.0,
+      "ate": 4.0,
+      "acao": "THE BOY moves that same right hand off his chest and stretches his right arm forward, aiming his extended right index finger straight at the camera lens, the right thumb and the other three right fingers folded tight into the palm, in one smooth movement."
+     },
+     {
+      "de": 4.0,
+      "ate": 6.0,
+      "acao": "THE BOY holds his right index finger pointing at the camera, completely still, smiling."
+     }
+    ],
+    "quadro_final": "THE BOY pointing his right index finger straight at the camera, the other right fingers curled into the palm, hand still, smiling warmly; his left hand on the Bible",
+    "fixo": [
+     "his left hand stays flat on the Bible page",
+     "he uses only his right hand",
+     "the Bible stays open"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   },
+   "negativo_extra": "thumbs up, thumb raised, open palm, waving",
+   "cfg": 0.7
+  }
+ ]
+}

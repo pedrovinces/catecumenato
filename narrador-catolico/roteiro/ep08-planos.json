@@ -1,0 +1,181 @@
+{
+ "_comentario": "Planos do Ep. 06 (Parte 2), código ep08, sobre a narração real de 16/12. Imagens com aproximação lenta até os clipes chegarem. Reusos copiados para assets/img/ep08: e03-cavalete e e15-bordao (parte 1), p22-consagracao, p24-comunhao e p12-adoracao (Ep. 05), c15b-cruz (Credo Ep. 01).",
+ "planos": [
+  {
+   "id": "e03-cavalete",
+   "cena": "retomada"
+  },
+  {
+   "id": "p22-consagracao",
+   "cena": "retomada",
+   "palavra": "Hoje",
+   "deslocamento": -3
+  },
+  {
+   "id": "m02-deserto",
+   "cena": "mana"
+  },
+  {
+   "id": "m03-murmuram",
+   "cena": "mana",
+   "palavra": "Ali, com fome",
+   "deslocamento": -3
+  },
+  {
+   "id": "m04-ceu",
+   "cena": "mana",
+   "palavra": "E Deus respondeu",
+   "deslocamento": -3
+  },
+  {
+   "id": "m05-mana",
+   "cena": "mana",
+   "palavra": "Toda manhã",
+   "deslocamento": -3
+  },
+  {
+   "id": "m06-que-e-isto",
+   "cena": "mana",
+   "palavra": "O povo olhava",
+   "deslocamento": -3
+  },
+  {
+   "id": "m07-colhendo",
+   "cena": "mana",
+   "palavra": "Era um pão",
+   "deslocamento": -3
+  },
+  {
+   "id": "m08-cafarnaum",
+   "cena": "mana",
+   "palavra": "Guarde essa imagem",
+   "deslocamento": -3
+  },
+  {
+   "id": "m07-colhendo-lapis",
+   "cena": "mana",
+   "palavra": "O maná alimentava",
+   "deslocamento": -3
+  },
+  {
+   "id": "p24-comunhao",
+   "cena": "mana",
+   "palavra": "O pão de Jesus",
+   "deslocamento": -3
+  },
+  {
+   "id": "l10-elias-foge",
+   "cena": "elias"
+  },
+  {
+   "id": "l11-elias-arvore",
+   "cena": "elias",
+   "palavra": "Fugiu",
+   "deslocamento": -3
+  },
+  {
+   "id": "l12-anjo",
+   "cena": "elias",
+   "palavra": "Foi então",
+   "deslocamento": -3
+  },
+  {
+   "id": "l13-pao",
+   "cena": "elias",
+   "palavra": "Elias abriu",
+   "deslocamento": -3
+  },
+  {
+   "id": "l14-dorme",
+   "cena": "elias",
+   "palavra": "Comeu",
+   "deslocamento": -3
+  },
+  {
+   "id": "l12-anjo",
+   "chave": "l12-anjo-b",
+   "cena": "elias",
+   "palavra": "O anjo voltou",
+   "deslocamento": -3,
+   "camera": {
+    "de": {
+     "z": 1.15,
+     "x": -40
+    },
+    "para": {
+     "z": 1.05,
+     "x": 20
+    }
+   }
+  },
+  {
+   "id": "l16-horeb",
+   "cena": "elias",
+   "palavra": "E o texto diz",
+   "deslocamento": -3
+  },
+  {
+   "id": "l13-pao",
+   "chave": "l13-pao-b",
+   "cena": "eucaristia",
+   "camera": {
+    "de": {
+     "z": 1.2,
+     "y": 180
+    },
+    "para": {
+     "z": 1.45,
+     "y": 260
+    }
+   }
+  },
+  {
+   "id": "p22-consagracao",
+   "chave": "p22-consagracao-b",
+   "cena": "eucaristia",
+   "palavra": "É exatamente",
+   "deslocamento": -3,
+   "fusao": 10
+  },
+  {
+   "id": "t20-templo",
+   "cena": "perfeicao"
+  },
+  {
+   "id": "c15b-cruz",
+   "cena": "perfeicao",
+   "palavra": "Jesus levou",
+   "deslocamento": -3,
+   "camera": {
+    "de": {
+     "z": 1.0,
+     "y": 200
+    },
+    "para": {
+     "z": 1.15,
+     "y": 120
+    }
+   }
+  },
+  {
+   "id": "p22-consagracao",
+   "chave": "p22-consagracao-c",
+   "cena": "perfeicao",
+   "palavra": "Por isso",
+   "deslocamento": -3,
+   "fusao": 8
+  },
+  {
+   "id": "p12-adoracao",
+   "cena": "perfeicao",
+   "palavra": "E repara",
+   "deslocamento": -3
+  },
+  {
+   "id": "e15-bordao",
+   "cena": "fecho",
+   "palavra": "E foi assim",
+   "deslocamento": -6
+  }
+ ]
+}

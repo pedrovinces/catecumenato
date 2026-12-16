@@ -96,7 +96,9 @@
    "docs/ep07-08-storyboard-celular.pdf": "Ep. 06 - Storyboard (celular).pdf",
    "docs/ep07-08-storyboard.pdf": "Ep. 06 - Storyboard (A4).pdf"
   },
-  "audio": {},
+  "audio": {
+   "narracao-bruta.m4a": "Ep. 06 (Parte 1) - Narração (gravação original, 16-12).m4a"
+  },
   "legenda": "docs/ep07-legenda-instagram.md"
  },
  "ep08": {
@@ -107,7 +109,9 @@
    "docs/ep07-08-storyboard-celular.pdf": "Ep. 06 - Storyboard (celular).pdf",
    "docs/ep07-08-storyboard.pdf": "Ep. 06 - Storyboard (A4).pdf"
   },
-  "audio": {},
+  "audio": {
+   "narracao-bruta.m4a": "Ep. 06 (Parte 2) - Narração (gravação original, 16-12).m4a"
+  },
   "legenda": "docs/ep08-legenda-instagram.md"
  }
 }

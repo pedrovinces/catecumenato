@@ -1,0 +1,182 @@
+{
+ "_comentario": "Planos do Ep. 06 (Parte 1), código ep07, sobre a narração real de 16/12. Sem clipes por enquanto (imagens com aproximação lenta); com os clipes do fal.ai em assets/video/ep07/, os mesmos ids passam a tocar o vídeo. e10 e e11: do lápis à cor (revelar sobre a cópia a lápis). c09-agostinho e p22-consagracao são cópias das imagens do Credo Ep. 01 e do Ep. 05.",
+ "planos": [
+  {
+   "id": "e01-lucas-tedio",
+   "cena": "gancho"
+  },
+  {
+   "id": "e03-cavalete",
+   "cena": "esboco"
+  },
+  {
+   "id": "e03-cavalete",
+   "chave": "e03-cavalete-b",
+   "cena": "esboco",
+   "palavra": "Deus fez",
+   "deslocamento": -3,
+   "camera": {
+    "de": {
+     "z": 1.1
+    },
+    "para": {
+     "z": 1.2,
+     "y": 40
+    }
+   }
+  },
+  {
+   "id": "e05-biblia",
+   "cena": "tipologia"
+  },
+  {
+   "id": "e05-biblia",
+   "chave": "e05-biblia-b",
+   "cena": "tipologia",
+   "palavra": "É quando",
+   "deslocamento": -3,
+   "camera": {
+    "de": {
+     "z": 1.12,
+     "y": -60
+    },
+    "para": {
+     "z": 1.2,
+     "y": -90
+    }
+   }
+  },
+  {
+   "id": "e07-sombra",
+   "cena": "tipologia",
+   "palavra": "É como uma sombra",
+   "deslocamento": -3
+  },
+  {
+   "id": "c09-agostinho",
+   "cena": "tipologia",
+   "palavra": "Há uma frase",
+   "deslocamento": -3
+  },
+  {
+   "id": "e05-biblia",
+   "chave": "e05-biblia-c",
+   "cena": "tipologia",
+   "palavra": "Ou seja",
+   "deslocamento": -3,
+   "camera": {
+    "de": {
+     "z": 1.2,
+     "y": -90
+    },
+    "para": {
+     "z": 1.1,
+     "y": -40
+    }
+   }
+  },
+  {
+   "id": "e09b-sermao",
+   "cena": "tipologia",
+   "palavra": "O próprio Jesus",
+   "deslocamento": -3
+  },
+  {
+   "id": "e03-cavalete",
+   "chave": "e03-cavalete-c",
+   "cena": "tipologia",
+   "palavra": "Ou seja",
+   "ocorrencia": 2,
+   "deslocamento": -3,
+   "camera": {
+    "de": {
+     "z": 1.25,
+     "y": 60
+    },
+    "para": {
+     "z": 1.05
+    }
+   }
+  },
+  {
+   "id": "e10-mar-vermelho",
+   "cena": "figuras",
+   "revelar": {
+    "base": "e10-mar-vermelho-lapis",
+    "ate": 0.7
+   }
+  },
+  {
+   "id": "e10b-batismo",
+   "cena": "figuras",
+   "palavra": "já anunciava o Batismo",
+   "deslocamento": -3
+  },
+  {
+   "id": "e11-sinai",
+   "cena": "figuras",
+   "palavra": "O povo escolhido",
+   "deslocamento": -3,
+   "revelar": {
+    "base": "e11-sinai-lapis",
+    "ate": 0.75
+   }
+  },
+  {
+   "id": "p22-consagracao",
+   "cena": "figuras",
+   "palavra": "já anunciava a Igreja",
+   "deslocamento": -3
+  },
+  {
+   "id": "e12a-cordeiro",
+   "cena": "figuras",
+   "palavra": "O cordeiro",
+   "deslocamento": -3
+  },
+  {
+   "id": "e12b-profeta",
+   "cena": "figuras",
+   "palavra": "o profeta",
+   "deslocamento": -3
+  },
+  {
+   "id": "e12c-rei",
+   "cena": "figuras",
+   "palavra": "o rei ungido",
+   "deslocamento": -3
+  },
+  {
+   "id": "e13-cristo",
+   "cena": "figuras",
+   "palavra": "todos apontavam",
+   "deslocamento": -3
+  },
+  {
+   "id": "e05-biblia-escuro",
+   "cena": "parte2"
+  },
+  {
+   "id": "p22-consagracao",
+   "chave": "p22-consagracao-b",
+   "cena": "parte2",
+   "palavra": "Na parte 2",
+   "deslocamento": -3,
+   "camera": {
+    "de": {
+     "z": 1.2,
+     "y": 120
+    },
+    "para": {
+     "z": 1.05
+    }
+   }
+  },
+  {
+   "id": "e15-bordao",
+   "cena": "fecho",
+   "palavra": "E foi assim",
+   "deslocamento": -6
+  }
+ ]
+}

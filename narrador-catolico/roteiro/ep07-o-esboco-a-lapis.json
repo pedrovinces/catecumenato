@@ -1,0 +1,283 @@
+{
+  "episodio": 7,
+  "codigo": "ep07",
+  "slug": "ep07-o-esboco-a-lapis",
+  "titulo": "O esboço a lápis",
+  "handle": "@narradorcatolico",
+  "capa": {
+    "titulo": "Sinais da Eucaristia",
+    "episodio": "EP. 06 · PARTE 1",
+    "imagem": "e03-cavalete",
+    "enquadre": {
+      "escala": 1.0,
+      "x": 0,
+      "y": 0
+    },
+    "cores": []
+  },
+  "audio": {
+    "narracao": "audio/ep07/narracao-chatter-1.3x.wav",
+    "original": "audio/ep07/narracao-chatter.wav",
+    "voz": "estudio",
+    "guia": "audio/ep07/narracao-guia.wav",
+    "original_anterior": "audio/ep07/narracao.wav",
+    "narracao_anterior": "audio/ep07/narracao-1.3x.wav",
+    "trilha": "trilha/ep07-cenas.wav",
+    "trilhaNivel": -8
+  },
+  "legenda": {
+    "destaque": "exata",
+    "minPalavras": 2,
+    "maxPalavras": 4
+  },
+  "glossario": [
+    "tipologia",
+    "Eucaristia",
+    "Batismo",
+    "Israel",
+    "Sermão"
+  ],
+  "pronuncia": {},
+  "cenas": [
+    {
+      "id": "gancho",
+      "cor": "sepia",
+      "cauda": 0.9,
+      "selo": {
+        "cor": "EP. 06 · PARTE 1",
+        "tempo": ""
+      },
+      "locucao": "(conversa, meio cúmplice) Quando abrimos a Bíblia, [pausa] muita gente pensa que o Antigo Testamento é só um livro de histórias antigas, [pausa] que não têm nada a ver com a nossa vida. [pausa longa] (firme) Mas não é assim.",
+      "gatilhos": [
+        {
+          "palavra": "histórias antigas",
+          "evento": "placa"
+        },
+        {
+          "palavra": "Mas não é assim",
+          "evento": "nao"
+        },
+        {
+          "palavra": "Mas não é assim",
+          "evento": "congela",
+          "ancora": "fim",
+          "duracao": 20,
+          "semLimite": true
+        }
+      ],
+      "textos": [
+        {
+          "conteudo": "SINAIS DA EUCARISTIA\n{NO ANTIGO TESTAMENTO}",
+          "entrada": "pop",
+          "palavra": "Mas não é assim",
+          "ancora": "fim",
+          "posicao": "titulo",
+          "y": 620
+        }
+      ]
+    },
+    {
+      "id": "esboco",
+      "cor": "sepia",
+      "cauda": 0.5,
+      "selo": {
+        "cor": "O ESBOÇO A LÁPIS",
+        "tempo": ""
+      },
+      "locucao": "(mostrando um quadro) O Antigo Testamento é como o esboço a lápis de um quadro: [pausa] alguém desenha primeiro as linhas, [pausa] e depois as cores vêm completar tudo. [pausa longa] (devagar) Deus fez exatamente isso. [pausa] Antes de enviar o presente, [pausa] Ele mandou o aviso. [pausa] Antes de dar a realidade, [pausa] Ele desenhou a figura.",
+      "gatilhos": [
+        {
+          "palavra": "as linhas",
+          "evento": "lapis"
+        },
+        {
+          "palavra": "as cores",
+          "evento": "cores"
+        },
+        {
+          "palavra": "o presente",
+          "evento": "presente"
+        },
+        {
+          "palavra": "o aviso",
+          "evento": "aviso"
+        },
+        {
+          "palavra": "a realidade",
+          "evento": "realidade"
+        },
+        {
+          "palavra": "a figura",
+          "evento": "figura"
+        }
+      ],
+      "textos": []
+    },
+    {
+      "id": "tipologia",
+      "cor": "sepia",
+      "cauda": 0.5,
+      "selo": {
+        "cor": "TIPOLOGIA",
+        "tempo": ""
+      },
+      "locucao": "(professor que gosta do assunto) A Igreja dá um nome a isso: [pausa] tipologia. [pausa] Tipo quer dizer figura, [pausa] esboço, [pausa] sinal. [pausa] É quando uma pessoa, [pausa] um objeto [pausa] ou um acontecimento do Antigo Testamento [pausa] antecipa algo que só vai aparecer inteiro no Novo. [pausa] (devagar) É como uma sombra que chega antes da pessoa: [pausa] a sombra não é a pessoa, [pausa] mas já revela que ela está vindo. [pausa longa] (solene) Há uma frase que a tradição cristã repete desde os primeiros séculos: [pausa] o Novo Testamento está escondido no Antigo, [pausa] e o Antigo se torna claro no Novo. [pausa] (cúmplice) Ou seja: [pausa] um explica o outro. [pausa] Nenhum dos dois se entende sozinho. [pausa] (firme) O próprio Jesus avisou, [pausa] no Sermão da Montanha: [pausa] (devagar) \"Não julgueis que vim abolir a Lei ou os profetas. [pausa] Não vim para os abolir, [pausa] mas sim para levá-los à perfeição.\" [pausa] (sorrindo) Ou seja: [pausa] Jesus não passou a borracha no esboço. [pausa] Ele pintou o quadro.",
+      "gatilhos": [
+        {
+          "palavra": "figura",
+          "evento": "t1"
+        },
+        {
+          "palavra": "esboço",
+          "evento": "t2"
+        },
+        {
+          "palavra": "sinal",
+          "evento": "t3"
+        },
+        {
+          "palavra": "uma pessoa",
+          "evento": "q1"
+        },
+        {
+          "palavra": "um objeto",
+          "evento": "q2"
+        },
+        {
+          "palavra": "um acontecimento",
+          "evento": "q3"
+        },
+        {
+          "palavra": "inteiro no Novo",
+          "evento": "q4"
+        },
+        {
+          "palavra": "um explica",
+          "evento": "seta"
+        },
+        {
+          "palavra": "a borracha",
+          "evento": "borracha"
+        },
+        {
+          "palavra": "Ele pintou",
+          "evento": "pintou"
+        }
+      ],
+      "textos": [
+        {
+          "conteudo": "{TIPOLOGIA}",
+          "entrada": "pop",
+          "palavra": "tipologia",
+          "ate": "É quando",
+          "posicao": "titulo",
+          "y": 520
+        },
+        {
+          "conteudo": "“O NOVO ESTÁ {ESCONDIDO} NO ANTIGO,\nE O ANTIGO SE TORNA {CLARO} NO NOVO”",
+          "entrada": "fade",
+          "palavra": "o Novo Testamento está",
+          "ate": "Ou seja",
+          "posicao": "titulo",
+          "y": 470
+        },
+        {
+          "conteudo": "LEVAR À\n{PERFEIÇÃO}",
+          "entrada": "pop",
+          "palavra": "levá-los",
+          "ate": "Ou seja",
+          "posicao": "titulo",
+          "y": 1000
+        }
+      ]
+    },
+    {
+      "id": "figuras",
+      "cor": "sepia",
+      "cauda": 0.6,
+      "selo": {
+        "cor": "AS FIGURAS",
+        "tempo": ""
+      },
+      "locucao": "(maravilhado, em crescendo) E quantas coisas foram desenhadas assim, [pausa] antes de acontecerem de verdade. [pausa] A passagem pelo mar Vermelho [pausa] já anunciava o Batismo. [pausa] O povo escolhido de Israel [pausa] já anunciava a Igreja. [pausa] O cordeiro imolado na Páscoa, [pausa] o profeta que falava em nome de Deus, [pausa] o rei ungido com óleo: [pausa] (devagar, firme) todos apontavam para Jesus Cristo, [pausa] o centro de tudo.",
+      "gatilhos": [
+        {
+          "palavra": "todos apontavam",
+          "evento": "c1"
+        },
+        {
+          "palavra": "Jesus Cristo",
+          "evento": "c2"
+        },
+        {
+          "palavra": "o centro",
+          "evento": "c3"
+        }
+      ],
+      "textos": [
+        {
+          "conteudo": "JESUS CRISTO,\n{O CENTRO DE TUDO}",
+          "entrada": "pop",
+          "palavra": "o centro",
+          "posicao": "titulo",
+          "y": 1000
+        }
+      ]
+    },
+    {
+      "id": "parte2",
+      "cor": "sepia",
+      "cauda": 0.7,
+      "selo": null,
+      "locucao": "(segredo) Nós vamos olhar para uma dessas figuras. [pausa] Uma das mais bonitas. [pausa] E, ao mesmo tempo, [pausa] uma das mais escondidas. [pausa] (convite) Na parte 2, [pausa] nós vamos procurar, [pausa] dentro do Antigo Testamento, [pausa] os sinais que apontam para a Eucaristia.",
+      "gatilhos": [
+        {
+          "palavra": "Uma das mais bonitas",
+          "evento": "interrogacao"
+        },
+        {
+          "palavra": "Na parte 2",
+          "evento": "cartao"
+        }
+      ],
+      "textos": []
+    },
+    {
+      "id": "fecho",
+      "cor": "sepia",
+      "cauda": 5.3,
+      "locucao": "(sorrindo) E foi assim que eu aprendi. [pausa] E agora você também.",
+      "gatilhos": [
+        {
+          "palavra": "também",
+          "evento": "congela",
+          "ancora": "fim",
+          "duracao": 7.5,
+          "semLimite": true
+        }
+      ],
+      "textos": [
+        {
+          "conteudo": "SIGA @narradorcatolico",
+          "entrada": "pop",
+          "palavra": "E agora você também",
+          "ancora": "fim",
+          "deslocamento": 3,
+          "posicao": "assinatura"
+        }
+      ],
+      "sfx": [
+        {
+          "arquivo": "vinheta-amen-realce",
+          "gatilho": "E agora você também",
+          "volume": 0,
+          "ancora": "fim",
+          "deslocamento": 3
+        }
+      ]
+    }
+  ],
+  "notas": [
+    "Ep. 06 (Parte 1), código ep07. Narração do autor recebida em 16/12 (texto do roteiro com os acréscimos de 14/12, sem mudança). Montado primeiro com as imagens paradas; os clipes entram depois da autorização do autor."
+  ]
+}

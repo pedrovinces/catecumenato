@@ -1,0 +1,150 @@
+{
+ "_comentario": "Trilha contínua e sonoplastia do Ep. 06 (Parte 2, ep08). Blocos presos às frases da narração real (16/12). Sem graça nem piada na cruz, na missa e no sacrário.",
+ "base": [
+  "orchestral score for an animated biblical family movie, small chamber orchestra with harp, oboe and soft choir pads, warm storytelling underscore"
+ ],
+ "negativos": [
+  "vocals",
+  "singing",
+  "lyrics",
+  "rap",
+  "heavy drums",
+  "electric guitar",
+  "EDM",
+  "loud",
+  "silence",
+  "ending early",
+  "long pauses"
+ ],
+ "niveis": {
+  "retomada": -14,
+  "mana": -13,
+  "elias": -13,
+  "eucaristia": -13,
+  "perfeicao": -14,
+  "fecho": -14
+ },
+ "blocos": [
+  {
+   "cena": "retomada",
+   "estilos": [
+    "gentle curious strings, pencil sketching, inviting"
+   ]
+  },
+  {
+   "cena": "mana",
+   "estilos": [
+    "desert journey, oboe melody over warm low strings, storytelling"
+   ]
+  },
+  {
+   "cena": "mana",
+   "frase": "Ali, com fome",
+   "estilos": [
+    "comic grumbling, bassoon and pizzicato, a hungry crowd complaining"
+   ]
+  },
+  {
+   "cena": "mana",
+   "frase": "E Deus respondeu",
+   "estilos": [
+    "solemn and majestic, soft choir pad, heavens opening"
+   ]
+  },
+  {
+   "cena": "mana",
+   "frase": "Toda manhã",
+   "estilos": [
+    "morning wonder, delicate harp and celesta, sparkling"
+   ]
+  },
+  {
+   "cena": "mana",
+   "frase": "Guarde essa imagem",
+   "estilos": [
+    "anticipation, sustained strings, reverent"
+   ]
+  },
+  {
+   "cena": "mana",
+   "frase": "O maná alimentava",
+   "estilos": [
+    "warm and firm, gentle horn"
+   ]
+  },
+  {
+   "cena": "elias",
+   "estilos": [
+    "quiet and intimate, low strings, tired and lonely"
+   ]
+  },
+  {
+   "cena": "elias",
+   "frase": "Foi então",
+   "estilos": [
+    "tender hope, soft harp and high strings, an angel's touch"
+   ]
+  },
+  {
+   "cena": "elias",
+   "frase": "Comeu",
+   "estilos": [
+    "light comic wink, sleepy bassoon"
+   ]
+  },
+  {
+   "cena": "elias",
+   "frase": "E o texto diz",
+   "estilos": [
+    "determined journey, steady rhythm in the strings, growing"
+   ]
+  },
+  {
+   "cena": "eucaristia",
+   "estilos": [
+    "warm devotional strings, flowing and continuous"
+   ]
+  },
+  {
+   "cena": "perfeicao",
+   "estilos": [
+    "light comic busy routine, pizzicato, a tired priest at work"
+   ]
+  },
+  {
+   "cena": "perfeicao",
+   "frase": "Jesus levou",
+   "estilos": [
+    "grave and solemn, low strings and soft choir, reverent sorrow"
+   ]
+  },
+  {
+   "cena": "perfeicao",
+   "frase": "Por isso",
+   "estilos": [
+    "sacred and reverent, soft choir and organ-like strings"
+   ]
+  },
+  {
+   "cena": "perfeicao",
+   "frase": "E repara",
+   "estilos": [
+    "intimate adoration, quiet harp and high strings, luminous"
+   ]
+  },
+  {
+   "cena": "fecho",
+   "estilos": [
+    "uplifting warm conclusion, full gentle orchestra, continuous to the end"
+   ]
+  }
+ ],
+ "foley": {
+  "retomada": "a pencil on canvas, a quiet church",
+  "mana": "desert wind, footsteps in sand, a crowd murmuring and grumbling, distant soft thunder, morning birds, grains falling into clay jars, a stone synagogue with echo",
+  "elias": "hurried footsteps and heavy breathing in the desert, wind, embers crackling, water poured into a jar, soft snoring, steady footsteps on a rocky trail",
+  "eucaristia": "embers crackling, a quiet church, a small bell",
+  "perfeicao": "sheep bleating in a line, fire crackling at a stone altar, a long sigh, wind on a hill, a quiet church, candle flames",
+  "fecho": "a quiet bedroom, clothes rustling"
+ }
+}

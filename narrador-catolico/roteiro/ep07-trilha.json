@@ -1,0 +1,109 @@
+{
+ "_comentario": "Trilha contínua e sonoplastia do Ep. 06 (Parte 1, ep07). Blocos presos às frases da narração real (16/12).",
+ "base": [
+  "orchestral score for an animated biblical family movie, small chamber orchestra with harp, oboe and soft choir pads, warm storytelling underscore"
+ ],
+ "negativos": [
+  "vocals",
+  "singing",
+  "lyrics",
+  "rap",
+  "heavy drums",
+  "electric guitar",
+  "EDM",
+  "loud",
+  "silence",
+  "ending early",
+  "long pauses"
+ ],
+ "niveis": {
+  "gancho": -14,
+  "esboco": -13,
+  "tipologia": -14,
+  "figuras": -12,
+  "parte2": -14,
+  "fecho": -14
+ },
+ "blocos": [
+  {
+   "cena": "gancho",
+   "estilos": [
+    "sleepy comic bassoon and pizzicato, a bored teenager",
+    "lazy and playful"
+   ]
+  },
+  {
+   "cena": "gancho",
+   "frase": "Mas não é assim",
+   "estilos": [
+    "sudden warm turn, curious and inviting, harp glissando"
+   ]
+  },
+  {
+   "cena": "esboco",
+   "estilos": [
+    "gentle curious strings, pencil sketching, creative and light"
+   ]
+  },
+  {
+   "cena": "tipologia",
+   "estilos": [
+    "thoughtful teacher, warm flowing strings and oboe, curious"
+   ]
+  },
+  {
+   "cena": "tipologia",
+   "frase": "Há uma frase",
+   "estilos": [
+    "solemn and reverent, soft choir pad and strings"
+   ]
+  },
+  {
+   "cena": "tipologia",
+   "frase": "O próprio Jesus",
+   "estilos": [
+    "noble and luminous, warm horn melody over strings"
+   ]
+  },
+  {
+   "cena": "tipologia",
+   "frase": "Jesus não passou",
+   "estilos": [
+    "light playful pizzicato wink, short and smiling"
+   ]
+  },
+  {
+   "cena": "figuras",
+   "estilos": [
+    "wonder building in a crescendo, sweeping strings, harp arpeggios"
+   ]
+  },
+  {
+   "cena": "figuras",
+   "frase": "todos apontavam",
+   "estilos": [
+    "majestic and radiant climax, full gentle orchestra"
+   ]
+  },
+  {
+   "cena": "parte2",
+   "estilos": [
+    "mysterious and secretive, soft celesta and low strings, a secret to be revealed"
+   ]
+  },
+  {
+   "cena": "fecho",
+   "estilos": [
+    "uplifting warm conclusion, full gentle orchestra, continuous to the end"
+   ]
+  }
+ ],
+ "foley": {
+  "gancho": "a quiet bedroom at night: a desk lamp humming, a teenager yawning, a page rustling",
+  "esboco": "a pencil sketching on canvas, a paintbrush on canvas, an art studio",
+  "tipologia": "a heavy book page turning, a candle flickering, wind in a village street, a quill scratching on parchment, a breeze on a grassy hillside",
+  "figuras": "water roaring, water pouring, a crowd far away, a lamb bleating softly, oil pouring",
+  "parte2": "a quiet church, a heavy book closing softly",
+  "fecho": "a quiet bedroom, clothes rustling"
+ }
+}

@@ -148,7 +148,7 @@ def main():
             print(f"== {c['id']}: ERRO sem bloco \"direcao\"; escreva a direção (scripts/prompt_clipe.py explica os campos)")
             continue
         print(prompts[c["id"]])
-        print(f"   negativo: {plano['negativo']}")
+        print(f"   negativo: {plano['negativo']}" + (f", {c['negativo_extra']}" if c.get("negativo_extra") else ""))
     if barrados:
         sys.exit(f"nada foi enviado; corrija: {', '.join(barrados)}")
     custo = sum(c["duracao"] for c in novos) * PRECO_TETO
@@ -176,7 +176,7 @@ def main():
             "start_image_url": data_uri(img),
             "duration": str(c["duracao"]),
             "generate_audio": False,
-            "negative_prompt": plano["negativo"],
+            "negative_prompt": plano["negativo"] + (", " + c["negativo_extra"] if c.get("negativo_extra") else ""),
             "cfg_scale": c.get("cfg", 0.5),
         }
         if c.get("fim"):  # imagem final: o modelo anima o caminho entre a imagem inicial e esta

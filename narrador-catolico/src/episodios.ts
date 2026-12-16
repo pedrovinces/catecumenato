@@ -23,6 +23,12 @@ import planos06 from "../roteiro/ep06-planos.json";
 import roteiroCredo01 from "../roteiro/credo01-creio-em-deus-pai.json";
 import temposCredo01 from "../roteiro/credo01-timestamps.json";
 import planosCredo01 from "../roteiro/credo01-planos.json";
+import roteiro07 from "../roteiro/ep07-o-esboco-a-lapis.json";
+import tempos07 from "../roteiro/ep07-timestamps.json";
+import planos07 from "../roteiro/ep07-planos.json";
+import roteiro08 from "../roteiro/ep08-o-pao-que-veio-antes.json";
+import tempos08 from "../roteiro/ep08-timestamps.json";
+import planos08 from "../roteiro/ep08-planos.json";
 
 export const EPISODIOS: Record<string, { roteiro: unknown; tempos: unknown; planos?: unknown; cor?: unknown }> = {
   ep01: { roteiro: roteiro01, tempos: tempos01, planos: planos01 },
@@ -32,4 +38,6 @@ export const EPISODIOS: Record<string, { roteiro: unknown; tempos: unknown; plan
   ep05: { roteiro: roteiro05, tempos: tempos05, planos: planos05 },
   ep06: { roteiro: roteiro06, tempos: tempos06, planos: planos06 },
   credo01: { roteiro: roteiroCredo01, tempos: temposCredo01, planos: planosCredo01 },
+  ep07: { roteiro: roteiro07, tempos: tempos07, planos: planos07 },
+  ep08: { roteiro: roteiro08, tempos: tempos08, planos: planos08 },
 };
