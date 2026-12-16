@@ -47,10 +47,11 @@
    }
   },
   {
-   "id": "e07-sombra",
+   "id": "e07-sombra-chegando",
    "cena": "tipologia",
    "palavra": "É como uma sombra",
-   "deslocamento": -3
+   "deslocamento": -3,
+   "nota": "e07-sombra.mp4 invertido (ffmpeg reverse): a sombra vem chegando (autor, 16/12)"
   },
   {
    "id": "c09-agostinho",
@@ -173,10 +174,11 @@
    }
   },
   {
-   "id": "e15-bordao",
+   "id": "e15-bordao-gesto",
    "cena": "fecho",
    "palavra": "E foi assim",
-   "deslocamento": -6
+   "deslocamento": -6,
+   "nota": "retemporizar.py e15-bordao.mp4 --mapa \"0:12,51:50,78:76\" --total 400: mão no peito até \"agora\", gesto 1,2x de \"você\" até 2 quadros antes do congela (como o Ep. 4), apontando parado no congela (fim de \"também\")"
   }
  ]
 }

@@ -10,6 +10,7 @@ import { useCena } from "../components/motor/contexto";
 import { Balao, CarimboVermelho, saindo } from "./GraficosEp03";
 
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
+const AREA_LEG = 1262; // topo da área da legenda (AREA.legendaTopo)
 const TOPO = 296; // logo abaixo da interface das redes (AREA.topo = 288)
 const SELO = 100; // o rótulo do bloco sai em ~3 s: os carimbos do alto entram depois dele
 
@@ -39,12 +40,30 @@ const Fileira: React.FC<{ itens: { texto: string; em: number | undefined; ouro?:
   );
 };
 
+/** Coluna de palavras encostada num lado do quadro (deixa o centro livre para quem está no meio). */
+const Lado: React.FC<{ itens: { texto: string; em: number | undefined; ouro?: boolean; risco?: number }[]; ate: number; top: number; lado: "esquerda" | "direita"; tam?: number }> = ({ itens, ate, top, lado, tam }) => {
+  const { f } = useCena();
+  const primeiro = itens.find((x) => x.em !== undefined)?.em;
+  if (primeiro === undefined || f < primeiro || f >= ate) return null;
+  return (
+    <div style={{ position: "absolute", top, [lado === "esquerda" ? "left" : "right"]: lado === "esquerda" ? 36 : 120, display: "flex", flexDirection: "column", alignItems: lado === "esquerda" ? "flex-start" : "flex-end", gap: 14, opacity: saindo(f, ate) }}>
+      {itens.map((x) =>
+        x.em !== undefined && f >= x.em ? (
+          <div key={x.texto} style={{ transform: `scale(${pop(f, x.em, 8)})` }}>
+            <Chip texto={x.texto} ouro={x.ouro} tam={tam} risco={x.risco !== undefined && f >= x.risco ? interpolate(f - x.risco, [0, 6], [0, 1], clamp) : 0} />
+          </div>
+        ) : null,
+      )}
+    </div>
+  );
+};
+
 /** Rótulo FIGURA (cinza) ou REALIDADE (dourado), no alto à direita. */
 const Rotulo: React.FC<{ texto: string; ouro?: boolean; de: number; ate: number }> = ({ texto, ouro = false, de, ate }) => {
   const { f } = useCena();
   if (f < de || f >= ate) return null;
   return (
-    <div style={{ position: "absolute", top: TOPO + 4, right: 96, transform: `scale(${pop(f, de, 8)})`, transformOrigin: "right center", opacity: saindo(f, ate) }}>
+    <div style={{ position: "absolute", top: TOPO + 68, right: 96, transform: `scale(${pop(f, de, 8)})`, transformOrigin: "right center", opacity: saindo(f, ate) }}>
       <div style={{ fontFamily: LEGENDA, fontWeight: 900, fontSize: 26, letterSpacing: "0.08em", whiteSpace: "nowrap", color: ouro ? "#1A1424" : "#FFFFFF", background: ouro ? "#F2C14E" : "rgba(60,56,50,0.88)", border: "3px solid #FFFFFF", borderRadius: 10, padding: "6px 16px" }}>{texto}</div>
     </div>
   );
@@ -74,7 +93,7 @@ const Gancho: React.FC = () => {
   if (cena.id !== "gancho") return null;
   const placa = ev("placa") ?? cena.duracao;
   const nao = ev("nao") ?? cena.duracao;
-  const cong = ev("congela") ?? cena.duracao;
+  const cong = ev("titulo") ?? ev("congela") ?? cena.duracao;
   return (
     <>
       <BalaoEm de={6} ate={placa} texto="Zzz…" cx={820} y={430} alvo={[640, 560]} tam={52} />
@@ -120,6 +139,28 @@ const Tipologia: React.FC = () => {
   );
 };
 
+const Sermao: React.FC = () => {
+  const { f, pal, cena } = useCena();
+  if (cena.id !== "tipologia") return null;
+  const ini = pal("O próprio Jesus");
+  const fim = pal("Ou seja", 2) - 3;
+  const lev = pal("levá-los");
+  return (
+    <>
+      {f >= ini + 4 && f < fim && (
+        <div style={{ position: "absolute", left: 0, right: 0, top: AREA_LEG - 78, display: "flex", justifyContent: "center", transform: `scale(${pop(f, ini + 4, 8)})`, opacity: saindo(f, fim) }}>
+          <div style={{ fontFamily: SERIFA, fontWeight: 700, fontSize: 36, letterSpacing: "0.1em", color: "#F2C14E", backgroundColor: "rgba(18,13,10,0.82)", border: "3px solid #EBCB86", borderRadius: 10, padding: "6px 22px 4px", boxShadow: "0 10px 22px rgba(0,0,0,0.45)" }}>MATEUS 5,17</div>
+        </div>
+      )}
+      {f >= lev && f < fim && (
+        <div style={{ position: "absolute", right: 120, top: TOPO + 40, textAlign: "right", transform: `scale(${pop(f, lev, 8)})`, transformOrigin: "right center", opacity: saindo(f, fim), fontFamily: SERIFA, fontWeight: 700, fontSize: 66, lineHeight: 1.05, color: "#FFFFFF", WebkitTextStroke: "3px #2A1D0C", paintOrder: "stroke fill", textShadow: "0 8px 20px rgba(0,0,0,0.6)" }}>
+          LEVAR À<br /><span style={{ color: "#F2C14E" }}>PERFEIÇÃO</span>
+        </div>
+      )}
+    </>
+  );
+};
+
 const Figuras: React.FC = () => {
   const { ev, pal, cena } = useCena();
   if (cena.id !== "figuras") return null;
@@ -133,7 +174,7 @@ const Figuras: React.FC = () => {
       <Rotulo texto="REALIDADE" ouro de={b} ate={i} />
       <Rotulo texto="FIGURA" de={i} ate={ig} />
       <Rotulo texto="REALIDADE" ouro de={ig} ate={c} />
-      <Fileira top={430} ate={cena.duracao} tam={38} itens={[{ texto: "CORDEIRO", em: ev("c1") }, { texto: "PROFETA", em: ev("c1") }, { texto: "REI", em: ev("c1") }]} />
+      <Fileira top={430} ate={pal("o centro") - 3} tam={38} itens={[{ texto: "CORDEIRO", em: ev("c1") }, { texto: "PROFETA", em: ev("c1") }, { texto: "REI", em: ev("c1") }]} />
     </>
   );
 };
@@ -149,10 +190,10 @@ const Parte2: React.FC = () => {
         <div style={{ position: "absolute", left: 0, right: 0, top: 560, textAlign: "center", transform: `scale(${pop(f, q, 10)})`, opacity: saindo(f, c), fontFamily: SERIFA, fontWeight: 700, fontSize: 320, lineHeight: 1, color: "#F2C14E", WebkitTextStroke: "8px #3A2A0E", paintOrder: "stroke fill", textShadow: "0 14px 30px rgba(0,0,0,0.55)" }}>?</div>
       )}
       {f >= c && (
-        <div style={{ position: "absolute", left: 90, right: 90, top: 520, transform: `translateX(${interpolate(f - c, [0, 10], [500, 0], clamp)}px)`, opacity: saindo(f, cena.duracao) }}>
-          <div style={{ background: "rgba(18,13,10,0.86)", border: "4px double #EBCB86", borderRadius: 16, padding: "22px 30px", textAlign: "center", boxShadow: "0 14px 30px rgba(0,0,0,0.5)" }}>
+        <div style={{ position: "absolute", left: 130, right: 130, top: 830, transform: `translateX(${interpolate(f - c, [0, 10], [500, 0], clamp)}px)`, opacity: saindo(f, cena.duracao) }}>
+          <div style={{ background: "rgba(18,13,10,0.86)", border: "4px double #EBCB86", borderRadius: 16, padding: "14px 24px", textAlign: "center", boxShadow: "0 14px 30px rgba(0,0,0,0.5)" }}>
             <div style={{ fontFamily: LEGENDA, fontWeight: 900, fontSize: 34, letterSpacing: "0.12em", color: "#EBCB86" }}>PARTE 2</div>
-            <div style={{ fontFamily: SERIFA, fontWeight: 700, fontSize: 60, color: "#FFFFFF", marginTop: 8 }}>O pão que veio antes</div>
+            <div style={{ fontFamily: SERIFA, fontWeight: 700, fontSize: 52, color: "#FFFFFF", marginTop: 4 }}>O pão que veio antes</div>
             <div style={{ fontFamily: LEGENDA, fontWeight: 800, fontSize: 32, letterSpacing: "0.08em", color: "#F2C14E", marginTop: 10 }}>O MANÁ · O PÃO DE ELIAS</div>
           </div>
         </div>
@@ -166,7 +207,7 @@ const Parte2: React.FC = () => {
 const Retomada: React.FC = () => {
   const { ev, pal, cena } = useCena();
   if (cena.id !== "retomada") return null;
-  const hoje = pal("Hoje") - 3;
+  const hoje = Math.min(pal("Hoje") - 3, ev("congela") ?? cena.duracao);
   return (
     <>
       <Selo texto="NA PARTE 1…" de={SELO} ate={hoje} x={60} y={TOPO} />
@@ -184,9 +225,9 @@ const Mana: React.FC = () => {
     <>
       <BalaoEm de={ev("cade")} ate={pal("E Deus respondeu") - 3} texto="CADÊ A COMIDA?" cx={720} y={430} alvo={[560, 620]} />
       <BalaoEm de={ev("pergunta")} ate={pal("Era um pão") - 3} texto="QUE É ISTO?" cx={700} y={420} alvo={[560, 640]} tam={48} />
-      <Fileira top={700} ate={pal("Era um pão") - 3} itens={[{ texto: "= MANÁ", em: ev("mana"), ouro: true }]} />
+      <Fileira top={590} ate={pal("Era um pão") - 3} itens={[{ texto: "= MANÁ", em: ev("mana"), ouro: true }]} />
       <Fileira top={430} coluna ate={pal("Guarde essa imagem") - 3} tam={40} itens={[{ texto: "DO ALTO", em: ev("g1") }, { texto: "DE GRAÇA", em: ev("g2") }, { texto: "TODOS OS DIAS", em: ev("g3"), ouro: true }]} />
-      <Selo texto="SÉCULOS DEPOIS" de={ev("seculos") ?? cena.duracao} ate={pal("Eu sou") - 3} x={60} y={TOPO + 90} />
+      <Selo texto="SÉCULOS DEPOIS" de={ev("seculos") ?? cena.duracao} ate={pal("Eu sou") - 3} x={600} y={TOPO + 20} />
       <Rotulo texto="FIGURA · O MANÁ" de={umdia} ate={sempre} />
       <Fileira top={430} ate={sempre} itens={[{ texto: "POR UM DIA", em: umdia }]} />
       <Rotulo texto="REALIDADE · A EUCARISTIA" ouro de={sempre} ate={cena.duracao} />
@@ -206,10 +247,10 @@ const Elias: React.FC = () => {
   return (
     <>
       <Fileira top={430} coluna ate={pal("Foi então") - 3} tam={40} itens={[{ texto: "SEM FORÇA", em: ev("s1") }, { texto: "SEM COMPANHIA", em: ev("s2") }, { texto: "SEM FUTURO", em: ev("s3") }]} />
-      <BalaoEm de={ev("levanta")} ate={pal("Elias abriu") - 3} texto="LEVANTA-TE E COME" cx={540} y={420} alvo={[600, 640]} />
+      <BalaoEm de={ev("levanta")} ate={pal("Elias abriu") - 3} texto="LEVANTA-TE E COME" cx={360} y={470} alvo={[690, 540]} />
       <BalaoEm de={zzz} ate={volta} texto="Zzz…" cx={300} y={600} alvo={[420, 780]} tam={52} />
-      <Selo texto="+ 5 MINUTINHOS" de={zzz + 6} ate={volta} x={600} y={TOPO + 120} />
-      <BalaoEm de={ev("levanta2")} ate={pal("E o texto diz") - 3} texto={"LEVANTA-TE E COME:\nTENS UM LONGO CAMINHO"} cx={540} y={420} alvo={[600, 660]} tam={38} />
+      <Selo texto="+ 5 MINUTINHOS" de={zzz + 6} ate={volta} x={540} y={TOPO + 10} />
+      <BalaoEm de={ev("levanta2")} ate={pal("E o texto diz") - 3} texto={"LEVANTA-TE E COME:\nTENS UM LONGO CAMINHO"} cx={350} y={470} alvo={[690, 540]} tam={38} />
       {f >= dias && (
         <div style={{ position: "absolute", top: TOPO + 4, right: 124, transform: `scale(${n === 40 ? interpolate(f - fimDias, [0, 4, 9], [1, 1.3, 1], clamp) : 1})`, transformOrigin: "right center", opacity: saindo(f, cena.duracao) }}>
           <div style={{ fontFamily: LEGENDA, fontWeight: 900, fontSize: 40, color: "#FFFFFF", background: n === 40 ? "#1E7A3E" : "rgba(18,13,10,0.85)", border: "4px solid #FFFFFF", borderRadius: 14, padding: "8px 20px", fontVariantNumeric: "tabular-nums" }}>DIA {n}</div>
@@ -243,13 +284,15 @@ const Perfeicao: React.FC = () => {
       <Rotulo texto="FIGURA · OS SACRIFÍCIOS" de={SELO} ate={cruz} />
       <BalaoEm de={ev("folga")} ate={cruz} texto="PRÓXIMO…" cx={330} y={560} alvo={[600, 700]} tam={46} />
       <Rotulo texto="REALIDADE · A CRUZ" ouro de={cruz} ate={pal("Por isso") - 3} />
-      <Fileira top={420} coluna ate={repara} tam={38} itens={[
+      <Lado lado="esquerda" top={600} ate={repara} tam={30} itens={[
         { texto: "MORRE DE NOVO", em: x1, risco: x1 !== undefined ? x1 + 10 : undefined },
         { texto: "SACRIFÍCIO NOVO", em: x2, risco: x2 !== undefined ? x2 + 10 : undefined },
-        { texto: "COMPLEMENTO", em: x3, risco: x3 !== undefined ? x3 + 10 : undefined },
-        { texto: "O MESMO · TORNADO PRESENTE", em: mesmo, ouro: true },
       ]} />
-      <Fileira top={420} coluna ate={pal("É Ele mesmo") + 12} tam={40} itens={[
+      <Lado lado="direita" top={600} ate={repara} tam={30} itens={[
+        { texto: "COMPLEMENTO", em: x3, risco: x3 !== undefined ? x3 + 10 : undefined },
+      ]} />
+      <Fileira top={860} ate={repara} tam={34} itens={[{ texto: "O MESMO · TORNADO PRESENTE", em: mesmo, ouro: true }]} />
+      <Fileira top={372} coluna ate={pal("É Ele mesmo") + 12} tam={40} itens={[
         { texto: "SÍMBOLO", em: ev("y1"), risco: (ev("y1") ?? 0) + 10 },
         { texto: "SIMPLES LEMBRANÇA", em: ev("y2"), risco: (ev("y2") ?? 0) + 12 },
       ]} />
@@ -258,10 +301,9 @@ const Perfeicao: React.FC = () => {
 };
 
 /** Carimbos das fontes, no alto à esquerda. */
-const CARIMBOS: { cena: string; palavra: string; ate?: string; ateOc?: number; texto: string }[] = [
+const CARIMBOS: { cena: string; palavra: string; ate?: string; ateOc?: number; texto: string; dir?: boolean }[] = [
   { cena: "tipologia", palavra: "A Igreja dá", ate: "É quando", texto: "CATECISMO 128" },
   { cena: "tipologia", palavra: "Há uma frase", ate: "Ou seja", texto: "SANTO AGOSTINHO · CATECISMO 129" },
-  { cena: "tipologia", palavra: "O próprio Jesus", ate: "Ou seja", ateOc: 2, texto: "MATEUS 5,17 · CATECISMO 577" },
   { cena: "figuras", palavra: "já anunciava o Batismo", ate: "O povo escolhido", texto: "CATECISMO 1221" },
   { cena: "figuras", palavra: "já anunciava a Igreja", ate: "O cordeiro", texto: "CATECISMO 762" },
   { cena: "figuras", palavra: "O cordeiro", ate: "o profeta", texto: "ÊXODO 12 · CATECISMO 608" },
@@ -270,7 +312,7 @@ const CARIMBOS: { cena: string; palavra: string; ate?: string; ateOc?: number; t
   { cena: "mana", palavra: "E Deus respondeu", ate: "Toda manhã", texto: "ÊXODO 16,4" },
   { cena: "mana", palavra: "Toda manhã", ate: "O povo olhava", texto: "ÊXODO 16,14" },
   { cena: "mana", palavra: "O povo olhava", ate: "Era um pão", texto: "ÊXODO 16,15 · 31" },
-  { cena: "mana", palavra: "Eu sou", ate: "O maná alimentava", texto: "JOÃO 6,51" },
+  { cena: "mana", palavra: "Eu sou", ate: "O maná alimentava", texto: "JOÃO 6,51", dir: true },
   { cena: "mana", palavra: "O pão de Jesus", texto: "CATECISMO 1094" },
   { cena: "elias", palavra: "Fugiu", ate: "Foi então", texto: "1 REIS 19,4" },
   { cena: "elias", palavra: "Elias abriu", ate: "Comeu", texto: "1 REIS 19,6" },
@@ -293,7 +335,7 @@ const Carimbos: React.FC = () => {
         if (f < ini || f >= fim) return null;
         const escala = interpolate(f - ini, [0, 3, 6], [1.8, 0.95, 1], clamp);
         return (
-          <div key={c.texto} style={{ position: "absolute", top: TOPO + 2, left: 56, transform: `rotate(-4deg) scale(${escala})`, transformOrigin: "left center", opacity: saindo(f, fim) }}>
+          <div key={c.texto} style={{ position: "absolute", top: TOPO + 2, ...(c.dir ? { right: 120 } : { left: 56 }), transform: `rotate(-4deg) scale(${escala})`, transformOrigin: c.dir ? "right center" : "left center", opacity: saindo(f, fim) }}>
             <div style={{ fontFamily: SERIFA, fontWeight: 700, fontSize: 34, letterSpacing: "0.08em", color: "#F2C14E", backgroundColor: "rgba(18,13,10,0.8)", border: "4px double #EBCB86", padding: "8px 20px 6px", boxShadow: "0 10px 24px rgba(0,0,0,0.45)", whiteSpace: "nowrap" }}>{c.texto}</div>
           </div>
         );
@@ -307,6 +349,7 @@ export const GraficosEp07: React.FC = () => (
     <Gancho />
     <Esboco />
     <Tipologia />
+    <Sermao />
     <Figuras />
     <Parte2 />
     <Retomada />

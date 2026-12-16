@@ -87,7 +87,7 @@ def main():
     rot = next(p for p in sorted((RAIZ / "roteiro").glob(f"{cod}-*.json")) if "cenas" in (d := json.loads(p.read_text(encoding="utf-8"))) and "slug" in d)
     d = json.loads(rot.read_text(encoding="utf-8"))
     for c in d["cenas"]:
-        c["sfx"] = [s for s in c["sfx"] if not s["arquivo"].startswith("foley-")]
+        c["sfx"] = [s for s in c.get("sfx", []) if not s["arquivo"].startswith("foley-")]
         c["sfx"].append({"arquivo": f"foley-{cod}-{c['id']}", "inicio": 0, "volume": -4})
     rot.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     lista = RAIZ / "src" / "sfx-disponiveis.json"

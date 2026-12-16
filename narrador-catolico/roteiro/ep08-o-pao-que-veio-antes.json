@@ -6,7 +6,7 @@
   "handle": "@narradorcatolico",
   "capa": {
     "titulo": "O pão que veio antes",
-    "episodio": "EP. 06 · PARTE 2",
+    "episodio": "06 · PARTE 2",
     "imagem": "m05-mana",
     "enquadre": {
       "escala": 1.0,
@@ -73,7 +73,7 @@
           "palavra": "a Eucaristia",
           "ancora": "fim",
           "posicao": "titulo",
-          "y": 620
+          "y": 840
         }
       ]
     },
@@ -140,7 +140,7 @@
           "palavra": "Eu sou",
           "ate": "O maná",
           "posicao": "titulo",
-          "y": 470
+          "y": 1030
         }
       ],
       "sfx": []
@@ -212,7 +212,7 @@
           "entrada": "pop",
           "palavra": "uma vida inteira",
           "posicao": "titulo",
-          "y": 1000
+          "y": 840
         }
       ]
     },
@@ -262,14 +262,14 @@
           "palavra": "uma vez para sempre",
           "ate": "Por isso",
           "posicao": "titulo",
-          "y": 1000
+          "y": 430
         },
         {
           "conteudo": "É ELE MESMO:\n{PRESENÇA REAL}",
           "entrada": "pop",
           "palavra": "presença real",
           "posicao": "titulo",
-          "y": 1000
+          "y": 380
         }
       ]
     },

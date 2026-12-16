@@ -204,6 +204,84 @@
    },
    "negativo_extra": "thumbs up, thumb raised, open palm, waving",
    "cfg": 0.7
+  },
+  {
+   "id": "e10-mar-vermelho",
+   "duracao": 5,
+   "nota": "Pedido do autor em 16/12 ('Faz vídeo da passagem do mar Vermelho'). Plano de 5,4 s.",
+   "direcao": {
+    "personagens": {
+     "THE OLD MAN": "Moses, the old man with long white hair and a brown cloak, seen from behind in the LEFT foreground, holding a wooden staff",
+     "THE PEOPLE": "the long line of small walking figures in the CENTER, on the dry path between the two walls of water"
+    },
+    "quadro_inicial": "THE OLD MAN stands in the LEFT foreground seen from behind, his right arm raised straight up holding the staff high, his left arm hanging down at his side; THE PEOPLE walk away from the camera along the dry path toward the sunset; two tall walls of sea water stand on the LEFT and RIGHT edges of the frame",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 5,
+      "acao": "THE PEOPLE keep walking away from the camera along the dry path toward the horizon at a steady walking pace; the two walls of water on the LEFT and RIGHT roll and churn in place, with white spray blowing off their tops; THE OLD MAN keeps his right arm raised with the staff, completely still, only the hem of his cloak moving in the wind."
+     }
+    ],
+    "quadro_final": "THE OLD MAN still in the LEFT foreground with his right arm raised holding the staff; THE PEOPLE a few steps farther along the path; the walls of water still standing on both sides",
+    "fixo": [
+     "THE OLD MAN's right arm and the staff stay raised and still",
+     "the walls of water stay standing on both sides and never close",
+     "the path stays dry"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "e10b-batismo",
+   "duracao": 3,
+   "nota": "Pedido do autor em 16/12 ('do batismo'). Plano de 1,3 s.",
+   "direcao": {
+    "personagens": {
+     "THE PRIEST": "the young priest with black hair, white alb and gold-trimmed stole standing on the RIGHT",
+     "THE YOUNG MAN": "the young man in a white robe bowing over the stone font on the LEFT"
+    },
+    "quadro_inicial": "THE PRIEST holds a silver shell in his right hand above THE YOUNG MAN's head, a stream of water falling from the shell onto the head; THE PRIEST's left hand holds an open book against his chest; THE YOUNG MAN bows over the font with his eyes closed and both hands joined in prayer under his chin",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 3,
+      "acao": "The stream of water keeps falling from the shell in THE PRIEST's right hand onto THE YOUNG MAN's head and drips into the font; THE PRIEST smiles and keeps his right hand and his left hand in place; THE YOUNG MAN stays bowed with his eyes closed and his right and left hands joined under his chin, still; the candle flame on the LEFT flickers."
+     }
+    ],
+    "quadro_final": "THE PRIEST still pouring water from the shell in his right hand, the book in his left hand; THE YOUNG MAN bowed with joined hands",
+    "fixo": [
+     "THE PRIEST's left hand keeps the book open",
+     "THE YOUNG MAN's hands stay joined",
+     "the font and the candle stay in place"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "e11-sinai",
+   "duracao": 3,
+   "nota": "Pedido do autor em 16/12 ('do povo de Israel'). Plano de 1,7 s.",
+   "direcao": {
+    "personagens": {
+     "THE OLD MAN": "Moses, the small figure with white hair and a brown cloak standing on the rocky hill in the CENTER, under the mountain",
+     "THE PEOPLE": "the crowd seen from behind in the lower half of the frame, facing the mountain"
+    },
+    "quadro_inicial": "THE OLD MAN stands on the hill in the CENTER holding the staff upright in his right hand, his left arm stretched out to his side toward the crowd; THE PEOPLE stand still in the lower half, seen from behind, facing him and the mountain; clouds glow over the peak",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 3,
+      "acao": "THE OLD MAN keeps the staff upright in his right hand and his left arm stretched out, still; THE PEOPLE stand facing the mountain while their headscarves and cloaks move in the wind; the clouds over the peak drift to the RIGHT."
+     }
+    ],
+    "quadro_final": "THE OLD MAN on the hill with the staff in his right hand and the left arm stretched out; THE PEOPLE facing the mountain",
+    "fixo": [
+     "THE OLD MAN stays in the same place on the hill",
+     "THE PEOPLE keep facing the mountain",
+     "the mountain does not change shape"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
   }
  ]
 }

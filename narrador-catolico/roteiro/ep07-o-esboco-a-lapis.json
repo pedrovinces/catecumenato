@@ -6,7 +6,7 @@
   "handle": "@narradorcatolico",
   "capa": {
     "titulo": "Sinais da Eucaristia",
-    "episodio": "EP. 06 · PARTE 1",
+    "episodio": "06 · PARTE 1",
     "imagem": "e03-cavalete",
     "enquadre": {
       "escala": 1.0,
@@ -57,11 +57,15 @@
           "evento": "nao"
         },
         {
-          "palavra": "Mas não é assim",
+          "palavra": "não é assim",
           "evento": "congela",
-          "ancora": "fim",
           "duracao": 20,
           "semLimite": true
+        },
+        {
+          "palavra": "Mas não é assim",
+          "evento": "titulo",
+          "ancora": "fim"
         }
       ],
       "textos": [
@@ -71,7 +75,14 @@
           "palavra": "Mas não é assim",
           "ancora": "fim",
           "posicao": "titulo",
-          "y": 620
+          "y": 300
+        }
+      ],
+      "sfx": [
+        {
+          "arquivo": "foley-ep07-gancho",
+          "inicio": 0,
+          "volume": -4
         }
       ]
     },
@@ -110,7 +121,14 @@
           "evento": "figura"
         }
       ],
-      "textos": []
+      "textos": [],
+      "sfx": [
+        {
+          "arquivo": "foley-ep07-esboco",
+          "inicio": 0,
+          "volume": -4
+        }
+      ]
     },
     {
       "id": "tipologia",
@@ -178,15 +196,14 @@
           "palavra": "o Novo Testamento está",
           "ate": "Ou seja",
           "posicao": "titulo",
-          "y": 470
-        },
+          "y": 395
+        }
+      ],
+      "sfx": [
         {
-          "conteudo": "LEVAR À\n{PERFEIÇÃO}",
-          "entrada": "pop",
-          "palavra": "levá-los",
-          "ate": "Ou seja",
-          "posicao": "titulo",
-          "y": 1000
+          "arquivo": "foley-ep07-tipologia",
+          "inicio": 0,
+          "volume": -4
         }
       ]
     },
@@ -219,7 +236,14 @@
           "entrada": "pop",
           "palavra": "o centro",
           "posicao": "titulo",
-          "y": 1000
+          "y": 310
+        }
+      ],
+      "sfx": [
+        {
+          "arquivo": "foley-ep07-figuras",
+          "inicio": 0,
+          "volume": -4
         }
       ]
     },
@@ -239,7 +263,14 @@
           "evento": "cartao"
         }
       ],
-      "textos": []
+      "textos": [],
+      "sfx": [
+        {
+          "arquivo": "foley-ep07-parte2",
+          "inicio": 0,
+          "volume": -4
+        }
+      ]
     },
     {
       "id": "fecho",
@@ -272,6 +303,11 @@
           "volume": 0,
           "ancora": "fim",
           "deslocamento": 3
+        },
+        {
+          "arquivo": "foley-ep07-fecho",
+          "inicio": 0,
+          "volume": -4
         }
       ]
     }
