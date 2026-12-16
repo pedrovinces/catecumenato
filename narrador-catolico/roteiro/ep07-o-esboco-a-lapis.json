@@ -16,14 +16,13 @@
     "cores": []
   },
   "audio": {
-    "narracao": "audio/ep07/narracao-chatter-1.3x.wav",
-    "original": "audio/ep07/narracao-chatter.wav",
+    "narracao": "audio/ep07/narracao-1.3x.wav",
+    "original": "audio/ep07/narracao.wav",
     "voz": "estudio",
     "guia": "audio/ep07/narracao-guia.wav",
-    "original_anterior": "audio/ep07/narracao.wav",
-    "narracao_anterior": "audio/ep07/narracao-1.3x.wav",
     "trilha": "trilha/ep07-cenas.wav",
-    "trilhaNivel": -8
+    "trilhaNivel": -8,
+    "recusada": "audio/ep07/narracao-chatter(-1.3x).wav: regravação Chatterbox recusada pelo autor em 16/12"
   },
   "legenda": {
     "destaque": "exata",

@@ -194,6 +194,10 @@ O autor achou o tapete (-18/-24 dB) baixo demais, "inaudível em algumas cenas",
 
 ## Narração: Chatterbox HD com a voz do autor (escolha do autor em 30/11, "ficou perfeito")
 
+RECUSADO no Ep. 06 (autor, 16/12: "Não quero regravação da voz!! Usa a que enviei e faz um tratamento"). Padrão a
+partir de 16/12: a gravação do próprio autor, tratada (voz_estudio.py + cadeia "estudio" do mixar.py, acelerada 1,3x),
+SEM Chatterbox nem outra regravação. Chatterbox só se o autor pedir. Ep. 06 partes 1 e 2: narracao.wav e -1.3x.wav.
+
 Depois de ouvir seis opções lado a lado (atual, ambiência de sala, VEED Clean Audio, Chatterbox HD, ElevenLabs Voice
 Changer e OmniVoice do VoiceStudio), o autor escolheu o Chatterbox HD e pediu para todos os episódios desde o ep. 2.
   Exceção: no ep. 2 ele ouviu e NÃO gostou ("deixa como estava"): o ep. 2 continua com a narração de realce por IA
@@ -202,7 +206,7 @@ Changer e OmniVoice do VoiceStudio), o autor escolheu o Chatterbox HD e pediu pa
   narração aprovada (audio.original) em 48 kHz seguindo a interpretação e o tempo do autor, com o timbre da referência
   fixa `assets/voz/referencia-narrador.mp3` (14 s do ep. 3; a mesma para todos os episódios). Trechos de 12 a 25 s
   cortados nas pausas, recolocados na posição original: a duração sai idêntica e legendas e cortes continuam valendo.
-- Episódio novo: gravação → voz_estudio.py → sincronizar/refinar/acelerar como sempre → voz_chatter.py → final.sh.
+- Episódio novo (desde 16/12): gravação → voz_estudio.py → sincronizar/refinar/acelerar como sempre → final.sh (sem voz_chatter.py).
 - A Resemble AI põe uma marca d'água inaudível no áudio gerado. Custo: US$ 0,02 por minuto.
 - O OmniVoice (VoiceStudio, instalado em /home/user/vs-env) lê o texto com a voz clonada, mas perde a interpretação
   do autor, leva ~15 min na CPU para 20 s e tem pesos com licença não comercial: não usar em episódio publicado.
