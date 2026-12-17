@@ -428,6 +428,8 @@ O Playwright está em `devDependencies`. Scripts de uso único da sessão na nuv
 
 ## Ep. 06 em duas partes: "Sinais da Eucaristia no Antigo Testamento" (códigos ep07 e ep08, a partir de 14/12)
 
+- Roteiro de Rodrigo San Sebastian: crédito "✍️ Roteiro: Rodrigo San Sebastian" na legenda do Instagram das duas partes
+  (pedido do autor, 17/12).
 - Texto do autor (14/12), preservado palavra por palavra. Decisões dele no mesmo dia: duas partes; sem personagem fixo
   (narração direta com cenas bíblicas); apenas o maná e Elias como sinais. Parte 1 = `ep07` ("O esboço a lápis":
   tipologia); parte 2 = `ep08` ("O pão que veio antes": maná, Ex 16, e o pão de Elias, 1Rs 19). Para o autor e no Drive:

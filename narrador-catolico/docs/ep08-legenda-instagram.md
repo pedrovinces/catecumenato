@@ -13,6 +13,8 @@ E os sacrifícios do Templo? Todo dia os mesmos, sem folga. Jesus levou tudo à 
 
 Na missa, Jesus não morre de novo: é o mesmo sacrifício da cruz, tornado presente no altar, sem derramamento de sangue (n. 1366 e 1367). Não é símbolo. É Ele mesmo: presença real (n. 1374). 🙏
 
+✍️ Roteiro: Rodrigo San Sebastian
+
 👉 Mande para quem acha que a missa é "só um símbolo"
 💬 Você conhecia a história de Elias?
 🎙️ Siga @narradorcatolico

@@ -17,6 +17,8 @@ O próprio Jesus avisou: "Não vim para os abolir, mas sim para levá-los à per
 
 Na parte 2: os sinais da Eucaristia escondidos no Antigo Testamento. 🍞
 
+✍️ Roteiro: Rodrigo San Sebastian
+
 👉 Mande para quem acha a Bíblia difícil
 💬 Qual figura do Antigo Testamento você conhecia?
 🎙️ Siga @narradorcatolico
