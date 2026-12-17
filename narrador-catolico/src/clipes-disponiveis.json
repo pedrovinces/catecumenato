@@ -171,12 +171,35 @@
     "e07-sombra-chegando": 5.042,
     "e07-sombra": 5.042,
     "e09b-sermao": 6.042,
+    "e10-mar-vermelho-bruto": 5.042,
+    "e10-mar-vermelho-desaba": 5.042,
+    "e10-mar-vermelho-vaivem": 5.667,
+    "e10b-batismo": 3.042,
+    "e11-sinai": 3.042,
     "e13-cristo": 4.042,
     "e15-bordao-gesto": 13.333,
     "e15-bordao-joinha": 6.042,
     "e15-bordao": 6.042
   },
   "ep08": {
-    "e15-bordao": 6.042
+    "e15-bordao-gesto": 13.333,
+    "e15-bordao": 6.042,
+    "l10-elias-foge": 5.042,
+    "l11-elias-arvore": 6.042,
+    "l12-anjo": 8.042,
+    "l13-pao": 7.042,
+    "l14-dorme": 3.042,
+    "l16-horeb": 5.042,
+    "m02-deserto": 5.042,
+    "m03-murmuram": 3.042,
+    "m04-ceu": 3.042,
+    "m05-mana": 3.042,
+    "m06-que-e-isto": 5.042,
+    "m07-colhendo": 4.042,
+    "m08-cafarnaum": 10.042,
+    "p12-adoracao": 5.042,
+    "p22-consagracao": 7.042,
+    "p24-comunhao-hostia-de-lado": 3.042,
+    "t20-templo": 6.042
   }
 }

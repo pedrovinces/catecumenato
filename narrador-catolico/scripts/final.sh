@@ -35,7 +35,7 @@ python3 -I scripts/listar_clipes.py
 if [[ " $* " == *" --so-audio "* ]] && [ -f "out/${COD}-video-mudo.mp4" ]; then
   echo "--so-audio: reaproveitando out/${COD}-video-mudo.mp4"
 else
-  npx remotion render src/index.ts "$COD" "out/${COD}-video-mudo.mp4" --muted --crf=18 --timeout=120000 --concurrency=$(node -e "console.log(Math.min(3, require('os').availableParallelism()))") --log=error
+  npx remotion render src/index.ts "$COD" "out/${COD}-video-mudo.mp4" --muted --crf=18 --timeout=120000 --offthreadvideo-cache-size-in-bytes=1000000000 --concurrency=${CONCORRENCIA:-$(node -e "console.log(Math.min(3, require('os').availableParallelism()))")} --log=error
 fi
 SLUG=$(python3 -I -c "import json,sys;print(json.load(open(sys.argv[1]))['slug'])" "$ROT")
 ffmpeg -v error -y -i "out/${COD}-video-mudo.mp4" -i "out/${COD}-mix.wav" -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -ar 48000 -shortest -movflags +faststart "out/${SLUG}.mp4"

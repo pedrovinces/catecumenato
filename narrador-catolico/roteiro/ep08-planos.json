@@ -106,7 +106,9 @@
      "z": 1.05,
      "x": 20
     }
-   }
+   },
+   "trecho": 3.0,
+   "nota": "mesmo clipe do l12-anjo, a partir de 3 s (o anjo volta a falar)"
   },
   {
    "id": "l16-horeb",
@@ -172,10 +174,11 @@
    "deslocamento": -3
   },
   {
-   "id": "e15-bordao",
+   "id": "e15-bordao-gesto",
    "cena": "fecho",
    "palavra": "E foi assim",
-   "deslocamento": -6
+   "deslocamento": -6,
+   "nota": "retemporizar.py e15-bordao.mp4 --mapa \"0:20,55:50,78:74\" --total 400: gesto 1,3x (a fala do fecho é mais rápida que na parte 1), apontando parado no congela (fim de \"também\")"
   }
  ]
 }

@@ -1,0 +1,172 @@
+{
+  "m02-deserto": {
+    "request_id": "01a280fd-a830-7411-a47d-e10ccacf534d",
+    "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+    "duracao": 5,
+    "prompt": "Exactly 2 people in the shot. THE OLD MAN is Moses, the old man with a long white beard and a brown cloak walking in the CENTER-RIGHT; THE WOMAN is the woman in a beige headscarf walking on the LEFT with a basket. Use these names consistently. The image is the first frame: THE OLD MAN walks toward the camera holding a wooden staff in his right hand, his left hand raised flat against his forehead shading his eyes; THE WOMAN walks on the LEFT holding a round basket under her right arm; a caravan of people and donkeys follows behind them. From 0 s to the end of the clip: THE OLD MAN takes two slow steps toward the camera, planting the staff with his right hand at each step while his left hand stays against his forehead; THE WOMAN walks beside him with the basket under her right arm; the caravan behind them walks forward; heat haze shimmers over the cracked ground. Final pose, held still until the last frame: THE OLD MAN one step closer, staff in his right hand, left hand at his forehead; THE WOMAN beside him with the basket. Throughout the clip: THE OLD MAN's left hand stays at his forehead; the basket stays under THE WOMAN's right arm; no other people, arms or hands appear. Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip. High-end 3D animated feature film. Smooth, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
+    "enviado": "2026-12-16 22:33:57",
+    "url": "https://v3b.fal.media/files/b/0ab6b508/lWyPTMxVWVHoTfXai4Ffh_output.mp4",
+    "arquivo": "assets/video/ep08/m02-deserto.mp4",
+    "concluido": "2026-12-16 22:36:21"
+  },
+  "m03-murmuram": {
+    "request_id": "01a280fd-ade8-7f10-a373-df0eaf8a9c8b",
+    "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+    "duracao": 3,
+    "prompt": "Exactly 2 people in the shot. THE BIG MAN is the big bearded man on the LEFT holding an empty wooden bowl; THE OLD MAN is Moses, the old man with a white beard and a staff on the RIGHT. Use these names consistently. The image is the first frame: THE BIG MAN stands on the LEFT with his right hand on his belly and his left hand holding an empty wooden bowl out toward THE OLD MAN; a woman with crossed arms, a boy with a basket and an old man stand behind him; THE OLD MAN on the RIGHT holds his staff in his right hand and raises his left hand open toward the group. From 0 s to the end of the clip: THE BIG MAN shakes the empty bowl in his left hand twice toward THE OLD MAN and frowns, his right hand staying on his belly; everyone else stays in place with a frown; THE OLD MAN keeps his left hand raised open, still. Final pose, held still until the last frame: THE BIG MAN holding the empty bowl out in his left hand toward THE OLD MAN, right hand on his belly. Throughout the clip: THE OLD MAN's left hand stays raised; the woman keeps her arms crossed; the boy keeps holding the basket; no other people, arms or hands appear. Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip. High-end 3D animated feature film. Smooth, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
+    "enviado": "2026-12-16 22:33:58",
+    "url": "https://v3b.fal.media/files/b/0ab6b507/Xug-b3JSCbU3gNJaJrZsU_output.mp4",
+    "arquivo": "assets/video/ep08/m03-murmuram.mp4",
+    "concluido": "2026-12-16 22:36:23"
+  },
+  "m04-ceu": {
+    "request_id": "01a280fd-b344-7920-8366-c93aad3a8920",
+    "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+    "duracao": 3,
+    "prompt": "THE OLD MAN is Moses, seen from behind on a rock in the CENTER, with a brown cloak. The image is the first frame: THE OLD MAN stands on the rock seen from behind with both arms open to his sides, palms up, his staff leaning on the rock at his left; a wide beam of golden light falls from an opening in the dark clouds above him. From 0 s to the end of the clip: THE OLD MAN keeps his right arm and his left arm open to his sides, still, while the hem of his cloak moves in the wind; the beam of light shimmers and the dark clouds roll around the opening. Final pose, held still until the last frame: THE OLD MAN with both arms open under the beam of light. Throughout the clip: THE OLD MAN's right and left arms stay open; the staff stays leaning on the rock. Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip. High-end 3D animated feature film. Smooth, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
+    "enviado": "2026-12-16 22:33:59",
+    "url": "https://v3b.fal.media/files/b/0ab6b507/jXqdvR8lQF-GbobBsgLwY_output.mp4",
+    "arquivo": "assets/video/ep08/m04-ceu.mp4",
+    "concluido": "2026-12-16 22:36:26"
+  },
+  "m05-mana": {
+    "request_id": "01a280fd-b90e-7711-9f8f-15b3aa12b396",
+    "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+    "duracao": 3,
+    "prompt": "THE GROUND is the desert ground covered with small white grains in front of the tents. The image is the first frame: THE GROUND is covered with small round white grains from the foreground to the tents; the sun sits low on the horizon on the RIGHT. From 0 s to the end of the clip: Low morning mist drifts slowly over THE GROUND from LEFT to RIGHT; the white grains glisten in the low sunlight; nothing else moves. Final pose, held still until the last frame: THE GROUND covered with glistening white grains, thin mist over it. Throughout the clip: the tents stay in place; no people appear. Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip. High-end 3D animated feature film. Smooth, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
+    "enviado": "2026-12-16 22:34:01",
+    "url": "https://v3b.fal.media/files/b/0ab6b506/2BaI6e70DZo4GngkxEL0j_output.mp4",
+    "arquivo": "assets/video/ep08/m05-mana.mp4",
+    "concluido": "2026-12-16 22:36:28"
+  },
+  "m06-que-e-isto": {
+    "request_id": "01a280fd-bf12-7281-9eeb-95682d7f2f5d",
+    "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+    "duracao": 5,
+    "prompt": "Exactly 3 people in the shot. THE MAN is the bearded man kneeling on the LEFT; THE GIRL is the little girl kneeling in the CENTER with white grains in her cupped hands; THE WOMAN is the woman in a beige headscarf kneeling on the RIGHT holding a clay jar. Use these names consistently. The image is the first frame: THE MAN scratches the top of his head with his right hand, his left hand resting on his left knee; THE GIRL holds a small pile of white grains in her right and left hands cupped together in front of her chest; THE WOMAN holds a clay jar against her body with her right and left hands, looking at THE GIRL. From 0 s to 2.5 s: THE GIRL lifts her cupped right and left hands a few centimetres toward her face and her smile grows wider; THE MAN and THE WOMAN stay still. From 2.5 s to the end of the clip: THE MAN scratches his head with his right hand twice, frowning in confusion; THE GIRL keeps her cupped right and left hands still; THE WOMAN stays still. Final pose, held still until the last frame: THE MAN with his right hand on his head, THE GIRL holding the grains near her face, THE WOMAN holding the jar. Throughout the clip: THE WOMAN's right and left hands stay on the jar; THE MAN's left hand stays on his left knee; no other people, arms or hands appear. Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip. High-end 3D animated feature film. Smooth, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
+    "enviado": "2026-12-16 22:34:02",
+    "url": "https://v3b.fal.media/files/b/0ab6b509/J3HObJ9dldi749B6sEFnE_output.mp4",
+    "arquivo": "assets/video/ep08/m06-que-e-isto.mp4",
+    "concluido": "2026-12-16 22:36:31"
+  },
+  "m07-colhendo": {
+    "request_id": "01a280fd-c4d3-7882-9592-511c3121b392",
+    "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+    "duracao": 4,
+    "prompt": "Exactly 2 people in the shot. THE WOMAN is the woman in a beige headscarf kneeling on the LEFT next to a clay jar; THE BOY is the boy with a striped headband standing on the RIGHT holding a basket full of white grains. Use these names consistently. The image is the first frame: THE WOMAN kneels on the LEFT with her right and left hands over the mouth of the clay jar, holding white grains; THE BOY stands on the RIGHT holding the basket with his right and left hands at chest height; people in the background stoop to gather grains. From 0 s to the end of the clip: THE WOMAN lets the white grains fall from her right and left hands into the clay jar and smiles; THE BOY keeps holding the basket with both hands and smiles; the people in the background keep stooping over the ground. Final pose, held still until the last frame: THE WOMAN with empty hands over the jar, THE BOY holding the basket. Throughout the clip: THE BOY's right and left hands stay on the basket; the jar stays in place; no other people, arms or hands appear. Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip. High-end 3D animated feature film. Smooth, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
+    "enviado": "2026-12-16 22:34:04",
+    "url": "https://v3b.fal.media/files/b/0ab6b508/zzJDMyYWgK_YMSTleTgF-_output.mp4",
+    "arquivo": "assets/video/ep08/m07-colhendo.mp4",
+    "concluido": "2026-12-16 22:36:34"
+  },
+  "m08-cafarnaum": {
+    "request_id": "01a280fd-ca90-70c2-9ff2-810cabd95e98",
+    "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+    "duracao": 10,
+    "prompt": "Exactly 2 people in the shot. JESUS is Jesus with long brown hair, white tunic and beige mantle standing in the synagogue on the LEFT; THE CROWD is the listeners seen from behind in the lower part of the frame. Use these names consistently. The image is the first frame: JESUS stands with his right hand on the center of his chest and his left hand open forward at waist height, looking upward; THE CROWD sits in the foreground seen from behind. From 0 s to 4 s: JESUS speaks with his eyes turned upward, his right hand on his chest and his left hand open, still. From 4 s to 7 s: JESUS lowers his head and looks down at THE CROWD while he keeps speaking; his right hand stays on his chest and his left hand stays open. From 7 s to the end of the clip: JESUS moves his open left hand 20 centimetres forward toward THE CROWD and holds it there, speaking; his right hand stays on his chest. Final pose, held still until the last frame: JESUS looking at THE CROWD, right hand on his chest, left hand open toward them. Throughout the clip: JESUS's right hand stays on his chest; THE CROWD stays seated, only breathing; no other people, arms or hands appear. Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip. High-end 3D animated feature film. Smooth, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
+    "enviado": "2026-12-16 22:34:05",
+    "url": "https://v3b.fal.media/files/b/0ab6b511/MclRZhStbHowUK1QbIozX_output.mp4",
+    "arquivo": "assets/video/ep08/m08-cafarnaum.mp4",
+    "concluido": "2026-12-16 22:37:36"
+  },
+  "l10-elias-foge": {
+    "request_id": "01a280fd-d0cc-7cc2-b104-c7273ef196e0",
+    "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+    "duracao": 5,
+    "prompt": "THE PROPHET is Elijah, the man with grey-black hair and beard and a rough brown tunic running in the CENTER. The image is the first frame: THE PROPHET runs along the dusty path holding a wooden staff in his right hand, his head turned back over his left shoulder, his left arm swinging. From 0 s to 2.5 s: THE PROPHET runs forward looking back over his left shoulder, staff in his right hand, dust rising behind his feet. From 2.5 s to the end of the clip: THE PROPHET turns his head forward and keeps running, staff in his right hand, his left arm swinging. Final pose, held still until the last frame: THE PROPHET running and looking forward, staff in his right hand. Throughout the clip: the staff stays in his right hand; the town stays on the hill in the background. The camera moves backward at his running speed, keeping THE PROPHET at the same size and position in the frame; no zoom, no tilt, no cut. High-end 3D animated feature film. Smooth, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
+    "enviado": "2026-12-16 22:34:07",
+    "url": "https://v3b.fal.media/files/b/0ab6b50a/tnM0-5e5gJn1Fk7Mnh4GM_output.mp4",
+    "arquivo": "assets/video/ep08/l10-elias-foge.mp4",
+    "concluido": "2026-12-16 22:37:38"
+  },
+  "l11-elias-arvore": {
+    "request_id": "01a280fd-d66d-7ad3-94b0-8eced752687d",
+    "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+    "duracao": 6,
+    "prompt": "THE PROPHET is Elijah, sitting against the tree trunk in the CENTER, in a rough brown tunic. The image is the first frame: THE PROPHET sits on the ground against the tree with his legs stretched out, his right and left hands lying open, palms up, on his lap, his head bowed. From 0 s to 3 s: THE PROPHET breathes out heavily and his shoulders drop; his right and left hands stay open on his lap. From 3 s to the end of the clip: THE PROPHET lowers his head further and closes his eyes; his right and left hands stay open on his lap, still; the leaves of the tree stir in the wind. Final pose, held still until the last frame: THE PROPHET with his head bowed and eyes closed, hands open on his lap. Throughout the clip: the staff stays on the ground at his right; his legs stay stretched out. Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip. High-end 3D animated feature film. Smooth, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
+    "enviado": "2026-12-16 22:34:08",
+    "url": "https://v3b.fal.media/files/b/0ab6b509/h7Ux2_-7dKU5zGmwScl-y_output.mp4",
+    "arquivo": "assets/video/ep08/l11-elias-arvore.mp4",
+    "concluido": "2026-12-16 22:37:41"
+  },
+  "l12-anjo": {
+    "request_id": "01a280fd-dc34-79a0-a6a9-9e12006d1c8d",
+    "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+    "duracao": 8,
+    "prompt": "Exactly 2 people in the shot. THE PROPHET is Elijah, lying asleep on his side on the LEFT with his head on his arm; THE ANGEL is the young angel with short brown hair, white tunic and white wings kneeling on the RIGHT. Use these names consistently. The image is the first frame: THE PROPHET sleeps on his right side with his head resting on his right arm; THE ANGEL kneels beside him with his right hand on THE PROPHET's left shoulder and his left hand on his own left knee, a soft glow around him. From 0 s to 3 s: THE ANGEL gently shakes THE PROPHET's shoulder twice with his right hand and speaks to him; THE PROPHET keeps sleeping. From 3 s to 5 s: THE ANGEL keeps his right hand on THE PROPHET's shoulder and waits, smiling; THE PROPHET breathes slowly, asleep. From 5 s to the end of the clip: THE ANGEL leans 10 centimetres closer and speaks again, his right hand on THE PROPHET's shoulder, his left hand on his knee. Final pose, held still until the last frame: THE ANGEL leaning toward THE PROPHET with his right hand on his shoulder. Throughout the clip: THE ANGEL's left hand stays on his left knee; THE PROPHET stays lying down; no other people, arms or hands appear. Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip. High-end 3D animated feature film. Smooth, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
+    "enviado": "2026-12-16 22:34:10",
+    "url": "https://v3b.fal.media/files/b/0ab6b50e/iJaQH_WsgU3cQYRSWf41x_output.mp4",
+    "arquivo": "assets/video/ep08/l12-anjo.mp4",
+    "concluido": "2026-12-16 22:37:43"
+  },
+  "l13-pao": {
+    "request_id": "01a280fd-e1cb-7822-9b02-8587abe6a15b",
+    "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+    "duracao": 7,
+    "prompt": "THE BREAD is the round flat bread on the hot stones in the CENTER, next to a clay jar. The image is the first frame: THE BREAD lies on hot stones and glowing embers in the CENTER, a clay jar on the RIGHT, the prophet asleep in the dark background. From 0 s to the end of the clip: Thin steam rises from THE BREAD and curls to the RIGHT; the embers under it pulse red; the sleeping prophet in the background breathes slowly. Final pose, held still until the last frame: THE BREAD steaming on the embers. Throughout the clip: THE BREAD and the jar stay in place; no people stand up. Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip. High-end 3D animated feature film. Smooth, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
+    "enviado": "2026-12-16 22:34:11",
+    "url": "https://v3b.fal.media/files/b/0ab6b50d/nuWlblDYgQv6o__-R_upP_output.mp4",
+    "arquivo": "assets/video/ep08/l13-pao.mp4",
+    "concluido": "2026-12-16 22:37:46"
+  },
+  "l14-dorme": {
+    "request_id": "01a280fd-e776-7b62-b450-c40dc4c075bb",
+    "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+    "duracao": 3,
+    "prompt": "Exactly 2 people in the shot. THE PROPHET is Elijah, lying asleep on his back in the CENTER; THE ANGEL is the young angel with white wings standing on the RIGHT with his hands on his hips. Use these names consistently. The image is the first frame: THE PROPHET lies asleep on his back with his right and left hands on his chest; THE ANGEL stands on the RIGHT with his right hand and his left hand on his hips, looking down at him. From 0 s to the end of the clip: THE ANGEL tilts his head to the side and sighs with a patient half smile, his right and left hands staying on his hips; THE PROPHET keeps sleeping, his chest rising and falling. Final pose, held still until the last frame: THE ANGEL with his hands on his hips looking at the sleeping PROPHET. Throughout the clip: THE PROPHET's hands stay on his chest; the jar and the bread stay on the ground; no other people, arms or hands appear. Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip. High-end 3D animated feature film. Smooth, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
+    "enviado": "2026-12-16 22:34:13",
+    "url": "https://v3b.fal.media/files/b/0ab6b509/jDj6ehqmwq1Gi8Mj2Pmmt_output.mp4",
+    "arquivo": "assets/video/ep08/l14-dorme.mp4",
+    "concluido": "2026-12-16 22:37:48"
+  },
+  "l16-horeb": {
+    "request_id": "01a280fd-ed21-78c1-ab91-72599a64c547",
+    "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+    "duracao": 5,
+    "prompt": "THE PROPHET is Elijah, seen from behind walking on the path toward the mountain, in a rough brown tunic. The image is the first frame: THE PROPHET walks away from the camera along the winding path, holding a wooden staff in his right hand, footprints behind him, the sun glowing over the mountain peak. From 0 s to the end of the clip: THE PROPHET keeps walking away from the camera along the path at a steady pace, planting the staff with his right hand, leaving footprints in the dust; the sunlight over the peak glows. Final pose, held still until the last frame: THE PROPHET a few steps farther up the path, staff in his right hand. Throughout the clip: the mountain stays the same; the staff stays in his right hand. Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip. High-end 3D animated feature film. Smooth, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
+    "enviado": "2026-12-16 22:34:14",
+    "url": "https://v3b.fal.media/files/b/0ab6b50a/iSqU7ipQV-2eHv_Z0wr_H_output.mp4",
+    "arquivo": "assets/video/ep08/l16-horeb.mp4",
+    "concluido": "2026-12-16 22:37:51"
+  },
+  "t20-templo": {
+    "request_id": "01a280fd-f2f5-7c81-a5f3-6c05ee5a299c",
+    "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+    "duracao": 6,
+    "prompt": "Exactly 2 people in the shot. THE PRIEST is the temple priest with a white turban and a blue sash on the RIGHT, leaning on the stone altar; THE QUEUE is the long line of people holding lambs on the LEFT. Use these names consistently. The image is the first frame: THE PRIEST leans on the stone altar with his right hand on its rim and wipes his forehead with his left hand, looking tired; THE QUEUE of people holding lambs stretches back to the gate on the LEFT; fire burns on the altar and smoke rises. From 0 s to 3 s: THE PRIEST wipes the sweat from his forehead with his left hand and puffs out his cheeks; his right hand stays on the altar; THE QUEUE stands still. From 3 s to the end of the clip: THE QUEUE takes one step forward together while the man at the front holds his lamb and smiles; THE PRIEST keeps his left hand on his forehead; the fire flickers and the smoke rises. Final pose, held still until the last frame: THE PRIEST with his left hand on his forehead, THE QUEUE one step closer. Throughout the clip: THE PRIEST's right hand stays on the altar rim; the lambs stay in their holders' arms; no other people, arms or hands appear. Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip. High-end 3D animated feature film. Smooth, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
+    "enviado": "2026-12-16 22:34:16",
+    "url": "https://v3b.fal.media/files/b/0ab6b50c/N4IO73b3xCh9iCf4B5502_output.mp4",
+    "arquivo": "assets/video/ep08/t20-templo.mp4",
+    "concluido": "2026-12-16 22:37:54"
+  },
+  "p24-comunhao": {
+    "request_id": "01a280fd-f7d3-7b61-9e29-decec9d2a2fc",
+    "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+    "duracao": 3,
+    "prompt": "Exactly 2 people in the shot. THE PRIEST is the priest with black glasses and a white chasuble on the RIGHT; THE WOMAN is the young woman in a green dress on the LEFT. Use these names consistently. The image is the first frame: THE PRIEST holds the white host in his right hand in front of THE WOMAN at her chin height, his left hand at his side; THE WOMAN stands with her head slightly bowed and her right and left hands joined at her waist. From 0 s to the end of the clip: THE PRIEST holds the host still in his right hand and smiles; THE WOMAN bows her head 10 degrees lower with her right and left hands joined at her waist; the people in the pews stay still. Final pose, held still until the last frame: THE PRIEST holding the host in his right hand, THE WOMAN with her head bowed. Throughout the clip: the host stays in THE PRIEST's right hand; THE WOMAN's hands stay joined; no other people, arms or hands appear. Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip. High-end 3D animated feature film. Smooth, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
+    "enviado": "2026-12-16 22:34:17",
+    "url": "https://v3b.fal.media/files/b/0ab6b509/hcDEzrNn07Sdorz9CzqpL_output.mp4",
+    "arquivo": "assets/video/ep08/p24-comunhao.mp4",
+    "concluido": "2026-12-16 22:37:56"
+  },
+  "p12-adoracao": {
+    "request_id": "01a280fd-fd88-76f1-8264-246116e7f273",
+    "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+    "duracao": 5,
+    "prompt": "Exactly 2 people in the shot. THE GIRL is the girl in a green dress kneeling on the LEFT; THE BOY is the boy in a light blue shirt kneeling on the RIGHT. Use these names consistently. The image is the first frame: THE GIRL and THE BOY kneel side by side at the wooden kneeler with their right and left hands joined on it, looking at the golden tabernacle on the LEFT; candles burn on the altar. From 0 s to the end of the clip: THE GIRL and THE BOY stay kneeling with their right and left hands joined, looking at the tabernacle; THE GIRL blinks once; the candle flames flicker and the colored light from the windows shimmers. Final pose, held still until the last frame: THE GIRL and THE BOY kneeling with joined hands, looking at the tabernacle. Throughout the clip: their hands stay joined on the kneeler; the tabernacle and the candles stay in place; no other people, arms or hands appear. Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip. High-end 3D animated feature film. Smooth, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
+    "enviado": "2026-12-16 22:34:18",
+    "url": "https://v3b.fal.media/files/b/0ab6b50b/Z9y2fKxjFV33XbJvDt84Z_output.mp4",
+    "arquivo": "assets/video/ep08/p12-adoracao.mp4",
+    "concluido": "2026-12-16 22:37:58"
+  },
+  "p22-consagracao": {
+    "request_id": "01a280fe-028c-7b90-8a00-8c4fafb2d6f7",
+    "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+    "duracao": 7,
+    "prompt": "Exactly 2 people in the shot. THE PRIEST is the priest with black glasses and a white chasuble at the altar in the CENTER; THE CHILDREN is the boy and the girl kneeling in the foreground, seen from behind. Use these names consistently. The image is the first frame: THE PRIEST holds the white host raised above his head with his right and left hands; a halo of light shines behind the host; THE CHILDREN kneel in the foreground seen from behind. From 0 s to the end of the clip: THE PRIEST holds the host raised above his head with both hands, completely still; the light behind the host pulses softly; the candle flames flicker; THE CHILDREN stay kneeling, only breathing. Final pose, held still until the last frame: THE PRIEST with the host raised, THE CHILDREN kneeling. Throughout the clip: THE PRIEST's right and left hands stay raised holding the host; THE CHILDREN stay kneeling; no other people, arms or hands appear. Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip. High-end 3D animated feature film. Smooth, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
+    "enviado": "2026-12-16 22:34:20",
+    "url": "https://v3b.fal.media/files/b/0ab6b50d/rnBKA6k-SCiXJKNIGGKFC_output.mp4",
+    "arquivo": "assets/video/ep08/p22-consagracao.mp4",
+    "concluido": "2026-12-16 22:38:01"
+  }
+}

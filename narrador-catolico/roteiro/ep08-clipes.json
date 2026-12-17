@@ -1,0 +1,469 @@
+{
+ "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+ "estilo": "High-end 3D animated feature film. Smooth, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
+ "negativo": "blur, distortion, low quality, morphing face, changing identity, extra fingers, deformed hands, flicker, text, subtitles, watermark, scene cut, camera shake, extra arms, extra limbs, third arm, duplicated hands, extra people",
+ "nota": "Ep. 06 (Parte 2). Clipes autorizados pelo autor em 16/12 ('Está autorizado'; 'Pode fazer tudo' depois da recarga). A cruz (c15b) fica como imagem parada.",
+ "clipes": [
+  {
+   "id": "m02-deserto",
+   "duracao": 5,
+   "nota": "Pedido do autor em 16/12 ('Pode fazer tudo', saldo recarregado).",
+   "direcao": {
+    "personagens": {
+     "THE OLD MAN": "Moses, the old man with a long white beard and a brown cloak walking in the CENTER-RIGHT",
+     "THE WOMAN": "the woman in a beige headscarf walking on the LEFT with a basket"
+    },
+    "quadro_inicial": "THE OLD MAN walks toward the camera holding a wooden staff in his right hand, his left hand raised flat against his forehead shading his eyes; THE WOMAN walks on the LEFT holding a round basket under her right arm; a caravan of people and donkeys follows behind them",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 5,
+      "acao": "THE OLD MAN takes two slow steps toward the camera, planting the staff with his right hand at each step while his left hand stays against his forehead; THE WOMAN walks beside him with the basket under her right arm; the caravan behind them walks forward; heat haze shimmers over the cracked ground."
+     }
+    ],
+    "quadro_final": "THE OLD MAN one step closer, staff in his right hand, left hand at his forehead; THE WOMAN beside him with the basket",
+    "fixo": [
+     "THE OLD MAN's left hand stays at his forehead",
+     "the basket stays under THE WOMAN's right arm"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "m03-murmuram",
+   "duracao": 3,
+   "nota": "Pedido do autor em 16/12 ('Pode fazer tudo', saldo recarregado).",
+   "direcao": {
+    "personagens": {
+     "THE BIG MAN": "the big bearded man on the LEFT holding an empty wooden bowl",
+     "THE OLD MAN": "Moses, the old man with a white beard and a staff on the RIGHT"
+    },
+    "quadro_inicial": "THE BIG MAN stands on the LEFT with his right hand on his belly and his left hand holding an empty wooden bowl out toward THE OLD MAN; a woman with crossed arms, a boy with a basket and an old man stand behind him; THE OLD MAN on the RIGHT holds his staff in his right hand and raises his left hand open toward the group",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 3,
+      "acao": "THE BIG MAN shakes the empty bowl in his left hand twice toward THE OLD MAN and frowns, his right hand staying on his belly; everyone else stays in place with a frown; THE OLD MAN keeps his left hand raised open, still."
+     }
+    ],
+    "quadro_final": "THE BIG MAN holding the empty bowl out in his left hand toward THE OLD MAN, right hand on his belly",
+    "fixo": [
+     "THE OLD MAN's left hand stays raised",
+     "the woman keeps her arms crossed",
+     "the boy keeps holding the basket"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "m04-ceu",
+   "duracao": 3,
+   "nota": "Pedido do autor em 16/12 ('Pode fazer tudo', saldo recarregado).",
+   "direcao": {
+    "personagens": {
+     "THE OLD MAN": "Moses, seen from behind on a rock in the CENTER, with a brown cloak"
+    },
+    "quadro_inicial": "THE OLD MAN stands on the rock seen from behind with both arms open to his sides, palms up, his staff leaning on the rock at his left; a wide beam of golden light falls from an opening in the dark clouds above him",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 3,
+      "acao": "THE OLD MAN keeps his right arm and his left arm open to his sides, still, while the hem of his cloak moves in the wind; the beam of light shimmers and the dark clouds roll around the opening."
+     }
+    ],
+    "quadro_final": "THE OLD MAN with both arms open under the beam of light",
+    "fixo": [
+     "THE OLD MAN's right and left arms stay open",
+     "the staff stays leaning on the rock"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "m05-mana",
+   "duracao": 3,
+   "nota": "Pedido do autor em 16/12 ('Pode fazer tudo', saldo recarregado).",
+   "direcao": {
+    "personagens": {
+     "THE GROUND": "the desert ground covered with small white grains in front of the tents"
+    },
+    "quadro_inicial": "THE GROUND is covered with small round white grains from the foreground to the tents; the sun sits low on the horizon on the RIGHT",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 3,
+      "acao": "Low morning mist drifts slowly over THE GROUND from LEFT to RIGHT; the white grains glisten in the low sunlight; nothing else moves."
+     }
+    ],
+    "quadro_final": "THE GROUND covered with glistening white grains, thin mist over it",
+    "fixo": [
+     "the tents stay in place",
+     "no people appear"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "m06-que-e-isto",
+   "duracao": 5,
+   "nota": "Pedido do autor em 16/12 ('Pode fazer tudo', saldo recarregado).",
+   "direcao": {
+    "personagens": {
+     "THE MAN": "the bearded man kneeling on the LEFT",
+     "THE GIRL": "the little girl kneeling in the CENTER with white grains in her cupped hands",
+     "THE WOMAN": "the woman in a beige headscarf kneeling on the RIGHT holding a clay jar"
+    },
+    "quadro_inicial": "THE MAN scratches the top of his head with his right hand, his left hand resting on his left knee; THE GIRL holds a small pile of white grains in her right and left hands cupped together in front of her chest; THE WOMAN holds a clay jar against her body with her right and left hands, looking at THE GIRL",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 2.5,
+      "acao": "THE GIRL lifts her cupped right and left hands a few centimetres toward her face and her smile grows wider; THE MAN and THE WOMAN stay still."
+     },
+     {
+      "de": 2.5,
+      "ate": 5,
+      "acao": "THE MAN scratches his head with his right hand twice, frowning in confusion; THE GIRL keeps her cupped right and left hands still; THE WOMAN stays still."
+     }
+    ],
+    "quadro_final": "THE MAN with his right hand on his head, THE GIRL holding the grains near her face, THE WOMAN holding the jar",
+    "fixo": [
+     "THE WOMAN's right and left hands stay on the jar",
+     "THE MAN's left hand stays on his left knee"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "m07-colhendo",
+   "duracao": 4,
+   "nota": "Pedido do autor em 16/12 ('Pode fazer tudo', saldo recarregado).",
+   "direcao": {
+    "personagens": {
+     "THE WOMAN": "the woman in a beige headscarf kneeling on the LEFT next to a clay jar",
+     "THE BOY": "the boy with a striped headband standing on the RIGHT holding a basket full of white grains"
+    },
+    "quadro_inicial": "THE WOMAN kneels on the LEFT with her right and left hands over the mouth of the clay jar, holding white grains; THE BOY stands on the RIGHT holding the basket with his right and left hands at chest height; people in the background stoop to gather grains",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 4,
+      "acao": "THE WOMAN lets the white grains fall from her right and left hands into the clay jar and smiles; THE BOY keeps holding the basket with both hands and smiles; the people in the background keep stooping over the ground."
+     }
+    ],
+    "quadro_final": "THE WOMAN with empty hands over the jar, THE BOY holding the basket",
+    "fixo": [
+     "THE BOY's right and left hands stay on the basket",
+     "the jar stays in place"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "m08-cafarnaum",
+   "duracao": 10,
+   "nota": "Pedido do autor em 16/12 ('Pode fazer tudo', saldo recarregado).",
+   "direcao": {
+    "personagens": {
+     "JESUS": "Jesus with long brown hair, white tunic and beige mantle standing in the synagogue on the LEFT",
+     "THE CROWD": "the listeners seen from behind in the lower part of the frame"
+    },
+    "quadro_inicial": "JESUS stands with his right hand on the center of his chest and his left hand open forward at waist height, looking upward; THE CROWD sits in the foreground seen from behind",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 4,
+      "acao": "JESUS speaks with his eyes turned upward, his right hand on his chest and his left hand open, still."
+     },
+     {
+      "de": 4,
+      "ate": 7,
+      "acao": "JESUS lowers his head and looks down at THE CROWD while he keeps speaking; his right hand stays on his chest and his left hand stays open."
+     },
+     {
+      "de": 7,
+      "ate": 10,
+      "acao": "JESUS moves his open left hand 20 centimetres forward toward THE CROWD and holds it there, speaking; his right hand stays on his chest."
+     }
+    ],
+    "quadro_final": "JESUS looking at THE CROWD, right hand on his chest, left hand open toward them",
+    "fixo": [
+     "JESUS's right hand stays on his chest",
+     "THE CROWD stays seated, only breathing"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "l10-elias-foge",
+   "duracao": 5,
+   "nota": "Pedido do autor em 16/12 ('Pode fazer tudo', saldo recarregado).",
+   "direcao": {
+    "personagens": {
+     "THE PROPHET": "Elijah, the man with grey-black hair and beard and a rough brown tunic running in the CENTER"
+    },
+    "quadro_inicial": "THE PROPHET runs along the dusty path holding a wooden staff in his right hand, his head turned back over his left shoulder, his left arm swinging",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 2.5,
+      "acao": "THE PROPHET runs forward looking back over his left shoulder, staff in his right hand, dust rising behind his feet."
+     },
+     {
+      "de": 2.5,
+      "ate": 5,
+      "acao": "THE PROPHET turns his head forward and keeps running, staff in his right hand, his left arm swinging."
+     }
+    ],
+    "quadro_final": "THE PROPHET running and looking forward, staff in his right hand",
+    "fixo": [
+     "the staff stays in his right hand",
+     "the town stays on the hill in the background"
+    ],
+    "camera": "The camera moves backward at his running speed, keeping THE PROPHET at the same size and position in the frame; no zoom, no tilt, no cut"
+   }
+  },
+  {
+   "id": "l11-elias-arvore",
+   "duracao": 6,
+   "nota": "Pedido do autor em 16/12 ('Pode fazer tudo', saldo recarregado).",
+   "direcao": {
+    "personagens": {
+     "THE PROPHET": "Elijah, sitting against the tree trunk in the CENTER, in a rough brown tunic"
+    },
+    "quadro_inicial": "THE PROPHET sits on the ground against the tree with his legs stretched out, his right and left hands lying open, palms up, on his lap, his head bowed",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 3,
+      "acao": "THE PROPHET breathes out heavily and his shoulders drop; his right and left hands stay open on his lap."
+     },
+     {
+      "de": 3,
+      "ate": 6,
+      "acao": "THE PROPHET lowers his head further and closes his eyes; his right and left hands stay open on his lap, still; the leaves of the tree stir in the wind."
+     }
+    ],
+    "quadro_final": "THE PROPHET with his head bowed and eyes closed, hands open on his lap",
+    "fixo": [
+     "the staff stays on the ground at his right",
+     "his legs stay stretched out"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "l12-anjo",
+   "duracao": 8,
+   "nota": "Pedido do autor em 16/12 ('Pode fazer tudo', saldo recarregado).",
+   "direcao": {
+    "personagens": {
+     "THE PROPHET": "Elijah, lying asleep on his side on the LEFT with his head on his arm",
+     "THE ANGEL": "the young angel with short brown hair, white tunic and white wings kneeling on the RIGHT"
+    },
+    "quadro_inicial": "THE PROPHET sleeps on his right side with his head resting on his right arm; THE ANGEL kneels beside him with his right hand on THE PROPHET's left shoulder and his left hand on his own left knee, a soft glow around him",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 3,
+      "acao": "THE ANGEL gently shakes THE PROPHET's shoulder twice with his right hand and speaks to him; THE PROPHET keeps sleeping."
+     },
+     {
+      "de": 3,
+      "ate": 5,
+      "acao": "THE ANGEL keeps his right hand on THE PROPHET's shoulder and waits, smiling; THE PROPHET breathes slowly, asleep."
+     },
+     {
+      "de": 5,
+      "ate": 8,
+      "acao": "THE ANGEL leans 10 centimetres closer and speaks again, his right hand on THE PROPHET's shoulder, his left hand on his knee."
+     }
+    ],
+    "quadro_final": "THE ANGEL leaning toward THE PROPHET with his right hand on his shoulder",
+    "fixo": [
+     "THE ANGEL's left hand stays on his left knee",
+     "THE PROPHET stays lying down"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "l13-pao",
+   "duracao": 7,
+   "nota": "Pedido do autor em 16/12 ('Pode fazer tudo', saldo recarregado).",
+   "direcao": {
+    "personagens": {
+     "THE BREAD": "the round flat bread on the hot stones in the CENTER, next to a clay jar"
+    },
+    "quadro_inicial": "THE BREAD lies on hot stones and glowing embers in the CENTER, a clay jar on the RIGHT, the prophet asleep in the dark background",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 7,
+      "acao": "Thin steam rises from THE BREAD and curls to the RIGHT; the embers under it pulse red; the sleeping prophet in the background breathes slowly."
+     }
+    ],
+    "quadro_final": "THE BREAD steaming on the embers",
+    "fixo": [
+     "THE BREAD and the jar stay in place",
+     "no people stand up"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "l14-dorme",
+   "duracao": 3,
+   "nota": "Pedido do autor em 16/12 ('Pode fazer tudo', saldo recarregado).",
+   "direcao": {
+    "personagens": {
+     "THE PROPHET": "Elijah, lying asleep on his back in the CENTER",
+     "THE ANGEL": "the young angel with white wings standing on the RIGHT with his hands on his hips"
+    },
+    "quadro_inicial": "THE PROPHET lies asleep on his back with his right and left hands on his chest; THE ANGEL stands on the RIGHT with his right hand and his left hand on his hips, looking down at him",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 3,
+      "acao": "THE ANGEL tilts his head to the side and sighs with a patient half smile, his right and left hands staying on his hips; THE PROPHET keeps sleeping, his chest rising and falling."
+     }
+    ],
+    "quadro_final": "THE ANGEL with his hands on his hips looking at the sleeping PROPHET",
+    "fixo": [
+     "THE PROPHET's hands stay on his chest",
+     "the jar and the bread stay on the ground"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "l16-horeb",
+   "duracao": 5,
+   "nota": "Pedido do autor em 16/12 ('Pode fazer tudo', saldo recarregado).",
+   "direcao": {
+    "personagens": {
+     "THE PROPHET": "Elijah, seen from behind walking on the path toward the mountain, in a rough brown tunic"
+    },
+    "quadro_inicial": "THE PROPHET walks away from the camera along the winding path, holding a wooden staff in his right hand, footprints behind him, the sun glowing over the mountain peak",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 5,
+      "acao": "THE PROPHET keeps walking away from the camera along the path at a steady pace, planting the staff with his right hand, leaving footprints in the dust; the sunlight over the peak glows."
+     }
+    ],
+    "quadro_final": "THE PROPHET a few steps farther up the path, staff in his right hand",
+    "fixo": [
+     "the mountain stays the same",
+     "the staff stays in his right hand"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "t20-templo",
+   "duracao": 6,
+   "nota": "Pedido do autor em 16/12 ('Pode fazer tudo', saldo recarregado).",
+   "direcao": {
+    "personagens": {
+     "THE PRIEST": "the temple priest with a white turban and a blue sash on the RIGHT, leaning on the stone altar",
+     "THE QUEUE": "the long line of people holding lambs on the LEFT"
+    },
+    "quadro_inicial": "THE PRIEST leans on the stone altar with his right hand on its rim and wipes his forehead with his left hand, looking tired; THE QUEUE of people holding lambs stretches back to the gate on the LEFT; fire burns on the altar and smoke rises",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 3,
+      "acao": "THE PRIEST wipes the sweat from his forehead with his left hand and puffs out his cheeks; his right hand stays on the altar; THE QUEUE stands still."
+     },
+     {
+      "de": 3,
+      "ate": 6,
+      "acao": "THE QUEUE takes one step forward together while the man at the front holds his lamb and smiles; THE PRIEST keeps his left hand on his forehead; the fire flickers and the smoke rises."
+     }
+    ],
+    "quadro_final": "THE PRIEST with his left hand on his forehead, THE QUEUE one step closer",
+    "fixo": [
+     "THE PRIEST's right hand stays on the altar rim",
+     "the lambs stay in their holders' arms"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "p24-comunhao",
+   "duracao": 3,
+   "nota": "Pedido do autor em 16/12 ('Pode fazer tudo', saldo recarregado).",
+   "direcao": {
+    "personagens": {
+     "THE PRIEST": "the priest with black glasses and a white chasuble on the RIGHT",
+     "THE WOMAN": "the young woman in a green dress on the LEFT"
+    },
+    "quadro_inicial": "THE PRIEST holds the white host in his right hand in front of THE WOMAN at her chin height, his left hand at his side; THE WOMAN stands with her head slightly bowed and her right and left hands joined at her waist",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 3,
+      "acao": "THE PRIEST holds the host still in his right hand and smiles; THE WOMAN bows her head 10 degrees lower with her right and left hands joined at her waist; the people in the pews stay still."
+     }
+    ],
+    "quadro_final": "THE PRIEST holding the host in his right hand, THE WOMAN with her head bowed",
+    "fixo": [
+     "the host stays in THE PRIEST's right hand",
+     "THE WOMAN's hands stay joined"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "p12-adoracao",
+   "duracao": 5,
+   "nota": "Pedido do autor em 16/12 ('Pode fazer tudo', saldo recarregado).",
+   "direcao": {
+    "personagens": {
+     "THE GIRL": "the girl in a green dress kneeling on the LEFT",
+     "THE BOY": "the boy in a light blue shirt kneeling on the RIGHT"
+    },
+    "quadro_inicial": "THE GIRL and THE BOY kneel side by side at the wooden kneeler with their right and left hands joined on it, looking at the golden tabernacle on the LEFT; candles burn on the altar",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 5,
+      "acao": "THE GIRL and THE BOY stay kneeling with their right and left hands joined, looking at the tabernacle; THE GIRL blinks once; the candle flames flicker and the colored light from the windows shimmers."
+     }
+    ],
+    "quadro_final": "THE GIRL and THE BOY kneeling with joined hands, looking at the tabernacle",
+    "fixo": [
+     "their hands stay joined on the kneeler",
+     "the tabernacle and the candles stay in place"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "p22-consagracao",
+   "duracao": 7,
+   "nota": "Pedido do autor em 16/12 ('Pode fazer tudo', saldo recarregado).",
+   "direcao": {
+    "personagens": {
+     "THE PRIEST": "the priest with black glasses and a white chasuble at the altar in the CENTER",
+     "THE CHILDREN": "the boy and the girl kneeling in the foreground, seen from behind"
+    },
+    "quadro_inicial": "THE PRIEST holds the white host raised above his head with his right and left hands; a halo of light shines behind the host; THE CHILDREN kneel in the foreground seen from behind",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 7,
+      "acao": "THE PRIEST holds the host raised above his head with both hands, completely still; the light behind the host pulses softly; the candle flames flicker; THE CHILDREN stay kneeling, only breathing."
+     }
+    ],
+    "quadro_final": "THE PRIEST with the host raised, THE CHILDREN kneeling",
+    "fixo": [
+     "THE PRIEST's right and left hands stay raised holding the host",
+     "THE CHILDREN stay kneeling"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  }
+ ]
+}

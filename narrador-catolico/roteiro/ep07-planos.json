@@ -100,12 +100,9 @@
    }
   },
   {
-   "id": "e10-mar-vermelho",
+   "id": "e10-mar-vermelho-vaivem",
    "cena": "figuras",
-   "revelar": {
-    "base": "e10-mar-vermelho-lapis",
-    "ate": 0.7
-   }
+   "nota": "clipe e10-mar-vermelho-bruto.mp4 (2ª tentativa) só até 2,3 s, ida e volta (retemporizar --mapa \"0:0,81:55,162:0\"): depois disso as muralhas desabam"
   },
   {
    "id": "e10b-batismo",

@@ -58,5 +58,35 @@
     "url": "https://v3b.fal.media/files/b/0ab6b076/XFMju_zmpFre4FmAO9scA_output.mp4",
     "arquivo": "assets/video/ep07/e15-bordao.mp4",
     "concluido": "2026-12-16 19:21:08"
+  },
+  "e10-mar-vermelho": {
+    "request_id": "01a280fb-b7fa-74d0-b436-5e579554f995",
+    "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+    "duracao": 5,
+    "prompt": "Exactly 2 people in the shot. THE OLD MAN is Moses, the old man with long white hair and a brown cloak, seen from behind in the LEFT foreground, holding a wooden staff; THE PEOPLE is the long line of small walking figures in the CENTER, on the dry path between the two walls of water. Use these names consistently. The image is the first frame: THE OLD MAN stands in the LEFT foreground seen from behind, his right arm raised straight up holding the staff high, his left arm hanging down at his side; THE PEOPLE walk away from the camera along the dry path toward the sunset; two tall walls of sea water stand on the LEFT and RIGHT edges of the frame. From 0 s to the end of the clip: THE PEOPLE keep walking away from the camera along the dry path toward the horizon at a steady walking pace; the two walls of water on the LEFT and RIGHT stay standing upright in place like solid glass walls, only their surface rippling and a thin white spray blowing off their tops; THE OLD MAN keeps his right arm raised with the staff, completely still, only the hem of his cloak moving in the wind. Final pose, held still until the last frame: THE OLD MAN still in the LEFT foreground with his right arm raised holding the staff; THE PEOPLE a few steps farther along the path; the walls of water still standing on both sides. Throughout the clip: THE OLD MAN's right arm and the staff stay raised and still; the two walls of water stay upright at the LEFT and RIGHT edges for the whole clip: they never fall, never collapse, never move toward the path; the path stays dry from the first to the last frame; no other people, arms or hands appear. Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip. High-end 3D animated feature film. Smooth, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
+    "enviado": "2026-12-16 22:31:50",
+    "url": "https://v3b.fal.media/files/b/0ab6b4fb/nKnjY8X-VFGav0UhMt8E3_output.mp4",
+    "arquivo": "assets/video/ep07/e10-mar-vermelho.mp4",
+    "concluido": "2026-12-16 22:33:59"
+  },
+  "e10b-batismo": {
+    "request_id": "01a280f7-5932-7af0-989d-44b494df50a6",
+    "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+    "duracao": 3,
+    "prompt": "Exactly 2 people in the shot. THE PRIEST is the young priest with black hair, white alb and gold-trimmed stole standing on the RIGHT; THE YOUNG MAN is the young man in a white robe bowing over the stone font on the LEFT. Use these names consistently. The image is the first frame: THE PRIEST holds a silver shell in his right hand above THE YOUNG MAN's head, a stream of water falling from the shell onto the head; THE PRIEST's left hand holds an open book against his chest; THE YOUNG MAN bows over the font with his eyes closed and both hands joined in prayer under his chin. From 0 s to the end of the clip: The stream of water keeps falling from the shell in THE PRIEST's right hand onto THE YOUNG MAN's head and drips into the font; THE PRIEST smiles and keeps his right hand and his left hand in place; THE YOUNG MAN stays bowed with his eyes closed and his right and left hands joined under his chin, still; the candle flame on the LEFT flickers. Final pose, held still until the last frame: THE PRIEST still pouring water from the shell in his right hand, the book in his left hand; THE YOUNG MAN bowed with joined hands. Throughout the clip: THE PRIEST's left hand keeps the book open; THE YOUNG MAN's hands stay joined; the font and the candle stay in place; no other people, arms or hands appear. Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip. High-end 3D animated feature film. Smooth, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
+    "enviado": "2026-12-16 22:27:03",
+    "url": "https://v3b.fal.media/files/b/0ab6b4dd/-efd_UmwzHcGN0Ab0gKma_output.mp4",
+    "arquivo": "assets/video/ep07/e10b-batismo.mp4",
+    "concluido": "2026-12-16 22:29:33"
+  },
+  "e11-sinai": {
+    "request_id": "01a280f7-5ed3-70e0-8875-e0ce5a22a836",
+    "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+    "duracao": 3,
+    "prompt": "Exactly 2 people in the shot. THE OLD MAN is Moses, the small figure with white hair and a brown cloak standing on the rocky hill in the CENTER, under the mountain; THE PEOPLE is the crowd seen from behind in the lower half of the frame, facing the mountain. Use these names consistently. The image is the first frame: THE OLD MAN stands on the hill in the CENTER holding the staff upright in his right hand, his left arm stretched out to his side toward the crowd; THE PEOPLE stand still in the lower half, seen from behind, facing him and the mountain; clouds glow over the peak. From 0 s to the end of the clip: THE OLD MAN keeps the staff upright in his right hand and his left arm stretched out, still; THE PEOPLE stand facing the mountain while their headscarves and cloaks move in the wind; the clouds over the peak drift to the RIGHT. Final pose, held still until the last frame: THE OLD MAN on the hill with the staff in his right hand and the left arm stretched out; THE PEOPLE facing the mountain. Throughout the clip: THE OLD MAN stays in the same place on the hill; THE PEOPLE keep facing the mountain; the mountain does not change shape; no other people, arms or hands appear. Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip. High-end 3D animated feature film. Smooth, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
+    "enviado": "2026-12-16 22:27:05",
+    "url": "https://v3b.fal.media/files/b/0ab6b4de/S4rAG4Q613Ern8eYyhEaT_output.mp4",
+    "arquivo": "assets/video/ep07/e11-sinai.mp4",
+    "concluido": "2026-12-16 22:29:36"
   }
 }

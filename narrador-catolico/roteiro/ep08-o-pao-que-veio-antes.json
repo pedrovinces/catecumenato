@@ -75,6 +75,13 @@
           "posicao": "titulo",
           "y": 840
         }
+      ],
+      "sfx": [
+        {
+          "arquivo": "foley-ep08-retomada",
+          "inicio": 0,
+          "volume": -4
+        }
       ]
     },
     {
@@ -143,7 +150,13 @@
           "y": 1030
         }
       ],
-      "sfx": []
+      "sfx": [
+        {
+          "arquivo": "foley-ep08-mana",
+          "inicio": 0,
+          "volume": -4
+        }
+      ]
     },
     {
       "id": "elias",
@@ -189,7 +202,14 @@
           "evento": "dias40"
         }
       ],
-      "textos": []
+      "textos": [],
+      "sfx": [
+        {
+          "arquivo": "foley-ep08-elias",
+          "inicio": 0,
+          "volume": -4
+        }
+      ]
     },
     {
       "id": "eucaristia",
@@ -213,6 +233,13 @@
           "palavra": "uma vida inteira",
           "posicao": "titulo",
           "y": 840
+        }
+      ],
+      "sfx": [
+        {
+          "arquivo": "foley-ep08-eucaristia",
+          "inicio": 0,
+          "volume": -4
         }
       ]
     },
@@ -271,6 +298,13 @@
           "posicao": "titulo",
           "y": 380
         }
+      ],
+      "sfx": [
+        {
+          "arquivo": "foley-ep08-perfeicao",
+          "inicio": 0,
+          "volume": -4
+        }
       ]
     },
     {
@@ -304,6 +338,11 @@
           "volume": 0,
           "ancora": "fim",
           "deslocamento": 3
+        },
+        {
+          "arquivo": "foley-ep08-fecho",
+          "inicio": 0,
+          "volume": -4
         }
       ]
     }

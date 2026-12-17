@@ -208,7 +208,7 @@
   {
    "id": "e10-mar-vermelho",
    "duracao": 5,
-   "nota": "Pedido do autor em 16/12 ('Faz vídeo da passagem do mar Vermelho'). Plano de 5,4 s.",
+   "nota": "Pedido do autor em 16/12 ('Faz vídeo da passagem do mar Vermelho'). Plano de 5,4 s. 1ª tentativa (16/12): as muralhas desabam na segunda metade; guardada em e10-mar-vermelho-desaba.mp4.",
    "direcao": {
     "personagens": {
      "THE OLD MAN": "Moses, the old man with long white hair and a brown cloak, seen from behind in the LEFT foreground, holding a wooden staff",
@@ -219,17 +219,18 @@
      {
       "de": 0,
       "ate": 5,
-      "acao": "THE PEOPLE keep walking away from the camera along the dry path toward the horizon at a steady walking pace; the two walls of water on the LEFT and RIGHT roll and churn in place, with white spray blowing off their tops; THE OLD MAN keeps his right arm raised with the staff, completely still, only the hem of his cloak moving in the wind."
+      "acao": "THE PEOPLE keep walking away from the camera along the dry path toward the horizon at a steady walking pace; the two walls of water on the LEFT and RIGHT stay standing upright in place like solid glass walls, only their surface rippling and a thin white spray blowing off their tops; THE OLD MAN keeps his right arm raised with the staff, completely still, only the hem of his cloak moving in the wind."
      }
     ],
     "quadro_final": "THE OLD MAN still in the LEFT foreground with his right arm raised holding the staff; THE PEOPLE a few steps farther along the path; the walls of water still standing on both sides",
     "fixo": [
      "THE OLD MAN's right arm and the staff stay raised and still",
-     "the walls of water stay standing on both sides and never close",
-     "the path stays dry"
+     "the two walls of water stay upright at the LEFT and RIGHT edges for the whole clip: they never fall, never collapse, never move toward the path",
+     "the path stays dry from the first to the last frame"
     ],
     "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
-   }
+   },
+   "negativo_extra": "collapsing waves, falling water, water closing, flood, crashing waves, water on the path, wet path"
   },
   {
    "id": "e10b-batismo",
