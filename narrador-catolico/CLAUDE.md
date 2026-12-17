@@ -456,6 +456,13 @@ O Playwright está em `devDependencies`. Scripts de uso único da sessão na nuv
   129, com "oculto" e "patente").
 - Elenco novo: Elias (referência no Canva MAHdtWegTZM; uns 50 anos, cabelo preto grisalho, barba escura, túnica de pelo,
   cinto de couro) e o anjo (jovem, cabelo castanho curto, túnica branca, asas, sem auréola em anel).
+- Produção (16 e 17/12): partes 1 e 2 finalizadas e no Drive, com a gravação do autor tratada (sem Chatterbox), trilha e
+  sonoplastia por IA e clipes (parte 1: 9; parte 2: 16). Pedidos do autor aplicados: congela em "não é assim" com o disco
+  arranhando; sombra invertida (vem chegando); "MATEUS 5,17" logo acima da legenda; títulos e etiquetas nunca sobre rosto
+  ou corpo (acima da cabeça, ou sobre o altar/fundo). Mar Vermelho: o Kling derruba as muralhas depois de ~2,3 s (duas
+  tentativas); usado o trecho bom em ida e volta. Comunhão: clipe descartado (hóstia de lado parecendo lâmina).
+- Render: `final.sh` limita o cache de vídeo do Remotion a 1 GB; sem isso, episódio com muitos clipes estoura o teto de
+  memória do serviço (6 GB) perto do quadro 2800 e dá TimeoutError. `CONCORRENCIA=1` força um processo só.
 - Drive: `Episódio 06 - Sinais da Eucaristia` (id `18a20rK0UZccySoy18akdXS4afMGXidsB`), com
   `Parte 1 - O esboço a lápis` (id `1cd0JAvxW9VB8QyhWtbSJd3YxZHw6qRvL`) e `Parte 2 - O pão que veio antes`
   (id `1qI3w5FFYbt5jHjajS5csxzd4C3P4AyBd`). O storyboard fica na pasta do episódio; narração e brutos, na de cada parte.
