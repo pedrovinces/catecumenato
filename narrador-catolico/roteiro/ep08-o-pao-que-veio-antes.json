@@ -60,10 +60,8 @@
         },
         {
           "palavra": "a Eucaristia",
-          "evento": "congela",
-          "ancora": "fim",
-          "duracao": 20,
-          "semLimite": true
+          "evento": "titulo",
+          "ancora": "fim"
         }
       ],
       "textos": [
@@ -73,7 +71,8 @@
           "palavra": "a Eucaristia",
           "ancora": "fim",
           "posicao": "titulo",
-          "y": 840
+          "y": 300,
+          "ate": "Hoje"
         }
       ],
       "sfx": [
@@ -232,7 +231,7 @@
           "entrada": "pop",
           "palavra": "uma vida inteira",
           "posicao": "titulo",
-          "y": 840
+          "y": 1100
         }
       ],
       "sfx": [
@@ -284,19 +283,11 @@
       ],
       "textos": [
         {
-          "conteudo": "{UMA VEZ}\nPARA SEMPRE",
-          "entrada": "fade",
-          "palavra": "uma vez para sempre",
-          "ate": "Por isso",
-          "posicao": "titulo",
-          "y": 430
-        },
-        {
           "conteudo": "É ELE MESMO:\n{PRESENÇA REAL}",
           "entrada": "pop",
           "palavra": "presença real",
           "posicao": "titulo",
-          "y": 380
+          "y": 1100
         }
       ],
       "sfx": [

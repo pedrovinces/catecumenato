@@ -12,7 +12,11 @@ import { Balao, CarimboVermelho, saindo } from "./GraficosEp03";
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const AREA_LEG = 1262; // topo da área da legenda (AREA.legendaTopo)
 const TOPO = 296; // logo abaixo da interface das redes (AREA.topo = 288)
-const SELO = 100; // o rótulo do bloco sai em ~3 s: os carimbos do alto entram depois dele
+const SELO = 100;
+// Nas cenas da missa, da comunhão e da cruz (pedido do autor, 17/12: "O foco é Jesus eucarístico"), os letreiros
+// descem para a faixa logo acima da legenda ou para o céu ao lado da cruz: nada sobre o padre, a hóstia ou o crucificado.
+const BAIXO_ROT = AREA_LEG - 150;
+const BAIXO_CAR = AREA_LEG - 92; // o rótulo do bloco sai em ~3 s: os carimbos do alto entram depois dele
 
 /** Palavra em caixa escura com borda dourada (ou riscada). */
 const Chip: React.FC<{ texto: string; ouro?: boolean; risco?: number; tam?: number }> = ({ texto, ouro = false, risco = 0, tam = 42 }) => (
@@ -59,11 +63,11 @@ const Lado: React.FC<{ itens: { texto: string; em: number | undefined; ouro?: bo
 };
 
 /** Rótulo FIGURA (cinza) ou REALIDADE (dourado), no alto à direita. */
-const Rotulo: React.FC<{ texto: string; ouro?: boolean; de: number; ate: number }> = ({ texto, ouro = false, de, ate }) => {
+const Rotulo: React.FC<{ texto: string; ouro?: boolean; de: number; ate: number; top?: number; esq?: number }> = ({ texto, ouro = false, de, ate, top = TOPO + 68, esq }) => {
   const { f } = useCena();
   if (f < de || f >= ate) return null;
   return (
-    <div style={{ position: "absolute", top: TOPO + 68, right: 96, transform: `scale(${pop(f, de, 8)})`, transformOrigin: "right center", opacity: saindo(f, ate) }}>
+    <div style={{ position: "absolute", top, ...(esq !== undefined ? { left: esq } : { right: 96 }), transform: `scale(${pop(f, de, 8)})`, transformOrigin: esq !== undefined ? "left center" : "right center", opacity: saindo(f, ate) }}>
       <div style={{ fontFamily: LEGENDA, fontWeight: 900, fontSize: 26, letterSpacing: "0.08em", whiteSpace: "nowrap", color: ouro ? "#1A1424" : "#FFFFFF", background: ouro ? "#F2C14E" : "rgba(60,56,50,0.88)", border: "3px solid #FFFFFF", borderRadius: 10, padding: "6px 16px" }}>{texto}</div>
     </div>
   );
@@ -230,8 +234,8 @@ const Mana: React.FC = () => {
       <Selo texto="SÉCULOS DEPOIS" de={ev("seculos") ?? cena.duracao} ate={pal("Eu sou") - 3} x={600} y={TOPO + 20} />
       <Rotulo texto="FIGURA · O MANÁ" de={umdia} ate={sempre} />
       <Fileira top={430} ate={sempre} itens={[{ texto: "POR UM DIA", em: umdia }]} />
-      <Rotulo texto="REALIDADE · A EUCARISTIA" ouro de={sempre} ate={cena.duracao} />
-      <Fileira top={430} ate={cena.duracao} itens={[{ texto: "PARA SEMPRE", em: ev("sempre"), ouro: true }]} />
+      <Rotulo texto="REALIDADE · A EUCARISTIA" ouro de={sempre} ate={cena.duracao} top={BAIXO_ROT} esq={56} />
+      <Lado lado="direita" top={BAIXO_ROT - 10} ate={cena.duracao} tam={38} itens={[{ texto: "PARA SEMPRE", em: ev("sempre"), ouro: true }]} />
     </>
   );
 };
@@ -268,30 +272,40 @@ const Eucaristia: React.FC = () => {
   return (
     <>
       <Rotulo texto="FIGURA · O PÃO DE ELIAS" de={4} ate={e} />
-      <Rotulo texto="REALIDADE · A EUCARISTIA" ouro de={e} ate={cena.duracao} />
+      <Rotulo texto="REALIDADE · A EUCARISTIA" ouro de={e} ate={pal("uma vida inteira") - 3} top={BAIXO_ROT} esq={56} />
     </>
   );
 };
 
+/** Na cruz, os letreiros ficam no céu, abaixo dos braços, dos dois lados do corpo. */
+const CRUZ_Y = 960;
+
 const Perfeicao: React.FC = () => {
-  const { ev, pal, cena } = useCena();
+  const { f, ev, pal, cena } = useCena();
   if (cena.id !== "perfeicao") return null;
   const cruz = pal("Jesus levou") - 3;
   const repara = pal("E repara") - 3;
+  const porisso = pal("Por isso") - 3;
+  const sempre = pal("uma vez para sempre");
   const x1 = ev("x1"), x2 = ev("x2"), x3 = ev("x3"), mesmo = ev("mesmo");
   return (
     <>
       <Rotulo texto="FIGURA · OS SACRIFÍCIOS" de={SELO} ate={cruz} />
       <BalaoEm de={ev("folga")} ate={cruz} texto="PRÓXIMO…" cx={330} y={560} alvo={[600, 700]} tam={46} />
-      <Rotulo texto="REALIDADE · A CRUZ" ouro de={cruz} ate={pal("Por isso") - 3} />
-      <Lado lado="esquerda" top={600} ate={repara} tam={30} itens={[
+      <Rotulo texto="REALIDADE · A CRUZ" ouro de={cruz} ate={porisso} top={CRUZ_Y} />
+      {f >= sempre && f < porisso && (
+        <div style={{ position: "absolute", right: 70, top: CRUZ_Y + 62, textAlign: "right", transform: `scale(${pop(f, sempre, 8)})`, transformOrigin: "right center", opacity: saindo(f, porisso), fontFamily: SERIFA, fontWeight: 700, fontSize: 58, lineHeight: 1.05, color: "#FFFFFF", WebkitTextStroke: "3px #2A1D0C", paintOrder: "stroke fill", textShadow: "0 8px 20px rgba(0,0,0,0.6)" }}>
+          UMA VEZ<br /><span style={{ color: "#F2C14E" }}>PARA<br />SEMPRE</span>
+        </div>
+      )}
+      <Lado lado="esquerda" top={870} ate={repara} tam={30} itens={[
         { texto: "MORRE DE NOVO", em: x1, risco: x1 !== undefined ? x1 + 10 : undefined },
         { texto: "SACRIFÍCIO NOVO", em: x2, risco: x2 !== undefined ? x2 + 10 : undefined },
       ]} />
-      <Lado lado="direita" top={600} ate={repara} tam={30} itens={[
+      <Lado lado="direita" top={870} ate={repara} tam={30} itens={[
         { texto: "COMPLEMENTO", em: x3, risco: x3 !== undefined ? x3 + 10 : undefined },
       ]} />
-      <Fileira top={860} ate={repara} tam={34} itens={[{ texto: "O MESMO · TORNADO PRESENTE", em: mesmo, ouro: true }]} />
+      <Fileira top={1010} ate={repara} tam={34} itens={[{ texto: "O MESMO · TORNADO PRESENTE", em: mesmo, ouro: true }]} />
       <Fileira top={372} coluna ate={pal("É Ele mesmo") + 12} tam={40} itens={[
         { texto: "SÍMBOLO", em: ev("y1"), risco: (ev("y1") ?? 0) + 10 },
         { texto: "SIMPLES LEMBRANÇA", em: ev("y2"), risco: (ev("y2") ?? 0) + 12 },
@@ -301,7 +315,7 @@ const Perfeicao: React.FC = () => {
 };
 
 /** Carimbos das fontes, no alto à esquerda. */
-const CARIMBOS: { cena: string; palavra: string; ate?: string; ateOc?: number; texto: string; dir?: boolean }[] = [
+const CARIMBOS: { cena: string; palavra: string; ate?: string; ateOc?: number; texto: string; dir?: boolean; y?: number; quebra?: boolean }[] = [
   { cena: "tipologia", palavra: "A Igreja dá", ate: "É quando", texto: "CATECISMO 128" },
   { cena: "tipologia", palavra: "Há uma frase", ate: "Ou seja", texto: "SANTO AGOSTINHO · CATECISMO 129" },
   { cena: "figuras", palavra: "já anunciava o Batismo", ate: "O povo escolhido", texto: "CATECISMO 1221" },
@@ -313,16 +327,16 @@ const CARIMBOS: { cena: string; palavra: string; ate?: string; ateOc?: number; t
   { cena: "mana", palavra: "Toda manhã", ate: "O povo olhava", texto: "ÊXODO 16,14" },
   { cena: "mana", palavra: "O povo olhava", ate: "Era um pão", texto: "ÊXODO 16,15 · 31" },
   { cena: "mana", palavra: "Eu sou", ate: "O maná alimentava", texto: "JOÃO 6,51", dir: true },
-  { cena: "mana", palavra: "O pão de Jesus", texto: "CATECISMO 1094" },
+  { cena: "mana", palavra: "O pão de Jesus", texto: "CATECISMO 1094", y: BAIXO_CAR },
   { cena: "elias", palavra: "Fugiu", ate: "Foi então", texto: "1 REIS 19,4" },
   { cena: "elias", palavra: "Elias abriu", ate: "Comeu", texto: "1 REIS 19,6" },
   { cena: "elias", palavra: "O anjo voltou", ate: "E o texto diz", texto: "1 REIS 19,5-7" },
   { cena: "elias", palavra: "E o texto diz", texto: "1 REIS 19,8" },
-  { cena: "eucaristia", palavra: "É exatamente", texto: "ECCLESIA DE EUCHARISTIA 61" },
+  { cena: "eucaristia", palavra: "É exatamente", ate: "uma vida inteira", texto: "ECCLESIA DE EUCHARISTIA 61", y: BAIXO_CAR },
   { cena: "perfeicao", palavra: "Todo dia", ate: "Jesus levou", texto: "HEBREUS 10,11" },
-  { cena: "perfeicao", palavra: "Jesus levou", ate: "Por isso", texto: "HEBREUS 10,10-12 · CATECISMO 614" },
-  { cena: "perfeicao", palavra: "Por isso", ate: "E repara", texto: "CATECISMO 1366 · 1367" },
-  { cena: "perfeicao", palavra: "E repara", texto: "CATECISMO 1374" },
+  { cena: "perfeicao", palavra: "Jesus levou", ate: "Por isso", texto: "HEBREUS 10,10-12 · CATECISMO 614", y: CRUZ_Y, quebra: true },
+  { cena: "perfeicao", palavra: "Por isso", ate: "E repara", texto: "CATECISMO 1366 · 1367", y: BAIXO_CAR },
+  { cena: "perfeicao", palavra: "E repara", texto: "CATECISMO 1374", dir: true },
 ];
 
 const Carimbos: React.FC = () => {
@@ -335,8 +349,8 @@ const Carimbos: React.FC = () => {
         if (f < ini || f >= fim) return null;
         const escala = interpolate(f - ini, [0, 3, 6], [1.8, 0.95, 1], clamp);
         return (
-          <div key={c.texto} style={{ position: "absolute", top: TOPO + 2, ...(c.dir ? { right: 120 } : { left: 56 }), transform: `rotate(-4deg) scale(${escala})`, transformOrigin: c.dir ? "right center" : "left center", opacity: saindo(f, fim) }}>
-            <div style={{ fontFamily: SERIFA, fontWeight: 700, fontSize: 34, letterSpacing: "0.08em", color: "#F2C14E", backgroundColor: "rgba(18,13,10,0.8)", border: "4px double #EBCB86", padding: "8px 20px 6px", boxShadow: "0 10px 24px rgba(0,0,0,0.45)", whiteSpace: "nowrap" }}>{c.texto}</div>
+          <div key={c.texto} style={{ position: "absolute", top: c.y ?? TOPO + 2, ...(c.dir ? { right: 120 } : { left: c.quebra ? 30 : 56 }), transform: `rotate(-4deg) scale(${escala})`, transformOrigin: c.dir ? "right center" : "left center", opacity: saindo(f, fim) }}>
+            <div style={{ fontFamily: SERIFA, fontWeight: 700, fontSize: 34, letterSpacing: "0.08em", color: "#F2C14E", backgroundColor: "rgba(18,13,10,0.8)", border: "4px double #EBCB86", padding: "8px 20px 6px", boxShadow: "0 10px 24px rgba(0,0,0,0.45)", whiteSpace: c.quebra ? "pre" : "nowrap", lineHeight: 1.2 }}>{c.quebra ? c.texto.replace(" · ", "\n") : c.texto}</div>
           </div>
         );
       })}
