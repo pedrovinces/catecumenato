@@ -459,7 +459,9 @@ O Playwright está em `devDependencies`. Scripts de uso único da sessão na nuv
 - Produção (16 e 17/12): partes 1 e 2 finalizadas e no Drive, com a gravação do autor tratada (sem Chatterbox), trilha e
   sonoplastia por IA e clipes (parte 1: 9; parte 2: 16). Pedidos do autor aplicados: congela em "não é assim" com o disco
   arranhando; sombra invertida (vem chegando); "MATEUS 5,17" logo acima da legenda; títulos e etiquetas nunca sobre rosto
-  ou corpo (acima da cabeça, ou sobre o altar/fundo). Mar Vermelho: o Kling derruba as muralhas depois de ~2,3 s (duas
+  ou corpo (acima da cabeça, ou sobre o altar/fundo). Na missa, na comunhão, no sacrário e na cruz (autor, 17/12: "O foco é Jesus
+  eucarístico"): nada sobre o padre, a hóstia, o sacrário ou o crucificado; letreiros na faixa logo acima da legenda ou,
+  na cruz, no céu dos dois lados das pernas. Parte 2 sem congelamento nem disco arranhando na abertura (autor, 17/12). Mar Vermelho: o Kling derruba as muralhas depois de ~2,3 s (duas
   tentativas); usado o trecho bom em ida e volta. Comunhão: clipe descartado (hóstia de lado parecendo lâmina).
 - Render: `final.sh` limita o cache de vídeo do Remotion a 1 GB; sem isso, episódio com muitos clipes estoura o teto de
   memória do serviço (6 GB) perto do quadro 2800 e dá TimeoutError. `CONCORRENCIA=1` força um processo só.
