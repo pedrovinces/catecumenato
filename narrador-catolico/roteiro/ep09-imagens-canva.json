@@ -7,26 +7,26 @@
     "padre (cena p18b)": "MAHfBG4K-sY",
     "os dois (cena p26)": "MAHfBJqsr2k",
     "dona fatima (retrato)": "MAHcBQCax9c",
-    "dona fatima (casaquinho, usar esta)": "MAHfBCj2hAM"
+    "dona fatima carola (usar esta)": "MAHfBNu_ZdM"
   },
   "ep09": {
-    "g01-qual-joelho": "MAHfBBjlb7Q",
-    "g03-academia": "MAHfBK3eKzM",
+    "g01-qual-joelho": "MAHfBK5QDk0",
+    "g03-academia": "MAHfBEYHOcI",
     "g05-nome-jesus": "MAHfBDx0e9E",
     "g06-credo": "MAHfBNur_QQ",
     "g07-natal": "MAHfBHwYnnA",
     "g08-sinal": "MAHfBLER9ps",
-    "g09-mosquito": "MAHfBL6NCPY",
+    "g09-mosquito": "MAHfBNVv30k",
     "g10-cruzinhas": "MAHfBCbL0Es",
-    "g11-ave-maria": "MAHfBANddcY",
+    "g11-ave-maria": "MAHfBDhRW24",
     "g12-estacionamento": "MAHfBCpj9Xo",
-    "g13-responde": "MAHfBIpX8S0",
-    "g14-resmungo": "MAHfBHcY3iA",
+    "g13-responde": "MAHfBMlJ1zk",
+    "g14-resmungo": "MAHfBEe7I0k",
     "g15-maos": "MAHfBFrqGtA",
     "g16-padre-orante": "MAHfBGmprEA",
-    "g17-amem": "MAHfBBfQiRY",
-    "g18-bordao-fatima": "MAHfBCj2hAM",
-    "g18b-bordao-fatima-aponta": "MAHfBKyISIU"
+    "g17-amem": "MAHfBMp-_oo",
+    "g18-bordao-fatima": "MAHfBNu_ZdM",
+    "g18b-bordao-fatima-aponta": "MAHfBBwu9rE"
   },
   "reusos": [
     "ep06/p10-genuflexao",
@@ -38,7 +38,7 @@
   "observacoes": {
     "g08-sinal": "mão na testa sai como continência ou tapa no rosto; por isso a cena é o terceiro ponto (ombro esquerdo)",
     "g10-cruzinhas": "pedido na testa sai com o indicador; na boca, com 'thumbs-up', saiu com o polegar",
-    "g09-mosquito": "a Fátima saiu de calça (nas outras, saia): enquadrar da cintura para cima no vídeo",
+    "g09-mosquito": "para o clipe: a imagem é o quadro final (ela segurando o pulso dele); o inicial, só com o Thiago abanando, é a mídia MAHfBF0rKwo",
     "bordao": "g18 é o quadro inicial (mão direita no peito) e g18b o final (a mesma mão aponta), para usar como \"fim\" no clipe"
   }
 }

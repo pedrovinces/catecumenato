@@ -487,5 +487,8 @@ O Playwright está em `devDependencies`. Scripts de uso único da sessão na nuv
 - Drive: `Episódio 07 - 7 gestos da missa` (id `11zGFDhRGRtwoa5T0ButTeLr4WmultVYz`); título provisório.
 - Storyboard (28/12): `scripts/storyboard_ep09.py` gera `docs/ep09-storyboard.html` (confere que o texto dos planos é igual ao
   do roteiro); 30 planos, imagens novas em `assets/img/ep09/` e 5 do Ep. 05; ids em `roteiro/ep09-imagens-canva.json`.
-- Bordão com a DONA FÁTIMA, no lugar do Thiago e da Clara, e ela ao longo das situações (autor, 28/12): pergunta do joelho,
-  academia, mosquito, resposta do povo, "hum, hum, hum" e Amém. Roupa: casaquinho azul-marinho sobre a blusa estampada.
+- Bordão com a DONA FÁTIMA, no lugar do Thiago e da Clara, e ela ao longo das situações (autor, 28/12). O humor vem de QUEM
+  ELA É: "uma personagem cômica por ser quem ela é, a tia carola da igreja". Nada de pô-la em papéis de fora (treinadora de
+  academia e inseticida foram trocados). Visual: fita vermelha com medalha, terço enrolado no punho esquerdo, bolsa com
+  santinhos, casaquinho azul-marinho. Jeito: sabe tudo de cor, responde mais alto, reza pelos outros, corrige com bronca e
+  carinho. Rir dela com afeto, nunca da oração. Referência no Canva: MAHfBNu_ZdM.
