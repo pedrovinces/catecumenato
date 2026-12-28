@@ -480,7 +480,7 @@ O Playwright está em `devDependencies`. Scripts de uso único da sessão na nuv
   (id `1qI3w5FFYbt5jHjajS5csxzd4C3P4AyBd`). O storyboard fica na pasta do episódio; narração e brutos, na de cada parte.
   Se o autor trocar os títulos, renomear as pastas com `drive_enviar.py renomear`.
 
-## Ep. 07: "7 gestos da missa (e o porquê de cada um)" (código ep09, a partir de 28/12)
+## Ep. 07: "7 momentos da missa (e o porquê de cada um)" (código ep09, a partir de 28/12)
 
 - Continuação do Ep. 05 ("Os 7 erros na missa"), pedida pelo autor em 28/12. Formato escolhido por ele: o "porquê" de
   cada gesto, com perguntas de certo ou errado e contagem em alguns itens; os 5 primeiros segundos têm de segurar no
@@ -489,7 +489,7 @@ O Playwright está em `devDependencies`. Scripts de uso único da sessão na nuv
   sinal da cruz, palavras certas, "Receba o Senhor", mãos no Pai-nosso, Pai-nosso sem Amém (promessa do gancho).
 - Mãos no Pai-nosso: não há norma para o povo (a IGMR 152 trata do padre); não chamar de erro; a narração manda
   seguir o padre da paróquia. Textos do Missal de 2023 vêm de transcrições: conferir no impresso antes de gravar.
-- Drive: `Episódio 07 - 7 gestos da missa` (id `11zGFDhRGRtwoa5T0ButTeLr4WmultVYz`); título provisório.
+- Drive: `Episódio 07 - 7 momentos da missa` (id `11zGFDhRGRtwoa5T0ButTeLr4WmultVYz`); "momentos" e não "gestos" (autor, 28/12): engloba o gesto e o que se fala.
 - Storyboard (28/12): `scripts/storyboard_ep09.py` gera `docs/ep09-storyboard.html` (confere que o texto dos planos é igual ao
   do roteiro); 30 planos, imagens novas em `assets/img/ep09/` e 5 do Ep. 05; ids em `roteiro/ep09-imagens-canva.json`.
 - Bordão com a DONA FÁTIMA, no lugar do Thiago e da Clara, e ela ao longo das situações (autor, 28/12). O humor vem de QUEM

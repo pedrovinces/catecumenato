@@ -1,4 +1,4 @@
-# Ep. 07 · "7 gestos da missa (e o porquê de cada um)" · roteiro de narração (VERSÃO 3, 28/12, a aprovar)
+# Ep. 07 · "7 momentos da missa (e o porquê de cada um)" · roteiro de narração (VERSÃO 3, 28/12, a aprovar)
 
 No repositório este episódio usa o código `ep09`; para o autor e no Drive ele é o Ep. 07.
 
@@ -9,7 +9,7 @@ Temas: os cinco dele (sinal da cruz; palavras certas do Pai-nosso e da Ave-Maria
 Senhor"; genuflexão e reverência; mãos no Pai-nosso) e os três que sugeri ("todos eles": as três cruzinhas no
 Evangelho, a inclinação no Credo, a cabeça ao nome de Jesus), arrumados em sete.
 
-Personagens: Thiago e Clara (os do Ep. 05), com o contador na tela, agora "GESTOS: n/7". Título provisório.
+Personagens: Thiago e Clara (os do Ep. 05), com o contador na tela, agora "MOMENTOS: n/7". Título provisório.
 Dona Fátima (Ep. 2, 3 e 5) aparece ao longo das situações e diz o bordão no lugar dos dois (pedido do autor, 28/12).
 
 ## Os 5 primeiros segundos (três opções; a narração abaixo usa a 1)
@@ -20,7 +20,7 @@ Dona Fátima (Ep. 2, 3 e 5) aparece ao longo das situações e diz o bordão no 
    o fim: "no último, uma palavra que você NÃO deve dizer".
 2. AFIRMAÇÃO QUE INCOMODA: "Você reza o Pai-nosso da missa com uma palavra a mais." Na tela, a igreja rezando e um
    AMÉM riscado. Mais forte no começo, mas entrega logo o melhor item.
-3. DESAFIO: "Sete gestos da missa. Você faz todos. Aposto que não sabe o porquê de três." Repete a fórmula do Ep. 05.
+3. DESAFIO: "Sete momentos da missa. Você faz todos. Aposto que não sabe o porquê de três." Repete a fórmula do Ep. 05.
 
 ## Ordem dos sete
 
@@ -30,7 +30,7 @@ sem Amém. O item do Amém fica por último de propósito: é a promessa feita n
 
 ## Na tela (ideias)
 
-- Contador "GESTOS: n/7" no alto; a cada item ele sobe com um som, como no Ep. 05.
+- Contador "MOMENTOS: n/7" no alto; a cada item ele sobe com um som, como no Ep. 05.
 - Perguntas com contagem (3, 2, 1) no gancho, no item 6 (levanta ou não levanta) e no item 7 (tem Amém ou não tem).
 - 1: os dois diante do sacrário; seta no joelho direito tocando o chão; etiqueta SANTÍSSIMO → GENUFLEXÃO.
 - 2: o altar com a inclinação profunda; a cabeça do Thiago se inclinando quando aparece o nome JESUS num balão; no
@@ -81,6 +81,8 @@ sem Amém. O item do Amém fica por último de propósito: é a promessa feita n
 movimento; mais conectores, menos frase de efeito "com cara de inteligência artificial"; linguagem natural, de diálogo; o
 tempo não limita a conversa.
 
+"Momentos", e não "gestos" (autor, 28/12): engloba tanto o gesto quanto o que se fala.
+
 ## Pendências de conferência (NÃO gravar antes de resolver)
 
 - Missal de 2023 (3ª edição, CNBB): o texto oficial não está aberto na internet. Os textos da missa usados abaixo
@@ -105,7 +107,7 @@ tempo não limita a conversa.
 - Os erros de palavra do item 4 são os que eu supus mais comuns. O autor aprovou assim (28/12).
 
 ```
-ROTEIRO DE NARRAÇÃO · EP. 07 · "7 GESTOS DA MISSA" · VERSÃO 3 (conversa com quem assiste)
+ROTEIRO DE NARRAÇÃO · EP. 07 · "7 MOMENTOS DA MISSA" · VERSÃO 3 (conversa com quem assiste)
 Cada linha é uma respiração. MAIÚSCULAS = ênfase. Fale como quem conversa com um amigo no banco da igreja.
 
 [GANCHO]
@@ -115,7 +117,7 @@ qual joelho vai ao chão na igreja, o direito ou o esquerdo?
 Três, dois, um...
 O direito! Até tocar o chão.
 (sorrindo) E aí, acertou?
-Então fica comigo, que a gente vai falar de sete gestos da missa,
+Então fica comigo, que a gente vai falar de sete momentos da missa,
 e no último tem uma palavra que você NÃO deve dizer, e muita gente fala.
 
 [1 · O JOELHO]

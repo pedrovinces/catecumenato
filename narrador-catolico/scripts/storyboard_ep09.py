@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Uso: python3 -I scripts/storyboard_ep09.py
 
-Gera docs/ep09-storyboard.html (Ep. 07 · "7 gestos da missa") a partir da narração aprovada em 28/12
+Gera docs/ep09-storyboard.html (Ep. 07 · "7 momentos da missa") a partir da narração aprovada em 28/12
 (docs/ep09-roteiro.md), com as imagens do Canva em assets/img/ep09 e reusos do Ep. 05 (assets/img/ep06).
 PDFs: node scripts/storyboard_pdf.cjs <html> <celular.pdf> <A4.pdf>."""
 import base64
@@ -55,7 +55,7 @@ html_elenco = "\n".join(
 
 
 def cont(n, ok=False):
-    return f'<div class="contador{" ok" if ok else ""}">GESTOS: {n}/7</div>'
+    return f'<div class="contador{" ok" if ok else ""}">MOMENTOS: {n}/7</div>'
 
 
 def rot(t):
@@ -79,7 +79,7 @@ P = [
   rot("1 · O JOELHO") + cont(1) + '<div class="opc certo" style="left:46%;top:84%">✓ DIREITO</div>',
   "A resposta: o Thiago faz a genuflexão diante do sacrário. Selo verde DIREITO longe do sacrário.", "O joelho desce até o chão, devagar (clipe do Ep. 05).", "Som de acerto; um toque de órgão.", "clipe", ""),
  ("ep06/p10-genuflexao", 1, "São sete gestos da missa. E no último tem uma palavra que você NÃO deve dizer.", "UMA PALAVRA QUE VOCÊ <b>NÃO DEVE DIZER</b>",
-  '<div class="tit" style="top:6%"><b>7 GESTOS</b><br>DA MISSA</div><div class="risco" style="left:51%;top:52%">? ? ?</div>',
+  '<div class="tit" style="top:6%"><b>7 MOMENTOS</b><br>DA MISSA</div><div class="risco" style="left:51%;top:52%">? ? ?</div>',
   "Título do episódio e uma palavra escondida, riscada. É a promessa que segura até o fim.", "Imagem escurecida, zoom lento.", "Nota de suspense.", "grafico", "escuro"),
  ("ep06/p12-adoracao", 1, "Genuflexão é adoração. Por isso ela é reservada ao Santíssimo. Passou diante do sacrário? Joelho direito no chão.", "GENUFLEXÃO É <b>ADORAÇÃO</b>",
   car("IGMR 274", "12%") + cont(1), "Os dois diante do sacrário. Nenhum letreiro sobre ele.", "Aproximação lenta; chamas das velas.", "Coro bem baixo.", "clipe", ""),
@@ -193,15 +193,15 @@ assert falado == planos, next((i, falado[i:i + 6], planos[i:i + 6]) for i in ran
 
 novas = len([v for v in vistos if v.startswith("ep09")])
 pagina = f"""<meta charset="utf-8">
-<title>Storyboard Ep. 07 · 7 gestos da missa</title>
+<title>Storyboard Ep. 07 · 7 momentos da missa</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Montserrat:wght@500;700;800&display=swap">
 <style>{css}</style>
 <div class="pagina">
   <header>
     <div class="olho">Narrador Católico · Episódio 07</div>
-    <h1>7 gestos <span>da missa</span></h1>
-    <p class="lead">O Thiago e a Clara voltam, agora com o porquê de cada gesto, e a Dona Fátima, a tia carola que sabe tudo de cor, corrige os dois até fechar o episódio. O vídeo abre com uma pergunta e uma contagem, promete uma palavra que não se diz e entrega essa palavra no sétimo item. As piadas ficam fora do altar e do sacrário.</p>
+    <h1>7 momentos <span>da missa</span></h1>
+    <p class="lead">O Thiago e a Clara voltam, agora com o porquê de cada momento, e a Dona Fátima, a tia carola que sabe tudo de cor, corrige os dois até fechar o episódio. O vídeo abre com uma pergunta e uma contagem, promete uma palavra que não se diz e entrega essa palavra no sétimo item. As piadas ficam fora do altar e do sacrário.</p>
     <div class="ficha-ep">
       <span class="chip">Duração estimada <b>{mmss(DUR)}</b></span>
       <span class="chip"><b>{len(P)}</b> planos · <b>{len(vistos)}</b> imagens (<b>{novas}</b> novas)</span>
@@ -211,7 +211,7 @@ pagina = f"""<meta charset="utf-8">
   </header>
   <section id="elenco"><div class="olho">Elenco</div><div class="elenco">{html_elenco}</div></section>
   <section>
-    <div class="parte-cab"><h2><small>LINHA DO TEMPO</small>Ep. 07 · 7 gestos da missa</h2></div>
+    <div class="parte-cab"><h2><small>LINHA DO TEMPO</small>Ep. 07 · 7 momentos da missa</h2></div>
     <div class="tempo">{html_tempo}</div>
     <div class="tempo-legenda"><span>0:00</span><span>{mmss(DUR)}</span></div>
     <div class="planos">{''.join(cards)}</div>
@@ -219,13 +219,13 @@ pagina = f"""<meta charset="utf-8">
   <section class="quebra" id="narracao">
     <div class="olho">Narração completa para gravar</div>
     <p class="lead">O texto aprovado, com as rubricas. Ritmo natural; depois eu acelero e sincronizo. Deixe um respiro depois de cada “três, dois, um”.</p>
-    <article class="roteiro"><h3>Ep. 07 · “7 gestos da missa”</h3>{''.join(L)}</article>
+    <article class="roteiro"><h3>Ep. 07 · “7 momentos da missa”</h3>{''.join(L)}</article>
   </section>
   <section class="quebra" id="pendencias">
     <div class="olho">Antes de gravar</div>
     <ol class="notas">
       <li><h4>A resposta “Receba o Senhor”</h4><p><span class="decide">CONFERIR</span>O texto do Missal de 2023 não está aberto na internet. A maioria das transcrições traz “de toda a <b>sua</b> santa Igreja”; duas trazem “de toda a santa Igreja”. Confira no folheto da paróquia ou no Missal.</p></li>
-      <li><h4>O título</h4><p><span class="decide">DECIDIR</span>“7 gestos da missa” é provisório. A Clara e o Thiago também falam e respondem, então outra opção é “7 coisas da missa que ninguém te explicou”.</p></li>
+      <li><h4>O título</h4><p><span class="decide">DECIDIR</span>“7 momentos da missa” é provisório. A Clara e o Thiago também falam e respondem, então outra opção é “7 coisas da missa que ninguém te explicou”.</p></li>
     </ol>
   </section>
   <p class="fontes">Fontes lidas: Instrução Geral do Missal Romano, tradução brasileira da edição típica de 2002, n. 81, 134, 137, 146, 152, 153, 274 e 275; Catecismo n. 2157; Compêndio do Catecismo, Orações comuns (Pai-nosso e Ave-Maria). A forma do sinal da cruz entra como costume do rito latino e o sentido das três cruzinhas como explicação de catequese, os dois sem carimbo de documento. Sobre as mãos do povo no Pai-nosso, a Instrução não diz nada; o vídeo orienta a seguir o padre da paróquia.</p>
