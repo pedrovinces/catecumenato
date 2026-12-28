@@ -122,7 +122,10 @@
    "docs/ep09-10-storyboard-celular.pdf": "Ep. 07 - Storyboard (celular).pdf",
    "docs/ep09-10-storyboard.pdf": "Ep. 07 - Storyboard (A4).pdf"
   },
-  "legenda": "docs/ep09-legenda-instagram.md"
+  "legenda": "docs/ep09-legenda-instagram.md",
+  "audio": {
+   "narracao-pedro-bruta.m4a": "Ep. 07 (Parte 1) - Narração (gravação original do Pedro, 28-12).m4a"
+  }
  },
  "ep10": {
   "rotulo": "Ep. 07 (Parte 2)",
@@ -132,6 +135,9 @@
    "docs/ep09-10-storyboard-celular.pdf": "Ep. 07 - Storyboard (celular).pdf",
    "docs/ep09-10-storyboard.pdf": "Ep. 07 - Storyboard (A4).pdf"
   },
-  "legenda": "docs/ep10-legenda-instagram.md"
+  "legenda": "docs/ep10-legenda-instagram.md",
+  "audio": {
+   "narracao-pedro-bruta.m4a": "Ep. 07 (Parte 2) - Narração (gravação original do Pedro, 28-12).m4a"
+  }
  }
 }

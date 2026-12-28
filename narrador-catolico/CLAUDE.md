@@ -525,3 +525,7 @@ O Playwright está em `devDependencies`. Scripts de uso único da sessão na nuv
   Remotion sobre imagem sem brilho; Dona Fátima na academia RI dele com a mão na cabeça; close que explica o sacrário.
 - Postura na igreja (vale para todos os episódios): bancos, pessoas e inclinação sempre voltados para o ALTAR; o Pai-nosso da missa
   se reza de PÉ. Conferir isso em toda imagem de assembleia.
+- Narração do Ep. 07 (28/12): gravada pelo PEDRO, erros cortados, tratada (`narracao-pedro.wav`) e convertida para o timbre do Gustavo
+  (`scripts/voz_para_narrador.py`, referência `assets/voz/referencia-gustavo-ep06.mp3`): `narracao-gustavo.wav` e `-1.3x.wav` em
+  `assets/audio/ep09` e `ep10`. À espera da aprovação dos dois. Trechos a regravar pelo Pedro: "Receba o Senhor..." (faltou o "o"),
+  "Para o povo..." e "nada de olhar torto..." (a conversão embola). Converter embola palavras: transcrever e refazer por trecho.
