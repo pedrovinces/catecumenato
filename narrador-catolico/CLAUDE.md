@@ -493,14 +493,19 @@ O Playwright está em `devDependencies`. Scripts de uso único da sessão na nuv
 - DUAS PARTES (28/12): parte 1 = `ep09` (joelho, inclinação, sinal da cruz), parte 2 = `ep10` (palavras, "Receba o Senhor",
   mãos, Amém). Drive: `Parte 1` (id `10tgzUsMNphBDXLZ8mIpoy2f_YSKvC-nG`) e `Parte 2` (id `1KSnDcqOCWwUHcnWACbXkOIQgp3mndfI-`) dentro da pasta do episódio;
   as imagens das duas ficam em `assets/img/ep09/` e na pasta da parte 1.
-- Storyboard: `scripts/storyboard_ep09.py` gera `docs/ep09-10-storyboard.html` (63 planos; confere que o texto dos planos é igual
+- Storyboard: `scripts/storyboard_ep09.py` gera `docs/ep09-10-storyboard.html` (65 planos; confere que o texto dos planos é igual
   ao dos roteiros); conferir as miniaturas com `node scripts/storyboard_quadros_png.cjs <html> <pasta>`. O autor quer QUASE TUDO
   ANIMADO, com closes, e em cada plano: miniatura, o que acontece, trecho da narração e se é animado ou não.
 - Close de gesto: a mão é a do PRÓPRIO personagem (autor, 28/12: "a gente faz o sinal da cruz em nós mesmos"). Na imagem e no
   clipe, mostrar o braço ligado ao corpo; nunca mão entrando de fora do quadro. Sinal da cruz com um close por ponto.
-- Clipes: 42 novos, ~260 s, até US$ 36 (estimativa); NÃO autorizados ainda, pedir depois da narração gravada.
-- Bordão com a DONA FÁTIMA, no lugar do Thiago e da Clara, e ela ao longo das situações (autor, 28/12). O humor vem de QUEM
+- Clipes: 44 novos, ~268 s, até US$ 38 (estimativa); NÃO autorizados ainda, pedir depois da narração gravada.
+- Bordão: o PADRE na parte 1 (g35/g35b) e a DONA FÁTIMA na parte 2 (g18/g18b) (autor, 28/12); ela aparece ao longo das duas. O humor vem de QUEM
   ELA É: "uma personagem cômica por ser quem ela é, a tia carola da igreja". Nada de pô-la em papéis de fora (treinadora de
   academia e inseticida foram trocados). Visual: fita vermelha com medalha, terço enrolado no punho esquerdo, bolsa com
   santinhos, casaquinho azul-marinho. Jeito: sabe tudo de cor, responde mais alto, reza pelos outros, corrige com bronca e
   carinho. Rir dela com afeto, nunca da oração. Referência no Canva: MAHfBNu_ZdM.
+- Montagem, pedidos do autor (28/12): a contagem 3, 2, 1 é um relógio, com a linha em volta do número se esgotando; nas três
+  cruzinhas a cruz é desenhada pelo dedo (primeiro o risco vertical, depois o horizontal, sempre atrás do polegar), feita no
+  Remotion sobre imagem sem brilho; Dona Fátima na academia RI dele com a mão na cabeça; close que explica o sacrário.
+- Postura na igreja (vale para todos os episódios): bancos, pessoas e inclinação sempre voltados para o ALTAR; o Pai-nosso da missa
+  se reza de PÉ. Conferir isso em toda imagem de assembleia.

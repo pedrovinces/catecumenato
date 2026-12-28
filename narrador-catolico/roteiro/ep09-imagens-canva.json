@@ -1,5 +1,5 @@
 {
-  "_comentario": "Ep. 07 (código ep09), '7 momentos da missa'. Mídias do Canva (generate-image, 9:16), páginas 71 a 97 do design de trabalho, na ordem abaixo. Geradas e conferidas em 28/12.",
+  "_comentario": "Ep. 07 (código ep09), '7 momentos da missa'. Mídias do Canva (generate-image, 9:16), páginas 71 a 104 do design de trabalho, na ordem abaixo. Geradas e conferidas em 28/12.",
   "design_trabalho": "DAHdiSYiliw",
   "referencias": {
     "thiago": "MAHfBDWmjAQ",
@@ -11,9 +11,9 @@
   },
   "ep09": {
     "g01-qual-joelho": "MAHfBK5QDk0",
-    "g03-academia": "MAHfBEYHOcI",
+    "g03-academia": "MAHfB7cciAM",
     "g05-nome-jesus": "MAHfBDx0e9E",
-    "g06-credo": "MAHfBNur_QQ",
+    "g06-credo": "MAHfB1eYXJY",
     "g07-natal": "MAHfBHwYnnA",
     "g08-sinal": "MAHfBLER9ps",
     "g09-mosquito": "MAHfBNVv30k",
@@ -34,22 +34,29 @@
     "g24-testa": "MAHfByxJfWU",
     "g25-peito": "MAHfB_d9XAg",
     "g26-ombro-direito": "MAHfB8i017w",
-    "g27-polegar-testa": "MAHfB8AuinM",
-    "g28-polegar-peito": "MAHfB65Xjkk",
-    "g29-joelho": "MAHfB4qDYcE"
+    "g27-polegar-testa": "MAHfBw56QAM",
+    "g28-polegar-peito": "MAHfByO8Nmg",
+    "g29-joelho": "MAHfB4qDYcE",
+    "g30-credo-de-pe": "MAHfB2Q4Kjc",
+    "g32-pai-nosso-de-pe": "MAHfB-a1ma0",
+    "g33-fatima-inquieta": "MAHfByKjW-I",
+    "g34-sacrario": "MAHfB8hB2_c",
+    "g35-bordao-padre": "MAHfBxxIZ_8",
+    "g35b-bordao-padre-aponta": "MAHfBwJ7eSI"
   },
   "reusos": [
     "ep06/p10-genuflexao",
     "ep06/p11-venia",
     "ep06/p12-adoracao",
     "ep06/p18b-convite",
-    "ep06/p25-gracas"
+    "ep06/p16-ambao"
   ],
   "observacoes": {
     "g08-sinal": "mão na testa sai como continência ou tapa no rosto; por isso a cena é o terceiro ponto (ombro esquerdo)",
     "g10-cruzinhas": "pedido na testa sai com o indicador; na boca, com 'thumbs-up', saiu com o polegar",
     "g09-mosquito": "para o clipe: a imagem é o quadro final (ela segurando o pulso dele); o inicial, só com o Thiago abanando, é a mídia MAHfBF0rKwo",
     "bordao": "g18 é o quadro inicial (mão direita no peito) e g18b o final (a mesma mão aponta), para usar como \"fim\" no clipe",
-    "closes": "a mão é SEMPRE a do próprio personagem (autor, 28/12): pedir ombro, cotovelo e mão no quadro (\"continuous V shape\"); a 1a versão dos closes da testa tinha a mão entrando de fora e foi trocada"
+    "closes": "a mão é SEMPRE a do próprio personagem (autor, 28/12): pedir ombro, cotovelo e mão no quadro (\"continuous V shape\"); a 1a versão dos closes da testa tinha a mão entrando de fora e foi trocada",
+    "pares para clipe": "g30 (de pé) → g06 (inclinados); g35 → g35b e g18 → g18b (mão no peito → aponta); g20 → g21 → ep06/p10 (genuflexão)"
   }
 }

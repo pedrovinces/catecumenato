@@ -127,8 +127,9 @@ São duas partes, e nesta a gente começa pelos três primeiros.
 [1 · O JOELHO]
 (tom: mostrando, com calma)
 Esse gesto do joelho se chama genuflexão, e é assim que a gente faz:
-você para de frente para o sacrário, com o corpo reto,
-vai descendo devagar, até o joelho direito tocar o chão,
+você para de frente para o sacrário,
+que é aquele lugar onde Jesus fica guardado, presente na Eucaristia.
+Com o corpo reto, você vai descendo devagar, até o joelho direito tocar o chão,
 e depois se levanta, sem pressa.
 E sabe por que a gente faz isso? Porque a genuflexão é um gesto de adoração,
 e a gente adora a Deus, e mais ninguém.
@@ -173,4 +174,4 @@ e é lá que eu te conto a palavra que você não deve dizer.
 E agora você também.
 ```
 
-Estimativa: 441 palavras; perto de 2:23 na velocidade dos últimos episódios (1,3x), com o cartão final.
+Estimativa: 453 palavras; perto de 2:27 na velocidade dos últimos episódios (1,3x), com o cartão final.
