@@ -202,6 +202,9 @@ O autor achou o tapete (-18/-24 dB) baixo demais, "inaudível em algumas cenas",
 A voz do Narrador Católico é de um AMIGO do autor, não do autor (onde este arquivo diz "voz do autor" ou "gravação do autor",
 ler "voz do narrador"). Não clonar, sintetizar nem converter a voz de ninguém para a dele sem o consentimento dele para esse
 uso. Sem isso: gravação do próprio narrador, ou a voz de quem gravar, tratada. A amostra clonada do Ep. 07 foi recusada e apagada.
+O narrador é o GUSTAVO. Ep. 07, partes 1 e 2: AUTORIZADO por ele, segundo o autor (28/12: "ele tá aqui comigo... Ele já
+autorizou", está rouco). O autor grava com a entonação e a gravação é convertida para o timbre do Gustavo (Chatterbox HD
+speech-to-speech). Vale para esses dois vídeos; outro episódio, perguntar de novo. O Gustavo ouve antes de publicar.
 
 ## Narração: Chatterbox HD com a voz do autor (escolha do autor em 30/11, "ficou perfeito")
 
