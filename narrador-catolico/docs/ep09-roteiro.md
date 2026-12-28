@@ -1,4 +1,4 @@
-# Ep. 07 · "7 gestos da missa (e o porquê de cada um)" · roteiro de narração (APROVADO pelo autor em 28/12: "Tudo bem assim, monta o storyboard")
+# Ep. 07 · "7 gestos da missa (e o porquê de cada um)" · roteiro de narração (VERSÃO 2, 28/12, a aprovar)
 
 No repositório este episódio usa o código `ep09`; para o autor e no Drive ele é o Ep. 07.
 
@@ -70,6 +70,17 @@ sem Amém. O item do Amém fica por último de propósito: é a promessa feita n
   vós entre as mulheres e bendito é o fruto do vosso ventre, Jesus"; "rogai por nós pecadores, agora e na hora da
   nossa morte"). Compêndio n. 598: o Amém final do Pai-nosso significa "Assim seja" (fora da missa ele é dito).
 
+- Acrescentado na versão 2 (28/12): IGMR n. 95, "oferecer o sacrifício perfeito, não apenas pelas mãos do sacerdote, mas
+  também juntamente com ele" (sustenta "você está oferecendo junto com ele").
+- São explicação de catequese, sem carimbo: o passo a passo da genuflexão (a IGMR dá o joelho direito até o chão), o
+  motivo da inclinação no Creio e o sentido das três cruzinhas.
+
+## Pedido do autor para a versão 2 (28/12)
+
+"Senti falta do narrador estar interagindo um pouquinho mais": abrir com "Pense rápido"; explicar e MOSTRAR a genuflexão em
+movimento; mais conectores, menos frase de efeito "com cara de inteligência artificial"; linguagem natural, de diálogo; o
+tempo não limita a conversa.
+
 ## Pendências de conferência (NÃO gravar antes de resolver)
 
 - Missal de 2023 (3ª edição, CNBB): o texto oficial não está aberto na internet. Os textos da missa usados abaixo
@@ -94,80 +105,111 @@ sem Amém. O item do Amém fica por último de propósito: é a promessa feita n
 - Os erros de palavra do item 4 são os que eu supus mais comuns. O autor aprovou assim (28/12).
 
 ```
-ROTEIRO DE NARRAÇÃO · EP. 07 · "7 GESTOS DA MISSA"
-Cada linha é uma respiração. MAIÚSCULAS = ênfase.
+ROTEIRO DE NARRAÇÃO · EP. 07 · "7 GESTOS DA MISSA" · VERSÃO 2 (conversa com quem assiste)
+Cada linha é uma respiração. MAIÚSCULAS = ênfase. Fale como quem conversa com um amigo no banco da igreja.
 
-[GANCHO · 0 a 5 s]
-(tom: pergunta direta, olhando para quem assiste)
-Qual joelho vai ao chão na igreja: o direito ou o esquerdo?
-Três, dois, um.
+[GANCHO]
+(tom: provocando, rápido)
+Pense rápido:
+qual joelho vai ao chão na igreja, o direito ou o esquerdo?
+Três, dois, um...
+O direito! Até tocar o chão.
+(sorrindo) Acertou? Então fica comigo, que são sete gestos da missa,
+e no último tem uma palavra que você NÃO deve dizer, e muita gente diz.
 
 [1 · O JOELHO]
-(seco) O direito. Até tocar o chão.
-São sete gestos da missa.
-E no último tem uma palavra que você NÃO deve dizer.
-(tom: explicando)
-Genuflexão é adoração. Por isso ela é reservada ao Santíssimo.
-Passou diante do sacrário? Joelho direito no chão.
-(divertido) Devagar. Não é agachamento de academia.
+(tom: mostrando, com calma)
+Vamos começar por esse joelho, que esse gesto tem nome: genuflexão.
+E é assim que se faz:
+você para de frente para o sacrário, com o corpo reto,
+desce devagar, até o joelho direito tocar o chão,
+e aí se levanta, sem pressa.
+E por que tudo isso? Porque genuflexão é adoração,
+e adorar, a gente adora a Deus e a mais ninguém.
+É por isso que ela é reservada ao Santíssimo, que está ali no sacrário.
+Então, passou na frente dele? Joelho direito no chão.
+(divertido) Mas com calma, tá? Que isso não é agachamento de academia.
 
 [2 · A INCLINAÇÃO]
-Dois: diante do altar não é joelho. É inclinação profunda.
-E tem duas que quase ninguém faz.
-Inclinar a cabeça ao nome de JESUS.
-E, no Creio, em "e se encarnou", a igreja inteira se inclina.
-(mais baixo) No Natal, nessa hora, a gente ajoelha.
+(tom: conversa)
+Aí você me pergunta: e diante do altar, eu também ajoelho?
+Não. Para o altar o gesto é outro: é a inclinação profunda,
+aquela em que você dobra o corpo, a partir da cintura.
+E existe uma inclinação menor, que quase ninguém faz,
+que é inclinar a cabeça quando se fala o nome de JESUS.
+Repara no próximo domingo, para você ver.
+E tem mais uma, que passa batida no meio do Creio.
+Quando a gente reza "e se encarnou pelo Espírito Santo", a igreja inteira se inclina,
+porque ali a gente está dizendo que Deus se fez homem, por nós.
+(mais baixo) E no Natal é ainda mais bonito: nessa hora, todo mundo se ajoelha.
 
 [3 · O SINAL DA CRUZ]
-Três: o sinal da cruz.
-Mão direita: testa, peito, ombro esquerdo, ombro direito.
-(divertido) Aquele rabisco no ar parece mais espantar mosquito.
-No Evangelho são três cruzinhas, com o polegar:
-na testa, na boca e no peito.
-A Palavra na mente, nos lábios e no coração.
+(tom: brincando)
+O terceiro você faz desde criança: o sinal da cruz.
+Mas me diz uma coisa: você faz com calma, ou faz correndo?
+Porque tem gente que parece que está espantando mosquito.
+Então vamos fazer juntos? Mão direita.
+(devagar) Na testa: em nome do Pai.
+No peito: e do Filho.
+No ombro esquerdo, e depois no direito: e do Espírito Santo.
+Viu? Com calma, vira oração.
+E antes do Evangelho são três cruzinhas, com o polegar: na testa, na boca e no peito.
+É como pedir que a Palavra de Deus entre na cabeça, saia pela boca e more no coração.
 
 [4 · AS PALAVRAS CERTAS]
-Quatro: as palavras.
-É "perdoai-NOS as nossas ofensas".
-É "venha A nós o vosso reino".
-E na Ave-Maria: "bendita sois VÓS entre as mulheres",
-"bendito é o fruto DO vosso ventre, Jesus".
-(divertido) No automático a boca reza e a cabeça fica no estacionamento.
+(tom: cúmplice)
+O quarto é prestar atenção nas palavras.
+No Pai-nosso, você fala "perdoai as nossas ofensas"?
+Então falta um pedacinho, porque é "perdoai-NOS as nossas ofensas".
+E na Ave-Maria é "bendito é o fruto DO vosso ventre", e não "em vosso ventre".
+Aí você me diz: ah, mas Deus entende!
+Entende, claro que entende.
+(divertido) O problema é que, no automático, a boca vai rezando
+e a cabeça já está lá no estacionamento, procurando o carro.
 
 [5 · RECEBA O SENHOR]
-Cinco. O padre diz: "Orai, irmãos e irmãs,
-para que o MEU e o VOSSO sacrifício seja aceito".
-O meu e o vosso: você também está oferecendo.
-Por isso a gente fica de pé e responde:
+(tom: explicando)
+O quinto é uma resposta que muita gente resmunga, porque não sabe a letra.
+É quando o padre diz: "Orai, irmãos e irmãs, para que o meu e o vosso sacrifício seja aceito".
+Percebeu? O meu e o VOSSO.
+Quer dizer que você não está ali assistindo: você está oferecendo junto com ele.
+Por isso a gente fica de pé e responde, com vontade:
 "Receba o Senhor por tuas mãos este sacrifício,
 para glória do seu nome,
 para nosso bem e de toda a sua santa Igreja."
-(divertido) Quem respondia "hum, hum, hum... santa Igreja" agora sabe a letra.
+(divertido) E se você era do time do "hum, hum, hum, santa Igreja", agora já sabe a letra.
 
 [6 · AS MÃOS]
-(tom: pergunta)
-Seis: no Pai-nosso, levanta as mãos ou não levanta?
-Três, dois, um.
-O Missal manda o PADRE estender as mãos. Para o povo, ele não manda.
-Então siga o padre da sua paróquia: se ele convidar, levante.
-Sem convite, mãos juntas e o coração no Pai.
+(tom: provocando)
+O sexto dá discussão até na porta da igreja:
+no Pai-nosso, levanta as mãos ou não levanta?
+Pense rápido: três, dois, um...
+Depende! Deixa eu te explicar.
+O Missal manda o PADRE rezar de mãos estendidas.
+Para o povo, ele não diz nada: nem manda, nem proíbe.
+Então siga o padre da sua paróquia: se ele convidar, levante as mãos;
+se não convidar, mãos juntas e o coração no Pai.
+(sorrindo) E nada de olhar torto para quem faz diferente, combinado?
 
 [7 · O AMÉM]
 (tom: a promessa do começo)
-Sete: a palavra que você não diz.
-No Pai-nosso da missa NÃO tem Amém.
-(tom: explicando)
-Porque a oração ainda não acabou.
-O padre continua sozinho: "Livrai-nos de todos os males, ó Pai".
-E o povo fecha: "Vosso é o reino, o poder e a glória para sempre".
+E chegamos ao sétimo, que eu te prometi lá no início: a palavra que você não deve dizer.
+Quando acaba o Pai-nosso, qual é a palavra que vem na ponta da língua? Amém!
+Pois na missa, não. No Pai-nosso da missa a gente NÃO diz Amém.
+E sabe por quê? Porque a oração ainda não acabou.
+O padre continua, sozinho: "Livrai-nos de todos os males, ó Pai",
+e quem termina é o povo, todo mundo junto:
+"Vosso é o reino, o poder e a glória para sempre".
+(sorrindo) Já em casa, aí sim: Amém à vontade.
 
 [FECHO]
-(tom: sereno)
-Gesto sem sentido é ginástica.
-Gesto com sentido é oração.
-(convite) Manda para quem senta do seu lado na missa.
-E foi assim que eu aprendi. E agora você também.
+(tom: caloroso)
+Viu como muda, quando a gente sabe o porquê?
+Então me conta aqui nos comentários: qual desses você não sabia?
+E manda para quem senta do seu lado na missa.
+‖ respiro longo
+(sorrindo) E foi assim que eu aprendi.
+E agora você também.
 ```
 
-Estimativa: cerca de 330 palavras; perto de 2:10 na velocidade usada nos últimos episódios (1,3x). Dentro do limite
-de 3 minutos dos Shorts.
+Estimativa: 751 palavras; perto de 4:00 na velocidade dos últimos episódios (1,3x), com o cartão final.

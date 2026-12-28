@@ -156,6 +156,11 @@ Como enviar: `python3 -I scripts/drive_enviar.py` (upload retomável, sem limite
 
 ## Preferências de texto do autor
 
+Narração é CONVERSA (autor, 28/12, sobre o Ep. 07): "é um diálogo que só o narrador fala, mas tem que ser uma linguagem
+natural". Falar com quem assiste (perguntar, responder, "repara", "me diz uma coisa"), ligar as frases com conectores, explicar
+o porquê e como se faz; nada de frases curtas de efeito em série, "com cara de inteligência artificial". O tempo não corta a
+conversa: se passar de 3 minutos (limite do Shorts e da recomendação do Reels a quem não segue), propor dividir em partes.
+
 Português SEMPRE, inclusive nas respostas no chat (o autor cobrou em 29/11 respostas em inglês); sem travessões; sem as palavras proibidas listadas nas preferências do autor. O bordão
 "E foi assim que eu aprendi. E agora você também." é sempre a última frase; qualquer chamada para o próximo
 episódio vem antes dele.
@@ -480,7 +485,7 @@ O Playwright está em `devDependencies`. Scripts de uso único da sessão na nuv
 - Continuação do Ep. 05 ("Os 7 erros na missa"), pedida pelo autor em 28/12. Formato escolhido por ele: o "porquê" de
   cada gesto, com perguntas de certo ou errado e contagem em alguns itens; os 5 primeiros segundos têm de segurar no
   Instagram (gancho: "Qual joelho vai ao chão: o direito ou o esquerdo?"). Thiago e Clara de volta.
-- Roteiro, fontes lidas e pendências em `docs/ep09-roteiro.md` (aprovado em 28/12). Ordem: joelho, inclinação,
+- Roteiro, fontes lidas e pendências em `docs/ep09-roteiro.md` (versão 2 de 28/12, a aprovar; o storyboard ainda está com o texto da versão 1). Ordem: joelho, inclinação,
   sinal da cruz, palavras certas, "Receba o Senhor", mãos no Pai-nosso, Pai-nosso sem Amém (promessa do gancho).
 - Mãos no Pai-nosso: não há norma para o povo (a IGMR 152 trata do padre); não chamar de erro; a narração manda
   seguir o padre da paróquia. Textos do Missal de 2023 vêm de transcrições: conferir no impresso antes de gravar.
