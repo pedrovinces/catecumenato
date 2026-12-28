@@ -197,6 +197,12 @@ O autor achou o tapete (-18/-24 dB) baixo demais, "inaudível em algumas cenas",
   o modelo às vezes para antes do fim ou abre buracos de silêncio (no ep. 3 parte 2 foram precisas 3 versões).
   trilhaNivel em uso: ep02 -8, ep03 -6, ep04 -8 (todos ficam entre -11 e -17 dB da voz por cena).
 
+## De quem é a voz do narrador (informado pelo autor em 28/12)
+
+A voz do Narrador Católico é de um AMIGO do autor, não do autor (onde este arquivo diz "voz do autor" ou "gravação do autor",
+ler "voz do narrador"). Não clonar, sintetizar nem converter a voz de ninguém para a dele sem o consentimento dele para esse
+uso. Sem isso: gravação do próprio narrador, ou a voz de quem gravar, tratada. A amostra clonada do Ep. 07 foi recusada e apagada.
+
 ## Narração: Chatterbox HD com a voz do autor (escolha do autor em 30/11, "ficou perfeito")
 
 RECUSADO no Ep. 06 (autor, 16/12: "Não quero regravação da voz!! Usa a que enviei e faz um tratamento"). Padrão a
