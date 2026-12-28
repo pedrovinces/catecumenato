@@ -1,0 +1,921 @@
+{
+ "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+ "estilo": "High-end 3D animated feature film. Smooth, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
+ "negativo": "blur, distortion, low quality, morphing face, changing identity, extra fingers, deformed hands, flicker, text, subtitles, watermark, scene cut, camera shake, extra arms, extra limbs, third arm, duplicated hands, extra people",
+ "nota": "Ep. 07 (Parte 1). Autorizado pelo autor em 28/12 ('pode fazer os vídeos então'), dentro da estimativa apresentada: até US$ 38 nas duas partes. Gerado por scripts/clipes_ep09.py.",
+ "clipes": [
+  {
+   "id": "v01-gancho",
+   "duracao": 5,
+   "imagem": "g01-qual-joelho",
+   "direcao": {
+    "personagens": {
+     "THE BOY": "the teenage boy with messy dark hair, light blue shirt and navy trousers, on the LEFT",
+     "THE LADY": "the lady of about 60 with short wavy brown hair, navy cardigan, red ribbon with a silver medal, in the CENTER behind",
+     "THE GIRL": "the young woman with a dark low ponytail and a sage green short-sleeve dress, on the RIGHT"
+    },
+    "quadro_inicial": "THE BOY is bent forward looking down at his knees, right hand on his right knee, left hand on his left knee; THE LADY holds a rosary with both hands at her chest and looks up; THE GIRL has her right hand on her chin",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 1.5,
+      "acao": "THE BOY turns only his head down toward his right knee and looks at it, puzzled."
+     },
+     {
+      "de": 1.5,
+      "ate": 3,
+      "acao": "THE BOY turns only his head toward his left knee and looks at it, eyebrows raised."
+     },
+     {
+      "de": 3,
+      "ate": 5,
+      "acao": "THE BOY looks back at his right knee; at the same time THE LADY lifts her eyes to the ceiling and exhales, shoulders rising and falling once."
+     }
+    ],
+    "quadro_final": "THE BOY bent forward looking at his right knee; THE LADY looking up; THE GIRL looking at THE BOY's knees",
+    "fixo": [
+     "THE BOY's right and left hands stay on his knees",
+     "both hands of THE LADY stay joined on the rosary",
+     "THE GIRL's right hand stays on her chin, her left arm hangs down",
+     "nobody walks, nobody kneels"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "v02-joelhos",
+   "duracao": 3,
+   "imagem": "c01-joelhos",
+   "direcao": {
+    "personagens": {
+     "THE BOY": "the teenage boy with messy dark hair, light blue shirt and navy trousers, in the CENTER, seen from the chest down, head out of frame"
+    },
+    "quadro_inicial": "close view of THE BOY's legs, right hand on his right knee and left hand on his left knee; part of a navy skirt is visible at the right edge",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 1,
+      "acao": "THE BOY pats his right knee once with his right hand."
+     },
+     {
+      "de": 1,
+      "ate": 2,
+      "acao": "THE BOY pats his left knee once with his left hand."
+     },
+     {
+      "de": 2,
+      "ate": 3,
+      "acao": "THE BOY pats his right knee once more with his right hand, then the right hand rests on it."
+     }
+    ],
+    "quadro_final": "THE BOY standing, right hand on his right knee and left hand on his left knee",
+    "fixo": [
+     "both feet stay flat on the floor",
+     "both knees stay in place; he does not kneel",
+     "the skirt at the right edge does not move"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "v03-joelho-direito",
+   "duracao": 3,
+   "imagem": "g29a-joelho-em-pe",
+   "direcao": {
+    "personagens": {
+     "THE BOY": "the boy in navy trousers and white sneakers in the CENTER, seen only from the waist down, in side view facing LEFT"
+    },
+    "quadro_inicial": "THE BOY stands with both legs straight and both sneakers flat on the stone floor",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 2,
+      "acao": "THE BOY kneels down slowly on his right knee: the left foot steps forward to the LEFT and stays flat, the right knee bends and descends in one continuous movement."
+     },
+     {
+      "de": 2,
+      "ate": 3,
+      "acao": "THE BOY's right knee touches the stone floor softly and stops there, the right shin flat on the floor behind him."
+     }
+    ],
+    "quadro_final": "THE BOY on his right knee, left foot flat in front, right shin on the floor",
+    "fixo": [
+     "exactly two legs, one right and one left",
+     "the floor, the window and the colored light stay still"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   },
+   "fim": "g29-joelho",
+   "negativo_extra": "third leg, extra leg, extra foot, jumping, sliding"
+  },
+  {
+   "id": "v04-acertou",
+   "duracao": 3,
+   "imagem": "g18-bordao-fatima",
+   "direcao": {
+    "personagens": {
+     "THE LADY": "the lady of about 60 with short wavy brown hair, navy cardigan, red ribbon with a silver medal, in the CENTER, with a brown handbag"
+    },
+    "quadro_inicial": "THE LADY looks at the camera, right hand flat on her chest, left forearm bent holding the handbag",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 1.5,
+      "acao": "THE LADY lifts her chin and nods once, slowly, very proud of herself."
+     },
+     {
+      "de": 1.5,
+      "ate": 3,
+      "acao": "THE LADY raises both eyebrows and widens her smile, looking at the camera."
+     }
+    ],
+    "quadro_final": "THE LADY with her chin up, smiling, right hand on her chest",
+    "fixo": [
+     "the right hand stays flat on her chest",
+     "the left hand and the handbag stay still"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "v05-segredo",
+   "duracao": 8,
+   "imagem": "g22-palavra",
+   "direcao": {
+    "personagens": {
+     "THE BOY": "the teenage boy with messy dark hair, light blue shirt and navy trousers, on the LEFT",
+     "THE LADY": "the lady of about 60 with short wavy brown hair, navy cardigan, red ribbon with a silver medal, in the CENTER",
+     "THE GIRL": "the young woman with a dark low ponytail and a sage green short-sleeve dress, on the RIGHT"
+    },
+    "quadro_inicial": "THE BOY covers his mouth with his right hand; THE GIRL covers her mouth with her left hand; THE LADY holds her right index finger vertical on her closed lips and a rosary in her left hand",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 2,
+      "acao": "Both THE BOY and THE GIRL look at the camera and blink, eyes wide."
+     },
+     {
+      "de": 2,
+      "ate": 4,
+      "acao": "THE BOY slides only his eyes toward THE LADY; THE GIRL slides only her eyes toward THE LADY."
+     },
+     {
+      "de": 4,
+      "ate": 6,
+      "acao": "THE LADY shakes her head slowly from side to side twice, meaning no, with her right index finger still on her lips."
+     },
+     {
+      "de": 6,
+      "ate": 8,
+      "acao": "Both THE BOY and THE GIRL look back at the camera, eyes wide, and stay still."
+     }
+    ],
+    "quadro_final": "all three looking at the camera, mouths covered, THE LADY's right index finger on her lips",
+    "fixo": [
+     "THE BOY's right hand stays over his mouth, his left arm hangs down",
+     "THE GIRL's left hand stays over her mouth, her right arm hangs down",
+     "all mouths stay closed or covered"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "v07-em-pe",
+   "duracao": 4,
+   "imagem": "g20-em-pe",
+   "direcao": {
+    "personagens": {
+     "THE BOY": "the teenage boy with messy dark hair, light blue shirt and navy trousers, in the CENTER, in side profile facing LEFT"
+    },
+    "quadro_inicial": "THE BOY stands facing the golden tabernacle on the LEFT, both arms along his body",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 2,
+      "acao": "THE BOY inhales and straightens his back, lifting his chest slightly upward."
+     },
+     {
+      "de": 2,
+      "ate": 4,
+      "acao": "THE BOY stays standing and looks at the tabernacle, blinking once; the red candle flame flickers."
+     }
+    ],
+    "quadro_final": "THE BOY standing upright, looking at the tabernacle",
+    "fixo": [
+     "both arms stay down along his body",
+     "both feet stay on the floor; he does not kneel or walk",
+     "the tabernacle stays closed and still"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "v08-sacrario",
+   "duracao": 4,
+   "imagem": "g34-sacrario",
+   "direcao": {
+    "personagens": {
+     "THE TABERNACLE": "the closed golden tabernacle in the CENTER, on the marble altar"
+    },
+    "quadro_inicial": "THE TABERNACLE is a solid golden block with a carved cross on its front, between two lit white candles, a red sanctuary lamp on the right",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 4,
+      "acao": "THE TABERNACLE stays completely motionless, like a photograph; only the candle flames and the red lamp flame flicker, and dust floats slowly in the light beams above it."
+     }
+    ],
+    "quadro_final": "THE TABERNACLE motionless, identical to the first frame",
+    "fixo": [
+     "the golden front is one solid sealed piece that never moves, never turns and never opens",
+     "no gap and no dark opening appears in the gold",
+     "no person and no hand appears"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   },
+   "fim": "g34-sacrario",
+   "negativo_extra": "opening door, door ajar, rotating door, gap, interior, people, hands",
+   "cfg": 0.7
+  },
+  {
+   "id": "v09-genuflexao",
+   "duracao": 5,
+   "imagem": "g20-em-pe",
+   "direcao": {
+    "personagens": {
+     "THE BOY": "the teenage boy with messy dark hair, light blue shirt and navy trousers, in the CENTER, in side profile facing LEFT"
+    },
+    "quadro_inicial": "THE BOY stands facing the golden tabernacle on the LEFT, both arms along his body",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 3.5,
+      "acao": "THE BOY goes down slowly on his right knee in one continuous movement, back straight, eyes on the tabernacle; his left foot steps forward and stays flat; his right and left hands come to rest on his left thigh."
+     },
+     {
+      "de": 3.5,
+      "ate": 5,
+      "acao": "THE BOY stays on his right knee without moving, eyes on the tabernacle."
+     }
+    ],
+    "quadro_final": "THE BOY genuflecting: right knee on the floor, left foot flat in front, both hands resting on the left thigh",
+    "fixo": [
+     "the tabernacle, the lamp and the pews stay still",
+     "exactly two legs and two arms"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   },
+   "fim": "g21b-ajoelhado",
+   "negativo_extra": "third leg, extra leg, bouncing",
+   "nota": "o invertido é o 'depois se levanta, sem pressa'",
+   "inverter": true
+  },
+  {
+   "id": "v12-olhar",
+   "duracao": 7,
+   "imagem": "c20-sacrario",
+   "direcao": {
+    "personagens": {
+     "THE BOY": "the teenage boy with messy dark hair, light blue shirt and navy trousers, at the RIGHT edge, in side profile facing LEFT"
+    },
+    "quadro_inicial": "THE BOY stands looking at the golden tabernacle on the LEFT; a red sanctuary lamp burns in the center",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 3.5,
+      "acao": "THE BOY looks at the tabernacle and breathes calmly, blinking once; the red flame flickers."
+     },
+     {
+      "de": 3.5,
+      "ate": 7,
+      "acao": "THE BOY bows only his head slowly toward the tabernacle and closes his eyes."
+     }
+    ],
+    "quadro_final": "THE BOY with his head bowed and eyes closed",
+    "fixo": [
+     "THE BOY's right and left arms stay down",
+     "the tabernacle stays closed and still"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "v14-academia",
+   "duracao": 4,
+   "imagem": "g03-academia",
+   "direcao": {
+    "personagens": {
+     "THE BOY": "the teenage boy with messy dark hair, light blue shirt and navy trousers, on the LEFT, in a deep squat",
+     "THE LADY": "the lady of about 60 with short wavy brown hair, navy cardigan, red ribbon with a silver medal, on the RIGHT, sitting on a gym bench"
+    },
+    "quadro_inicial": "THE BOY squats with both arms stretched forward, teeth clenched; THE LADY laughs with her right hand on her forehead, left hand on her lap holding a rosary",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 2,
+      "acao": "THE BOY trembles with effort in the squat, cheeks red; THE LADY laughs out loud, her shoulders bouncing."
+     },
+     {
+      "de": 2,
+      "ate": 4,
+      "acao": "THE LADY shakes her head from side to side, laughing with her mouth open; THE BOY sinks two centimeters lower, still trembling."
+     }
+    ],
+    "quadro_final": "THE BOY still in the squat, THE LADY laughing with her right hand on her forehead",
+    "fixo": [
+     "THE BOY's right and left arms stay stretched forward",
+     "THE LADY's right hand stays on her forehead, her left hand stays on her lap",
+     "THE LADY stays seated"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "v16-jesus",
+   "duracao": 6,
+   "imagem": "g05-nome-jesus",
+   "direcao": {
+    "personagens": {
+     "THE BOY": "the teenage boy with messy dark hair, light blue shirt and navy trousers, on the LEFT",
+     "THE GIRL": "the young woman with a dark low ponytail and a sage green short-sleeve dress, on the RIGHT"
+    },
+    "quadro_inicial": "THE BOY and THE GIRL stand with heads bowed and eyes closed, each with the own two palms joined at the chest",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 2,
+      "acao": "Both THE BOY and THE GIRL stay with their heads bowed and eyes closed."
+     },
+     {
+      "de": 2,
+      "ate": 4,
+      "acao": "Both THE BOY and THE GIRL lift only their heads slowly until they are level and open their eyes."
+     },
+     {
+      "de": 4,
+      "ate": 6,
+      "acao": "Both THE BOY and THE GIRL look straight ahead, serene, blinking once."
+     }
+    ],
+    "quadro_final": "THE BOY and THE GIRL with heads level, eyes open, looking ahead",
+    "fixo": [
+     "both hands of each one stay joined at the chest",
+     "bodies upright, only the heads move",
+     "the people in the background stay with heads bowed"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip",
+    "pessoas": "Two people in focus and three blurred people behind them"
+   },
+   "nota": "usar o INVERTIDO: cabeça erguida → inclinada no nome de Jesus; o normal serve na parte 2",
+   "inverter": true
+  },
+  {
+   "id": "v17-espia",
+   "duracao": 4,
+   "imagem": "c05-espia",
+   "direcao": {
+    "personagens": {
+     "THE BOY": "the teenage boy with messy dark hair, light blue shirt and navy trousers, in the CENTER"
+    },
+    "quadro_inicial": "close view of THE BOY with his head bowed, both eyes closed, both palms joined at his chest",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 1,
+      "acao": "THE BOY stays with his head bowed and both eyes closed."
+     },
+     {
+      "de": 1,
+      "ate": 2.5,
+      "acao": "THE BOY opens only his left eye and looks sideways to the RIGHT of the picture, checking on the others."
+     },
+     {
+      "de": 2.5,
+      "ate": 4,
+      "acao": "THE BOY closes his left eye again and stays with his head bowed, a small smile on his lips."
+     }
+    ],
+    "quadro_final": "THE BOY with his head bowed, both eyes closed, a small smile",
+    "fixo": [
+     "both hands stay joined at his chest",
+     "his head stays bowed",
+     "the blurred people behind stay still"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip",
+    "pessoas": "One person in focus and two blurred people behind him"
+   }
+  },
+  {
+   "id": "v18-credo",
+   "duracao": 8,
+   "imagem": "g30-credo-de-pe",
+   "direcao": {
+    "personagens": {
+     "THE BOY": "the teenage boy with messy dark hair, light blue shirt and navy trousers, in the nearest row on the LEFT, seen from behind",
+     "THE GIRL": "the young woman with a dark low ponytail and a sage green short-sleeve dress, in the nearest row in the CENTER, seen from behind"
+    },
+    "quadro_inicial": "the whole congregation stands upright in the pews, seen from behind, everyone facing the altar in the background",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 3,
+      "acao": "Everyone stands upright facing the altar, praying; the altar candles flicker."
+     },
+     {
+      "de": 3,
+      "ate": 6,
+      "acao": "Everyone bows forward toward the altar at the same time, bending slowly from the waist, in one uniform movement; THE BOY and THE GIRL bow in the same direction."
+     },
+     {
+      "de": 6,
+      "ate": 8,
+      "acao": "Everyone stays bowed toward the altar without moving."
+     }
+    ],
+    "quadro_final": "the whole congregation bowed forward toward the altar",
+    "fixo": [
+     "everybody keeps facing the altar, backs to the camera; nobody turns around",
+     "nobody leaves the pews, nobody kneels",
+     "the altar and the crucifix stay still"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip",
+    "pessoas": "A full congregation of about forty people seen from behind"
+   },
+   "fim": "g06-credo",
+   "negativo_extra": "people turning around, faces to camera, people walking"
+  },
+  {
+   "id": "v21-natal",
+   "duracao": 4,
+   "imagem": "g07-natal",
+   "direcao": {
+    "personagens": {
+     "THE BOY": "the teenage boy with messy dark hair, light blue shirt and navy trousers, on the LEFT, kneeling",
+     "THE GIRL": "the young woman with a dark low ponytail and a sage green short-sleeve dress, in the CENTER, kneeling"
+    },
+    "quadro_inicial": "THE BOY and THE GIRL kneel with their own palms joined at the chest; a lit nativity scene is on the RIGHT",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 4,
+      "acao": "Both THE BOY and THE GIRL stay kneeling and bow their heads slowly, breathing calmly; the Christmas lights twinkle and the candles flicker."
+     }
+    ],
+    "quadro_final": "THE BOY and THE GIRL kneeling with heads bowed",
+    "fixo": [
+     "both hands of each one stay joined",
+     "both stay kneeling",
+     "the nativity figures do not move"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip",
+    "pessoas": "Two people in focus, blurred kneeling people behind, and a nativity scene with statues"
+   }
+  },
+  {
+   "id": "v22a-mosquito",
+   "duracao": 5,
+   "imagem": "g09a-mosquito-so",
+   "direcao": {
+    "personagens": {
+     "THE BOY": "the teenage boy with messy dark hair, light blue shirt and navy trousers, in the CENTER"
+    },
+    "quadro_inicial": "THE BOY waves his right hand (on the LEFT side of the picture) in front of his face; a cartoon mosquito flies near that hand; his left arm hangs down",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 2.5,
+      "acao": "THE BOY makes a very fast, careless sign with his right hand: it flicks from his forehead to his chest and to both sides, like shooing an insect; the mosquito dodges."
+     },
+     {
+      "de": 2.5,
+      "ate": 5,
+      "acao": "THE BOY keeps flicking his right hand quickly in small circles in front of his chest, looking distracted to the right; the mosquito flies around that same hand."
+     }
+    ],
+    "quadro_final": "THE BOY with his right hand in the air at chest height, the mosquito near it",
+    "fixo": [
+     "the left arm hangs down and does not move",
+     "his feet stay in place"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "v22b-assim-meu-filho",
+   "duracao": 4,
+   "imagem": "g09-mosquito",
+   "direcao": {
+    "personagens": {
+     "THE BOY": "the teenage boy with messy dark hair, light blue shirt and navy trousers, on the LEFT",
+     "THE LADY": "the lady of about 60 with short wavy brown hair, navy cardigan, red ribbon with a silver medal, on the RIGHT"
+    },
+    "quadro_inicial": "THE LADY holds THE BOY's right wrist with her right hand, and THE BOY's right fingertips touch his own forehead; THE LADY's left hand is on her hip with a rosary around the wrist",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 1.5,
+      "acao": "THE LADY presses THE BOY's right fingertips against his forehead, holding his wrist, and looks at him with raised eyebrows."
+     },
+     {
+      "de": 1.5,
+      "ate": 3,
+      "acao": "THE LADY nods twice, teaching him; THE BOY looks at her sideways with an embarrassed smile."
+     },
+     {
+      "de": 3,
+      "ate": 4,
+      "acao": "Both stay still; the mosquito flies out of the frame at the upper left."
+     }
+    ],
+    "quadro_final": "THE BOY's right fingertips on his own forehead, THE LADY's right hand holding his right wrist",
+    "fixo": [
+     "THE LADY's right hand never leaves THE BOY's right wrist",
+     "THE LADY's left hand stays on her hip",
+     "THE BOY's left arm hangs down"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "v23-juntos",
+   "duracao": 4,
+   "imagem": "g25a-convida",
+   "direcao": {
+    "personagens": {
+     "THE GIRL": "the young woman with a dark low ponytail and a sage green short-sleeve dress, in the CENTER"
+    },
+    "quadro_inicial": "THE GIRL looks at the camera, right hand open and raised beside her shoulder (on the LEFT side of the picture), left hand flat on her stomach",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 2,
+      "acao": "THE GIRL smiles at the camera and nods once, inviting."
+     },
+     {
+      "de": 2,
+      "ate": 4,
+      "acao": "THE GIRL rotates her raised right hand slightly at the wrist, showing the palm and then the back of the same hand, eyes on the camera."
+     }
+    ],
+    "quadro_final": "THE GIRL smiling at the camera with her right hand raised",
+    "fixo": [
+     "the left hand stays flat on her stomach",
+     "the right elbow stays in the same place",
+     "five fingers on each hand"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "v24-testa",
+   "duracao": 3,
+   "imagem": "g24-testa",
+   "direcao": {
+    "personagens": {
+     "THE GIRL": "the young woman with a dark low ponytail and a sage green short-sleeve dress, on the LEFT, in side profile facing RIGHT"
+    },
+    "quadro_inicial": "THE GIRL touches the center of her own forehead with the fingertips of her own right hand, elbow bent, eyes closed",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 1,
+      "acao": "THE GIRL keeps the fingertips of her right hand on her forehead, eyes closed."
+     },
+     {
+      "de": 1,
+      "ate": 3,
+      "acao": "THE GIRL lowers her own right hand slowly straight down in front of her face to chest height, the right elbow bending close to her body."
+     }
+    ],
+    "quadro_final": "THE GIRL with her right hand open in front of her chest, forehead free, eyes closed",
+    "fixo": [
+     "the only hand in the frame is her own right hand, always connected to her right shoulder and elbow",
+     "her head stays still"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   },
+   "negativo_extra": "second person's hand, hand entering from outside the frame, disembodied hand",
+   "nota": "usar o INVERTIDO: a mão dela sobe e pousa na testa",
+   "inverter": true
+  },
+  {
+   "id": "v25-peito",
+   "duracao": 3,
+   "imagem": "g25-peito",
+   "direcao": {
+    "personagens": {
+     "THE GIRL": "the young woman with a dark low ponytail and a sage green short-sleeve dress, in the CENTER"
+    },
+    "quadro_inicial": "THE GIRL touches the center of her chest with the fingertips of her right hand (arm on the LEFT side of the picture), left hand flat on her stomach, eyes closed",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 1,
+      "acao": "THE GIRL keeps the fingertips of her right hand on the center of her chest."
+     },
+     {
+      "de": 1,
+      "ate": 3,
+      "acao": "THE GIRL raises her right hand slowly straight up along the middle of her body until it is just below her chin."
+     }
+    ],
+    "quadro_final": "THE GIRL with her right hand open just below her chin",
+    "fixo": [
+     "the left hand stays flat on her stomach",
+     "eyes stay closed, head still",
+     "the hand never covers her face"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   },
+   "negativo_extra": "second person's hand, hand entering from outside the frame, disembodied hand",
+   "nota": "usar o INVERTIDO: a mão desce até o peito",
+   "inverter": true
+  },
+  {
+   "id": "v26-ombro-esq",
+   "duracao": 3,
+   "imagem": "g25-peito",
+   "direcao": {
+    "personagens": {
+     "THE GIRL": "the young woman with a dark low ponytail and a sage green short-sleeve dress, in the CENTER"
+    },
+    "quadro_inicial": "THE GIRL touches the center of her chest with the fingertips of her right hand (arm on the LEFT side of the picture), left hand flat on her stomach, eyes closed",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 2,
+      "acao": "THE GIRL slides her right hand across her chest toward her left shoulder, on the RIGHT side of the picture, in one slow straight movement."
+     },
+     {
+      "de": 2,
+      "ate": 3,
+      "acao": "THE GIRL rests the fingertips of her right hand on the front of her left shoulder and stays still."
+     }
+    ],
+    "quadro_final": "THE GIRL's right fingertips on her own left shoulder",
+    "fixo": [
+     "the left hand stays flat on her stomach",
+     "eyes stay closed, head still"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   },
+   "fim": "g08-sinal",
+   "negativo_extra": "second person's hand, hand entering from outside the frame, disembodied hand"
+  },
+  {
+   "id": "v27-ombro-dir",
+   "duracao": 3,
+   "imagem": "g08-sinal",
+   "direcao": {
+    "personagens": {
+     "THE GIRL": "the young woman with a dark low ponytail and a sage green short-sleeve dress, in the CENTER"
+    },
+    "quadro_inicial": "THE GIRL's right hand touches her own left shoulder, on the RIGHT side of the picture; left hand flat on her stomach; eyes closed",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 2,
+      "acao": "THE GIRL moves her right hand horizontally back across her chest from her left shoulder to her right shoulder, on the LEFT side of the picture, in one slow movement."
+     },
+     {
+      "de": 2,
+      "ate": 3,
+      "acao": "THE GIRL rests the fingertips of her right hand on the front of her right shoulder and stays still."
+     }
+    ],
+    "quadro_final": "THE GIRL's right fingertips on her own right shoulder",
+    "fixo": [
+     "the left hand stays flat on her stomach",
+     "eyes stay closed, head still"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   },
+   "fim": "g26-ombro-direito",
+   "negativo_extra": "second person's hand, hand entering from outside the frame, disembodied hand"
+  },
+  {
+   "id": "v28-calma",
+   "duracao": 4,
+   "imagem": "g26-ombro-direito",
+   "direcao": {
+    "personagens": {
+     "THE GIRL": "the young woman with a dark low ponytail and a sage green short-sleeve dress, in the CENTER"
+    },
+    "quadro_inicial": "THE GIRL's right fingertips touch her own right shoulder, on the LEFT side of the picture; left hand flat on her stomach; eyes closed",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 2,
+      "acao": "THE GIRL brings her right hand from her right shoulder to the center of her chest; the left hand rises from her stomach and the right and left palms join."
+     },
+     {
+      "de": 2,
+      "ate": 3,
+      "acao": "THE GIRL holds the right and left palms joined in front of her chest."
+     },
+     {
+      "de": 3,
+      "ate": 4,
+      "acao": "THE GIRL opens her eyes, looks at the camera and smiles, with both hands joined."
+     }
+    ],
+    "quadro_final": "THE GIRL smiling at the camera, both palms joined at her chest",
+    "fixo": [
+     "exactly two hands, five fingers each",
+     "her body stays centered"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "v29-polegar-testa",
+   "duracao": 3,
+   "imagem": "g27-polegar-testa",
+   "direcao": {
+    "personagens": {
+     "THE BOY": "the teenage boy with messy dark hair, light blue shirt and navy trousers, in the CENTER, in three-quarter view facing RIGHT"
+    },
+    "quadro_inicial": "THE BOY touches the center of his own forehead with the thumb of his own closed right fist, elbow bent",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 1.2,
+      "acao": "THE BOY rubs his right thumb down on the forehead skin, a tiny stroke of one centimeter, from the hairline to the middle of the forehead."
+     },
+     {
+      "de": 1.2,
+      "ate": 2.2,
+      "acao": "THE BOY rubs the same right thumb sideways on the middle of the forehead, a tiny stroke of one centimeter."
+     },
+     {
+      "de": 2.2,
+      "ate": 3,
+      "acao": "THE BOY keeps the right thumb still on the center of his forehead."
+     }
+    ],
+    "quadro_final": "THE BOY in the same pose as the first frame, right thumb on the center of his forehead",
+    "fixo": [
+     "the right thumb touches the forehead during the whole clip, always above the eyebrows",
+     "the right hand, forearm and elbow stay almost still",
+     "his head and body stay still, eyes open"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   },
+   "fim": "g27-polegar-testa",
+   "negativo_extra": "second person's hand, hand entering from outside the frame, disembodied hand, glowing cross, light symbol, magic light, sparks, hand over eye, hand on nose, hand on mouth, hand moving down the face",
+   "cfg": 0.7,
+   "nota": "a cruz é desenhada no Remotion, atrás do polegar"
+  },
+  {
+   "id": "v30-polegar-boca",
+   "duracao": 3,
+   "imagem": "g10-cruzinhas",
+   "direcao": {
+    "personagens": {
+     "THE BOY": "the teenage boy with messy dark hair, light blue shirt and navy trousers, in the CENTER, facing the camera"
+    },
+    "quadro_inicial": "THE BOY touches his closed lips with the thumb of his own closed right fist (on the LEFT side of the picture); left arm hangs down",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 1.2,
+      "acao": "THE BOY rubs his right thumb down over his closed lips, a tiny stroke of one centimeter."
+     },
+     {
+      "de": 1.2,
+      "ate": 2.2,
+      "acao": "THE BOY rubs the same right thumb sideways over his closed lips, a tiny stroke of one centimeter."
+     },
+     {
+      "de": 2.2,
+      "ate": 3,
+      "acao": "THE BOY keeps the right thumb still on his closed lips."
+     }
+    ],
+    "quadro_final": "THE BOY in the same pose as the first frame, right thumb on his closed lips",
+    "fixo": [
+     "the right thumb touches the lips during the whole clip",
+     "the right hand, forearm and elbow stay almost still",
+     "the mouth stays closed, his head stays still",
+     "the left arm hangs down"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   },
+   "fim": "g10-cruzinhas",
+   "negativo_extra": "glowing cross, light symbol, magic light, sparks, index finger, thumb inside mouth, thumbs up, hand away from the face",
+   "cfg": 0.7
+  },
+  {
+   "id": "v31-polegar-peito",
+   "duracao": 3,
+   "imagem": "g28-polegar-peito",
+   "direcao": {
+    "personagens": {
+     "THE BOY": "the teenage boy with messy dark hair, light blue shirt and navy trousers, in the CENTER, seen from the chin to the waist"
+    },
+    "quadro_inicial": "THE BOY presses the thumb of his own closed right fist against the center of his chest; the right forearm comes from the LEFT side of the picture",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 1.2,
+      "acao": "THE BOY slides the closed right fist down on the shirt, a small stroke of two centimeters."
+     },
+     {
+      "de": 1.2,
+      "ate": 2.2,
+      "acao": "THE BOY slides the closed right fist sideways on the shirt, a small stroke of two centimeters."
+     },
+     {
+      "de": 2.2,
+      "ate": 3,
+      "acao": "THE BOY keeps the closed right fist still on the center of his chest."
+     }
+    ],
+    "quadro_final": "THE BOY in the same pose as the first frame, closed right fist on the center of his chest",
+    "fixo": [
+     "the right fist keeps exactly the same closed shape and stays against the shirt",
+     "the shirt stays buttoned and closed, all buttons in place",
+     "no other hand appears"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   },
+   "fim": "g28-polegar-peito",
+   "negativo_extra": "glowing cross, light symbol, magic light, sparks, thumbs up, open shirt, unbuttoned shirt, hand inside shirt",
+   "cfg": 0.7
+  },
+  {
+   "id": "v33-qual-voce",
+   "duracao": 5,
+   "imagem": "g01-qual-joelho",
+   "direcao": {
+    "personagens": {
+     "THE BOY": "the teenage boy with messy dark hair, light blue shirt and navy trousers, on the LEFT",
+     "THE LADY": "the lady of about 60 with short wavy brown hair, navy cardigan, red ribbon with a silver medal, in the CENTER behind",
+     "THE GIRL": "the young woman with a dark low ponytail and a sage green short-sleeve dress, on the RIGHT"
+    },
+    "quadro_inicial": "THE BOY is bent forward looking down at his knees, right hand on his right knee, left hand on his left knee; THE LADY holds a rosary with both hands at her chest and looks up; THE GIRL has her right hand on her chin",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 2,
+      "acao": "THE BOY pats his right knee twice with his right hand, sure of the answer."
+     },
+     {
+      "de": 2,
+      "ate": 3.5,
+      "acao": "THE BOY raises only his head and smiles at the camera, his right hand resting on his right knee."
+     },
+     {
+      "de": 3.5,
+      "ate": 5,
+      "acao": "THE LADY lowers her eyes to THE BOY and nods once, approving, with a smile."
+     }
+    ],
+    "quadro_final": "THE BOY smiling at the camera with his right hand on his right knee; THE LADY smiling at him",
+    "fixo": [
+     "THE BOY's left hand stays on his left knee",
+     "both hands of THE LADY stay on the rosary",
+     "THE GIRL's right hand stays on her chin"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "v35-bordao-padre",
+   "duracao": 5,
+   "imagem": "g35-bordao-padre",
+   "direcao": {
+    "personagens": {
+     "THE PRIEST": "the priest with black glasses and a white and gold chasuble, in the CENTER"
+    },
+    "quadro_inicial": "THE PRIEST looks at the camera, right hand (on the LEFT side of the picture) flat on his chest, left arm hanging down",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 2.3,
+      "acao": "THE PRIEST keeps his right hand flat on his chest and speaks warmly to the camera."
+     },
+     {
+      "de": 2.3,
+      "ate": 3.2,
+      "acao": "THE PRIEST moves the same right hand forward from his chest and points at the camera with the index finger, the other fingers curled."
+     },
+     {
+      "de": 3.2,
+      "ate": 5,
+      "acao": "THE PRIEST holds the point toward the camera with his right index finger, completely still, smiling."
+     }
+    ],
+    "quadro_final": "THE PRIEST pointing at the camera with his right index finger",
+    "fixo": [
+     "the left arm hangs down and never moves",
+     "the embroidery of the chasuble does not change"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   },
+   "fim": "g35b-bordao-padre-aponta",
+   "negativo_extra": "thumbs up, open palm, waving",
+   "cfg": 0.7
+  }
+ ]
+}

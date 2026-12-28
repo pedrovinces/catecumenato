@@ -498,7 +498,14 @@ O Playwright está em `devDependencies`. Scripts de uso único da sessão na nuv
   ANIMADO, com closes, e em cada plano: miniatura, o que acontece, trecho da narração e se é animado ou não.
 - Close de gesto: a mão é a do PRÓPRIO personagem (autor, 28/12: "a gente faz o sinal da cruz em nós mesmos"). Na imagem e no
   clipe, mostrar o braço ligado ao corpo; nunca mão entrando de fora do quadro. Sinal da cruz com um close por ponto.
-- Clipes: 44 novos, ~268 s, até US$ 38 (estimativa); NÃO autorizados ainda, pedir depois da narração gravada.
+- Clipes GERADOS em 28/12 (autorização "pode fazer os vídeos então"): 49 no Kling 3, ordens em `scripts/clipes_ep09.py` (gera os
+  dois `-clipes.json`). Usar o INVERTIDO (`-inv`) em v16, v24, v25, w24 e, para levantar, v09. O sacrário (v08) teve a porta fixada
+  com a imagem original (o Kling a abria) e a cruzinha do peito (v31) sai de `scripts/cruzinha_peito.py`: NÃO rodar --refazer nesses dois.
+- Truque que funcionou: gesto pequeno que "foge" → imagem final igual à inicial ("fim" = "imagem") e cfg 0,7. Não escrever
+  "camera" nas batidas (no w22 o Kling cortou para um close).
+- H3 Max (teste de 2 clipes autorizado em 28/12, `scripts/teste_h3max.py`): aceita imagem inicial e final, sem prompt negativo; US$ 0,16/s
+  em 1080p; promoção do fal devolve até 50% em créditos até 31/01. Ficou no nível do Kling nos 2 clipes; decisão do autor pendente.
+- Design de trabalho do Canva: o antigo (DAHdiSYiliw) passou de 100 páginas e não abre mais para edição; o novo é DAHfCrMpU34.
 - Bordão: o PADRE na parte 1 (g35/g35b) e a DONA FÁTIMA na parte 2 (g18/g18b) (autor, 28/12); ela aparece ao longo das duas. O humor vem de QUEM
   ELA É: "uma personagem cômica por ser quem ela é, a tia carola da igreja". Nada de pô-la em papéis de fora (treinadora de
   academia e inseticida foram trocados). Visual: fita vermelha com medalha, terço enrolado no punho esquerdo, bolsa com

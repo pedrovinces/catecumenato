@@ -1,0 +1,741 @@
+{
+ "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+ "estilo": "High-end 3D animated feature film. Smooth, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
+ "negativo": "blur, distortion, low quality, morphing face, changing identity, extra fingers, deformed hands, flicker, text, subtitles, watermark, scene cut, camera shake, extra arms, extra limbs, third arm, duplicated hands, extra people",
+ "nota": "Ep. 07 (Parte 2). Autorizado pelo autor em 28/12 ('pode fazer os vídeos então'), dentro da estimativa apresentada: até US$ 38 nas duas partes. Gerado por scripts/clipes_ep09.py.",
+ "clipes": [
+  {
+   "id": "w02-shhh",
+   "duracao": 3,
+   "imagem": "../ep09/c22-fatima",
+   "direcao": {
+    "personagens": {
+     "THE LADY": "the lady of about 60 with short wavy brown hair, navy cardigan, red ribbon with a silver medal, in the CENTER"
+    },
+    "quadro_inicial": "close view of THE LADY with her right index finger vertical on her closed lips, left hand holding a rosary at her chest; edges of two other people are visible",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 1.5,
+      "acao": "THE LADY narrows her eyes at the camera, right index finger still on her lips."
+     },
+     {
+      "de": 1.5,
+      "ate": 3,
+      "acao": "THE LADY shakes her head slowly from side to side once, meaning no, right index finger still on her lips."
+     }
+    ],
+    "quadro_final": "THE LADY looking at the camera, right index finger on her lips",
+    "fixo": [
+     "the left hand stays on the rosary",
+     "the mouth stays closed",
+     "the people at the edges do not move"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip",
+    "pessoas": "One person in focus and two people partly visible at the edges"
+   }
+  },
+  {
+   "id": "w03-inquieta",
+   "duracao": 5,
+   "imagem": "../ep09/g33-fatima-inquieta",
+   "direcao": {
+    "personagens": {
+     "THE LADY": "the lady of about 60 with short wavy brown hair, navy cardigan, red ribbon with a silver medal, in the CENTER"
+    },
+    "quadro_inicial": "THE LADY squeezes her right and left hands together in front of her chest, shoulders raised, eyes to the RIGHT of the picture, lips closed",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 1.2,
+      "acao": "THE LADY rubs both hands together quickly and looks to the LEFT of the picture."
+     },
+     {
+      "de": 1.2,
+      "ate": 2.4,
+      "acao": "THE LADY looks to the RIGHT of the picture, checking that nobody listens, both hands squeezed together."
+     },
+     {
+      "de": 2.4,
+      "ate": 3.6,
+      "acao": "THE LADY leans toward the camera and opens her mouth to tell the secret, eyes bright."
+     },
+     {
+      "de": 3.6,
+      "ate": 5,
+      "acao": "THE LADY stops, closes her lips tight and laughs with her mouth closed, shoulders bouncing, both hands squeezed at her chest."
+     }
+    ],
+    "quadro_final": "THE LADY laughing with closed lips, both hands squeezed at her chest",
+    "fixo": [
+     "both hands stay together at her chest the whole time",
+     "her feet stay in place"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "w05-pai-nosso",
+   "duracao": 6,
+   "imagem": "../ep09/g32-pai-nosso-de-pe",
+   "direcao": {
+    "personagens": {
+     "THE BOY": "the teenage boy with messy dark hair, light blue shirt and navy trousers, on the LEFT, standing",
+     "THE GIRL": "the young woman with a dark low ponytail and a sage green short-sleeve dress, on the RIGHT, standing"
+    },
+    "quadro_inicial": "THE BOY and THE GIRL stand in the pew, eyes closed, each with the own two palms joined at the chest",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 6,
+      "acao": "Both THE BOY and THE GIRL pray aloud together, lips moving calmly, eyes closed, standing still; the candle flames flicker behind them."
+     }
+    ],
+    "quadro_final": "THE BOY and THE GIRL standing, eyes closed, palms joined",
+    "fixo": [
+     "both hands of each one stay joined at the chest",
+     "everybody stays standing; nobody kneels or sits"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip",
+    "pessoas": "Two people in focus and three blurred standing people behind"
+   }
+  },
+  {
+   "id": "w06-falta-nos",
+   "duracao": 4,
+   "imagem": "../ep09/c32-close",
+   "direcao": {
+    "personagens": {
+     "THE BOY": "the teenage boy with messy dark hair, light blue shirt and navy trousers, in the CENTER, standing"
+    },
+    "quadro_inicial": "close view of THE BOY praying with eyes closed, both palms joined at his chest",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 1.2,
+      "acao": "THE BOY prays with his eyes closed, lips moving."
+     },
+     {
+      "de": 1.2,
+      "ate": 2.2,
+      "acao": "THE BOY stops, opens both eyes wide and raises his eyebrows, noticing his mistake."
+     },
+     {
+      "de": 2.2,
+      "ate": 4,
+      "acao": "THE BOY looks at the camera with an embarrassed smile and nods once."
+     }
+    ],
+    "quadro_final": "THE BOY looking at the camera with an embarrassed smile",
+    "fixo": [
+     "both hands stay joined at his chest",
+     "the blurred people behind stay still"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip",
+    "pessoas": "One person in focus and two blurred people behind him"
+   }
+  },
+  {
+   "id": "w07-ave-maria",
+   "duracao": 5,
+   "imagem": "../ep09/g11-ave-maria",
+   "direcao": {
+    "personagens": {
+     "THE GIRL": "the young woman with a dark low ponytail and a sage green short-sleeve dress, in the CENTER, kneeling in profile facing LEFT",
+     "THE LADY": "the lady of about 60 with short wavy brown hair, navy cardigan, red ribbon with a silver medal, on the RIGHT, in profile facing LEFT, with a giant wooden rosary"
+    },
+    "quadro_inicial": "THE GIRL and THE LADY pray before a statue of Our Lady on the LEFT, both hands of each one joined on a rosary; the giant rosary of THE LADY hangs to the floor",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 2,
+      "acao": "Both THE GIRL and THE LADY pray, lips moving; the candle flames flicker."
+     },
+     {
+      "de": 2,
+      "ate": 3.5,
+      "acao": "THE GIRL slides only her eyes back toward the giant rosary of THE LADY."
+     },
+     {
+      "de": 3.5,
+      "ate": 5,
+      "acao": "THE GIRL looks up at the statue again and holds back a smile; THE LADY keeps praying with her eyes closed."
+     }
+    ],
+    "quadro_final": "THE GIRL looking at the statue holding back a smile, THE LADY praying with eyes closed",
+    "fixo": [
+     "the statue never moves",
+     "both hands of each one stay on the own rosary",
+     "the giant rosary stays still"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip",
+    "pessoas": "Exactly two people and one stone statue"
+   }
+  },
+  {
+   "id": "w08-deus-entende",
+   "duracao": 4,
+   "imagem": "../ep09/g14-resmungo",
+   "direcao": {
+    "personagens": {
+     "THE BOY": "the teenage boy with messy dark hair, light blue shirt and navy trousers, on the LEFT",
+     "THE LADY": "the lady of about 60 with short wavy brown hair, navy cardigan, red ribbon with a silver medal, in the CENTER behind",
+     "THE GIRL": "the young woman with a dark low ponytail and a sage green short-sleeve dress, on the RIGHT"
+    },
+    "quadro_inicial": "THE LADY holds an open leaflet in her left hand and points at it with her right index finger; THE BOY looks sideways at her, both hands on the pew",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 1.5,
+      "acao": "THE BOY raises both shoulders and lets them fall, with an innocent smile, both hands on the pew."
+     },
+     {
+      "de": 1.5,
+      "ate": 4,
+      "acao": "THE LADY nods once to THE BOY, then taps the leaflet three times with her right index finger, eyebrows raised."
+     }
+    ],
+    "quadro_final": "THE LADY's right index finger on the leaflet, THE BOY looking at it",
+    "fixo": [
+     "THE LADY's left hand keeps holding the leaflet",
+     "both hands of THE BOY stay on the pew",
+     "both hands of THE GIRL stay joined at her waist"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "w09-estacionamento",
+   "duracao": 6,
+   "imagem": "../ep09/g12-estacionamento",
+   "direcao": {
+    "personagens": {
+     "THE BOY": "the teenage boy with messy dark hair, light blue shirt and navy trousers, in the CENTER, sitting in a pew",
+     "THE TINY BOY": "the tiny copy of the same boy inside the white thought bubble at the top CENTER"
+    },
+    "quadro_inicial": "THE BOY sits with both palms joined and a blank look upward; in the bubble THE TINY BOY stands in a parking lot full of cars",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 3,
+      "acao": "THE BOY prays mechanically, lips moving, with a blank look; in the bubble THE TINY BOY turns his head to the left and to the right, looking for his car."
+     },
+     {
+      "de": 3,
+      "ate": 6,
+      "acao": "THE BOY keeps the same blank look, lips moving; in the bubble THE TINY BOY scratches his head with his right hand."
+     }
+    ],
+    "quadro_final": "THE BOY praying with a blank look; THE TINY BOY scratching his head",
+    "fixo": [
+     "both hands of THE BOY stay joined",
+     "the bubble keeps its shape and position",
+     "the cars stay parked"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "w10-hum",
+   "duracao": 4,
+   "imagem": "../ep09/c14-thiago",
+   "direcao": {
+    "personagens": {
+     "THE BOY": "the teenage boy with messy dark hair, light blue shirt and navy trousers, on the LEFT",
+     "THE LADY": "the lady of about 60 with short wavy brown hair, navy cardigan, red ribbon with a silver medal, on the RIGHT, partly visible, pointing at a leaflet"
+    },
+    "quadro_inicial": "close view of THE BOY with lips pressed together, eyes sliding to the RIGHT; THE LADY points at the leaflet with her right index finger",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 3,
+      "acao": "THE BOY hums with his lips pressed together, cheeks and jaw moving as if singing without words, eyes sliding between the camera and THE LADY."
+     },
+     {
+      "de": 3,
+      "ate": 4,
+      "acao": "THE BOY stops and swallows, lips pressed together, looking at the camera."
+     }
+    ],
+    "quadro_final": "THE BOY looking at the camera with lips pressed together",
+    "fixo": [
+     "THE BOY's mouth never opens",
+     "THE BOY's right and left arms stay down",
+     "THE LADY's right hand stays pointing at the leaflet"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "w11-orai",
+   "duracao": 7,
+   "imagem": "../ep06/p18b-convite",
+   "direcao": {
+    "personagens": {
+     "THE PRIEST": "the priest with black glasses and a white and gold chasuble, behind the altar in the CENTER, facing the camera"
+    },
+    "quadro_inicial": "THE PRIEST stands behind the altar with his right and left arms open; the people stand in the foreground seen from behind",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 2.5,
+      "acao": "THE PRIEST keeps his right and left arms open and speaks to the people."
+     },
+     {
+      "de": 2.5,
+      "ate": 4.5,
+      "acao": "THE PRIEST brings his right and left hands together in front of his chest, palms joined."
+     },
+     {
+      "de": 4.5,
+      "ate": 7,
+      "acao": "THE PRIEST keeps both hands joined at his chest and looks at the people, waiting for the answer."
+     }
+    ],
+    "quadro_final": "THE PRIEST with both palms joined at his chest",
+    "fixo": [
+     "the people in the foreground stay standing, seen from behind, and do not turn around",
+     "the altar, the book and the candles stay still"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip",
+    "pessoas": "One priest behind the altar and the people in the pews seen from behind"
+   }
+  },
+  {
+   "id": "w13-responde",
+   "duracao": 8,
+   "imagem": "../ep09/g13-responde",
+   "direcao": {
+    "personagens": {
+     "THE BOY": "the teenage boy with messy dark hair, light blue shirt and navy trousers, on the LEFT",
+     "THE LADY": "the lady of about 60 with short wavy brown hair, navy cardigan, red ribbon with a silver medal, in the CENTER behind",
+     "THE GIRL": "the young woman with a dark low ponytail and a sage green short-sleeve dress, on the RIGHT"
+    },
+    "quadro_inicial": "the people stand in the pews; THE BOY and THE GIRL have the own two palms joined; THE LADY has her right hand on her heart, eyes closed, mouth open",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 4,
+      "acao": "Both THE BOY and THE GIRL answer the prayer aloud, lips moving, looking ahead; THE LADY sings the answer loudly with her eyes closed."
+     },
+     {
+      "de": 4,
+      "ate": 8,
+      "acao": "THE LADY opens her mouth wider and raises her chin, the loudest of all; the man and the woman next to her glance at her sideways, surprised, and keep praying."
+     }
+    ],
+    "quadro_final": "everyone praying aloud, THE LADY with her chin up and eyes closed",
+    "fixo": [
+     "both hands of THE BOY and of THE GIRL stay joined",
+     "THE LADY's right hand stays on her heart",
+     "everybody stays standing"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip",
+    "pessoas": "Three people in focus and about six blurred people behind"
+   }
+  },
+  {
+   "id": "w14-responde2",
+   "duracao": 6,
+   "imagem": "../ep09/g13-responde",
+   "direcao": {
+    "personagens": {
+     "THE BOY": "the teenage boy with messy dark hair, light blue shirt and navy trousers, on the LEFT",
+     "THE LADY": "the lady of about 60 with short wavy brown hair, navy cardigan, red ribbon with a silver medal, in the CENTER behind",
+     "THE GIRL": "the young woman with a dark low ponytail and a sage green short-sleeve dress, on the RIGHT"
+    },
+    "quadro_inicial": "the people stand in the pews; THE BOY and THE GIRL have the own two palms joined; THE LADY has her right hand on her heart, eyes closed, mouth open",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 6,
+      "acao": "Everyone prays aloud together with strength and joy, lips moving at the same rhythm; the golden light from the windows grows brighter."
+     }
+    ],
+    "quadro_final": "everyone praying aloud in golden light",
+    "fixo": [
+     "both hands of THE BOY and of THE GIRL stay joined",
+     "THE LADY's right hand stays on her heart",
+     "everybody stays standing"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip",
+    "pessoas": "Three people in focus and about six blurred people behind"
+   }
+  },
+  {
+   "id": "w15-folheto",
+   "duracao": 4,
+   "imagem": "../ep09/c14b-fatima",
+   "direcao": {
+    "personagens": {
+     "THE LADY": "the lady of about 60 with short wavy brown hair, navy cardigan, red ribbon with a silver medal, in the CENTER, holding a leaflet"
+    },
+    "quadro_inicial": "close view of THE LADY holding an open leaflet in her left hand and pointing at it with her right index finger, looking to the LEFT; part of a boy is visible at the left edge",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 2,
+      "acao": "THE LADY taps the leaflet three times with her right index finger, eyebrows raised."
+     },
+     {
+      "de": 2,
+      "ate": 4,
+      "acao": "THE LADY looks at the camera and nods once, satisfied, her right index finger resting on the leaflet."
+     }
+    ],
+    "quadro_final": "THE LADY looking at the camera, right index finger on the leaflet",
+    "fixo": [
+     "the left hand keeps holding the leaflet",
+     "no readable letters on the leaflet",
+     "the people at the edges stay still"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip",
+    "pessoas": "One person in focus and two people partly visible at the edges"
+   }
+  },
+  {
+   "id": "w16-maos",
+   "duracao": 7,
+   "imagem": "../ep09/g15-maos",
+   "direcao": {
+    "personagens": {
+     "THE BOY": "the teenage boy with messy dark hair, light blue shirt and navy trousers, on the LEFT",
+     "THE GIRL": "the young woman with a dark low ponytail and a sage green short-sleeve dress, on the RIGHT"
+    },
+    "quadro_inicial": "THE BOY has his right and left arms open with palms up; THE GIRL has her palms joined; each looks sideways at the other",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 2,
+      "acao": "THE BOY lowers his right and left hands ten centimeters, unsure, looking at THE GIRL's joined hands."
+     },
+     {
+      "de": 2,
+      "ate": 4,
+      "acao": "THE BOY raises his right and left hands back to shoulder height, palms up."
+     },
+     {
+      "de": 4,
+      "ate": 5,
+      "acao": "THE BOY and THE GIRL look at each other."
+     },
+     {
+      "de": 5,
+      "ate": 7,
+      "acao": "Both THE BOY and THE GIRL turn only their heads to the camera and wait, eyebrows raised."
+     }
+    ],
+    "quadro_final": "THE BOY with open hands and THE GIRL with joined hands, both looking at the camera",
+    "fixo": [
+     "both hands of THE GIRL stay joined at her chest",
+     "THE BOY's hands never touch THE GIRL"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "w18-padre",
+   "duracao": 5,
+   "imagem": "../ep09/g16-padre-orante",
+   "direcao": {
+    "personagens": {
+     "THE PRIEST": "the priest with black glasses and a white and gold chasuble, behind the altar in the CENTER"
+    },
+    "quadro_inicial": "THE PRIEST prays with his right and left arms extended to the sides, eyes lifted; chalice, paten and book are on the altar",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 5,
+      "acao": "THE PRIEST prays aloud, lips moving calmly, eyes lifted, his right and left arms extended and still; the candle flames flicker."
+     }
+    ],
+    "quadro_final": "THE PRIEST praying with both arms extended",
+    "fixo": [
+     "the right and left arms stay extended at the same height",
+     "the chalice, the paten and the book stay still on the altar"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "w26-padre-continua",
+   "duracao": 6,
+   "imagem": "../ep09/g16-padre-orante",
+   "direcao": {
+    "personagens": {
+     "THE PRIEST": "the priest with black glasses and a white and gold chasuble, behind the altar in the CENTER"
+    },
+    "quadro_inicial": "THE PRIEST prays with his right and left arms extended to the sides, eyes lifted; chalice, paten and book are on the altar",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 3,
+      "acao": "THE PRIEST lowers his eyes to the book and keeps praying aloud, his right and left arms extended."
+     },
+     {
+      "de": 3,
+      "ate": 6,
+      "acao": "THE PRIEST lifts his eyes again, praying aloud, his right and left arms still extended; the light from the window grows warmer."
+     }
+    ],
+    "quadro_final": "THE PRIEST praying with both arms extended, eyes lifted",
+    "fixo": [
+     "the right and left arms stay extended at the same height",
+     "the chalice, the paten and the book stay still on the altar"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "w22-olhar-torto",
+   "duracao": 6,
+   "imagem": "../ep09/g23-olhar-torto",
+   "direcao": {
+    "personagens": {
+     "THE BOY": "the teenage boy with messy dark hair, light blue shirt and navy trousers, on the LEFT",
+     "THE LADY": "the lady of about 60 with short wavy brown hair, navy cardigan, red ribbon with a silver medal, in the CENTER behind, arms crossed",
+     "THE GIRL": "the young woman with a dark low ponytail and a sage green short-sleeve dress, on the RIGHT"
+    },
+    "quadro_inicial": "THE LADY, arms crossed, looks sideways; THE BOY has his right and left palms open upward; THE GIRL has her palms joined; all three are visible from the waist up",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 2,
+      "acao": "THE LADY looks down at THE BOY's open left hand and purses her lips, judging."
+     },
+     {
+      "de": 2,
+      "ate": 3,
+      "acao": "THE LADY opens her eyes wide, embarrassed, realizing she was seen."
+     },
+     {
+      "de": 3,
+      "ate": 5,
+      "acao": "THE LADY looks up at the ceiling and whistles with rounded lips, pretending nothing happened."
+     },
+     {
+      "de": 5,
+      "ate": 6,
+      "acao": "THE LADY looks sideways again with pursed lips."
+     }
+    ],
+    "quadro_final": "the same composition as the first frame: THE BOY on the LEFT, THE LADY in the CENTER behind, THE GIRL on the RIGHT",
+    "fixo": [
+     "THE BOY and THE GIRL stay in the frame, in the same place and the same size, the whole time",
+     "both arms of THE LADY stay crossed",
+     "both hands of THE BOY stay open and still",
+     "both hands of THE GIRL stay joined"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   },
+   "fim": "../ep09/g23-olhar-torto",
+   "negativo_extra": "zoom in, close-up, reframing, people leaving the frame, floating hand",
+   "cfg": 0.7
+  },
+  {
+   "id": "w23-silencio",
+   "duracao": 5,
+   "imagem": "../ep09/g17-amem",
+   "direcao": {
+    "personagens": {
+     "THE BOY": "the teenage boy with messy dark hair, light blue shirt and navy trousers, on the LEFT",
+     "THE LADY": "the lady of about 60 with short wavy brown hair, navy cardigan, red ribbon with a silver medal, in the CENTER behind",
+     "THE GIRL": "the young woman with a dark low ponytail and a sage green short-sleeve dress, on the RIGHT"
+    },
+    "quadro_inicial": "THE BOY covers his mouth with his right hand; THE LADY holds her right index finger on her lips; THE GIRL holds back a laugh, both hands joined at her waist",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 2.5,
+      "acao": "THE BOY looks to the left and to the right with only his eyes, ashamed, his right hand over his mouth."
+     },
+     {
+      "de": 2.5,
+      "ate": 5,
+      "acao": "THE LADY leans two centimeters toward THE BOY, frowning, her right index finger on her lips; THE GIRL presses her lips to hold back a laugh."
+     }
+    ],
+    "quadro_final": "THE BOY ashamed with his mouth covered, THE LADY frowning at him",
+    "fixo": [
+     "THE BOY's right hand stays over his mouth, his left arm hangs down",
+     "THE LADY's right index finger stays on her lips",
+     "both hands of THE GIRL stay joined"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip",
+    "pessoas": "Three people in focus and three blurred people behind"
+   }
+  },
+  {
+   "id": "w24-amem",
+   "duracao": 4,
+   "imagem": "../ep09/g17-amem",
+   "direcao": {
+    "personagens": {
+     "THE BOY": "the teenage boy with messy dark hair, light blue shirt and navy trousers, on the LEFT",
+     "THE LADY": "the lady of about 60 with short wavy brown hair, navy cardigan, red ribbon with a silver medal, in the CENTER behind",
+     "THE GIRL": "the young woman with a dark low ponytail and a sage green short-sleeve dress, on the RIGHT"
+    },
+    "quadro_inicial": "THE BOY covers his mouth with his right hand; THE LADY holds her right index finger on her lips; THE GIRL has both hands joined at her waist",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 1,
+      "acao": "THE BOY keeps his right hand over his mouth, eyes wide."
+     },
+     {
+      "de": 1,
+      "ate": 2,
+      "acao": "THE BOY lowers his right hand from his mouth down to the side of his body."
+     },
+     {
+      "de": 2,
+      "ate": 4,
+      "acao": "THE BOY speaks one word happily with his mouth open, then closes his lips, looking ahead with a calm smile, his right arm down."
+     }
+    ],
+    "quadro_final": "THE BOY with a calm smile, right and left arms down",
+    "fixo": [
+     "THE LADY's right index finger stays on her lips",
+     "both hands of THE GIRL stay joined",
+     "THE BOY's left arm hangs down"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip",
+    "pessoas": "Three people in focus and three blurred people behind"
+   },
+   "nota": "usar o INVERTIDO: fala o Amém e a mão sobe para tapar a boca",
+   "inverter": true
+  },
+  {
+   "id": "w25-nao-tem",
+   "duracao": 3,
+   "imagem": "../ep09/c17-fatima",
+   "direcao": {
+    "personagens": {
+     "THE LADY": "the lady of about 60 with short wavy brown hair, navy cardigan, red ribbon with a silver medal, in the CENTER"
+    },
+    "quadro_inicial": "close view of THE LADY frowning, right index finger vertical on her lips, left hand holding a rosary",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 1.5,
+      "acao": "THE LADY blows a silent shush with rounded lips behind her right index finger, frowning."
+     },
+     {
+      "de": 1.5,
+      "ate": 3,
+      "acao": "THE LADY shakes her head once from side to side, right index finger still on her lips."
+     }
+    ],
+    "quadro_final": "THE LADY frowning, right index finger on her lips",
+    "fixo": [
+     "the left hand stays on the rosary",
+     "the people at the edges stay still"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip",
+    "pessoas": "One person in focus and three people partly visible around her"
+   }
+  },
+  {
+   "id": "w27-em-casa",
+   "duracao": 3,
+   "imagem": "../ep09/c11-close",
+   "direcao": {
+    "personagens": {
+     "THE GIRL": "the young woman with a dark low ponytail and a sage green short-sleeve dress, on the LEFT, in profile",
+     "THE LADY": "the lady of about 60 with short wavy brown hair, navy cardigan, red ribbon with a silver medal, on the RIGHT"
+    },
+    "quadro_inicial": "THE GIRL and THE LADY pray, both hands of each one joined on a rosary; THE LADY has her eyes closed",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 1.5,
+      "acao": "THE LADY opens her eyes and says one word softly, smiling, both hands on her rosary."
+     },
+     {
+      "de": 1.5,
+      "ate": 3,
+      "acao": "THE GIRL turns only her head to THE LADY and the two smile at each other."
+     }
+    ],
+    "quadro_final": "THE GIRL and THE LADY smiling at each other",
+    "fixo": [
+     "both hands of each one stay on the own rosary",
+     "the giant rosary stays still"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   }
+  },
+  {
+   "id": "w29-seu-lado",
+   "duracao": 4,
+   "imagem": "../ep09/c23-fatima",
+   "direcao": {
+    "personagens": {
+     "THE LADY": "the lady of about 60 with short wavy brown hair, navy cardigan, red ribbon with a silver medal, in the CENTER, arms crossed"
+    },
+    "quadro_inicial": "close view of THE LADY with both arms crossed, looking sideways to the LEFT, lips pursed; parts of a boy and a girl are visible at the edges",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 1.2,
+      "acao": "THE LADY looks sideways with pursed lips, her right and left arms crossed."
+     },
+     {
+      "de": 1.2,
+      "ate": 2.2,
+      "acao": "THE LADY turns her eyes to the camera and raises both eyebrows, surprised."
+     },
+     {
+      "de": 2.2,
+      "ate": 4,
+      "acao": "THE LADY breaks into a big warm smile and winks once with her left eye at the camera."
+     }
+    ],
+    "quadro_final": "THE LADY smiling warmly at the camera, arms crossed",
+    "fixo": [
+     "both arms stay crossed",
+     "the people at the edges stay still"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip",
+    "pessoas": "One person in focus and two people partly visible at the edges"
+   }
+  },
+  {
+   "id": "w30-bordao-fatima",
+   "duracao": 5,
+   "imagem": "../ep09/g18-bordao-fatima",
+   "direcao": {
+    "personagens": {
+     "THE LADY": "the lady of about 60 with short wavy brown hair, navy cardigan, red ribbon with a silver medal, in the CENTER, with a brown handbag"
+    },
+    "quadro_inicial": "THE LADY looks at the camera, right hand (on the LEFT side of the picture) flat on her chest, left forearm bent holding the handbag",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 2.3,
+      "acao": "THE LADY keeps her right hand flat on her chest and speaks proudly to the camera."
+     },
+     {
+      "de": 2.3,
+      "ate": 3.2,
+      "acao": "THE LADY moves the same right hand forward from her chest and points at the camera with the index finger, the other fingers curled."
+     },
+     {
+      "de": 3.2,
+      "ate": 5,
+      "acao": "THE LADY holds the point toward the camera with her right index finger, completely still, smiling, one eyebrow raised."
+     }
+    ],
+    "quadro_final": "THE LADY pointing at the camera with her right index finger",
+    "fixo": [
+     "the left hand and the handbag never move",
+     "the red ribbon and the medal stay in place"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   },
+   "fim": "../ep09/g18b-bordao-fatima-aponta",
+   "negativo_extra": "thumbs up, open palm, waving",
+   "cfg": 0.7
+  }
+ ]
+}

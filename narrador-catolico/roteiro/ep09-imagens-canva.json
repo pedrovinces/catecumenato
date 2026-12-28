@@ -42,7 +42,10 @@
     "g33-fatima-inquieta": "MAHfByKjW-I",
     "g34-sacrario": "MAHfB8hB2_c",
     "g35-bordao-padre": "MAHfBxxIZ_8",
-    "g35b-bordao-padre-aponta": "MAHfBwJ7eSI"
+    "g35b-bordao-padre-aponta": "MAHfBwJ7eSI",
+    "g29a-joelho-em-pe": "MAHfChwgXbE",
+    "g25a-convida": "MAHfCiz8ss8",
+    "g09a-mosquito-so": "MAHfBF0rKwo"
   },
   "reusos": [
     "ep06/p10-genuflexao",
@@ -58,5 +61,6 @@
     "bordao": "g18 é o quadro inicial (mão direita no peito) e g18b o final (a mesma mão aponta), para usar como \"fim\" no clipe",
     "closes": "a mão é SEMPRE a do próprio personagem (autor, 28/12): pedir ombro, cotovelo e mão no quadro (\"continuous V shape\"); a 1a versão dos closes da testa tinha a mão entrando de fora e foi trocada",
     "pares para clipe": "g30 (de pé) → g06 (inclinados); g35 → g35b e g18 → g18b (mão no peito → aponta); g20 → g21 → ep06/p10 (genuflexão)"
-  }
+  },
+  "design_trabalho_2": "DAHfCrMpU34"
 }
