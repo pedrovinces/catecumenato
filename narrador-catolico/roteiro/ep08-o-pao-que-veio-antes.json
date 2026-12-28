@@ -57,19 +57,13 @@
         {
           "palavra": "o Novo traz",
           "evento": "cores"
-        },
-        {
-          "palavra": "a Eucaristia",
-          "evento": "titulo",
-          "ancora": "fim"
         }
       ],
       "textos": [
         {
           "conteudo": "SINAIS DA EUCARISTIA\n{O PÃO QUE VEIO ANTES}",
           "entrada": "pop",
-          "palavra": "a Eucaristia",
-          "ancora": "fim",
+          "palavra": "os sinais",
           "posicao": "titulo",
           "y": 1000
         }
@@ -294,6 +288,11 @@
           "arquivo": "foley-ep08-perfeicao",
           "inicio": 0,
           "volume": -4
+        },
+        {
+          "arquivo": "thud-livro",
+          "gatilho": "é o mesmo",
+          "volume": 4
         }
       ]
     },

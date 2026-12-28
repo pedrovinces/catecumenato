@@ -230,11 +230,9 @@ const Mana: React.FC = () => {
       <BalaoEm de={ev("cade")} ate={pal("E Deus respondeu") - 3} texto="CADÊ A COMIDA?" cx={720} y={430} alvo={[560, 620]} />
       <BalaoEm de={ev("pergunta")} ate={pal("Era um pão") - 3} texto="QUE É ISTO?" cx={700} y={420} alvo={[560, 640]} tam={48} />
       <Fileira top={590} ate={pal("Era um pão") - 3} itens={[{ texto: "= MANÁ", em: ev("mana"), ouro: true }]} />
-      <Fileira top={430} coluna ate={pal("Guarde essa imagem") - 3} tam={40} itens={[{ texto: "DO ALTO", em: ev("g1") }, { texto: "DE GRAÇA", em: ev("g2") }, { texto: "TODOS OS DIAS", em: ev("g3"), ouro: true }]} />
+      <Lado lado="esquerda" top={TOPO + 10} ate={pal("Guarde essa imagem") - 3} tam={56} itens={[{ texto: "DO ALTO", em: ev("g1") }, { texto: "DE GRAÇA", em: ev("g2") }, { texto: "TODOS OS DIAS", em: ev("g3"), ouro: true }]} />
       <Selo texto="SÉCULOS DEPOIS" de={ev("seculos") ?? cena.duracao} ate={pal("Eu sou") - 3} x={600} y={TOPO + 20} />
-      <Rotulo texto="FIGURA · O MANÁ" de={umdia} ate={sempre} />
       <Fileira top={430} ate={sempre} itens={[{ texto: "POR UM DIA", em: umdia }]} />
-      <Rotulo texto="REALIDADE · A EUCARISTIA" ouro de={sempre} ate={cena.duracao} top={BAIXO_ROT} esq={56} />
       <Lado lado="direita" top={BAIXO_ROT - 10} ate={cena.duracao} tam={38} itens={[{ texto: "PARA SEMPRE", em: ev("sempre"), ouro: true }]} />
     </>
   );
@@ -250,10 +248,10 @@ const Elias: React.FC = () => {
   const n = Math.max(1, Math.min(40, Math.round(interpolate(f, [dias, fimDias], [1, 40], clamp))));
   return (
     <>
-      <Fileira top={430} coluna ate={pal("Foi então") - 3} tam={40} itens={[{ texto: "SEM FORÇA", em: ev("s1") }, { texto: "SEM COMPANHIA", em: ev("s2") }, { texto: "SEM FUTURO", em: ev("s3") }]} />
+      <Lado lado="direita" top={TOPO + 10} ate={pal("Foi então") - 3} tam={40} itens={[{ texto: "SEM FORÇA", em: ev("s1") }, { texto: "SEM COMPANHIA", em: ev("s2") }, { texto: "SEM FUTURO", em: ev("s3") }]} />
       <BalaoEm de={ev("levanta")} ate={pal("Elias abriu") - 3} texto="LEVANTA-TE E COME" cx={360} y={470} alvo={[690, 540]} />
       <BalaoEm de={zzz} ate={volta} texto="Zzz…" cx={300} y={600} alvo={[420, 780]} tam={52} />
-      <Selo texto="+ 5 MINUTINHOS" de={zzz + 6} ate={volta} x={540} y={TOPO + 10} />
+      <Selo texto="+ 5 MINUTINHOS" de={zzz + 6} ate={volta} x={50} y={TOPO + 130} />
       <BalaoEm de={ev("levanta2")} ate={pal("E o texto diz") - 3} texto={"LEVANTA-TE E COME:\nTENS UM LONGO CAMINHO"} cx={350} y={470} alvo={[690, 540]} tam={38} />
       {f >= dias && (
         <div style={{ position: "absolute", top: TOPO + 4, right: 124, transform: `scale(${n === 40 ? interpolate(f - fimDias, [0, 4, 9], [1, 1.3, 1], clamp) : 1})`, transformOrigin: "right center", opacity: saindo(f, cena.duracao) }}>
@@ -271,8 +269,6 @@ const Eucaristia: React.FC = () => {
   const e = pal("É exatamente") - 3;
   return (
     <>
-      <Rotulo texto="FIGURA · O PÃO DE ELIAS" de={4} ate={e} />
-      <Rotulo texto="REALIDADE · A EUCARISTIA" ouro de={e} ate={pal("uma vida inteira") - 3} top={BAIXO_ROT} esq={56} />
     </>
   );
 };
@@ -290,22 +286,26 @@ const Perfeicao: React.FC = () => {
   const x1 = ev("x1"), x2 = ev("x2"), x3 = ev("x3"), mesmo = ev("mesmo");
   return (
     <>
-      <Rotulo texto="FIGURA · OS SACRIFÍCIOS" de={SELO} ate={cruz} />
       <BalaoEm de={ev("folga")} ate={cruz} texto="PRÓXIMO…" cx={330} y={560} alvo={[600, 700]} tam={46} />
-      <Rotulo texto="REALIDADE · A CRUZ" ouro de={cruz} ate={porisso} top={CRUZ_Y} />
       {f >= sempre && f < porisso && (
         <div style={{ position: "absolute", right: 70, top: CRUZ_Y + 62, textAlign: "right", transform: `scale(${pop(f, sempre, 8)})`, transformOrigin: "right center", opacity: saindo(f, porisso), fontFamily: SERIFA, fontWeight: 700, fontSize: 58, lineHeight: 1.05, color: "#FFFFFF", WebkitTextStroke: "3px #2A1D0C", paintOrder: "stroke fill", textShadow: "0 8px 20px rgba(0,0,0,0.6)" }}>
           UMA VEZ<br /><span style={{ color: "#F2C14E" }}>PARA<br />SEMPRE</span>
         </div>
       )}
-      <Lado lado="esquerda" top={870} ate={repara} tam={30} itens={[
+      <Lado lado="esquerda" top={870} ate={mesmo !== undefined ? mesmo + 6 : repara} tam={30} itens={[
         { texto: "MORRE DE NOVO", em: x1, risco: x1 !== undefined ? x1 + 10 : undefined },
         { texto: "SACRIFÍCIO NOVO", em: x2, risco: x2 !== undefined ? x2 + 10 : undefined },
       ]} />
-      <Lado lado="direita" top={870} ate={repara} tam={30} itens={[
+      <Lado lado="direita" top={870} ate={mesmo !== undefined ? mesmo + 6 : repara} tam={30} itens={[
         { texto: "COMPLEMENTO", em: x3, risco: x3 !== undefined ? x3 + 10 : undefined },
       ]} />
-      <Fileira top={1010} ate={repara} tam={34} itens={[{ texto: "O MESMO · TORNADO PRESENTE", em: mesmo, ouro: true }]} />
+      {mesmo !== undefined && f >= mesmo && f < repara && (
+        <div style={{ position: "absolute", left: 0, right: 0, top: 880, display: "flex", justifyContent: "center", opacity: saindo(f, repara) }}>
+          <div style={{ transform: `rotate(-6deg) scale(${interpolate(f - mesmo, [0, 3, 5, 7], [2.6, 0.9, 1.04, 1], clamp)})`, opacity: interpolate(f - mesmo, [0, 1], [0, 1], clamp), fontFamily: SERIFA, fontWeight: 700, fontSize: 82, lineHeight: 1.0, letterSpacing: "0.05em", textAlign: "center", color: "#1A1424", background: "#F2C14E", border: "7px double #1A1424", outline: "4px solid #FFF3C4", borderRadius: 12, padding: "14px 30px 10px", boxShadow: "0 18px 40px rgba(0,0,0,0.6)", whiteSpace: "nowrap" }}>
+            O MESMO<br />SACRIFÍCIO
+          </div>
+        </div>
+      )}
       <Fileira top={372} coluna ate={pal("É Ele mesmo") + 12} tam={40} itens={[
         { texto: "SÍMBOLO", em: ev("y1"), risco: (ev("y1") ?? 0) + 10 },
         { texto: "SIMPLES LEMBRANÇA", em: ev("y2"), risco: (ev("y2") ?? 0) + 12 },
