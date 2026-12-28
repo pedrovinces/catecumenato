@@ -1,6 +1,9 @@
-# Ep. 07 · "7 momentos da missa (e o porquê de cada um)" · roteiro de narração (VERSÃO 3, 28/12, a aprovar)
+# Ep. 07 · "7 momentos da missa (e o porquê de cada um)" · roteiro de narração · PARTE 1 (APROVADO pelo autor em 28/12: "pode fazer")
 
-No repositório este episódio usa o código `ep09`; para o autor e no Drive ele é o Ep. 07.
+No repositório este episódio usa os códigos `ep09` (parte 1) e `ep10` (parte 2, `docs/ep10-roteiro.md`); para o autor e no Drive
+eles são o Ep. 07 (Parte 1) e o Ep. 07 (Parte 2). Dividido em duas partes em 28/12 para não cortar a conversa e ficar abaixo
+de 3 minutos. Frases novas por causa da divisão, a conferir pelo autor: "São duas partes...", o fecho da parte 1 e a
+abertura da parte 2. As fontes abaixo valem para as duas.
 
 Pedido do autor (28/12): continuação de "Os 7 erros na missa" (Ep. 05), com outros sete pontos, explicando o
 fundamento de cada um. Formato escolhido por ele: a mistura das opções A e C (o "porquê" de cada gesto, com perguntas
@@ -107,7 +110,7 @@ tempo não limita a conversa.
 - Os erros de palavra do item 4 são os que eu supus mais comuns. O autor aprovou assim (28/12).
 
 ```
-ROTEIRO DE NARRAÇÃO · EP. 07 · "7 MOMENTOS DA MISSA" · VERSÃO 3 (conversa com quem assiste)
+ROTEIRO DE NARRAÇÃO · EP. 07 (PARTE 1) · "7 MOMENTOS DA MISSA"
 Cada linha é uma respiração. MAIÚSCULAS = ênfase. Fale como quem conversa com um amigo no banco da igreja.
 
 [GANCHO]
@@ -119,6 +122,7 @@ O direito! Até tocar o chão.
 (sorrindo) E aí, acertou?
 Então fica comigo, que a gente vai falar de sete momentos da missa,
 e no último tem uma palavra que você NÃO deve dizer, e muita gente fala.
+São duas partes, e nesta a gente começa pelos três primeiros.
 
 [1 · O JOELHO]
 (tom: mostrando, com calma)
@@ -158,60 +162,15 @@ Viu como é diferente quando a gente faz com calma?
 E antes do Evangelho são três cruzinhas, com o polegar: na testa, na boca e no peito.
 É como pedir que a Palavra de Deus entre na cabeça, saia pela boca e more no coração.
 
-[4 · AS PALAVRAS CERTAS]
-(tom: cúmplice)
-O quarto é prestar atenção nas palavras que a gente reza.
-No Pai-nosso, você fala "perdoai as nossas ofensas"?
-Então falta um pedacinho, porque é "perdoai-NOS as nossas ofensas".
-E na Ave-Maria é "bendito é o fruto DO vosso ventre", e não "em vosso ventre".
-Aí você me diz: ah, mas Deus entende!
-Entende, claro que entende.
-(divertido) O problema é que, no automático, a boca vai rezando
-e a cabeça já está lá no estacionamento, procurando o carro.
-
-[5 · RECEBA O SENHOR]
-(tom: explicando)
-O quinto é uma resposta que muita gente fala enrolado, porque não sabe direito a letra.
-Sabe quando o padre diz: "Orai, irmãos e irmãs, para que o meu e o vosso sacrifício seja aceito"?
-Percebeu que ele fala o meu e o VOSSO?
-Quer dizer que você não está ali assistindo: você está oferecendo junto com ele.
-Por isso a gente fica de pé e responde, com vontade:
-"Receba o Senhor por tuas mãos este sacrifício,
-para glória do seu nome,
-para nosso bem e de toda a sua santa Igreja."
-(divertido) E se você era do time do "hum, hum, hum, santa Igreja", agora já sabe a letra.
-
-[6 · AS MÃOS]
-(tom: provocando)
-O sexto dá discussão até na porta da igreja:
-no Pai-nosso, levanta as mãos ou não levanta?
-Pense rápido: três, dois, um...
-Depende! Deixa eu te explicar.
-O Missal manda o PADRE rezar de mãos estendidas.
-Para o povo, ele não diz nada: nem manda, nem proíbe.
-Então siga o padre da sua paróquia: se ele convidar, levante as mãos;
-se não convidar, mãos juntas e o coração no Pai.
-(sorrindo) E nada de olhar torto para quem faz diferente, combinado?
-
-[7 · O AMÉM]
-(tom: a promessa do começo)
-E chegamos ao sétimo, que eu te prometi lá no início: a palavra que você não deve dizer.
-Quando acaba o Pai-nosso, qual é a palavra que vem na ponta da língua? Amém!
-Mas no Pai-nosso da missa a gente NÃO diz Amém.
-E sabe por quê? Porque a oração ainda não acabou.
-O padre continua, sozinho: "Livrai-nos de todos os males, ó Pai",
-e quem termina é o povo, todo mundo junto:
-"Vosso é o reino, o poder e a glória para sempre".
-(sorrindo) Agora, rezando em casa, aí sim, você termina com o Amém.
-
 [FECHO]
 (tom: caloroso)
-Viu como tudo muda quando a gente sabe por que está fazendo?
-Então me conta aqui nos comentários: qual desses você não sabia?
-E manda para quem senta do seu lado na missa.
+E esses foram os três primeiros momentos.
+Me conta aqui nos comentários: qual deles você não sabia?
+E fica de olho na parte 2, que tem mais quatro,
+e é lá que eu te conto a palavra que você não deve dizer.
 ‖ respiro longo
 (sorrindo) E foi assim que eu aprendi.
 E agora você também.
 ```
 
-Estimativa: 783 palavras; perto de 4:10 na velocidade dos últimos episódios (1,3x), com o cartão final.
+Estimativa: 441 palavras; perto de 2:23 na velocidade dos últimos episódios (1,3x), com o cartão final.

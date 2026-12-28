@@ -1,5 +1,5 @@
 {
-  "_comentario": "Ep. 07 (código ep09), '7 momentos da missa'. Mídias do Canva (generate-image, 9:16), páginas 71 a 87 do design de trabalho, na ordem abaixo. Geradas e conferidas em 28/12.",
+  "_comentario": "Ep. 07 (código ep09), '7 momentos da missa'. Mídias do Canva (generate-image, 9:16), páginas 71 a 97 do design de trabalho, na ordem abaixo. Geradas e conferidas em 28/12.",
   "design_trabalho": "DAHdiSYiliw",
   "referencias": {
     "thiago": "MAHfBDWmjAQ",
@@ -26,7 +26,17 @@
     "g16-padre-orante": "MAHfBGmprEA",
     "g17-amem": "MAHfBMp-_oo",
     "g18-bordao-fatima": "MAHfBNu_ZdM",
-    "g18b-bordao-fatima-aponta": "MAHfBBwu9rE"
+    "g18b-bordao-fatima-aponta": "MAHfBBwu9rE",
+    "g20-em-pe": "MAHfBw2sUZs",
+    "g21-descendo": "MAHfB_65zdw",
+    "g22-palavra": "MAHfB1SA4-8",
+    "g23-olhar-torto": "MAHfB1tiq20",
+    "g24-testa": "MAHfByxJfWU",
+    "g25-peito": "MAHfB_d9XAg",
+    "g26-ombro-direito": "MAHfB8i017w",
+    "g27-polegar-testa": "MAHfB8AuinM",
+    "g28-polegar-peito": "MAHfB65Xjkk",
+    "g29-joelho": "MAHfB4qDYcE"
   },
   "reusos": [
     "ep06/p10-genuflexao",
@@ -39,6 +49,7 @@
     "g08-sinal": "mão na testa sai como continência ou tapa no rosto; por isso a cena é o terceiro ponto (ombro esquerdo)",
     "g10-cruzinhas": "pedido na testa sai com o indicador; na boca, com 'thumbs-up', saiu com o polegar",
     "g09-mosquito": "para o clipe: a imagem é o quadro final (ela segurando o pulso dele); o inicial, só com o Thiago abanando, é a mídia MAHfBF0rKwo",
-    "bordao": "g18 é o quadro inicial (mão direita no peito) e g18b o final (a mesma mão aponta), para usar como \"fim\" no clipe"
+    "bordao": "g18 é o quadro inicial (mão direita no peito) e g18b o final (a mesma mão aponta), para usar como \"fim\" no clipe",
+    "closes": "a mão é SEMPRE a do próprio personagem (autor, 28/12): pedir ombro, cotovelo e mão no quadro (\"continuous V shape\"); a 1a versão dos closes da testa tinha a mão entrando de fora e foi trocada"
   }
 }

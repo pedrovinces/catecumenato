@@ -485,13 +485,20 @@ O Playwright está em `devDependencies`. Scripts de uso único da sessão na nuv
 - Continuação do Ep. 05 ("Os 7 erros na missa"), pedida pelo autor em 28/12. Formato escolhido por ele: o "porquê" de
   cada gesto, com perguntas de certo ou errado e contagem em alguns itens; os 5 primeiros segundos têm de segurar no
   Instagram (gancho: "Qual joelho vai ao chão: o direito ou o esquerdo?"). Thiago e Clara de volta.
-- Roteiro, fontes lidas e pendências em `docs/ep09-roteiro.md` (versão 3 de 28/12, a aprovar; o storyboard ainda está com o texto da versão 1). Ordem: joelho, inclinação,
+- Roteiro, fontes lidas e pendências em `docs/ep09-roteiro.md` e `docs/ep10-roteiro.md` (aprovados em 28/12). Ordem: joelho, inclinação,
   sinal da cruz, palavras certas, "Receba o Senhor", mãos no Pai-nosso, Pai-nosso sem Amém (promessa do gancho).
 - Mãos no Pai-nosso: não há norma para o povo (a IGMR 152 trata do padre); não chamar de erro; a narração manda
   seguir o padre da paróquia. Textos do Missal de 2023 vêm de transcrições: conferir no impresso antes de gravar.
 - Drive: `Episódio 07 - 7 momentos da missa` (id `11zGFDhRGRtwoa5T0ButTeLr4WmultVYz`); "momentos" e não "gestos" (autor, 28/12): engloba o gesto e o que se fala.
-- Storyboard (28/12): `scripts/storyboard_ep09.py` gera `docs/ep09-storyboard.html` (confere que o texto dos planos é igual ao
-  do roteiro); 30 planos, imagens novas em `assets/img/ep09/` e 5 do Ep. 05; ids em `roteiro/ep09-imagens-canva.json`.
+- DUAS PARTES (28/12): parte 1 = `ep09` (joelho, inclinação, sinal da cruz), parte 2 = `ep10` (palavras, "Receba o Senhor",
+  mãos, Amém). Drive: `Parte 1` (id `10tgzUsMNphBDXLZ8mIpoy2f_YSKvC-nG`) e `Parte 2` (id `1KSnDcqOCWwUHcnWACbXkOIQgp3mndfI-`) dentro da pasta do episódio;
+  as imagens das duas ficam em `assets/img/ep09/` e na pasta da parte 1.
+- Storyboard: `scripts/storyboard_ep09.py` gera `docs/ep09-10-storyboard.html` (63 planos; confere que o texto dos planos é igual
+  ao dos roteiros); conferir as miniaturas com `node scripts/storyboard_quadros_png.cjs <html> <pasta>`. O autor quer QUASE TUDO
+  ANIMADO, com closes, e em cada plano: miniatura, o que acontece, trecho da narração e se é animado ou não.
+- Close de gesto: a mão é a do PRÓPRIO personagem (autor, 28/12: "a gente faz o sinal da cruz em nós mesmos"). Na imagem e no
+  clipe, mostrar o braço ligado ao corpo; nunca mão entrando de fora do quadro. Sinal da cruz com um close por ponto.
+- Clipes: 42 novos, ~260 s, até US$ 36 (estimativa); NÃO autorizados ainda, pedir depois da narração gravada.
 - Bordão com a DONA FÁTIMA, no lugar do Thiago e da Clara, e ela ao longo das situações (autor, 28/12). O humor vem de QUEM
   ELA É: "uma personagem cômica por ser quem ela é, a tia carola da igreja". Nada de pô-la em papéis de fora (treinadora de
   academia e inseticida foram trocados). Visual: fita vermelha com medalha, terço enrolado no punho esquerdo, bolsa com

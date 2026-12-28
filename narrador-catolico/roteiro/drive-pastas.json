@@ -115,13 +115,23 @@
   "legenda": "docs/ep08-legenda-instagram.md"
  },
  "ep09": {
-  "rotulo": "Ep. 07",
-  "pasta": "11zGFDhRGRtwoa5T0ButTeLr4WmultVYz",
+  "rotulo": "Ep. 07 (Parte 1)",
+  "pasta": "10tgzUsMNphBDXLZ8mIpoy2f_YSKvC-nG",
   "pasta_storyboard": "11zGFDhRGRtwoa5T0ButTeLr4WmultVYz",
-  "legenda": "docs/ep09-legenda-instagram.md",
   "storyboard": {
-   "docs/ep09-storyboard-celular.pdf": "Ep. 07 - Storyboard (celular).pdf",
-   "docs/ep09-storyboard.pdf": "Ep. 07 - Storyboard (A4).pdf"
-  }
+   "docs/ep09-10-storyboard-celular.pdf": "Ep. 07 - Storyboard (celular).pdf",
+   "docs/ep09-10-storyboard.pdf": "Ep. 07 - Storyboard (A4).pdf"
+  },
+  "legenda": "docs/ep09-legenda-instagram.md"
+ },
+ "ep10": {
+  "rotulo": "Ep. 07 (Parte 2)",
+  "pasta": "1KSnDcqOCWwUHcnWACbXkOIQgp3mndfI-",
+  "pasta_storyboard": "11zGFDhRGRtwoa5T0ButTeLr4WmultVYz",
+  "storyboard": {
+   "docs/ep09-10-storyboard-celular.pdf": "Ep. 07 - Storyboard (celular).pdf",
+   "docs/ep09-10-storyboard.pdf": "Ep. 07 - Storyboard (A4).pdf"
+  },
+  "legenda": "docs/ep10-legenda-instagram.md"
  }
 }
