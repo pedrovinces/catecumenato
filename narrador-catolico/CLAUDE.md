@@ -474,3 +474,14 @@ O Playwright está em `devDependencies`. Scripts de uso único da sessão na nuv
   `Parte 1 - O esboço a lápis` (id `1cd0JAvxW9VB8QyhWtbSJd3YxZHw6qRvL`) e `Parte 2 - O pão que veio antes`
   (id `1qI3w5FFYbt5jHjajS5csxzd4C3P4AyBd`). O storyboard fica na pasta do episódio; narração e brutos, na de cada parte.
   Se o autor trocar os títulos, renomear as pastas com `drive_enviar.py renomear`.
+
+## Ep. 07: "7 gestos da missa (e o porquê de cada um)" (código ep09, a partir de 28/12)
+
+- Continuação do Ep. 05 ("Os 7 erros na missa"), pedida pelo autor em 28/12. Formato escolhido por ele: o "porquê" de
+  cada gesto, com perguntas de certo ou errado e contagem em alguns itens; os 5 primeiros segundos têm de segurar no
+  Instagram (gancho: "Qual joelho vai ao chão: o direito ou o esquerdo?"). Thiago e Clara de volta.
+- Roteiro, fontes lidas e pendências em `docs/ep09-roteiro.md` (rascunho 1, a aprovar). Ordem: joelho, inclinação,
+  sinal da cruz, palavras certas, "Receba o Senhor", mãos no Pai-nosso, Pai-nosso sem Amém (promessa do gancho).
+- Mãos no Pai-nosso: não há norma para o povo (a IGMR 152 trata do padre); não chamar de erro; a narração manda
+  seguir o padre da paróquia. Textos do Missal de 2023 vêm de transcrições: conferir no impresso antes de gravar.
+- Drive: `Episódio 07 - 7 gestos da missa` (id `11zGFDhRGRtwoa5T0ButTeLr4WmultVYz`); título provisório.

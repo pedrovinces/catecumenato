@@ -113,5 +113,11 @@
    "narracao-bruta.m4a": "Ep. 06 (Parte 2) - Narração (gravação original, 16-12).m4a"
   },
   "legenda": "docs/ep08-legenda-instagram.md"
+ },
+ "ep09": {
+  "rotulo": "Ep. 07",
+  "pasta": "11zGFDhRGRtwoa5T0ButTeLr4WmultVYz",
+  "pasta_storyboard": "11zGFDhRGRtwoa5T0ButTeLr4WmultVYz",
+  "legenda": "docs/ep09-legenda-instagram.md"
  }
 }
