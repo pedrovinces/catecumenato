@@ -10,6 +10,7 @@ Senhor"; genuflexão e reverência; mãos no Pai-nosso) e os três que sugeri ("
 Evangelho, a inclinação no Credo, a cabeça ao nome de Jesus), arrumados em sete.
 
 Personagens: Thiago e Clara (os do Ep. 05), com o contador na tela, agora "GESTOS: n/7". Título provisório.
+Dona Fátima (Ep. 2, 3 e 5) aparece ao longo das situações e diz o bordão no lugar dos dois (pedido do autor, 28/12).
 
 ## Os 5 primeiros segundos (três opções; a narração abaixo usa a 1)
 

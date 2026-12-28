@@ -486,4 +486,6 @@ O Playwright está em `devDependencies`. Scripts de uso único da sessão na nuv
   seguir o padre da paróquia. Textos do Missal de 2023 vêm de transcrições: conferir no impresso antes de gravar.
 - Drive: `Episódio 07 - 7 gestos da missa` (id `11zGFDhRGRtwoa5T0ButTeLr4WmultVYz`); título provisório.
 - Storyboard (28/12): `scripts/storyboard_ep09.py` gera `docs/ep09-storyboard.html` (confere que o texto dos planos é igual ao
-  do roteiro); 30 planos, 15 imagens novas em `assets/img/ep09/` e 6 do Ep. 05; ids em `roteiro/ep09-imagens-canva.json`.
+  do roteiro); 30 planos, imagens novas em `assets/img/ep09/` e 5 do Ep. 05; ids em `roteiro/ep09-imagens-canva.json`.
+- Bordão com a DONA FÁTIMA, no lugar do Thiago e da Clara, e ela ao longo das situações (autor, 28/12): pergunta do joelho,
+  academia, mosquito, resposta do povo, "hum, hum, hum" e Amém. Roupa: casaquinho azul-marinho sobre a blusa estampada.

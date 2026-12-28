@@ -1,39 +1,44 @@
 {
-  "_comentario": "Ep. 07 (código ep09), '7 gestos da missa'. Mídias do Canva (generate-image, 9:16), páginas 71 a 85 do design de trabalho, na ordem abaixo. Geradas e conferidas em 28/12.",
+  "_comentario": "Ep. 07 (código ep09), '7 gestos da missa'. Mídias do Canva (generate-image, 9:16), páginas 71 a 87 do design de trabalho, na ordem abaixo. Geradas e conferidas em 28/12.",
   "design_trabalho": "DAHdiSYiliw",
   "referencias": {
     "thiago": "MAHfBDWmjAQ",
     "clara": "MAHfBKd4DiA",
     "padre (cena p18b)": "MAHfBG4K-sY",
-    "os dois (cena p26)": "MAHfBJqsr2k"
+    "os dois (cena p26)": "MAHfBJqsr2k",
+    "dona fatima (retrato)": "MAHcBQCax9c",
+    "dona fatima (casaquinho, usar esta)": "MAHfBCj2hAM"
   },
   "ep09": {
-    "g01-qual-joelho": "MAHfBAX4SZ8",
-    "g03-academia": "MAHfBGCXaKE",
+    "g01-qual-joelho": "MAHfBBjlb7Q",
+    "g03-academia": "MAHfBK3eKzM",
     "g05-nome-jesus": "MAHfBDx0e9E",
     "g06-credo": "MAHfBNur_QQ",
     "g07-natal": "MAHfBHwYnnA",
     "g08-sinal": "MAHfBLER9ps",
-    "g09-mosquito": "MAHfBF0rKwo",
+    "g09-mosquito": "MAHfBL6NCPY",
     "g10-cruzinhas": "MAHfBCbL0Es",
     "g11-ave-maria": "MAHfBANddcY",
     "g12-estacionamento": "MAHfBCpj9Xo",
-    "g13-responde": "MAHfBHz-pcw",
-    "g14-resmungo": "MAHfBCRM01w",
+    "g13-responde": "MAHfBIpX8S0",
+    "g14-resmungo": "MAHfBHcY3iA",
     "g15-maos": "MAHfBFrqGtA",
     "g16-padre-orante": "MAHfBGmprEA",
-    "g17-amem": "MAHfBB0bulg"
+    "g17-amem": "MAHfBBfQiRY",
+    "g18-bordao-fatima": "MAHfBCj2hAM",
+    "g18b-bordao-fatima-aponta": "MAHfBKyISIU"
   },
   "reusos": [
     "ep06/p10-genuflexao",
     "ep06/p11-venia",
     "ep06/p12-adoracao",
     "ep06/p18b-convite",
-    "ep06/p25-gracas",
-    "ep06/p26-bordao"
+    "ep06/p25-gracas"
   ],
   "observacoes": {
     "g08-sinal": "mão na testa sai como continência ou tapa no rosto; por isso a cena é o terceiro ponto (ombro esquerdo)",
-    "g10-cruzinhas": "pedido na testa sai com o indicador; na boca, com 'thumbs-up', saiu com o polegar"
+    "g10-cruzinhas": "pedido na testa sai com o indicador; na boca, com 'thumbs-up', saiu com o polegar",
+    "g09-mosquito": "a Fátima saiu de calça (nas outras, saia): enquadrar da cintura para cima no vídeo",
+    "bordao": "g18 é o quadro inicial (mão direita no peito) e g18b o final (a mesma mão aponta), para usar como \"fim\" no clipe"
   }
 }

@@ -44,8 +44,9 @@ def b64(caminho, larg, alt=None, recorte=None):
 
 
 elenco = [
-    ("Thiago", "ep06/ref-thiago", (0.08, 0.02, 0.92, 0.5), "O mesmo do Ep. 05. Fica com quase todo o humor: a dúvida do joelho, o agachamento, o mosquito, a cabeça no estacionamento e o Amém que escapa.", "DO EP. 05"),
+    ("Thiago", "ep06/ref-thiago", (0.08, 0.02, 0.92, 0.5), "O mesmo do Ep. 05. É quem erra: a dúvida do joelho, o agachamento, o mosquito, a cabeça no estacionamento e o Amém que escapa.", "DO EP. 05"),
     ("Clara", "ep06/ref-clara", (0.08, 0.02, 0.92, 0.5), "A mesma do Ep. 05. É ela quem mostra o sinal da cruz, a vênia e a Ave-Maria.", "DO EP. 05"),
+    ("Dona Fátima", "ep09/g18-bordao-fatima", (0.08, 0.12, 0.92, 0.6), "Dos Ep. 2, 3 e 5, agora de casaquinho azul sobre a blusa estampada. A senhora do banco de trás que percebe tudo: aparece em seis situações e fecha o episódio com o bordão.", "FECHA O EPISÓDIO"),
     ("O Padre", "ep06/ref-padre", (0.1, 0.0, 0.9, 0.5), "O mesmo do Ep. 05. Sem piada nas cenas do altar.", "DO EP. 05"),
 ]
 html_elenco = "\n".join(
@@ -70,7 +71,7 @@ B = ["Gancho", "1 · O joelho", "2 · A inclinação", "3 · O sinal da cruz", "
 P = [
  ("ep09/g01-qual-joelho", 0, "Qual joelho vai ao chão na igreja: o direito ou o esquerdo?", "DIREITO OU <b>ESQUERDO?</b>",
   '<div class="tit" style="top:5%">QUAL <b>JOELHO?</b></div><div class="opc" style="left:8%;top:14.5%">DIREITO?</div><div class="opc" style="left:51%;top:14.5%">ESQUERDO?</div>',
-  "A pergunta já está escrita no primeiro quadro (muita gente começa sem som). O Thiago olha para os próprios joelhos, a Clara também não sabe.", "Ele olha de um joelho para o outro; ela leva a mão ao queixo.", "Trilha divertida, tique-taque de programa de perguntas.", "clipe", ""),
+  "A pergunta já está escrita no primeiro quadro (muita gente começa sem som). O Thiago olha para os próprios joelhos, a Clara também não sabe; atrás, a Dona Fátima sabe e se diverte.", "Ele olha de um joelho para o outro; a Dona Fátima ergue a sobrancelha.", "Trilha divertida, tique-taque de programa de perguntas.", "clipe", ""),
  ("ep09/g01-qual-joelho", 0, "Três, dois, um.", "TRÊS, DOIS, <b>UM</b>",
   '<div class="conta" style="top:3%">3</div><div class="opc" style="left:8%;top:14.5%">DIREITO?</div><div class="opc" style="left:51%;top:14.5%">ESQUERDO?</div>',
   "A contagem 3, 2, 1 no alto, um número por palavra.", "Aproximação rápida nos joelhos.", "Três bipes e um sinal de fim de tempo.", "imagem", ""),
@@ -83,7 +84,7 @@ P = [
  ("ep06/p12-adoracao", 1, "Genuflexão é adoração. Por isso ela é reservada ao Santíssimo. Passou diante do sacrário? Joelho direito no chão.", "GENUFLEXÃO É <b>ADORAÇÃO</b>",
   car("IGMR 274", "12%") + cont(1), "Os dois diante do sacrário. Nenhum letreiro sobre ele.", "Aproximação lenta; chamas das velas.", "Coro bem baixo.", "clipe", ""),
  ("ep09/g03-academia", 1, "Devagar. Não é agachamento de academia.", "NÃO É <b>AGACHAMENTO</b>",
-  cont(1) + '<div class="x" style="left:8%;top:12%">✕</div>', "Corte cômico: o Thiago agacha na academia com a roupa da missa; o instrutor não entende. A piada fica fora da igreja, longe do Santíssimo.", "Ele treme de esforço; o instrutor olha o cronômetro.", "Apito de treino, gemido curto.", "clipe", ""),
+  cont(1) + '<div class="x" style="left:8%;top:12%">✕</div>', "Corte cômico: o Thiago agacha na academia com a roupa da missa, e a treinadora é a Dona Fátima, de apito e cronômetro. A piada fica fora da igreja, longe do Santíssimo.", "Ele treme de esforço; ela confere o cronômetro e balança a cabeça.", "Apito de treino, gemido curto.", "clipe", ""),
  ("ep06/p11-venia", 2, "Dois: diante do altar não é joelho. É inclinação profunda.", "ALTAR: <b>INCLINAÇÃO PROFUNDA</b>",
   rot("2 · A INCLINAÇÃO") + cont(2) + car("IGMR 275", "84%"), "A Clara faz a inclinação diante do altar.", "Ela se inclina e se levanta, devagar (clipe do Ep. 05).", "Som do contador; órgão suave.", "clipe", ""),
  ("ep09/g05-nome-jesus", 2, "E tem duas que quase ninguém faz. Inclinar a cabeça ao nome de JESUS.", "AO NOME DE <b>JESUS</b>",
@@ -95,7 +96,7 @@ P = [
  ("ep09/g08-sinal", 3, "Três: o sinal da cruz. Mão direita: testa, peito, ombro esquerdo, ombro direito.", "TESTA, PEITO, <b>OMBRO, OMBRO</b>",
   rot("3 · O SINAL DA CRUZ") + cont(3) + "@PONTOS@", "Os quatro pontos numerados acendem um a um, no ritmo da fala. O ombro esquerdo dela aparece à direita de quem assiste.", "A mão direita percorre os quatro pontos, sem pressa; a imagem é a do terceiro.", "Uma nota de sino para cada ponto.", "clipe", ""),
  ("ep09/g09-mosquito", 3, "Aquele rabisco no ar parece mais espantar mosquito.", "ESPANTANDO <b>MOSQUITO</b>",
-  cont(3) + '<div class="x" style="left:10%;top:10%">✕</div>', "O Thiago faz o sinal correndo; um mosquito ofendido desvia da mão.", "A mão abana; o mosquito foge.", "Zumbido de mosquito, cortado no ✕.", "clipe", ""),
+  cont(3) + '<div class="x" style="left:10%;top:10%">✕</div>', "O Thiago faz o sinal correndo; a Dona Fátima acha que é mosquito mesmo e chega com o inseticida.", "A mão abana; ela mira; o mosquito foge.", "Zumbido de mosquito, um “tsss” de spray, corte no ✕.", "clipe", ""),
  ("ep09/g10-cruzinhas", 3, "No Evangelho são três cruzinhas, com o polegar: na testa, na boca e no peito.", "COM O <b>POLEGAR</b>",
   cont(3) + car("IGMR 134", "12%"), "O Thiago traça as três cruzinhas com o polegar; a imagem é a da segunda, na boca.", "O polegar vai da testa à boca e da boca ao peito, um ponto por palavra.", "Três notas subindo.", "clipe", ""),
  ("ep09/g05-nome-jesus", 3, "A Palavra na mente, nos lábios e no coração.", "",
@@ -109,11 +110,11 @@ P = [
  ("ep06/p18b-convite", 5, "Cinco. O padre diz: “Orai, irmãos e irmãs, para que o MEU e o VOSSO sacrifício seja aceito”.", "",
   rot("5 · RECEBA O SENHOR") + cont(5) + '<div class="frase" style="top:68%">o <b>MEU</b> e o <b>VOSSO</b> sacrifício</div>', "O padre no altar, voltado para o povo. A frase fica embaixo, sobre os bancos.", "Aproximação lenta do altar.", "Som do contador; a trilha fica solene.", "imagem", ""),
  ("ep09/g13-responde", 5, "O meu e o vosso: você também está oferecendo. Por isso a gente fica de pé e responde:", "VOCÊ TAMBÉM <b>ESTÁ OFERECENDO</b>",
-  cont(5) + car("IGMR 146", "13%"), "O povo de pé, mãos juntas.", "O povo se levanta.", "Bancos rangendo, todos de pé.", "clipe", ""),
+  cont(5) + car("IGMR 146", "13%"), "O povo de pé, mãos juntas. A Dona Fátima responde mais alto que todos.", "O povo se levanta.", "Bancos rangendo, todos de pé.", "clipe", ""),
  ("ep09/g13-responde", 5, "“Receba o Senhor por tuas mãos este sacrifício, para glória do seu nome, para nosso bem e de toda a sua santa Igreja.”", "",
   '<div class="frase" style="top:12%;font-size:7.5px">Receba o Senhor por tuas mãos<br>este sacrifício,<br>para glória do seu nome,<br>para nosso bem<br>e de toda a sua santa Igreja.</div>', "A resposta inteira na tela, linha por linha, para a pessoa aprender. A legenda sai para não repetir.", "Cada linha acende na hora da fala.", "Vozes do povo, bem baixas, junto com a narração.", "clipe", ""),
  ("ep09/g14-resmungo", 5, "Quem respondia “hum, hum, hum... santa Igreja” agora sabe a letra.", "“HUM, HUM, HUM...”",
-  cont(5) + '<div class="balao" style="left:5%;top:11%">HUM, HUM, HUM...</div>', "O Thiago resmunga de boca fechada; a Clara percebe.", "Ele olha de lado; ela ergue a sobrancelha.", "Murmúrio abafado, cômico.", "clipe", ""),
+  cont(5) + '<div class="balao" style="left:5%;top:11%">HUM, HUM, HUM...</div>', "O Thiago resmunga de boca fechada; atrás, a Dona Fátima põe a mão na orelha para ouvir.", "Ele olha de lado; ela se inclina, desconfiada.", "Murmúrio abafado, cômico.", "clipe", ""),
  ("ep09/g15-maos", 6, "Seis: no Pai-nosso, levanta as mãos ou não levanta? Três, dois, um.", "LEVANTA OU <b>NÃO LEVANTA?</b>",
   cont(6) + '<div class="conta" style="top:14%">3</div>', "Ele de mãos abertas, ela de mãos juntas, um olhando para o outro. Contagem 3, 2, 1.", "Ele sobe e desce as mãos, em dúvida.", "Os mesmos bipes do gancho.", "clipe", ""),
  ("ep09/g16-padre-orante", 6, "O Missal manda o PADRE estender as mãos. Para o povo, ele não manda.", "O MISSAL MANDA O <b>PADRE</b>",
@@ -121,15 +122,15 @@ P = [
  ("ep09/g05-nome-jesus", 6, "Então siga o padre da sua paróquia: se ele convidar, levante. Sem convite, mãos juntas e o coração no Pai.", "",
   cont(6) + '<div class="frase" style="top:12.5%">CONVIDOU? <b>LEVANTE</b><br>SEM CONVITE? <b>MÃOS JUNTAS</b></div>', "Os dois de mãos juntas. A regra em duas linhas, sem chamar ninguém de errado.", "Aproximação lenta.", "Coro suave.", "imagem", ""),
  ("ep09/g17-amem", 7, "Sete: a palavra que você não diz. No Pai-nosso da missa NÃO tem Amém.", "NÃO TEM <b>AMÉM</b>",
-  cont(7) + '<div class="risco" style="left:33%;top:11%">AMÉM</div>', "A palavra escondida do começo aparece: AMÉM, riscado. O Thiago soltou sozinho e a igreja olhou.", "Ele tapa a boca; as cabeças viram.", "Silêncio total, um “amém” solitário ecoando, grilo.", "clipe", ""),
+  cont(7) + '<div class="risco" style="left:33%;top:11%">AMÉM</div>', "A palavra escondida do começo aparece: AMÉM, riscado. O Thiago soltou sozinho e a igreja olhou, a Dona Fátima mais que todos.", "Ele tapa a boca; as cabeças viram.", "Silêncio total, um “amém” solitário ecoando, grilo.", "clipe", ""),
  ("ep09/g16-padre-orante", 7, "Porque a oração ainda não acabou. O padre continua sozinho: “Livrai-nos de todos os males, ó Pai”.", "A ORAÇÃO <b>NÃO ACABOU</b>",
   cont(7) + car("IGMR 81 · 153", "84%"), "O padre continua, de mãos estendidas.", "Zoom lento.", "Trilha cresce devagar.", "clipe", ""),
  ("ep09/g13-responde", 7, "E o povo fecha: “Vosso é o reino, o poder e a glória para sempre”.", "",
   cont(7) + '<div class="frase" style="top:12.5%">Vosso é o <b>reino</b>,<br>o <b>poder</b> e a <b>glória</b><br>para sempre</div>', "O povo responde junto, com força.", "Luz dourada cresce.", "Vozes do povo; acorde cheio.", "clipe", ""),
  ("ep09/g03-academia", 8, "Gesto sem sentido é ginástica.", "SEM SENTIDO, É <b>GINÁSTICA</b>", cont(7, True), "Volta a academia, por um segundo.", "Imagem parada.", "Apito curto.", "imagem", ""),
  ("ep06/p12-adoracao", 8, "Gesto com sentido é oração. Manda para quem senta do seu lado na missa.", "COM SENTIDO, É <b>ORAÇÃO</b>", cont(7, True), "Volta a adoração. O contador fica verde.", "Aproximação lenta do sacrário.", "Sino da moral da história (padrão da série).", "imagem", ""),
- ("ep06/p26-bordao", 8, "E foi assim que eu aprendi. E agora você também.", "E AGORA <b>VOCÊ TAMBÉM</b>", "",
-  "Os dois dizem juntos. Mão no peito até “E agora”, apontam em “você” e a imagem congela no FIM de “também”; cartão da logo.", "Mão no peito; depois apontam para a câmera, um de cada vez.", "Disco arranhado no congelamento; Amém com o sino.", "clipe", "congela"),
+ ("ep09/g18b-bordao-fatima-aponta", 8, "E foi assim que eu aprendi. E agora você também.", "E AGORA <b>VOCÊ TAMBÉM</b>", "",
+  "A Dona Fátima diz o bordão: quem “senta do seu lado na missa” é ela. Mão no peito até “E agora”, aponta em “você” e a imagem congela no FIM de “também”; cartão da logo.", "A mão direita sai do peito e aponta para a câmera (a imagem é a do quadro que congela).", "Disco arranhado no congelamento; Amém com o sino.", "clipe", "congela"),
 ]
 # testa, peito, ombro esquerdo dela (direita da tela), ombro direito dela (esquerda da tela), em % do quadro
 PONTOS = [(50, 27), (47, 64), (75, 50), (24, 54)]
@@ -200,11 +201,11 @@ pagina = f"""<meta charset="utf-8">
   <header>
     <div class="olho">Narrador Católico · Episódio 07</div>
     <h1>7 gestos <span>da missa</span></h1>
-    <p class="lead">O Thiago e a Clara voltam, agora com o porquê de cada gesto. O vídeo abre com uma pergunta e uma contagem, promete uma palavra que não se diz e entrega essa palavra no sétimo item. As piadas ficam fora do altar e do sacrário.</p>
+    <p class="lead">O Thiago e a Clara voltam, agora com o porquê de cada gesto, e a Dona Fátima acompanha tudo do banco de trás até fechar o episódio. O vídeo abre com uma pergunta e uma contagem, promete uma palavra que não se diz e entrega essa palavra no sétimo item. As piadas ficam fora do altar e do sacrário.</p>
     <div class="ficha-ep">
       <span class="chip">Duração estimada <b>{mmss(DUR)}</b></span>
       <span class="chip"><b>{len(P)}</b> planos · <b>{len(vistos)}</b> imagens (<b>{novas}</b> novas)</span>
-      <span class="chip">Bordão: <b>os dois juntos</b></span>
+      <span class="chip">Bordão: <b>Dona Fátima</b></span>
       <span class="chip">Congela no fim de <b>“também”</b></span>
     </div>
   </header>
