@@ -1,4 +1,4 @@
-# Ep. 07 · "7 gestos da missa (e o porquê de cada um)" · roteiro de narração (VERSÃO 2, 28/12, a aprovar)
+# Ep. 07 · "7 gestos da missa (e o porquê de cada um)" · roteiro de narração (VERSÃO 3, 28/12, a aprovar)
 
 No repositório este episódio usa o código `ep09`; para o autor e no Drive ele é o Ep. 07.
 
@@ -105,7 +105,7 @@ tempo não limita a conversa.
 - Os erros de palavra do item 4 são os que eu supus mais comuns. O autor aprovou assim (28/12).
 
 ```
-ROTEIRO DE NARRAÇÃO · EP. 07 · "7 GESTOS DA MISSA" · VERSÃO 2 (conversa com quem assiste)
+ROTEIRO DE NARRAÇÃO · EP. 07 · "7 GESTOS DA MISSA" · VERSÃO 3 (conversa com quem assiste)
 Cada linha é uma respiração. MAIÚSCULAS = ênfase. Fale como quem conversa com um amigo no banco da igreja.
 
 [GANCHO]
@@ -114,32 +114,32 @@ Pense rápido:
 qual joelho vai ao chão na igreja, o direito ou o esquerdo?
 Três, dois, um...
 O direito! Até tocar o chão.
-(sorrindo) Acertou? Então fica comigo, que são sete gestos da missa,
-e no último tem uma palavra que você NÃO deve dizer, e muita gente diz.
+(sorrindo) E aí, acertou?
+Então fica comigo, que a gente vai falar de sete gestos da missa,
+e no último tem uma palavra que você NÃO deve dizer, e muita gente fala.
 
 [1 · O JOELHO]
 (tom: mostrando, com calma)
-Vamos começar por esse joelho, que esse gesto tem nome: genuflexão.
-E é assim que se faz:
+Esse gesto do joelho se chama genuflexão, e é assim que a gente faz:
 você para de frente para o sacrário, com o corpo reto,
-desce devagar, até o joelho direito tocar o chão,
-e aí se levanta, sem pressa.
-E por que tudo isso? Porque genuflexão é adoração,
-e adorar, a gente adora a Deus e a mais ninguém.
+vai descendo devagar, até o joelho direito tocar o chão,
+e depois se levanta, sem pressa.
+E sabe por que a gente faz isso? Porque a genuflexão é um gesto de adoração,
+e a gente adora a Deus, e mais ninguém.
 É por isso que ela é reservada ao Santíssimo, que está ali no sacrário.
-Então, passou na frente dele? Joelho direito no chão.
+Então, toda vez que você passar na frente dele, joelho direito no chão.
 (divertido) Mas com calma, tá? Que isso não é agachamento de academia.
 
 [2 · A INCLINAÇÃO]
 (tom: conversa)
 Aí você me pergunta: e diante do altar, eu também ajoelho?
-Não. Para o altar o gesto é outro: é a inclinação profunda,
-aquela em que você dobra o corpo, a partir da cintura.
-E existe uma inclinação menor, que quase ninguém faz,
-que é inclinar a cabeça quando se fala o nome de JESUS.
+Não, para o altar o gesto é outro: a gente faz a inclinação profunda,
+que é quando você dobra o corpo, a partir da cintura.
+E tem duas inclinações que quase ninguém faz.
+A primeira é inclinar a cabeça toda vez que a gente fala o nome de JESUS.
 Repara no próximo domingo, para você ver.
-E tem mais uma, que passa batida no meio do Creio.
-Quando a gente reza "e se encarnou pelo Espírito Santo", a igreja inteira se inclina,
+E a outra é no meio do Creio:
+quando a gente reza "e se encarnou pelo Espírito Santo", a igreja inteira se inclina,
 porque ali a gente está dizendo que Deus se fez homem, por nós.
 (mais baixo) E no Natal é ainda mais bonito: nessa hora, todo mundo se ajoelha.
 
@@ -152,13 +152,13 @@ Então vamos fazer juntos? Mão direita.
 (devagar) Na testa: em nome do Pai.
 No peito: e do Filho.
 No ombro esquerdo, e depois no direito: e do Espírito Santo.
-Viu? Com calma, vira oração.
+Viu como é diferente quando a gente faz com calma?
 E antes do Evangelho são três cruzinhas, com o polegar: na testa, na boca e no peito.
 É como pedir que a Palavra de Deus entre na cabeça, saia pela boca e more no coração.
 
 [4 · AS PALAVRAS CERTAS]
 (tom: cúmplice)
-O quarto é prestar atenção nas palavras.
+O quarto é prestar atenção nas palavras que a gente reza.
 No Pai-nosso, você fala "perdoai as nossas ofensas"?
 Então falta um pedacinho, porque é "perdoai-NOS as nossas ofensas".
 E na Ave-Maria é "bendito é o fruto DO vosso ventre", e não "em vosso ventre".
@@ -169,9 +169,9 @@ e a cabeça já está lá no estacionamento, procurando o carro.
 
 [5 · RECEBA O SENHOR]
 (tom: explicando)
-O quinto é uma resposta que muita gente resmunga, porque não sabe a letra.
-É quando o padre diz: "Orai, irmãos e irmãs, para que o meu e o vosso sacrifício seja aceito".
-Percebeu? O meu e o VOSSO.
+O quinto é uma resposta que muita gente fala enrolado, porque não sabe direito a letra.
+Sabe quando o padre diz: "Orai, irmãos e irmãs, para que o meu e o vosso sacrifício seja aceito"?
+Percebeu que ele fala o meu e o VOSSO?
 Quer dizer que você não está ali assistindo: você está oferecendo junto com ele.
 Por isso a gente fica de pé e responde, com vontade:
 "Receba o Senhor por tuas mãos este sacrifício,
@@ -195,16 +195,16 @@ se não convidar, mãos juntas e o coração no Pai.
 (tom: a promessa do começo)
 E chegamos ao sétimo, que eu te prometi lá no início: a palavra que você não deve dizer.
 Quando acaba o Pai-nosso, qual é a palavra que vem na ponta da língua? Amém!
-Pois na missa, não. No Pai-nosso da missa a gente NÃO diz Amém.
+Mas no Pai-nosso da missa a gente NÃO diz Amém.
 E sabe por quê? Porque a oração ainda não acabou.
 O padre continua, sozinho: "Livrai-nos de todos os males, ó Pai",
 e quem termina é o povo, todo mundo junto:
 "Vosso é o reino, o poder e a glória para sempre".
-(sorrindo) Já em casa, aí sim: Amém à vontade.
+(sorrindo) Agora, rezando em casa, aí sim, você termina com o Amém.
 
 [FECHO]
 (tom: caloroso)
-Viu como muda, quando a gente sabe o porquê?
+Viu como tudo muda quando a gente sabe por que está fazendo?
 Então me conta aqui nos comentários: qual desses você não sabia?
 E manda para quem senta do seu lado na missa.
 ‖ respiro longo
@@ -212,4 +212,4 @@ E manda para quem senta do seu lado na missa.
 E agora você também.
 ```
 
-Estimativa: 751 palavras; perto de 4:00 na velocidade dos últimos episódios (1,3x), com o cartão final.
+Estimativa: 783 palavras; perto de 4:10 na velocidade dos últimos episódios (1,3x), com o cartão final.
