@@ -118,6 +118,10 @@
   "rotulo": "Ep. 07",
   "pasta": "11zGFDhRGRtwoa5T0ButTeLr4WmultVYz",
   "pasta_storyboard": "11zGFDhRGRtwoa5T0ButTeLr4WmultVYz",
-  "legenda": "docs/ep09-legenda-instagram.md"
+  "legenda": "docs/ep09-legenda-instagram.md",
+  "storyboard": {
+   "docs/ep09-storyboard-celular.pdf": "Ep. 07 - Storyboard (celular).pdf",
+   "docs/ep09-storyboard.pdf": "Ep. 07 - Storyboard (A4).pdf"
+  }
  }
 }

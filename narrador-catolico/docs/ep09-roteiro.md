@@ -1,4 +1,4 @@
-# Ep. 07 · "7 gestos da missa (e o porquê de cada um)" · roteiro de narração (RASCUNHO 1, 28/12)
+# Ep. 07 · "7 gestos da missa (e o porquê de cada um)" · roteiro de narração (APROVADO pelo autor em 28/12: "Tudo bem assim, monta o storyboard")
 
 No repositório este episódio usa o código `ep09`; para o autor e no Drive ele é o Ep. 07.
 
@@ -90,10 +90,10 @@ sem Amém. O item do Amém fica por último de propósito: é a promessa feita n
   ensinado assim nas fontes de catequese que li (portal A12, entre outras). Não li norma oficial com essa
   descrição (citam o Cerimonial dos Bispos, n. 108; não consegui abrir o texto). Entra sem carimbo de documento.
 - "Na mente, nos lábios e no coração" (as três cruzinhas): explicação de catequese; a IGMR dá o gesto, não o sentido.
-- Os erros de palavra do item 4 são os que eu supus mais comuns. O autor confirma ou troca pelos que ele ouve.
+- Os erros de palavra do item 4 são os que eu supus mais comuns. O autor aprovou assim (28/12).
 
 ```
-ROTEIRO DE NARRAÇÃO · EP. 07 · "7 GESTOS DA MISSA" · RASCUNHO 1
+ROTEIRO DE NARRAÇÃO · EP. 07 · "7 GESTOS DA MISSA"
 Cada linha é uma respiração. MAIÚSCULAS = ênfase.
 
 [GANCHO · 0 a 5 s]

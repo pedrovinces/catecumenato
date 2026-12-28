@@ -480,8 +480,10 @@ O Playwright está em `devDependencies`. Scripts de uso único da sessão na nuv
 - Continuação do Ep. 05 ("Os 7 erros na missa"), pedida pelo autor em 28/12. Formato escolhido por ele: o "porquê" de
   cada gesto, com perguntas de certo ou errado e contagem em alguns itens; os 5 primeiros segundos têm de segurar no
   Instagram (gancho: "Qual joelho vai ao chão: o direito ou o esquerdo?"). Thiago e Clara de volta.
-- Roteiro, fontes lidas e pendências em `docs/ep09-roteiro.md` (rascunho 1, a aprovar). Ordem: joelho, inclinação,
+- Roteiro, fontes lidas e pendências em `docs/ep09-roteiro.md` (aprovado em 28/12). Ordem: joelho, inclinação,
   sinal da cruz, palavras certas, "Receba o Senhor", mãos no Pai-nosso, Pai-nosso sem Amém (promessa do gancho).
 - Mãos no Pai-nosso: não há norma para o povo (a IGMR 152 trata do padre); não chamar de erro; a narração manda
   seguir o padre da paróquia. Textos do Missal de 2023 vêm de transcrições: conferir no impresso antes de gravar.
 - Drive: `Episódio 07 - 7 gestos da missa` (id `11zGFDhRGRtwoa5T0ButTeLr4WmultVYz`); título provisório.
+- Storyboard (28/12): `scripts/storyboard_ep09.py` gera `docs/ep09-storyboard.html` (confere que o texto dos planos é igual ao
+  do roteiro); 30 planos, 15 imagens novas em `assets/img/ep09/` e 6 do Ep. 05; ids em `roteiro/ep09-imagens-canva.json`.

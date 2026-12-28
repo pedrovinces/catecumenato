@@ -1,0 +1,39 @@
+{
+  "_comentario": "Ep. 07 (código ep09), '7 gestos da missa'. Mídias do Canva (generate-image, 9:16), páginas 71 a 85 do design de trabalho, na ordem abaixo. Geradas e conferidas em 28/12.",
+  "design_trabalho": "DAHdiSYiliw",
+  "referencias": {
+    "thiago": "MAHfBDWmjAQ",
+    "clara": "MAHfBKd4DiA",
+    "padre (cena p18b)": "MAHfBG4K-sY",
+    "os dois (cena p26)": "MAHfBJqsr2k"
+  },
+  "ep09": {
+    "g01-qual-joelho": "MAHfBAX4SZ8",
+    "g03-academia": "MAHfBGCXaKE",
+    "g05-nome-jesus": "MAHfBDx0e9E",
+    "g06-credo": "MAHfBNur_QQ",
+    "g07-natal": "MAHfBHwYnnA",
+    "g08-sinal": "MAHfBLER9ps",
+    "g09-mosquito": "MAHfBF0rKwo",
+    "g10-cruzinhas": "MAHfBCbL0Es",
+    "g11-ave-maria": "MAHfBANddcY",
+    "g12-estacionamento": "MAHfBCpj9Xo",
+    "g13-responde": "MAHfBHz-pcw",
+    "g14-resmungo": "MAHfBCRM01w",
+    "g15-maos": "MAHfBFrqGtA",
+    "g16-padre-orante": "MAHfBGmprEA",
+    "g17-amem": "MAHfBB0bulg"
+  },
+  "reusos": [
+    "ep06/p10-genuflexao",
+    "ep06/p11-venia",
+    "ep06/p12-adoracao",
+    "ep06/p18b-convite",
+    "ep06/p25-gracas",
+    "ep06/p26-bordao"
+  ],
+  "observacoes": {
+    "g08-sinal": "mão na testa sai como continência ou tapa no rosto; por isso a cena é o terceiro ponto (ombro esquerdo)",
+    "g10-cruzinhas": "pedido na testa sai com o indicador; na boca, com 'thumbs-up', saiu com o polegar"
+  }
+}
