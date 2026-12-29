@@ -25,7 +25,8 @@ yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
 peso *= np.clip(xx / 330, 0, 1) ** 1.0  # o antebraço fica preso na borda esquerda
 ys, xs = np.nonzero(pele)
 ponta = (int(xs.max()), int(ys[xs > xs.max() - 25].mean()))
-chaves = [(0, 0, -48), (6, 0, -48), (28, 0, 48), (32, 0, 48), (42, -46, -8), (45, -46, -8), (65, 50, -8), (80, 50, -8)]  # quadro, dx, dy
+# 29/12: gesto mais curto (2 s, era 3,3 s), para caber em "e no peito." com a narração acelerada
+chaves = [(0, 0, -48), (3, 0, -48), (15, 0, 48), (18, 0, 48), (23, -46, -8), (25, -46, -8), (37, 50, -8), (48, 50, -8)]  # quadro, dx, dy
 
 
 def pos(q):
@@ -38,10 +39,10 @@ def pos(q):
 saida = RAIZ / "assets/video/ep09/v31-polegar-peito.mp4"
 p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", "24", "-i", "-", "-c:v", "libx264", "-crf", "14", "-pix_fmt", "yuv420p", str(saida)], stdin=subprocess.PIPE)
 cam = []
-for q in range(80):
+for q in range(chaves[-1][0]):
     dx, dy = pos(q)
     p.stdin.write(cv2.remap(im, xx - peso * dx, yy - peso * dy, cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE).tobytes())
     cam.append([round(ponta[0] + dx, 1), round(ponta[1] + dy, 1)])
 p.stdin.close(); p.wait()
-(RAIZ / "roteiro/ep09-cruzinha-peito.json").write_text(json.dumps({"fps": 24, "vertical": [6, 28], "horizontal": [45, 65], "ponta": cam}))
+(RAIZ / "roteiro/ep09-cruzinha-peito.json").write_text(json.dumps({"fps": 24, "vertical": [chaves[1][0], chaves[2][0]], "horizontal": [chaves[5][0], chaves[6][0]], "ponta": cam}))
 print("ok", ponta, st[1:, 4].max())

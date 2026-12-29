@@ -1,0 +1,515 @@
+{
+ "episodio": 7,
+ "codigo": "ep09",
+ "slug": "ep09-sete-momentos-parte-1",
+ "titulo": "7 momentos da missa · Parte 1",
+ "handle": "@narradorcatolico",
+ "capa": {
+  "titulo": "7 momentos da missa · Parte 1",
+  "episodio": "07",
+  "imagem": "g01-qual-joelho",
+  "enquadre": {
+   "escala": 1.06,
+   "x": 0,
+   "y": 120
+  },
+  "cores": []
+ },
+ "audio": {
+  "narracao": "audio/ep09/narracao-guia.wav",
+  "guia": "audio/ep09/narracao-guia.wav",
+  "voz": "estudio"
+ },
+ "legenda": {
+  "destaque": "exata",
+  "minPalavras": 2,
+  "maxPalavras": 4
+ },
+ "glossario": [
+  "Thiago",
+  "Clara",
+  "Fátima",
+  "sacrário",
+  "genuflexão",
+  "Santíssimo",
+  "IGMR",
+  "diviníssimo"
+ ],
+ "pronuncia": {},
+ "notas": [
+  "Montagem de 29/12 sobre a voz-guia (scripts/montagem_ep09.py, a partir do storyboard aprovado). Quando a narração regravada chegar: tratar, apontar audio.narracao para ela e sincronizar (final.sh --ressincronizar)."
+ ],
+ "cenas": [
+  {
+   "id": "gancho",
+   "cor": "sepia",
+   "cauda": 0.4,
+   "selo": {
+    "cor": "EP. 07 · PARTE 1",
+    "tempo": ""
+   },
+   "locucao": "Pense rápido: qual joelho vai ao chão na igreja, o direito ou o esquerdo? [pausa] Três, dois, um... [pausa] O direito! Até tocar o chão. [pausa] E aí, acertou? [pausa] Então fica comigo, que a gente vai falar de sete momentos da missa, e no último tem uma palavra que você NÃO deve dizer, e muita gente fala. [pausa] São duas partes, e nesta a gente começa pelos três primeiros.",
+   "gatilhos": [],
+   "textos": [],
+   "sfx": [
+    {
+     "arquivo": "blip",
+     "gatilho": "Pense rápido",
+     "volume": -8
+    },
+    {
+     "arquivo": "moeda-jogo",
+     "gatilho": "O direito!",
+     "volume": -6,
+     "ocorrencia": 2
+    }
+   ],
+   "quadro": [
+    {
+     "tipo": "titulo",
+     "texto": "QUAL {JOELHO?}",
+     "palavra": "Pense rápido",
+     "ate": "Três,",
+     "y": 400
+    },
+    {
+     "tipo": "opcoes",
+     "palavra": "o direito",
+     "ate": "Três,",
+     "itens": [
+      "DIREITO?",
+      "ESQUERDO?"
+     ],
+     "y": 520
+    },
+    {
+     "tipo": "relogio",
+     "palavra": "Três,",
+     "y": 400
+    },
+    {
+     "tipo": "certo",
+     "texto": "✓ DIREITO",
+     "palavra": "O direito!",
+     "ate": "E aí,",
+     "y": 420,
+     "ocorrencia": 2
+    },
+    {
+     "tipo": "balao",
+     "texto": "EU ACERTEI!",
+     "palavra": "acertou?",
+     "ate": "Então fica",
+     "cx": 700,
+     "y": 400,
+     "alvo": [
+      600,
+      560
+     ]
+    },
+    {
+     "tipo": "titulo",
+     "texto": "{7 MOMENTOS}\nDA MISSA",
+     "palavra": "sete momentos",
+     "ate": "São duas partes",
+     "y": 400
+    },
+    {
+     "tipo": "segredo",
+     "palavra": "uma palavra",
+     "ate": "São duas partes",
+     "y": 1000
+    },
+    {
+     "tipo": "lista",
+     "palavra": "São duas partes",
+     "titulo": "PARTE 1",
+     "itens": [
+      [
+       "O JOELHO",
+       "nesta"
+      ],
+      [
+       "A INCLINAÇÃO",
+       "começa"
+      ],
+      [
+       "O SINAL DA CRUZ",
+       "pelos três"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "joelho",
+   "cor": "sepia",
+   "cauda": 0.5,
+   "selo": {
+    "cor": "1 · O JOELHO",
+    "tempo": ""
+   },
+   "locucao": "Esse gesto do joelho se chama genuflexão, e é assim que a gente faz: você para de frente para o sacrário, [pausa] que é aquele lugar onde Jesus fica guardado, presente na Eucaristia. [pausa] Com o corpo reto, você vai descendo devagar, [pausa] até o joelho direito tocar o chão, [pausa] e depois se levanta, sem pressa. [pausa] E sabe por que a gente faz isso? Porque a genuflexão é um gesto de adoração, e a gente adora a Deus, e mais ninguém. [pausa] É por isso que ela é reservada ao Santíssimo, que está ali no sacrário. Então, toda vez que você passar na frente dele, joelho direito no chão. [pausa] Mas com calma, tá? Que isso não é agachamento de academia.",
+   "gatilhos": [
+    {
+     "palavra": "Esse gesto",
+     "evento": "conta"
+    }
+   ],
+   "textos": [],
+   "sfx": [
+    {
+     "arquivo": "moeda-jogo",
+     "gatilho": "Esse gesto",
+     "volume": -6
+    },
+    {
+     "arquivo": "claque-curta",
+     "gatilho": "não é agachamento",
+     "volume": -8
+    }
+   ],
+   "quadro": [
+    {
+     "tipo": "titulo",
+     "texto": "{GENUFLEXÃO}",
+     "palavra": "genuflexão,",
+     "ate": "que é aquele",
+     "y": 400
+    },
+    {
+     "tipo": "titulo",
+     "texto": "O {SACRÁRIO}\nONDE JESUS ESTÁ",
+     "palavra": "que é aquele",
+     "ate": "Com o corpo",
+     "y": 400
+    },
+    {
+     "tipo": "titulo",
+     "texto": "SEM {PRESSA}",
+     "palavra": "sem pressa.",
+     "ate": "E sabe por que",
+     "y": 400
+    },
+    {
+     "tipo": "titulo",
+     "texto": "UM GESTO DE {ADORAÇÃO}",
+     "palavra": "gesto de adoração,",
+     "ate": "É por isso",
+     "y": 400
+    },
+    {
+     "tipo": "carimbo",
+     "texto": "CATECISMO 1378",
+     "palavra": "é um gesto",
+     "ate": "É por isso",
+     "baixo": true
+    },
+    {
+     "tipo": "carimbo",
+     "texto": "IGMR 274",
+     "palavra": "reservada ao Santíssimo,",
+     "ate": "Mas com calma",
+     "baixo": true
+    },
+    {
+     "tipo": "x",
+     "palavra": "não é agachamento",
+     "x": 120,
+     "y": 410
+    },
+    {
+     "tipo": "balao",
+     "texto": "AI, MEU DEUS DO CÉU...",
+     "palavra": "não é agachamento",
+     "cx": 640,
+     "y": 400,
+     "alvo": [
+      700,
+      640
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inclinacao",
+   "cor": "sepia",
+   "cauda": 0.5,
+   "selo": {
+    "cor": "2 · A INCLINAÇÃO",
+    "tempo": ""
+   },
+   "locucao": "Aí você me pergunta: e diante do altar, eu também ajoelho? Não, para o altar o gesto é outro: a gente faz a inclinação profunda, que é quando você dobra o corpo, a partir da cintura. [pausa] E tem duas inclinações que quase ninguém faz. A primeira é inclinar a cabeça toda vez que a gente fala o nome de JESUS. [pausa] Repara no próximo domingo, você vai ver. [pausa] E a outra é no meio do Creio: quando a gente reza “e se encarnou pelo Espírito Santo”, [pausa] a igreja inteira se inclina, [pausa] porque ali a gente está dizendo que Deus se fez homem, por nós. [pausa] E no Natal é ainda mais bonito: nessa hora, todo mundo se ajoelha.",
+   "gatilhos": [
+    {
+     "palavra": "Aí você me",
+     "evento": "conta"
+    }
+   ],
+   "textos": [],
+   "sfx": [
+    {
+     "arquivo": "moeda-jogo",
+     "gatilho": "Aí você me",
+     "volume": -6
+    },
+    {
+     "arquivo": "sino",
+     "gatilho": "de JESUS.",
+     "volume": -8
+    }
+   ],
+   "quadro": [
+    {
+     "tipo": "titulo",
+     "texto": "INCLINAÇÃO {PROFUNDA}",
+     "palavra": "a inclinação profunda,",
+     "y": 400,
+     "ate": "E tem duas"
+    },
+    {
+     "tipo": "carimbo",
+     "texto": "IGMR 275",
+     "palavra": "a inclinação profunda,",
+     "baixo": true,
+     "ate": "E tem duas"
+    },
+    {
+     "tipo": "titulo",
+     "texto": "{JESUS}",
+     "palavra": "de JESUS.",
+     "ate": "Repara",
+     "y": 410
+    },
+    {
+     "tipo": "frase",
+     "linhas": [
+      "“...e {se encarnou}",
+      "pelo Espírito Santo...”"
+     ],
+     "palavra": "e se encarnou",
+     "ate": "porque ali",
+     "y": 410
+    },
+    {
+     "tipo": "carimbo",
+     "texto": "IGMR 137",
+     "palavra": "a igreja inteira",
+     "ate": "E no Natal"
+    },
+    {
+     "tipo": "titulo",
+     "texto": "DEUS SE FEZ {HOMEM}",
+     "palavra": "Deus se fez",
+     "ate": "E no Natal",
+     "y": 400
+    },
+    {
+     "tipo": "titulo",
+     "texto": "NO NATAL,\n{TODO MUNDO SE AJOELHA}",
+     "palavra": "todo mundo se ajoelha.",
+     "y": 400
+    }
+   ]
+  },
+  {
+   "id": "sinal",
+   "cor": "sepia",
+   "cauda": 0.5,
+   "selo": {
+    "cor": "3 · O SINAL DA CRUZ",
+    "tempo": ""
+   },
+   "locucao": "O terceiro você faz desde criança: o sinal da cruz. Mas me diz uma coisa: você faz com calma, ou faz correndo? Porque tem gente que parece que está espantando mosquito. [pausa] Então vamos fazer juntos? Mão direita. [pausa] Na testa: em nome do Pai. [pausa] No peito: e do Filho. [pausa] No ombro esquerdo, [pausa] e depois no direito: e do Espírito Santo. [pausa] Viu como é diferente quando a gente faz com calma? [pausa] E antes do Evangelho são três cruzinhas, com o polegar: na testa, [pausa] na boca [pausa] e no peito. [pausa] É como pedir que a Palavra de Deus entre na cabeça, saia pela boca e more no nosso coração.",
+   "gatilhos": [
+    {
+     "palavra": "O terceiro",
+     "evento": "conta"
+    }
+   ],
+   "textos": [],
+   "sfx": [
+    {
+     "arquivo": "moeda-jogo",
+     "gatilho": "O terceiro",
+     "volume": -6
+    }
+   ],
+   "quadro": [
+    {
+     "tipo": "balao",
+     "texto": "É ASSIM, MEU FILHO!",
+     "palavra": "espantando mosquito.",
+     "cx": 640,
+     "y": 400,
+     "alvo": [
+      560,
+      600
+     ],
+     "ate": "Então vamos fazer"
+    },
+    {
+     "tipo": "certo",
+     "texto": "MÃO DIREITA",
+     "palavra": "Mão direita.",
+     "y": 420,
+     "ate": "Na testa: em"
+    },
+    {
+     "tipo": "ponto",
+     "n": 1,
+     "palavra": "Na testa:",
+     "x": 860,
+     "y": 470,
+     "ate": "No peito: e"
+    },
+    {
+     "tipo": "ponto",
+     "n": 2,
+     "palavra": "No peito:",
+     "x": 760,
+     "y": 1000,
+     "ate": "No ombro esquerdo,"
+    },
+    {
+     "tipo": "ponto",
+     "n": 3,
+     "palavra": "No ombro",
+     "x": 860,
+     "y": 910,
+     "ate": "e depois no"
+    },
+    {
+     "tipo": "ponto",
+     "n": 4,
+     "palavra": "e depois no direito:",
+     "x": 190,
+     "y": 910,
+     "ate": "Viu como é"
+    },
+    {
+     "tipo": "titulo",
+     "texto": "COM {CALMA}",
+     "palavra": "com calma?",
+     "ate": "E antes",
+     "y": 400,
+     "ocorrencia": 2
+    },
+    {
+     "tipo": "carimbo",
+     "texto": "IGMR 134",
+     "palavra": "E antes do Evangelho",
+     "ate": "É como pedir"
+    },
+    {
+     "tipo": "cruz",
+     "caminho": "testa",
+     "palavra": "na testa,",
+     "ocorrencia": 2,
+     "ate": "na boca"
+    },
+    {
+     "tipo": "cruz",
+     "caminho": "boca",
+     "palavra": "na boca",
+     "ate": "e no peito."
+    },
+    {
+     "tipo": "cruz",
+     "caminho": "peito",
+     "palavra": "e no peito.",
+     "ate": "É como pedir"
+    },
+    {
+     "tipo": "frase",
+     "linhas": [
+      "ENTRE NA {CABEÇA}",
+      "SAIA PELA {BOCA}",
+      "MORE NO {CORAÇÃO}"
+     ],
+     "palavras": [
+      "entre na cabeça,",
+      "saia pela boca",
+      "more no"
+     ],
+     "y": 410
+    }
+   ]
+  },
+  {
+   "id": "fecho",
+   "cor": "sepia",
+   "cauda": 5.3,
+   "locucao": "E esses foram os três primeiros momentos. Me conta aqui nos comentários: qual deles você não sabia? [pausa] E fica de olho na parte 2, que tem mais quatro, e é lá que eu te conto a palavra que você não deve dizer. [pausa] E foi assim que eu aprendi. E agora você também.",
+   "gatilhos": [
+    {
+     "palavra": "E esses foram",
+     "evento": "ok"
+    },
+    {
+     "palavra": "também",
+     "evento": "congela",
+     "ancora": "fim",
+     "duracao": 7.5,
+     "semLimite": true
+    }
+   ],
+   "textos": [
+    {
+     "conteudo": "SIGA @narradorcatolico",
+     "entrada": "pop",
+     "palavra": "E agora você também",
+     "ancora": "fim",
+     "deslocamento": 3,
+     "posicao": "assinatura"
+    }
+   ],
+   "sfx": [
+    {
+     "arquivo": "vinheta-amen-realce",
+     "gatilho": "E agora você também",
+     "volume": 0,
+     "ancora": "fim",
+     "deslocamento": 3
+    }
+   ],
+   "quadro": [
+    {
+     "tipo": "lista",
+     "palavra": "E esses foram",
+     "titulo": "PARTE 1",
+     "fundo": false,
+     "ok": true,
+     "itens": [
+      [
+       "O JOELHO",
+       "E esses"
+      ],
+      [
+       "A INCLINAÇÃO",
+       "três primeiros"
+      ],
+      [
+       "O SINAL DA CRUZ",
+       "momentos."
+      ]
+     ],
+     "ate": "Me conta"
+    },
+    {
+     "tipo": "titulo",
+     "texto": "PARTE {2}",
+     "palavra": "na parte 2,",
+     "ate": "E foi assim",
+     "y": 400
+    },
+    {
+     "tipo": "segredo",
+     "palavra": "a palavra",
+     "ate": "E foi assim",
+     "y": 1000
+    }
+   ]
+  }
+ ]
+}

@@ -525,6 +525,12 @@ O Playwright está em `devDependencies`. Scripts de uso único da sessão na nuv
   Remotion sobre imagem sem brilho; Dona Fátima na academia RI dele com a mão na cabeça; close que explica o sacrário.
 - Postura na igreja (vale para todos os episódios): bancos, pessoas e inclinação sempre voltados para o ALTAR; o Pai-nosso da missa
   se reza de PÉ. Conferir isso em toda imagem de assembleia.
+- MONTAGEM (29/12, sobre a voz-guia): `python3 -I scripts/montagem_ep09.py` gera `roteiro/ep09-sete-momentos-parte-1.json`,
+  `roteiro/ep10-sete-momentos-parte-2.json` e os dois `-planos.json` a partir do storyboard (não editar os JSON à mão: mudar o
+  script e rodar de novo). Grafismos em `src/filme/GraficosEp09.tsx`, lidos da lista "quadro" de cada cena (relógio, cruzinhas,
+  balões, carimbos, frases, pontos do sinal da cruz, contador MOMENTOS n/7). Cruzinhas da testa e da boca: o polegar quase não
+  anda nos clipes, a cruz nasce na ponta dele; a do peito segue o punho (`scripts/cruzinha_peito.py`, gesto encurtado para 2 s).
+  Quando a narração regravada chegar: apontar `audio.narracao`/`original` no script, sincronizar e conferir os planos curtos.
 - Narração do Ep. 07: 1ª gravação do PEDRO (28/12) convertida para o timbre do Gustavo (`scripts/voz_para_narrador.py`, referência
   `assets/voz/referencia-gustavo-ep06.mp3`; o fal cobra ~US$ 0,02 por TRECHO enviado, mesmo curto). Ele decidiu REGRAVAR TUDO: as
   gravações atuais não valem para a montagem. Texto novo nos roteiros e no storyboard (66 cenas): saiu a Ave-Maria, entrou

@@ -1,0 +1,247 @@
+{
+ "_comentario": "Planos do Ep. 07 (Parte 2), gerados por scripts/montagem_ep09.py; não editar à mão.",
+ "planos": [
+  {
+   "id": "v05-segredo",
+   "cena": "gancho"
+  },
+  {
+   "id": "w02-shhh",
+   "cena": "gancho",
+   "palavra": "Três, dois, um...",
+   "deslocamento": -3
+  },
+  {
+   "id": "w03-inquieta",
+   "cena": "gancho",
+   "palavra": "Não vale olhar",
+   "deslocamento": -3
+  },
+  {
+   "id": "v03-joelho-direito",
+   "cena": "gancho",
+   "chave": "rec-joelho",
+   "palavra": "Na parte 1",
+   "deslocamento": -3,
+   "trecho": 1.6
+  },
+  {
+   "id": "v16-jesus-inv",
+   "cena": "gancho",
+   "palavra": "da inclinação",
+   "deslocamento": -3,
+   "chave": "rec-inclina",
+   "trecho": 2.0
+  },
+  {
+   "id": "v28-calma",
+   "cena": "gancho",
+   "palavra": "do sinal da",
+   "deslocamento": -3,
+   "chave": "rec-sinal"
+  },
+  {
+   "id": "g22-palavra",
+   "cena": "gancho",
+   "palavra": "e agora vêm",
+   "deslocamento": -3,
+   "camera": {
+    "de": {
+     "z": 1.0
+    },
+    "para": {
+     "z": 1.1
+    }
+   }
+  },
+  {
+   "id": "w05-pai-nosso",
+   "cena": "palavras"
+  },
+  {
+   "id": "w06-falta-nos",
+   "cena": "palavras",
+   "palavra": "Então falta um",
+   "deslocamento": -3
+  },
+  {
+   "id": "p12-adoracao",
+   "cena": "palavras",
+   "palavra": "E tem outra",
+   "deslocamento": -3,
+   "camera": {
+    "de": {
+     "z": 1.0
+    },
+    "para": {
+     "z": 1.1
+    }
+   }
+  },
+  {
+   "id": "v08-sacrario",
+   "cena": "palavras",
+   "palavra": "Digníssimo, não: é",
+   "deslocamento": -3
+  },
+  {
+   "id": "w08-deus-entende",
+   "cena": "palavras",
+   "palavra": "Aí você me",
+   "deslocamento": -3
+  },
+  {
+   "id": "w09-estacionamento",
+   "cena": "palavras",
+   "palavra": "O problema é",
+   "deslocamento": -3
+  },
+  {
+   "id": "w10-hum",
+   "cena": "receba"
+  },
+  {
+   "id": "w11-orai",
+   "cena": "receba",
+   "palavra": "Sabe quando o",
+   "deslocamento": -3
+  },
+  {
+   "id": "p18b-convite",
+   "cena": "receba",
+   "palavra": "Percebeu que ele",
+   "deslocamento": -3,
+   "camera": {
+    "de": {
+     "z": 1.0
+    },
+    "para": {
+     "z": 1.1
+    }
+   }
+  },
+  {
+   "id": "g13-responde",
+   "cena": "receba",
+   "palavra": "Quer dizer que",
+   "deslocamento": -3,
+   "camera": {
+    "de": {
+     "z": 1.0
+    },
+    "para": {
+     "z": 1.1
+    }
+   }
+  },
+  {
+   "id": "w13-responde",
+   "cena": "receba",
+   "palavra": "“Receba o Senhor",
+   "deslocamento": -3
+  },
+  {
+   "id": "w15-folheto",
+   "cena": "receba",
+   "palavra": "E se você",
+   "deslocamento": -3
+  },
+  {
+   "id": "w16-maos",
+   "cena": "maos"
+  },
+  {
+   "id": "w18-padre",
+   "cena": "maos",
+   "palavra": "Depende! Deixa eu",
+   "deslocamento": -3
+  },
+  {
+   "id": "g13-responde",
+   "cena": "maos",
+   "chave": "g13-responde-b",
+   "palavra": "Para o povo,",
+   "deslocamento": -3,
+   "camera": {
+    "de": {
+     "z": 1.0
+    },
+    "para": {
+     "z": 1.1
+    }
+   }
+  },
+  {
+   "id": "v16-jesus-inv",
+   "cena": "maos",
+   "chave": "v16-jesus-inv-b",
+   "palavra": "Então siga o",
+   "deslocamento": -3
+  },
+  {
+   "id": "w22-olhar-torto",
+   "cena": "maos",
+   "palavra": "E nada de",
+   "deslocamento": -3
+  },
+  {
+   "id": "w23-silencio",
+   "cena": "amem"
+  },
+  {
+   "id": "w24-amem-inv",
+   "cena": "amem",
+   "palavra": "Quando acaba o",
+   "deslocamento": -3
+  },
+  {
+   "id": "w25-nao-tem",
+   "cena": "amem",
+   "palavra": "Mas no Pai-nosso",
+   "deslocamento": -3
+  },
+  {
+   "id": "w26-padre-continua",
+   "cena": "amem",
+   "palavra": "E sabe por",
+   "deslocamento": -3
+  },
+  {
+   "id": "w14-responde2",
+   "cena": "amem",
+   "palavra": "e quem termina",
+   "deslocamento": -3
+  },
+  {
+   "id": "w27-em-casa",
+   "cena": "amem",
+   "palavra": "Agora, rezando em",
+   "deslocamento": -3
+  },
+  {
+   "id": "p12-adoracao",
+   "cena": "fecho",
+   "chave": "p12-adoracao-b",
+   "camera": {
+    "de": {
+     "z": 1.0
+    },
+    "para": {
+     "z": 1.15
+    }
+   }
+  },
+  {
+   "id": "w29-seu-lado",
+   "cena": "fecho",
+   "palavra": "E manda para",
+   "deslocamento": -3
+  },
+  {
+   "id": "w30-bordao-fatima",
+   "cena": "fecho",
+   "palavra": "E foi assim",
+   "deslocamento": -3
+  }
+ ]
+}

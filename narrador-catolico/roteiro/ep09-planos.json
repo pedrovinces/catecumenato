@@ -1,0 +1,263 @@
+{
+ "_comentario": "Planos do Ep. 07 (Parte 1), gerados por scripts/montagem_ep09.py; não editar à mão.",
+ "planos": [
+  {
+   "id": "v01-gancho",
+   "cena": "gancho"
+  },
+  {
+   "id": "v02-joelhos",
+   "cena": "gancho",
+   "palavra": "Três, dois, um...",
+   "deslocamento": -3
+  },
+  {
+   "id": "v03-joelho-direito",
+   "cena": "gancho",
+   "palavra": "O direito! Até",
+   "deslocamento": -3
+  },
+  {
+   "id": "v04-acertou",
+   "cena": "gancho",
+   "palavra": "E aí, acertou?",
+   "deslocamento": -3
+  },
+  {
+   "id": "v05-segredo",
+   "cena": "gancho",
+   "palavra": "Então fica comigo,",
+   "deslocamento": -3
+  },
+  {
+   "id": "g22-palavra",
+   "cena": "gancho",
+   "palavra": "São duas partes,",
+   "deslocamento": -3,
+   "camera": {
+    "de": {
+     "z": 1.0
+    },
+    "para": {
+     "z": 1.1
+    }
+   }
+  },
+  {
+   "id": "v07-em-pe",
+   "cena": "joelho"
+  },
+  {
+   "id": "v08-sacrario",
+   "cena": "joelho",
+   "palavra": "que é aquele",
+   "deslocamento": -3
+  },
+  {
+   "id": "v09-genuflexao",
+   "cena": "joelho",
+   "palavra": "Com o corpo",
+   "deslocamento": -3
+  },
+  {
+   "id": "v03-joelho-direito",
+   "cena": "joelho",
+   "chave": "v03-joelho-direito-b",
+   "palavra": "até o joelho",
+   "deslocamento": -3
+  },
+  {
+   "id": "v09-genuflexao-inv",
+   "cena": "joelho",
+   "palavra": "e depois se",
+   "deslocamento": -3
+  },
+  {
+   "id": "p12-adoracao",
+   "cena": "joelho",
+   "palavra": "E sabe por",
+   "deslocamento": -3,
+   "camera": {
+    "de": {
+     "z": 1.0
+    },
+    "para": {
+     "z": 1.1
+    }
+   }
+  },
+  {
+   "id": "v12-olhar",
+   "cena": "joelho",
+   "palavra": "É por isso",
+   "deslocamento": -3
+  },
+  {
+   "id": "v14-academia",
+   "cena": "joelho",
+   "palavra": "Mas com calma,",
+   "deslocamento": -3
+  },
+  {
+   "id": "p11-venia-inclina",
+   "cena": "inclinacao"
+  },
+  {
+   "id": "v16-jesus-inv",
+   "cena": "inclinacao",
+   "palavra": "E tem duas",
+   "deslocamento": -3
+  },
+  {
+   "id": "v17-espia",
+   "cena": "inclinacao",
+   "palavra": "Repara no próximo",
+   "deslocamento": -3
+  },
+  {
+   "id": "v18-credo",
+   "cena": "inclinacao",
+   "palavra": "E a outra",
+   "deslocamento": -3
+  },
+  {
+   "id": "g06-credo",
+   "cena": "inclinacao",
+   "palavra": "porque ali a",
+   "deslocamento": -3,
+   "camera": {
+    "de": {
+     "z": 1.567,
+     "x": 338,
+     "y": -481
+    },
+    "para": {
+     "z": 1.667,
+     "x": 360,
+     "y": -512
+    }
+   }
+  },
+  {
+   "id": "v21-natal",
+   "cena": "inclinacao",
+   "palavra": "E no Natal",
+   "deslocamento": -3
+  },
+  {
+   "id": "v22a-mosquito",
+   "cena": "sinal"
+  },
+  {
+   "id": "v22b-assim-meu-filho",
+   "cena": "sinal",
+   "palavra": "Porque tem gente",
+   "deslocamento": -3
+  },
+  {
+   "id": "v23-juntos",
+   "cena": "sinal",
+   "palavra": "Então vamos fazer",
+   "deslocamento": -3
+  },
+  {
+   "id": "v24-testa-inv",
+   "cena": "sinal",
+   "palavra": "Na testa: em",
+   "deslocamento": -3
+  },
+  {
+   "id": "v25-peito-inv",
+   "cena": "sinal",
+   "palavra": "No peito: e",
+   "deslocamento": -3
+  },
+  {
+   "id": "v26-ombro-esq",
+   "cena": "sinal",
+   "palavra": "No ombro esquerdo,",
+   "deslocamento": -3
+  },
+  {
+   "id": "v27-ombro-dir",
+   "cena": "sinal",
+   "palavra": "e depois no",
+   "deslocamento": -3
+  },
+  {
+   "id": "v28-calma",
+   "cena": "sinal",
+   "palavra": "Viu como é",
+   "deslocamento": -3
+  },
+  {
+   "id": "g27-polegar-testa",
+   "cena": "sinal",
+   "palavra": "E antes do",
+   "deslocamento": -3,
+   "camera": {
+    "de": {
+     "z": 1.0
+    },
+    "para": {
+     "z": 1.0
+    }
+   }
+  },
+  {
+   "id": "v29-polegar-testa",
+   "cena": "sinal",
+   "palavra": "na testa,",
+   "deslocamento": -3,
+   "ocorrencia": 2
+  },
+  {
+   "id": "v30-polegar-boca",
+   "cena": "sinal",
+   "palavra": "na boca",
+   "deslocamento": -3
+  },
+  {
+   "id": "v31-polegar-peito",
+   "cena": "sinal",
+   "palavra": "e no peito.",
+   "deslocamento": -3
+  },
+  {
+   "id": "p16-ambao",
+   "cena": "sinal",
+   "palavra": "entre na cabeça,",
+   "deslocamento": -3,
+   "camera": {
+    "de": {
+     "z": 1.324,
+     "x": 86,
+     "y": 356
+    },
+    "para": {
+     "z": 1.471,
+     "x": 95,
+     "y": 395
+    }
+   }
+  },
+  {
+   "id": "v33-qual-voce",
+   "cena": "fecho"
+  },
+  {
+   "id": "v05-segredo",
+   "cena": "fecho",
+   "chave": "v05-segredo-b",
+   "palavra": "E fica de",
+   "deslocamento": -3,
+   "trecho": 2.5
+  },
+  {
+   "id": "v35-bordao-padre",
+   "cena": "fecho",
+   "palavra": "E foi assim",
+   "deslocamento": -3
+  }
+ ]
+}
