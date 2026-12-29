@@ -22,7 +22,10 @@ e agora vêm os outros quatro momentos da missa.
 O quarto é prestar atenção nas palavras que a gente reza.
 No Pai-nosso, você fala "perdoai as nossas ofensas"?
 Então falta um pedacinho, porque é "perdoai-NOS as nossas ofensas".
-E na Ave-Maria é "bendito é o fruto DO vosso ventre", e não "em vosso ventre".
+E tem outra que eu ouço muito, na adoração:
+"Graças e louvores sejam dados a todo momento ao santíssimo e digníssimo Sacramento".
+Digníssimo, não: é DIVINÍSSIMO!
+Porque digna, qualquer pessoa é. Mas ali é o próprio Deus.
 Aí você me diz: ah, mas Deus entende!
 Entende, claro que entende.
 (divertido) O problema é que, no automático, a boca vai rezando
@@ -73,4 +76,4 @@ E manda para quem senta do seu lado na missa.
 E agora você também.
 ```
 
-Estimativa: 461 palavras; perto de 2:29 na velocidade dos últimos episódios (1,3x), com o cartão final.
+Estimativa: 482 palavras; perto de 2:36 na velocidade dos últimos episódios (1,3x), com o cartão final.

@@ -86,6 +86,14 @@ tempo não limita a conversa.
 
 "Momentos", e não "gestos" (autor, 28/12): engloba tanto o gesto quanto o que se fala.
 
+Conferido em 28/12 para a regravação:
+- Catecismo n. 1378 (vatican.va): exprimimos a fé na presença real "ajoelhando ou inclinando-nos profundamente em sinal de
+  adoração do Senhor".
+- "Graças e louvores sejam dados a todo momento ao santíssimo e DIVINÍSSIMO Sacramento": Manual das Indulgências (lista de
+  invocações, n. 15; PDF em presbiteros.org.br). "Digníssimo" é o erro: Dom Pedro Brito Guimarães, site da CNBB, 29/05/2018
+  ("não se trata da sua dignidade, mas da sua divindade"). Entrou no lugar do exemplo da Ave-Maria (pedido do autor).
+- Exceção da genuflexão (IGMR 274): também à santa Cruz, da Sexta-feira da Paixão à Vigília pascal; fica para a legenda do post.
+
 ## Pendências de conferência (NÃO gravar antes de resolver)
 
 - Missal de 2023 (3ª edição, CNBB): o texto oficial não está aberto na internet. Os textos da missa usados abaixo
@@ -144,7 +152,7 @@ Não, para o altar o gesto é outro: a gente faz a inclinação profunda,
 que é quando você dobra o corpo, a partir da cintura.
 E tem duas inclinações que quase ninguém faz.
 A primeira é inclinar a cabeça toda vez que a gente fala o nome de JESUS.
-Repara no próximo domingo, para você ver.
+Repara no próximo domingo, você vai ver.
 E a outra é no meio do Creio:
 quando a gente reza "e se encarnou pelo Espírito Santo", a igreja inteira se inclina,
 porque ali a gente está dizendo que Deus se fez homem, por nós.
@@ -161,7 +169,7 @@ No peito: e do Filho.
 No ombro esquerdo, e depois no direito: e do Espírito Santo.
 Viu como é diferente quando a gente faz com calma?
 E antes do Evangelho são três cruzinhas, com o polegar: na testa, na boca e no peito.
-É como pedir que a Palavra de Deus entre na cabeça, saia pela boca e more no coração.
+É como pedir que a Palavra de Deus entre na cabeça, saia pela boca e more no nosso coração.
 
 [FECHO]
 (tom: caloroso)
@@ -174,4 +182,4 @@ e é lá que eu te conto a palavra que você não deve dizer.
 E agora você também.
 ```
 
-Estimativa: 453 palavras; perto de 2:27 na velocidade dos últimos episódios (1,3x), com o cartão final.
+Estimativa: 454 palavras; perto de 2:27 na velocidade dos últimos episódios (1,3x), com o cartão final.

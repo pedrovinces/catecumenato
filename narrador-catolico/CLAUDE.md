@@ -502,7 +502,7 @@ O Playwright está em `devDependencies`. Scripts de uso único da sessão na nuv
 - DUAS PARTES (28/12): parte 1 = `ep09` (joelho, inclinação, sinal da cruz), parte 2 = `ep10` (palavras, "Receba o Senhor",
   mãos, Amém). Drive: `Parte 1` (id `10tgzUsMNphBDXLZ8mIpoy2f_YSKvC-nG`) e `Parte 2` (id `1KSnDcqOCWwUHcnWACbXkOIQgp3mndfI-`) dentro da pasta do episódio;
   as imagens das duas ficam em `assets/img/ep09/` e na pasta da parte 1.
-- Storyboard: `scripts/storyboard_ep09.py` gera `docs/ep09-10-storyboard.html` (65 planos; confere que o texto dos planos é igual
+- Storyboard: `scripts/storyboard_ep09.py` gera `docs/ep09-10-storyboard.html` (66 planos; confere que o texto dos planos é igual
   ao dos roteiros); conferir as miniaturas com `node scripts/storyboard_quadros_png.cjs <html> <pasta>`. O autor quer QUASE TUDO
   ANIMADO, com closes, e em cada plano: miniatura, o que acontece, trecho da narração e se é animado ou não.
 - Close de gesto: a mão é a do PRÓPRIO personagem (autor, 28/12: "a gente faz o sinal da cruz em nós mesmos"). Na imagem e no
@@ -525,7 +525,7 @@ O Playwright está em `devDependencies`. Scripts de uso único da sessão na nuv
   Remotion sobre imagem sem brilho; Dona Fátima na academia RI dele com a mão na cabeça; close que explica o sacrário.
 - Postura na igreja (vale para todos os episódios): bancos, pessoas e inclinação sempre voltados para o ALTAR; o Pai-nosso da missa
   se reza de PÉ. Conferir isso em toda imagem de assembleia.
-- Narração do Ep. 07 (28/12): gravada pelo PEDRO, erros cortados, tratada (`narracao-pedro.wav`) e convertida para o timbre do Gustavo
-  (`scripts/voz_para_narrador.py`, referência `assets/voz/referencia-gustavo-ep06.mp3`): `narracao-gustavo.wav` e `-1.3x.wav` em
-  `assets/audio/ep09` e `ep10`. À espera da aprovação dos dois. Trechos a regravar pelo Pedro: "Receba o Senhor..." (faltou o "o"),
-  "Para o povo..." e "nada de olhar torto..." (a conversão embola). Converter embola palavras: transcrever e refazer por trecho.
+- Narração do Ep. 07: 1ª gravação do PEDRO (28/12) convertida para o timbre do Gustavo (`scripts/voz_para_narrador.py`, referência
+  `assets/voz/referencia-gustavo-ep06.mp3`; o fal cobra ~US$ 0,02 por TRECHO enviado, mesmo curto). Ele decidiu REGRAVAR TUDO: as
+  gravações atuais não valem para a montagem. Texto novo nos roteiros e no storyboard (66 cenas): saiu a Ave-Maria, entrou
+  "santíssimo e DIVINÍSSIMO Sacramento" (parte 2, cenas 7 e 8, com clipes já prontos: ep08/p12-adoracao e v08-sacrario).
