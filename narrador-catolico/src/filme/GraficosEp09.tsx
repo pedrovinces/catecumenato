@@ -162,7 +162,7 @@ const Tracos: React.FC<{ x: number; y0: number; y1: number; hy: number; hx0: num
   return (
     <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }}>
       <defs>
-        <filter id="brilhoCruz" x="-50%" y="-50%" width="200%" height="200%">
+        <filter id="brilhoCruz" filterUnits="userSpaceOnUse" x="0" y="0" width="1080" height="1920">
           <feGaussianBlur stdDeviation={6 + brilho * 6} result="b" />
           <feMerge>
             <feMergeNode in="b" />

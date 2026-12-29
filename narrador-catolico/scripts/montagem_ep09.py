@@ -101,7 +101,7 @@ E1 = [
         "extra": [("na testa,", "v29-polegar-testa", {})]}),
     # (a cruzinha da testa entra pela lista "quadro" logo abaixo)
     ("sinal", "v30-polegar-boca", {"quadro": [{"tipo": "cruz", "caminho": "boca", "palavra": "na boca"}]}),
-    ("sinal", "v31-polegar-peito", {"quadro": [{"tipo": "cruz", "caminho": "peito", "palavra": "e no peito."}]}),
+    ("sinal", "v31-polegar-peito", {"quadro": [{"tipo": "cruz", "caminho": "peito", "palavra": "e no peito.", "ate": "entre na cabeça,"}]}),
     ("sinal", "p16-ambao", {"palavra_plano": "entre na cabeça,", "camera": close(0.1, 0.02, 0.68, 0.9), "quadro": [{"tipo": "frase", "linhas": ["ENTRE NA {CABEÇA}", "SAIA PELA {BOCA}", "MORE NO {CORAÇÃO}"],
         "palavras": ["entre na cabeça,", "saia pela boca", "more no"], "y": 410}]}),
     ("fecho", "v33-qual-voce", {"quadro": [{"tipo": "lista", "palavra": "E esses foram", "titulo": "PARTE 1", "fundo": False, "ok": True,
@@ -283,7 +283,7 @@ def montar(cod, P, E):
                 _, n = achar(ws, item["ate"], i0 + 1)
                 if n > 1:
                     item["ateOcorrencia"] = n
-            if item.get("tipo") == "cruz" and prox:
+            if item.get("tipo") == "cruz" and prox and "ate" not in item:
                 item["ate"] = prox
                 _, n = achar(ws, prox, i0 + 1)
                 if n > 1:
