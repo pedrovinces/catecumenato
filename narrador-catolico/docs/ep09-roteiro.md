@@ -130,7 +130,7 @@ O direito! Até tocar o chão.
 (sorrindo) E aí, acertou?
 Então fica comigo, que a gente vai falar de sete momentos da missa,
 e no último tem uma palavra que você NÃO deve dizer, e muita gente fala.
-São duas partes, e nesta a gente começa pelos três primeiros.
+São duas partes, e nesta a gente vai começar pelos três primeiros.
 
 [1 · O JOELHO]
 (tom: mostrando, com calma)
@@ -139,15 +139,15 @@ você para de frente para o sacrário,
 que é aquele lugar onde Jesus fica guardado, presente na Eucaristia.
 Com o corpo reto, você vai descendo devagar, até o joelho direito tocar o chão,
 e depois se levanta, sem pressa.
-E sabe por que a gente faz isso? Porque a genuflexão é um gesto de adoração,
-e a gente adora a Deus, e mais ninguém.
+Sabe por que a gente faz isso? Porque a genuflexão é um gesto de adoração,
+e a gente adora Deus, e mais ninguém.
 É por isso que ela é reservada ao Santíssimo, que está ali no sacrário.
 Então, toda vez que você passar na frente dele, joelho direito no chão.
 (divertido) Mas com calma, tá? Que isso não é agachamento de academia.
 
 [2 · A INCLINAÇÃO]
 (tom: conversa)
-Aí você me pergunta: e diante do altar, eu também ajoelho?
+Aí você pergunta: e diante do altar, eu também ajoelho?
 Não, para o altar o gesto é outro: a gente faz a inclinação profunda,
 que é quando você dobra o corpo, a partir da cintura.
 E tem duas inclinações que quase ninguém faz.

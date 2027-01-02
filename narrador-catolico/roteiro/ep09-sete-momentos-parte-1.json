@@ -16,7 +16,8 @@
   "cores": []
  },
  "audio": {
-  "narracao": "audio/ep09/narracao-guia.wav",
+  "narracao": "audio/ep09/narracao-1.15x.wav",
+  "original": "audio/ep09/narracao.wav",
   "guia": "audio/ep09/narracao-guia.wav",
   "voz": "estudio"
  },
@@ -37,7 +38,7 @@
  ],
  "pronuncia": {},
  "notas": [
-  "Montagem de 29/12 sobre a voz-guia (scripts/montagem_ep09.py, a partir do storyboard aprovado). Quando a narração regravada chegar: tratar, apontar audio.narracao para ela e sincronizar (final.sh --ressincronizar)."
+  "Montagem de 29/12 (scripts/montagem_ep09.py, a partir do storyboard aprovado). Narração do Gustavo gravada em 01/01, tratada (voz_estudio.py), sincronizada, refinada e acelerada (ACELERA no script)."
  ],
  "cenas": [
   {
@@ -48,7 +49,7 @@
     "cor": "EP. 07 · PARTE 1",
     "tempo": ""
    },
-   "locucao": "Pense rápido: qual joelho vai ao chão na igreja, o direito ou o esquerdo? [pausa] Três, dois, um... [pausa] O direito! Até tocar o chão. [pausa] E aí, acertou? [pausa] Então fica comigo, que a gente vai falar de sete momentos da missa, e no último tem uma palavra que você NÃO deve dizer, e muita gente fala. [pausa] São duas partes, e nesta a gente começa pelos três primeiros.",
+   "locucao": "Pense rápido: qual joelho vai ao chão na igreja, o direito ou o esquerdo? [pausa] Três, dois, um... [pausa] O direito! Até tocar o chão. [pausa] E aí, acertou? [pausa] Então fica comigo, que a gente vai falar de sete momentos da missa, e no último tem uma palavra que você NÃO deve dizer, e muita gente fala. [pausa] São duas partes, e nesta a gente vai começar pelos três primeiros.",
    "gatilhos": [],
    "textos": [],
    "sfx": [
@@ -56,6 +57,12 @@
      "arquivo": "blip",
      "gatilho": "Pense rápido",
      "volume": -8
+    },
+    {
+     "arquivo": "tique-taque",
+     "gatilho": "Três,",
+     "volume": 2,
+     "saida": 0.3
     },
     {
      "arquivo": "moeda-jogo",
@@ -149,7 +156,7 @@
     "cor": "1 · O JOELHO",
     "tempo": ""
    },
-   "locucao": "Esse gesto do joelho se chama genuflexão, e é assim que a gente faz: você para de frente para o sacrário, [pausa] que é aquele lugar onde Jesus fica guardado, presente na Eucaristia. [pausa] Com o corpo reto, você vai descendo devagar, [pausa] até o joelho direito tocar o chão, [pausa] e depois se levanta, sem pressa. [pausa] E sabe por que a gente faz isso? Porque a genuflexão é um gesto de adoração, e a gente adora a Deus, e mais ninguém. [pausa] É por isso que ela é reservada ao Santíssimo, que está ali no sacrário. Então, toda vez que você passar na frente dele, joelho direito no chão. [pausa] Mas com calma, tá? Que isso não é agachamento de academia.",
+   "locucao": "Esse gesto do joelho se chama genuflexão, e é assim que a gente faz: você para de frente para o sacrário, [pausa] que é aquele lugar onde Jesus fica guardado, presente na Eucaristia. [pausa] Com o corpo reto, você vai descendo devagar, [pausa] até o joelho direito tocar o chão, [pausa] e depois se levanta, sem pressa. [pausa] Sabe por que a gente faz isso? Porque a genuflexão é um gesto de adoração, e a gente adora Deus, e mais ninguém. [pausa] É por isso que ela é reservada ao Santíssimo, que está ali no sacrário. Então, toda vez que você passar na frente dele, joelho direito no chão. [pausa] Mas com calma, tá? Que isso não é agachamento de academia.",
    "gatilhos": [
     {
      "palavra": "Esse gesto",
@@ -188,7 +195,7 @@
      "tipo": "titulo",
      "texto": "SEM {PRESSA}",
      "palavra": "sem pressa.",
-     "ate": "E sabe por que",
+     "ate": "Sabe por que",
      "y": 400
     },
     {
@@ -239,10 +246,10 @@
     "cor": "2 · A INCLINAÇÃO",
     "tempo": ""
    },
-   "locucao": "Aí você me pergunta: e diante do altar, eu também ajoelho? Não, para o altar o gesto é outro: a gente faz a inclinação profunda, que é quando você dobra o corpo, a partir da cintura. [pausa] E tem duas inclinações que quase ninguém faz. A primeira é inclinar a cabeça toda vez que a gente fala o nome de JESUS. [pausa] Repara no próximo domingo, você vai ver. [pausa] E a outra é no meio do Creio: quando a gente reza “e se encarnou pelo Espírito Santo”, [pausa] a igreja inteira se inclina, [pausa] porque ali a gente está dizendo que Deus se fez homem, por nós. [pausa] E no Natal é ainda mais bonito: nessa hora, todo mundo se ajoelha.",
+   "locucao": "Aí você pergunta: e diante do altar, eu também ajoelho? Não, para o altar o gesto é outro: a gente faz a inclinação profunda, que é quando você dobra o corpo, a partir da cintura. [pausa] E tem duas inclinações que quase ninguém faz. A primeira é inclinar a cabeça toda vez que a gente fala o nome de JESUS. [pausa] Repara no próximo domingo, você vai ver. [pausa] E a outra é no meio do Creio: quando a gente reza “e se encarnou pelo Espírito Santo”, [pausa] a igreja inteira se inclina, [pausa] porque ali a gente está dizendo que Deus se fez homem, por nós. [pausa] E no Natal é ainda mais bonito: nessa hora, todo mundo se ajoelha.",
    "gatilhos": [
     {
-     "palavra": "Aí você me",
+     "palavra": "Aí você pergunta:",
      "evento": "conta"
     }
    ],
@@ -250,7 +257,7 @@
    "sfx": [
     {
      "arquivo": "moeda-jogo",
-     "gatilho": "Aí você me",
+     "gatilho": "Aí você pergunta:",
      "volume": -6
     },
     {

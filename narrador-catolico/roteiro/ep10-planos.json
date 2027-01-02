@@ -143,7 +143,7 @@
   {
    "id": "w15-folheto",
    "cena": "receba",
-   "palavra": "E se você",
+   "palavra": "E você era",
    "deslocamento": -3
   },
   {
@@ -241,7 +241,8 @@
    "id": "w30-bordao-fatima",
    "cena": "fecho",
    "palavra": "E foi assim",
-   "deslocamento": -3
+   "deslocamento": -3,
+   "trecho": 0.6
   }
  ]
 }

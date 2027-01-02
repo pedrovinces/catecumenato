@@ -147,8 +147,8 @@ const Cruz: React.FC<{ caminho: string; inicio: number }> = ({ caminho, inicio }
   [cx, cy] = ponto[caminho] ?? [540, 900];
   alt = caminho === "boca" ? 52 : 80;
   larg = caminho === "boca" ? 40 : 58;
-  v = [3, 13];
-  h = [15, 24];
+  v = [1, 8]; // "na testa, na boca" passam depressa na narração: a cruz fica pronta em meio segundo
+  h = [9, 15];
   const tv = interpolate(d, v, [0, 1], clamp);
   const th = interpolate(d, h, [0, 1], clamp);
   const brilho = interpolate(d, [h[1], h[1] + 6, h[1] + 30], [0, 1, 0.6], clamp);

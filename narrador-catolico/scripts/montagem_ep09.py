@@ -48,7 +48,7 @@ E1 = [
         "textos": [{"conteudo": "QUAL {JOELHO?}", "palavra": "Pense rápido", "ate": "Três,", "y": 400}],
         "quadro": [{"tipo": "opcoes", "palavra": "o direito", "ate": "Três,", "itens": ["DIREITO?", "ESQUERDO?"], "y": 520}],
         "sfx": [{"arquivo": "blip", "gatilho": "Pense rápido", "volume": -8}]}),
-    ("gancho", "v02-joelhos", {"quadro": [{"tipo": "relogio", "palavra": "Três,", "y": 400}]}),
+    ("gancho", "v02-joelhos", {"quadro": [{"tipo": "relogio", "palavra": "Três,", "y": 400}], "sfx": [{"arquivo": "tique-taque", "gatilho": "Três,", "volume": 2, "saida": 0.3}]}),
     ("gancho", "v03-joelho-direito", {
         "quadro": [{"tipo": "certo", "texto": "✓ DIREITO", "palavra": "O direito!", "ate": "E aí,", "y": 420}],
         "sfx": [{"arquivo": "moeda-jogo", "gatilho": "O direito!", "volume": -6}]}),
@@ -63,24 +63,24 @@ E1 = [
         "textos": [{"conteudo": "{GENUFLEXÃO}", "palavra": "genuflexão,", "ate": "que é aquele", "y": 400}],
         "sfx": [{"arquivo": "moeda-jogo", "gatilho": "Esse gesto", "volume": -6}]}),
     ("joelho", "v08-sacrario", {"textos": [{"conteudo": "O {SACRÁRIO}\nONDE JESUS ESTÁ", "palavra": "que é aquele", "ate": "Com o corpo", "y": 400}]}),
-    ("joelho", "v09-genuflexao", {}),
+    ("joelho", "v09-genuflexao", {"trecho": 0.9}),
     ("joelho", "v03-joelho-direito", {"chave": "v03-joelho-direito-b"}),
-    ("joelho", "v09-genuflexao-inv", {"textos": [{"conteudo": "SEM {PRESSA}", "palavra": "sem pressa.", "ate": "E sabe por que", "y": 400}]}),
+    ("joelho", "v09-genuflexao-inv", {"textos": [{"conteudo": "SEM {PRESSA}", "palavra": "sem pressa.", "ate": "Sabe por que", "y": 400}]}),
     ("joelho", "p12-adoracao", {"camera": LENTO, "quadro": [{"tipo": "carimbo", "texto": "CATECISMO 1378", "palavra": "é um gesto", "ate": "É por isso", "baixo": True}],
         "textos": [{"conteudo": "UM GESTO DE {ADORAÇÃO}", "palavra": "gesto de adoração,", "ate": "É por isso", "y": 400}]}),
     ("joelho", "v12-olhar", {"quadro": [{"tipo": "carimbo", "texto": "IGMR 274", "palavra": "reservada ao Santíssimo,", "ate": "Mas com calma", "baixo": True}]}),
     ("joelho", "v14-academia", {
         "quadro": [{"tipo": "x", "palavra": "não é agachamento", "x": 120, "y": 410}, {"tipo": "balao", "texto": "AI, MEU DEUS DO CÉU...", "palavra": "não é agachamento", "cx": 640, "y": 400, "alvo": [700, 640]}],
         "sfx": [{"arquivo": "claque-curta", "gatilho": "não é agachamento", "volume": -8}]}),
-    ("inclinacao", "p11-venia-inclina", {
-        "gatilhos": [{"palavra": "Aí você me", "evento": "conta"}],
+    ("inclinacao", "p11-venia-parada", {"camera": LENTO, "extra": [("que é quando", "p11-venia-inclina", {})],
+        "gatilhos": [{"palavra": "Aí você pergunta:", "evento": "conta"}],
         "textos": [{"conteudo": "INCLINAÇÃO {PROFUNDA}", "palavra": "a inclinação profunda,", "y": 400}],
         "quadro": [{"tipo": "carimbo", "texto": "IGMR 275", "palavra": "a inclinação profunda,", "baixo": True}],
-        "sfx": [{"arquivo": "moeda-jogo", "gatilho": "Aí você me", "volume": -6}]}),
+        "sfx": [{"arquivo": "moeda-jogo", "gatilho": "Aí você pergunta:", "volume": -6}]}),
     ("inclinacao", "v16-jesus-inv", {
         "textos": [{"conteudo": "{JESUS}", "palavra": "de JESUS.", "ate": "Repara", "y": 410}],
         "sfx": [{"arquivo": "sino", "gatilho": "de JESUS.", "volume": -8}]}),
-    ("inclinacao", "v17-espia", {}),
+    ("inclinacao", "v17-espia", {"trecho": 0.6}),
     ("inclinacao", "v18-credo", {"quadro": [{"tipo": "frase", "linhas": ["“...e {se encarnou}", "pelo Espírito Santo...”"], "palavra": "e se encarnou", "ate": "porque ali", "y": 410},
                                              {"tipo": "carimbo", "texto": "IGMR 137", "palavra": "a igreja inteira", "ate": "E no Natal"}]}),
     ("inclinacao", None, {}),
@@ -93,8 +93,8 @@ E1 = [
         "quadro": [{"tipo": "balao", "texto": "É ASSIM, MEU FILHO!", "palavra": "espantando mosquito.", "cx": 640, "y": 400, "alvo": [560, 600]}]}),
     ("sinal", "v23-juntos", {"quadro": [{"tipo": "certo", "texto": "MÃO DIREITA", "palavra": "Mão direita.", "y": 420}]}),
     ("sinal", "v24-testa-inv", {"quadro": [{"tipo": "ponto", "n": 1, "palavra": "Na testa:", "x": 860, "y": 470}]}),
-    ("sinal", "v25-peito-inv", {"quadro": [{"tipo": "ponto", "n": 2, "palavra": "No peito:", "x": 760, "y": 1000}]}),
-    ("sinal", "v26-ombro-esq", {"quadro": [{"tipo": "ponto", "n": 3, "palavra": "No ombro", "x": 860, "y": 910}]}),
+    ("sinal", "v25-peito-inv", {"trecho": 0.6, "quadro": [{"tipo": "ponto", "n": 2, "palavra": "No peito:", "x": 760, "y": 1000}]}),
+    ("sinal", "v26-ombro-esq", {"trecho": 1.4, "quadro": [{"tipo": "ponto", "n": 3, "palavra": "No ombro", "x": 860, "y": 910}]}),
     ("sinal", "v27-ombro-dir", {"quadro": [{"tipo": "ponto", "n": 4, "palavra": "e depois no direito:", "x": 190, "y": 910}]}),
     ("sinal", "v28-calma", {"textos": [{"conteudo": "COM {CALMA}", "palavra": "com calma?", "ate": "E antes", "y": 400}]}),
     ("sinal", "g27-polegar-testa", {"camera": {"de": {"z": 1.0}, "para": {"z": 1.0}}, "quadro": [{"tipo": "carimbo", "texto": "IGMR 134", "palavra": "E antes do Evangelho", "ate": "É como pedir"}, {"tipo": "cruz", "caminho": "testa", "palavra": "na testa,"}],
@@ -109,7 +109,7 @@ E1 = [
         "gatilhos": [{"palavra": "E esses foram", "evento": "ok"}]}),
     ("fecho", "v05-segredo", {"chave": "v05-segredo-b", "trecho": 2.5, "textos": [{"conteudo": "PARTE {2}", "palavra": "na parte 2,", "ate": "E foi assim", "y": 400}],
         "quadro": [{"tipo": "segredo", "palavra": "a palavra", "ate": "E foi assim", "y": 1000}]}),
-    ("fecho", "v35-bordao-padre", {"gatilhos": [CONGELA], "textos": [ASSINATURA], "sfx": [FECHO_SFX]}),
+    ("fecho", "v35-bordao-padre", {"trecho": 0.4, "gatilhos": [CONGELA], "textos": [ASSINATURA], "sfx": [FECHO_SFX]}),
 ]
 
 E2 = [
@@ -117,7 +117,7 @@ E2 = [
         "textos": [{"conteudo": "A PALAVRA {ERRADA}", "palavra": "Pense rápido", "ate": "Três,", "y": 400}],
         "quadro": [{"tipo": "segredo", "palavra": "Pense rápido", "ate": "Três,", "y": 1000}],
         "sfx": [{"arquivo": "blip", "gatilho": "Pense rápido", "volume": -8}]}),
-    ("gancho", "w02-shhh", {"quadro": [{"tipo": "relogio", "palavra": "Três,", "y": 400}]}),
+    ("gancho", "w02-shhh", {"quadro": [{"tipo": "relogio", "palavra": "Três,", "y": 400}], "sfx": [{"arquivo": "tique-taque", "gatilho": "Três,", "volume": 2, "saida": 0.3}]}),
     ("gancho", "w03-inquieta", {"quadro": [{"tipo": "balao", "texto": "VOU CONTAR, HEIN...", "palavra": "Fica comigo,", "cx": 640, "y": 400, "alvo": [560, 620]}]}),
     ("gancho", "v03-joelho-direito", {"chave": "rec-joelho", "trecho": 1.6, "extra": [("da inclinação", "v16-jesus-inv", {"chave": "rec-inclina", "trecho": 2.0}),
         ("do sinal da", "v28-calma", {"chave": "rec-sinal"}), ("e agora vêm", "g22-palavra", {"camera": LENTO})],
@@ -148,7 +148,7 @@ E2 = [
         "gatilhos": [{"palavra": "O sexto", "evento": "conta"}],
         "sfx": [{"arquivo": "moeda-jogo", "gatilho": "O sexto", "volume": -6}],
         "textos": [{"conteudo": "LEVANTA OU\n{NÃO LEVANTA?}", "palavra": "levanta as mãos", "ate": "Pense rápido", "y": 400}]}),
-    ("maos", None, {"quadro": [{"tipo": "relogio", "palavra": "três,", "y": 400}]}),
+    ("maos", None, {"quadro": [{"tipo": "relogio", "palavra": "três,", "y": 400}], "sfx": [{"arquivo": "tique-taque", "gatilho": "três,", "volume": 2, "saida": 0.3}]}),
     ("maos", "w18-padre", {"quadro": [{"tipo": "carimbo", "texto": "IGMR 152", "palavra": "O Missal manda", "baixo": True}]}),
     ("maos", "g13-responde", {"chave": "g13-responde-b", "camera": LENTO, "textos": [{"conteudo": "NEM MANDA,\n{NEM PROÍBE}", "palavra": "nem manda,", "y": 400}]}),
     ("maos", "v16-jesus-inv", {"chave": "v16-jesus-inv-b", "quadro": [{"tipo": "frase", "linhas": ["CONVIDOU? {LEVANTE}", "NÃO CONVIDOU? {MÃOS JUNTAS}"], "palavras": ["se ele convidar,", "se não convidar,"], "y": 410}]}),
@@ -165,7 +165,7 @@ E2 = [
     ("fecho", "p12-adoracao", {"chave": "p12-adoracao-b", "camera": {"de": {"z": 1.0}, "para": {"z": 1.15}}, "gatilhos": [{"palavra": "Viu como", "evento": "ok"}],
         "textos": [{"conteudo": "QUAL VOCÊ\n{NÃO SABIA?}", "palavra": "qual desses", "y": 400}]}),
     ("fecho", "w29-seu-lado", {}),
-    ("fecho", "w30-bordao-fatima", {"gatilhos": [CONGELA], "textos": [ASSINATURA], "sfx": [FECHO_SFX]}),
+    ("fecho", "w30-bordao-fatima", {"trecho": 0.6, "gatilhos": [CONGELA], "textos": [ASSINATURA], "sfx": [FECHO_SFX]}),
 ]
 
 CENAS = {
@@ -176,6 +176,10 @@ META = {
     "ep09": dict(episodio=7, slug="ep09-sete-momentos-parte-1", titulo="7 momentos da missa · Parte 1", arquivo="ep09-sete-momentos-parte-1.json", capa="g01-qual-joelho"),
     "ep10": dict(episodio=7, slug="ep10-sete-momentos-parte-2", titulo="7 momentos da missa · Parte 2", arquivo="ep10-sete-momentos-parte-2.json", capa="g17-amem"),
 }
+# Narração regravada pelo Gustavo em 01/01 (narracao-0101-bruta.m4a), tratada com voz_estudio.py (pausa máx. 0,5 s).
+# Ele leu a parte 1 mais depressa (176 palavras/min) que a parte 2 (158): fatores diferentes deixam as duas no ritmo
+# dos episódios anteriores (~200 palavras/min depois de acelerar).
+ACELERA = {"ep09": "1.15", "ep10": "1.3"}
 # reaproveitados: (origem, destino) dentro de assets/
 COPIAS = {
     "ep09": ["img/ep06/p12-adoracao.png", "img/ep06/p16-ambao.png", "video/ep06/p11-venia-inclina.mp4"],
@@ -291,15 +295,21 @@ def montar(cod, P, E):
     for c in cenas.values():
         if not c["quadro"]:
             del c["quadro"]
+        # sonoplastia por IA (scripts/foley_ia.py), se já foi gerada para a cena
+        if (RAIZ / "assets" / "sfx" / f"foley-{cod}-{c['id']}.wav").exists():
+            c["sfx"].append({"arquivo": f"foley-{cod}-{c['id']}", "inicio": 0, "volume": -4})
     m = META[cod]
+    audio = {"narracao": f"audio/{cod}/narracao-{ACELERA[cod]}x.wav", "original": f"audio/{cod}/narracao.wav", "guia": f"audio/{cod}/narracao-guia.wav", "voz": "estudio"}
+    if (RAIZ / "assets" / "trilha" / f"{cod}-cenas.wav").exists():  # trilha por cena (scripts/trilha_ia.py)
+        audio |= {"trilha": f"trilha/{cod}-cenas.wav", "trilhaNivel": -8}
     roteiro = {
         "episodio": m["episodio"], "codigo": cod, "slug": m["slug"], "titulo": m["titulo"], "handle": "@narradorcatolico",
         "capa": {"titulo": m["titulo"], "episodio": "07", "imagem": m["capa"], "enquadre": {"escala": 1.06, "x": 0, "y": 120}, "cores": []},
-        "audio": {"narracao": f"audio/{cod}/narracao-guia.wav", "guia": f"audio/{cod}/narracao-guia.wav", "voz": "estudio"},
+        "audio": audio,
         "legenda": {"destaque": "exata", "minPalavras": 2, "maxPalavras": 4},
         "glossario": ["Thiago", "Clara", "Fátima", "sacrário", "genuflexão", "Santíssimo", "IGMR", "diviníssimo"],
         "pronuncia": {},
-        "notas": ["Montagem de 29/12 sobre a voz-guia (scripts/montagem_ep09.py, a partir do storyboard aprovado). Quando a narração regravada chegar: tratar, apontar audio.narracao para ela e sincronizar (final.sh --ressincronizar)."],
+        "notas": ["Montagem de 29/12 (scripts/montagem_ep09.py, a partir do storyboard aprovado). Narração do Gustavo gravada em 01/01, tratada (voz_estudio.py), sincronizada, refinada e acelerada (ACELERA no script)."],
         "cenas": list(cenas.values()),
     }
     (RAIZ / "roteiro" / m["arquivo"]).write_text(json.dumps(roteiro, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

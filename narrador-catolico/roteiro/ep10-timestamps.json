@@ -1,38 +1,38 @@
 {
- "fonte": "guia-espeak",
- "voz": "mb-br3",
- "gerado": "2026-12-29T11:19:05",
- "duracao": 185.235,
+ "fonte": "narracao-alinhada+pausas a 1.3x",
+ "metodo": "DTW de MFCC contra a faixa-guia + encaixe nas bordas de silêncio",
+ "gerado": "2027-01-02T00:29:56",
+ "duracao": 141.2146,
  "cenas": [
   {
    "id": "gancho",
-   "inicio": 0.395,
-   "fim": 16.054
+   "inicio": 0.5615,
+   "fim": 15.4692
   },
   {
    "id": "palavras",
-   "inicio": 16.604,
-   "fim": 59.53
+   "inicio": 15.7692,
+   "fim": 49.7308
   },
   {
    "id": "receba",
-   "inicio": 60.08,
-   "fim": 99.493
+   "inicio": 50.0538,
+   "fim": 80.1308
   },
   {
    "id": "maos",
-   "inicio": 100.043,
-   "fim": 132.474
+   "inicio": 80.4462,
+   "fim": 105.3846
   },
   {
    "id": "amem",
-   "inicio": 133.024,
-   "fim": 168.623
+   "inicio": 105.7,
+   "fim": 129.6692
   },
   {
    "id": "fecho",
-   "inicio": 169.173,
-   "fim": 184.685
+   "inicio": 129.9923,
+   "fim": 140.9615
   }
  ],
  "palavras": [
@@ -40,3375 +40,3376 @@
    "cena": "gancho",
    "i": 0,
    "texto": "Pense",
-   "inicio": 0.395,
-   "fim": 0.627
+   "inicio": 0.5615,
+   "fim": 0.7462
   },
   {
    "cena": "gancho",
    "i": 1,
    "texto": "rápido:",
-   "inicio": 0.627,
-   "fim": 1.24
+   "inicio": 0.7462,
+   "fim": 1.2308
   },
   {
    "cena": "gancho",
    "i": 2,
    "texto": "tem",
-   "inicio": 1.24,
-   "fim": 1.344
+   "inicio": 1.4308,
+   "fim": 1.5031
   },
   {
    "cena": "gancho",
    "i": 3,
    "texto": "uma",
-   "inicio": 1.344,
-   "fim": 1.479
+   "inicio": 1.5031,
+   "fim": 1.6238
   },
   {
    "cena": "gancho",
    "i": 4,
    "texto": "palavra",
-   "inicio": 1.479,
-   "fim": 1.9
+   "inicio": 1.6238,
+   "fim": 2.0408
   },
   {
    "cena": "gancho",
    "i": 5,
    "texto": "que",
-   "inicio": 1.9,
-   "fim": 2.021
+   "inicio": 2.0408,
+   "fim": 2.1246
   },
   {
    "cena": "gancho",
    "i": 6,
    "texto": "muita",
-   "inicio": 2.021,
-   "fim": 2.292
+   "inicio": 2.1246,
+   "fim": 2.3292
   },
   {
    "cena": "gancho",
    "i": 7,
    "texto": "gente",
-   "inicio": 2.292,
-   "fim": 2.525
+   "inicio": 2.3292,
+   "fim": 2.5715
   },
   {
    "cena": "gancho",
    "i": 8,
    "texto": "fala",
-   "inicio": 2.525,
-   "fim": 2.752
+   "inicio": 2.5715,
+   "fim": 2.77
   },
   {
    "cena": "gancho",
    "i": 9,
    "texto": "na",
-   "inicio": 2.752,
-   "fim": 2.859
+   "inicio": 2.77,
+   "fim": 2.8446
   },
   {
    "cena": "gancho",
    "i": 10,
    "texto": "missa,",
-   "inicio": 2.859,
-   "fim": 3.297
+   "inicio": 2.8446,
+   "fim": 3.1069
   },
   {
    "cena": "gancho",
    "i": 11,
    "texto": "na",
-   "inicio": 3.297,
-   "fim": 3.404
+   "inicio": 3.1069,
+   "fim": 3.1808
   },
   {
    "cena": "gancho",
    "i": 12,
    "texto": "hora",
-   "inicio": 3.404,
-   "fim": 3.55
+   "inicio": 3.1808,
+   "fim": 3.2823
   },
   {
    "cena": "gancho",
    "i": 13,
    "texto": "errada.",
-   "inicio": 3.55,
-   "fim": 4.095
+   "inicio": 3.2823,
+   "fim": 3.7154
   },
   {
    "cena": "gancho",
    "i": 14,
    "texto": "Qual",
-   "inicio": 4.095,
-   "fim": 4.382
+   "inicio": 4.0077,
+   "fim": 4.2108
   },
   {
    "cena": "gancho",
    "i": 15,
    "texto": "é?",
-   "inicio": 4.382,
-   "fim": 4.795
+   "inicio": 4.2108,
+   "fim": 4.3231
   },
   {
    "cena": "gancho",
    "i": 16,
    "texto": "Três,",
-   "inicio": 5.194,
-   "fim": 5.706
+   "inicio": 4.6462,
+   "fim": 5.0769
   },
   {
    "cena": "gancho",
    "i": 17,
    "texto": "dois,",
-   "inicio": 5.706,
-   "fim": 6.164
+   "inicio": 5.2231,
+   "fim": 5.6923
   },
   {
    "cena": "gancho",
    "i": 18,
    "texto": "um...",
-   "inicio": 6.164,
-   "fim": 6.519
+   "inicio": 5.9077,
+   "fim": 6.1462
   },
   {
    "cena": "gancho",
    "i": 19,
    "texto": "Não",
-   "inicio": 6.918,
-   "fim": 7.053
+   "inicio": 6.4769,
+   "fim": 6.6192
   },
   {
    "cena": "gancho",
    "i": 20,
    "texto": "vale",
-   "inicio": 7.053,
-   "fim": 7.268
+   "inicio": 6.6192,
+   "fim": 6.7962
   },
   {
    "cena": "gancho",
    "i": 21,
    "texto": "olhar",
-   "inicio": 7.268,
-   "fim": 7.504
+   "inicio": 6.7962,
+   "fim": 7.0015
   },
   {
    "cena": "gancho",
    "i": 22,
-   "texto": "os",
-   "inicio": 7.504,
-   "fim": 7.621
+   "texto": "nos",
+   "inicio": 7.0015,
+   "fim": 7.3031
   },
   {
    "cena": "gancho",
    "i": 23,
-   "texto": "comentários!",
-   "inicio": 7.621,
-   "fim": 8.647
+   "texto": "comentários,",
+   "inicio": 7.3031,
+   "fim": 7.9385
   },
   {
    "cena": "gancho",
    "i": 24,
-   "texto": "Fica",
-   "inicio": 8.647,
-   "fim": 8.889
+   "texto": "hein?",
+   "inicio": 8.1692,
+   "fim": 8.5023
   },
   {
    "cena": "gancho",
    "i": 25,
-   "texto": "comigo,",
-   "inicio": 8.889,
-   "fim": 9.45
+   "texto": "Fica",
+   "inicio": 8.5023,
+   "fim": 8.6738
   },
   {
    "cena": "gancho",
    "i": 26,
-   "texto": "que",
-   "inicio": 9.45,
-   "fim": 9.571
+   "texto": "comigo,",
+   "inicio": 8.6738,
+   "fim": 8.99
   },
   {
    "cena": "gancho",
    "i": 27,
-   "texto": "no",
-   "inicio": 9.571,
-   "fim": 9.67
+   "texto": "que",
+   "inicio": 8.99,
+   "fim": 9.0638
   },
   {
    "cena": "gancho",
    "i": 28,
-   "texto": "final",
-   "inicio": 9.67,
-   "fim": 9.933
+   "texto": "no",
+   "inicio": 9.0638,
+   "fim": 9.1238
   },
   {
    "cena": "gancho",
    "i": 29,
-   "texto": "eu",
-   "inicio": 9.933,
-   "fim": 9.978
+   "texto": "final",
+   "inicio": 9.1238,
+   "fim": 9.3315
   },
   {
    "cena": "gancho",
    "i": 30,
-   "texto": "te",
-   "inicio": 9.978,
-   "fim": 10.104
+   "texto": "eu",
+   "inicio": 9.3315,
+   "fim": 9.37
   },
   {
    "cena": "gancho",
    "i": 31,
-   "texto": "conto.",
-   "inicio": 10.104,
-   "fim": 10.352
+   "texto": "te",
+   "inicio": 9.3585,
+   "fim": 9.4354
   },
   {
    "cena": "gancho",
    "i": 32,
-   "texto": "Na",
-   "inicio": 10.756,
-   "fim": 10.863
+   "texto": "conto.",
+   "inicio": 9.4354,
+   "fim": 9.6308
   },
   {
    "cena": "gancho",
    "i": 33,
-   "texto": "parte",
-   "inicio": 10.863,
-   "fim": 11.195
+   "texto": "Na",
+   "inicio": 9.9615,
+   "fim": 10.06
   },
   {
    "cena": "gancho",
    "i": 34,
-   "texto": "1",
-   "inicio": 11.195,
-   "fim": 11.247
+   "texto": "parte",
+   "inicio": 10.06,
+   "fim": 10.2885
   },
   {
    "cena": "gancho",
    "i": 35,
-   "texto": "a",
-   "inicio": 11.247,
-   "fim": 11.288
+   "texto": "1",
+   "inicio": 10.2885,
+   "fim": 10.3269
   },
   {
    "cena": "gancho",
    "i": 36,
-   "texto": "gente",
-   "inicio": 11.288,
-   "fim": 11.521
+   "texto": "a",
+   "inicio": 10.3238,
+   "fim": 10.3623
   },
   {
    "cena": "gancho",
    "i": 37,
-   "texto": "falou",
-   "inicio": 11.521,
-   "fim": 11.829
+   "texto": "gente",
+   "inicio": 10.3523,
+   "fim": 10.6015
   },
   {
    "cena": "gancho",
    "i": 38,
-   "texto": "do",
-   "inicio": 11.829,
-   "fim": 11.929
+   "texto": "falou",
+   "inicio": 10.6015,
+   "fim": 10.8338
   },
   {
    "cena": "gancho",
    "i": 39,
-   "texto": "joelho,",
-   "inicio": 11.929,
-   "fim": 12.389
+   "texto": "do",
+   "inicio": 10.8338,
+   "fim": 10.9031
   },
   {
    "cena": "gancho",
    "i": 40,
-   "texto": "da",
-   "inicio": 12.389,
-   "fim": 12.495
+   "texto": "joelho,",
+   "inicio": 10.9031,
+   "fim": 11.3308
   },
   {
    "cena": "gancho",
    "i": 41,
-   "texto": "inclinação",
-   "inicio": 12.495,
-   "fim": 12.987
+   "texto": "da",
+   "inicio": 11.4615,
+   "fim": 11.6038
   },
   {
    "cena": "gancho",
    "i": 42,
-   "texto": "e",
-   "inicio": 12.987,
-   "fim": 13.024
+   "texto": "inclinação",
+   "inicio": 11.6038,
+   "fim": 12.2292
   },
   {
    "cena": "gancho",
    "i": 43,
-   "texto": "do",
-   "inicio": 13.024,
-   "fim": 13.123
+   "texto": "e",
+   "inicio": 12.2292,
+   "fim": 12.2677
   },
   {
    "cena": "gancho",
    "i": 44,
-   "texto": "sinal",
-   "inicio": 13.123,
-   "fim": 13.391
+   "texto": "do",
+   "inicio": 12.3923,
+   "fim": 12.6238
   },
   {
    "cena": "gancho",
    "i": 45,
-   "texto": "da",
-   "inicio": 13.391,
-   "fim": 13.498
+   "texto": "sinal",
+   "inicio": 12.6238,
+   "fim": 12.7685
   },
   {
    "cena": "gancho",
    "i": 46,
-   "texto": "cruz,",
-   "inicio": 13.498,
-   "fim": 13.983
+   "texto": "da",
+   "inicio": 12.7685,
+   "fim": 12.8246
   },
   {
    "cena": "gancho",
    "i": 47,
-   "texto": "e",
-   "inicio": 13.983,
-   "fim": 14.016
+   "texto": "cruz,",
+   "inicio": 12.8246,
+   "fim": 13.2077
   },
   {
    "cena": "gancho",
    "i": 48,
-   "texto": "agora",
-   "inicio": 14.016,
-   "fim": 14.287
+   "texto": "e",
+   "inicio": 13.3385,
+   "fim": 13.3769
   },
   {
    "cena": "gancho",
    "i": 49,
-   "texto": "vêm",
-   "inicio": 14.287,
-   "fim": 14.417
+   "texto": "agora",
+   "inicio": 13.3762,
+   "fim": 13.7008
   },
   {
    "cena": "gancho",
    "i": 50,
-   "texto": "os",
-   "inicio": 14.417,
-   "fim": 14.517
+   "texto": "vêm",
+   "inicio": 13.7008,
+   "fim": 13.9869
   },
   {
    "cena": "gancho",
    "i": 51,
-   "texto": "outros",
-   "inicio": 14.517,
-   "fim": 14.872
+   "texto": "os",
+   "inicio": 13.9869,
+   "fim": 14.0846
   },
   {
    "cena": "gancho",
    "i": 52,
-   "texto": "quatro",
-   "inicio": 14.872,
-   "fim": 15.218
+   "texto": "outros",
+   "inicio": 14.0846,
+   "fim": 14.3746
   },
   {
    "cena": "gancho",
    "i": 53,
-   "texto": "momentos",
-   "inicio": 15.218,
-   "fim": 15.607
+   "texto": "quatro",
+   "inicio": 14.3746,
+   "fim": 14.7385
   },
   {
    "cena": "gancho",
    "i": 54,
-   "texto": "da",
-   "inicio": 15.607,
-   "fim": 15.714
+   "texto": "momentos",
+   "inicio": 14.7385,
+   "fim": 15.0562
   },
   {
    "cena": "gancho",
    "i": 55,
+   "texto": "da",
+   "inicio": 15.0562,
+   "fim": 15.1423
+  },
+  {
+   "cena": "gancho",
+   "i": 56,
    "texto": "missa.",
-   "inicio": 15.714,
-   "fim": 15.979
+   "inicio": 15.1423,
+   "fim": 15.4692
   },
   {
    "cena": "palavras",
    "i": 0,
    "texto": "O",
-   "inicio": 16.604,
-   "fim": 16.686
+   "inicio": 15.7692,
+   "fim": 15.8208
   },
   {
    "cena": "palavras",
    "i": 1,
    "texto": "quarto",
-   "inicio": 16.686,
-   "fim": 17.164
+   "inicio": 15.8208,
+   "fim": 16.2492
   },
   {
    "cena": "palavras",
    "i": 2,
    "texto": "é",
-   "inicio": 17.164,
-   "fim": 17.274
+   "inicio": 16.2492,
+   "fim": 16.3285
   },
   {
    "cena": "palavras",
    "i": 3,
    "texto": "prestar",
-   "inicio": 17.274,
-   "fim": 17.783
+   "inicio": 16.3285,
+   "fim": 16.7646
   },
   {
    "cena": "palavras",
    "i": 4,
    "texto": "atenção",
-   "inicio": 17.783,
-   "fim": 18.35
+   "inicio": 16.7646,
+   "fim": 17.2138
   },
   {
    "cena": "palavras",
    "i": 5,
    "texto": "nas",
-   "inicio": 18.35,
-   "fim": 18.588
+   "inicio": 17.2138,
+   "fim": 17.3846
   },
   {
    "cena": "palavras",
    "i": 6,
    "texto": "palavras",
-   "inicio": 18.588,
-   "fim": 19.232
+   "inicio": 17.5308,
+   "fim": 17.9638
   },
   {
    "cena": "palavras",
    "i": 7,
    "texto": "que",
-   "inicio": 19.232,
-   "fim": 19.356
+   "inicio": 17.9638,
+   "fim": 18.04
   },
   {
    "cena": "palavras",
    "i": 8,
    "texto": "a",
-   "inicio": 19.356,
-   "fim": 19.481
+   "inicio": 18.04,
+   "fim": 18.1169
   },
   {
    "cena": "palavras",
    "i": 9,
    "texto": "gente",
-   "inicio": 19.481,
-   "fim": 19.872
+   "inicio": 18.1169,
+   "fim": 18.3569
   },
   {
    "cena": "palavras",
    "i": 10,
    "texto": "reza.",
-   "inicio": 19.872,
-   "fim": 20.473
+   "inicio": 18.3569,
+   "fim": 18.8615
   },
   {
    "cena": "palavras",
    "i": 11,
    "texto": "No",
-   "inicio": 20.473,
-   "fim": 20.602
+   "inicio": 19.1923,
+   "fim": 19.3462
   },
   {
    "cena": "palavras",
    "i": 12,
    "texto": "Pai-nosso,",
-   "inicio": 20.602,
-   "fim": 21.378
+   "inicio": 19.3462,
+   "fim": 20.2462
   },
   {
    "cena": "palavras",
    "i": 13,
    "texto": "você",
-   "inicio": 21.378,
-   "fim": 21.733
+   "inicio": 20.5308,
+   "fim": 20.6692
   },
   {
    "cena": "palavras",
    "i": 14,
    "texto": "fala",
-   "inicio": 21.733,
-   "fim": 22.053
+   "inicio": 20.6692,
+   "fim": 20.8431
   },
   {
    "cena": "palavras",
    "i": 15,
    "texto": "“perdoai",
-   "inicio": 22.053,
-   "fim": 22.691
+   "inicio": 20.8431,
+   "fim": 21.3362
   },
   {
    "cena": "palavras",
    "i": 16,
    "texto": "as",
-   "inicio": 22.691,
-   "fim": 22.9
+   "inicio": 21.3362,
+   "fim": 21.5531
   },
   {
    "cena": "palavras",
    "i": 17,
    "texto": "nossas",
-   "inicio": 22.9,
-   "fim": 23.256
+   "inicio": 21.5531,
+   "fim": 21.7469
   },
   {
    "cena": "palavras",
    "i": 18,
    "texto": "ofensas”?",
-   "inicio": 23.256,
-   "fim": 24.339
+   "inicio": 21.7469,
+   "fim": 22.1231
   },
   {
    "cena": "palavras",
    "i": 19,
    "texto": "Então",
-   "inicio": 24.733,
-   "fim": 25.111
+   "inicio": 22.4462,
+   "fim": 22.7077
   },
   {
    "cena": "palavras",
    "i": 20,
    "texto": "falta",
-   "inicio": 25.111,
-   "fim": 25.481
+   "inicio": 22.7077,
+   "fim": 22.9215
   },
   {
    "cena": "palavras",
    "i": 21,
    "texto": "um",
-   "inicio": 25.481,
-   "fim": 25.659
+   "inicio": 22.9215,
+   "fim": 23.0046
   },
   {
    "cena": "palavras",
    "i": 22,
    "texto": "pedacinho,",
-   "inicio": 25.659,
-   "fim": 26.526
+   "inicio": 23.0046,
+   "fim": 23.6385
   },
   {
    "cena": "palavras",
    "i": 23,
    "texto": "porque",
-   "inicio": 26.526,
-   "fim": 26.958
+   "inicio": 23.8538,
+   "fim": 24.1077
   },
   {
    "cena": "palavras",
    "i": 24,
    "texto": "é",
-   "inicio": 26.958,
-   "fim": 27.07
+   "inicio": 24.1077,
+   "fim": 24.1946
   },
   {
    "cena": "palavras",
    "i": 25,
    "texto": "“perdoai-NOS",
-   "inicio": 27.07,
-   "fim": 28.208
+   "inicio": 24.1946,
+   "fim": 25.2354
   },
   {
    "cena": "palavras",
    "i": 26,
    "texto": "as",
-   "inicio": 28.208,
-   "fim": 28.417
+   "inicio": 25.2354,
+   "fim": 25.4108
   },
   {
    "cena": "palavras",
    "i": 27,
    "texto": "nossas",
-   "inicio": 28.417,
-   "fim": 28.77
+   "inicio": 25.4108,
+   "fim": 25.66
   },
   {
    "cena": "palavras",
    "i": 28,
    "texto": "ofensas”.",
-   "inicio": 28.77,
-   "fim": 29.756
+   "inicio": 25.66,
+   "fim": 26.3
   },
   {
    "cena": "palavras",
    "i": 29,
    "texto": "E",
-   "inicio": 30.151,
-   "fim": 30.245
+   "inicio": 26.6154,
+   "fim": 26.7977
   },
   {
    "cena": "palavras",
    "i": 30,
    "texto": "tem",
-   "inicio": 30.245,
-   "fim": 30.421
+   "inicio": 26.7977,
+   "fim": 26.8877
   },
   {
    "cena": "palavras",
    "i": 31,
    "texto": "outra",
-   "inicio": 30.421,
-   "fim": 30.827
+   "inicio": 26.8877,
+   "fim": 27.0915
   },
   {
    "cena": "palavras",
    "i": 32,
    "texto": "que",
-   "inicio": 30.827,
-   "fim": 30.971
+   "inicio": 27.0915,
+   "fim": 27.1323
   },
   {
    "cena": "palavras",
    "i": 33,
    "texto": "eu",
-   "inicio": 30.971,
-   "fim": 31.102
+   "inicio": 27.1323,
+   "fim": 27.1708
   },
   {
    "cena": "palavras",
    "i": 34,
    "texto": "ouço",
-   "inicio": 31.102,
-   "fim": 31.427
+   "inicio": 27.1646,
+   "fim": 27.3715
   },
   {
    "cena": "palavras",
    "i": 35,
    "texto": "muito,",
-   "inicio": 31.427,
-   "fim": 32.052
+   "inicio": 27.3715,
+   "fim": 27.6931
   },
   {
    "cena": "palavras",
    "i": 36,
    "texto": "na",
-   "inicio": 32.052,
-   "fim": 32.203
+   "inicio": 27.6931,
+   "fim": 27.7892
   },
   {
    "cena": "palavras",
    "i": 37,
    "texto": "adoração:",
-   "inicio": 32.203,
-   "fim": 33.243
+   "inicio": 27.7892,
+   "fim": 28.4
   },
   {
    "cena": "palavras",
    "i": 38,
    "texto": "“Graças",
-   "inicio": 33.243,
-   "fim": 33.789
+   "inicio": 28.7154,
+   "fim": 29.1085
   },
   {
    "cena": "palavras",
    "i": 39,
    "texto": "e",
-   "inicio": 33.789,
-   "fim": 33.892
+   "inicio": 29.1085,
+   "fim": 29.1754
   },
   {
    "cena": "palavras",
    "i": 40,
    "texto": "louvores",
-   "inicio": 33.892,
-   "fim": 34.473
+   "inicio": 29.1754,
+   "fim": 29.5654
   },
   {
    "cena": "palavras",
    "i": 41,
    "texto": "sejam",
-   "inicio": 34.473,
-   "fim": 34.807
+   "inicio": 29.5654,
+   "fim": 29.7692
   },
   {
    "cena": "palavras",
    "i": 42,
    "texto": "dados",
-   "inicio": 34.807,
-   "fim": 35.15
+   "inicio": 29.7692,
+   "fim": 30.0438
   },
   {
    "cena": "palavras",
    "i": 43,
    "texto": "a",
-   "inicio": 35.15,
-   "fim": 35.261
+   "inicio": 30.0438,
+   "fim": 30.1154
   },
   {
    "cena": "palavras",
    "i": 44,
    "texto": "todo",
-   "inicio": 35.261,
-   "fim": 35.552
+   "inicio": 30.1154,
+   "fim": 30.3308
   },
   {
    "cena": "palavras",
    "i": 45,
    "texto": "momento",
-   "inicio": 35.552,
-   "fim": 36.026
+   "inicio": 30.3308,
+   "fim": 30.8846
   },
   {
    "cena": "palavras",
    "i": 46,
    "texto": "ao",
-   "inicio": 36.026,
-   "fim": 36.184
+   "inicio": 31.2,
+   "fim": 31.3185
   },
   {
    "cena": "palavras",
    "i": 47,
    "texto": "santíssimo",
-   "inicio": 36.184,
-   "fim": 36.915
+   "inicio": 31.3185,
+   "fim": 31.94
   },
   {
    "cena": "palavras",
    "i": 48,
    "texto": "e",
-   "inicio": 36.915,
-   "fim": 37.031
+   "inicio": 31.94,
+   "fim": 32.0269
   },
   {
    "cena": "palavras",
    "i": 49,
    "texto": "digníssimo",
-   "inicio": 37.031,
-   "fim": 37.705
+   "inicio": 32.0269,
+   "fim": 32.5162
   },
   {
    "cena": "palavras",
    "i": 50,
    "texto": "Sacramento”.",
-   "inicio": 37.705,
-   "fim": 38.846
+   "inicio": 32.5162,
+   "fim": 33.4923
   },
   {
    "cena": "palavras",
    "i": 51,
    "texto": "Digníssimo,",
-   "inicio": 39.241,
-   "fim": 40.108
+   "inicio": 33.8231,
+   "fim": 34.5292
   },
   {
    "cena": "palavras",
    "i": 52,
    "texto": "não:",
-   "inicio": 40.108,
-   "fim": 40.668
+   "inicio": 34.5292,
+   "fim": 34.9769
   },
   {
    "cena": "palavras",
    "i": 53,
    "texto": "é",
-   "inicio": 40.668,
-   "fim": 40.784
+   "inicio": 35.1692,
+   "fim": 35.2438
   },
   {
    "cena": "palavras",
    "i": 54,
    "texto": "DIVINÍSSIMO!",
-   "inicio": 40.784,
-   "fim": 42.234
+   "inicio": 35.2438,
+   "fim": 36.5692
   },
   {
    "cena": "palavras",
    "i": 55,
    "texto": "Porque",
-   "inicio": 42.234,
-   "fim": 42.654
+   "inicio": 36.8923,
+   "fim": 37.1769
   },
   {
    "cena": "palavras",
    "i": 56,
    "texto": "digna,",
-   "inicio": 42.654,
-   "fim": 43.25
+   "inicio": 37.1769,
+   "fim": 37.5238
   },
   {
    "cena": "palavras",
    "i": 57,
    "texto": "qualquer",
-   "inicio": 43.25,
-   "fim": 43.752
+   "inicio": 37.5238,
+   "fim": 37.8492
   },
   {
    "cena": "palavras",
    "i": 58,
    "texto": "pessoa",
-   "inicio": 43.752,
-   "fim": 44.17
+   "inicio": 37.8492,
+   "fim": 38.1454
   },
   {
    "cena": "palavras",
    "i": 59,
    "texto": "é.",
-   "inicio": 44.17,
-   "fim": 44.549
+   "inicio": 38.1454,
+   "fim": 38.5462
   },
   {
    "cena": "palavras",
    "i": 60,
    "texto": "Mas",
-   "inicio": 44.549,
-   "fim": 44.775
+   "inicio": 38.8231,
+   "fim": 38.9985
   },
   {
    "cena": "palavras",
    "i": 61,
    "texto": "ali",
-   "inicio": 44.775,
-   "fim": 45.001
+   "inicio": 38.9985,
+   "fim": 39.3377
   },
   {
    "cena": "palavras",
    "i": 62,
    "texto": "é",
-   "inicio": 45.001,
-   "fim": 45.103
+   "inicio": 39.3377,
+   "fim": 39.4554
   },
   {
    "cena": "palavras",
    "i": 63,
    "texto": "o",
-   "inicio": 45.103,
-   "fim": 45.187
+   "inicio": 39.4554,
+   "fim": 39.5208
   },
   {
    "cena": "palavras",
    "i": 64,
    "texto": "próprio",
-   "inicio": 45.187,
-   "fim": 45.697
+   "inicio": 39.5208,
+   "fim": 40.0562
   },
   {
    "cena": "palavras",
    "i": 65,
    "texto": "Deus.",
-   "inicio": 45.697,
-   "fim": 46.041
+   "inicio": 40.0562,
+   "fim": 40.4462
   },
   {
    "cena": "palavras",
    "i": 66,
    "texto": "Aí",
-   "inicio": 46.436,
-   "fim": 46.669
+   "inicio": 40.7615,
+   "fim": 40.8977
   },
   {
    "cena": "palavras",
    "i": 67,
    "texto": "você",
-   "inicio": 46.669,
-   "fim": 47.028
+   "inicio": 40.8977,
+   "fim": 41.0608
   },
   {
    "cena": "palavras",
    "i": 68,
    "texto": "me",
-   "inicio": 47.028,
-   "fim": 47.14
+   "inicio": 41.0608,
+   "fim": 41.0992
   },
   {
    "cena": "palavras",
    "i": 69,
    "texto": "diz:",
-   "inicio": 47.14,
-   "fim": 47.809
+   "inicio": 41.0777,
+   "fim": 41.4
   },
   {
    "cena": "palavras",
    "i": 70,
    "texto": "ah,",
-   "inicio": 47.809,
-   "fim": 48.191
+   "inicio": 41.6231,
+   "fim": 42.0131
   },
   {
    "cena": "palavras",
    "i": 71,
    "texto": "mas",
-   "inicio": 48.191,
-   "fim": 48.445
+   "inicio": 42.0131,
+   "fim": 42.1438
   },
   {
    "cena": "palavras",
    "i": 72,
    "texto": "Deus",
-   "inicio": 48.445,
-   "fim": 48.718
+   "inicio": 42.1438,
+   "fim": 42.3269
   },
   {
    "cena": "palavras",
    "i": 73,
    "texto": "entende!",
-   "inicio": 48.718,
-   "fim": 49.705
+   "inicio": 42.3269,
+   "fim": 43.0692
   },
   {
    "cena": "palavras",
    "i": 74,
    "texto": "Entende,",
-   "inicio": 49.705,
-   "fim": 50.515
+   "inicio": 43.3538,
+   "fim": 43.8385
   },
   {
    "cena": "palavras",
    "i": 75,
    "texto": "claro",
-   "inicio": 50.515,
-   "fim": 50.878
+   "inicio": 44.0,
+   "fim": 44.2215
   },
   {
    "cena": "palavras",
    "i": 76,
    "texto": "que",
-   "inicio": 50.878,
-   "fim": 51.022
+   "inicio": 44.2215,
+   "fim": 44.2854
   },
   {
    "cena": "palavras",
    "i": 77,
    "texto": "entende.",
-   "inicio": 51.022,
-   "fim": 51.589
+   "inicio": 44.2854,
+   "fim": 44.6
   },
   {
    "cena": "palavras",
    "i": 78,
    "texto": "O",
-   "inicio": 51.984,
-   "fim": 52.067
+   "inicio": 44.9077,
+   "fim": 44.9462
   },
   {
    "cena": "palavras",
    "i": 79,
    "texto": "problema",
-   "inicio": 52.067,
-   "fim": 52.641
+   "inicio": 44.9362,
+   "fim": 45.1838
   },
   {
    "cena": "palavras",
    "i": 80,
    "texto": "é",
-   "inicio": 52.641,
-   "fim": 52.737
+   "inicio": 45.1838,
+   "fim": 45.2238
   },
   {
    "cena": "palavras",
    "i": 81,
    "texto": "que,",
-   "inicio": 52.737,
-   "fim": 53.093
+   "inicio": 45.2238,
+   "fim": 45.5231
   },
   {
    "cena": "palavras",
    "i": 82,
    "texto": "no",
-   "inicio": 53.093,
-   "fim": 53.218
+   "inicio": 45.7,
+   "fim": 45.8062
   },
   {
    "cena": "palavras",
    "i": 83,
    "texto": "automático,",
-   "inicio": 53.218,
-   "fim": 54.226
+   "inicio": 45.8062,
+   "fim": 46.5092
   },
   {
    "cena": "palavras",
    "i": 84,
    "texto": "a",
-   "inicio": 54.226,
-   "fim": 54.336
+   "inicio": 46.5092,
+   "fim": 46.6031
   },
   {
    "cena": "palavras",
    "i": 85,
    "texto": "boca",
-   "inicio": 54.336,
-   "fim": 54.687
+   "inicio": 46.6031,
+   "fim": 46.7992
   },
   {
    "cena": "palavras",
    "i": 86,
    "texto": "vai",
-   "inicio": 54.687,
-   "fim": 54.899
+   "inicio": 46.7992,
+   "fim": 46.9454
   },
   {
    "cena": "palavras",
    "i": 87,
    "texto": "rezando",
-   "inicio": 54.899,
-   "fim": 55.431
+   "inicio": 46.9454,
+   "fim": 47.3292
   },
   {
    "cena": "palavras",
    "i": 88,
    "texto": "e",
-   "inicio": 55.431,
-   "fim": 55.532
+   "inicio": 47.3292,
+   "fim": 47.4146
   },
   {
    "cena": "palavras",
    "i": 89,
    "texto": "a",
-   "inicio": 55.532,
-   "fim": 55.653
+   "inicio": 47.4146,
+   "fim": 47.5008
   },
   {
    "cena": "palavras",
    "i": 90,
    "texto": "cabeça",
-   "inicio": 55.653,
-   "fim": 56.176
+   "inicio": 47.5008,
+   "fim": 47.7915
   },
   {
    "cena": "palavras",
    "i": 91,
    "texto": "já",
-   "inicio": 56.176,
-   "fim": 56.375
+   "inicio": 47.7915,
+   "fim": 47.9608
   },
   {
    "cena": "palavras",
    "i": 92,
    "texto": "está",
-   "inicio": 56.375,
-   "fim": 56.685
+   "inicio": 47.9608,
+   "fim": 48.1731
   },
   {
    "cena": "palavras",
    "i": 93,
    "texto": "lá",
-   "inicio": 56.685,
-   "fim": 56.859
+   "inicio": 48.1731,
+   "fim": 48.2362
   },
   {
    "cena": "palavras",
    "i": 94,
    "texto": "no",
-   "inicio": 56.859,
-   "fim": 56.979
+   "inicio": 48.2362,
+   "fim": 48.3377
   },
   {
    "cena": "palavras",
    "i": 95,
    "texto": "estacionamento,",
-   "inicio": 56.979,
-   "fim": 58.236
+   "inicio": 48.3377,
+   "fim": 49.0792
   },
   {
    "cena": "palavras",
    "i": 96,
    "texto": "procurando",
-   "inicio": 58.236,
-   "fim": 58.972
+   "inicio": 49.0792,
+   "fim": 49.4362
   },
   {
    "cena": "palavras",
    "i": 97,
    "texto": "o",
-   "inicio": 58.972,
-   "fim": 59.071
+   "inicio": 49.4362,
+   "fim": 49.4746
   },
   {
    "cena": "palavras",
    "i": 98,
    "texto": "carro.",
-   "inicio": 59.071,
-   "fim": 59.47
+   "inicio": 49.4615,
+   "fim": 49.7308
   },
   {
    "cena": "receba",
    "i": 0,
    "texto": "O",
-   "inicio": 60.08,
-   "fim": 60.162
+   "inicio": 50.0538,
+   "fim": 50.1154
   },
   {
    "cena": "receba",
    "i": 1,
    "texto": "quinto",
-   "inicio": 60.162,
-   "fim": 60.541
+   "inicio": 50.1154,
+   "fim": 50.4731
   },
   {
    "cena": "receba",
    "i": 2,
    "texto": "é",
-   "inicio": 60.541,
-   "fim": 60.646
+   "inicio": 50.4731,
+   "fim": 50.5546
   },
   {
    "cena": "receba",
    "i": 3,
    "texto": "uma",
-   "inicio": 60.646,
-   "fim": 60.839
+   "inicio": 50.5546,
+   "fim": 50.7054
   },
   {
    "cena": "receba",
    "i": 4,
    "texto": "resposta",
-   "inicio": 60.839,
-   "fim": 61.409
+   "inicio": 50.7054,
+   "fim": 51.2431
   },
   {
    "cena": "receba",
    "i": 5,
    "texto": "que",
-   "inicio": 61.409,
-   "fim": 61.568
+   "inicio": 51.2431,
+   "fim": 51.3669
   },
   {
    "cena": "receba",
    "i": 6,
    "texto": "muita",
-   "inicio": 61.568,
-   "fim": 61.995
+   "inicio": 51.3669,
+   "fim": 51.7
   },
   {
    "cena": "receba",
    "i": 7,
    "texto": "gente",
-   "inicio": 61.995,
-   "fim": 62.392
+   "inicio": 51.7,
+   "fim": 51.9623
   },
   {
    "cena": "receba",
    "i": 8,
    "texto": "fala",
-   "inicio": 62.392,
-   "fim": 62.697
+   "inicio": 51.9623,
+   "fim": 52.1377
   },
   {
    "cena": "receba",
    "i": 9,
    "texto": "enrolado,",
-   "inicio": 62.697,
-   "fim": 63.549
+   "inicio": 52.1377,
+   "fim": 52.6769
   },
   {
    "cena": "receba",
    "i": 10,
    "texto": "porque",
-   "inicio": 63.549,
-   "fim": 63.974
+   "inicio": 52.9154,
+   "fim": 53.1577
   },
   {
    "cena": "receba",
    "i": 11,
    "texto": "não",
-   "inicio": 63.974,
-   "fim": 64.158
+   "inicio": 53.1577,
+   "fim": 53.2631
   },
   {
    "cena": "receba",
    "i": 12,
    "texto": "sabe",
-   "inicio": 64.158,
-   "fim": 64.472
+   "inicio": 53.2631,
+   "fim": 53.4646
   },
   {
    "cena": "receba",
    "i": 13,
    "texto": "direito",
-   "inicio": 64.472,
-   "fim": 64.937
+   "inicio": 53.4646,
+   "fim": 53.6569
   },
   {
    "cena": "receba",
    "i": 14,
    "texto": "a",
-   "inicio": 64.937,
-   "fim": 65.063
+   "inicio": 53.6569,
+   "fim": 53.6954
   },
   {
    "cena": "receba",
    "i": 15,
    "texto": "letra.",
-   "inicio": 65.063,
-   "fim": 65.409
+   "inicio": 53.6877,
+   "fim": 53.8846
   },
   {
    "cena": "receba",
    "i": 16,
    "texto": "Sabe",
-   "inicio": 65.846,
-   "fim": 66.157
+   "inicio": 54.2,
+   "fim": 54.4454
   },
   {
    "cena": "receba",
    "i": 17,
    "texto": "quando",
-   "inicio": 66.157,
-   "fim": 66.603
+   "inicio": 54.4454,
+   "fim": 54.6577
   },
   {
    "cena": "receba",
    "i": 18,
    "texto": "o",
-   "inicio": 66.603,
-   "fim": 66.704
+   "inicio": 54.6577,
+   "fim": 54.7323
   },
   {
    "cena": "receba",
    "i": 19,
    "texto": "padre",
-   "inicio": 66.704,
-   "fim": 67.072
+   "inicio": 54.7323,
+   "fim": 55.0577
   },
   {
    "cena": "receba",
    "i": 20,
    "texto": "diz:",
-   "inicio": 67.072,
-   "fim": 67.723
+   "inicio": 55.0577,
+   "fim": 55.5923
   },
   {
    "cena": "receba",
    "i": 21,
    "texto": "“Orai,",
-   "inicio": 67.723,
-   "fim": 68.411
+   "inicio": 55.7692,
+   "fim": 56.2031
   },
   {
    "cena": "receba",
    "i": 22,
    "texto": "irmãos",
-   "inicio": 68.411,
-   "fim": 68.855
+   "inicio": 56.2031,
+   "fim": 56.4523
   },
   {
    "cena": "receba",
    "i": 23,
    "texto": "e",
-   "inicio": 68.855,
-   "fim": 68.936
+   "inicio": 56.4523,
+   "fim": 56.5008
   },
   {
    "cena": "receba",
    "i": 24,
    "texto": "irmãs,",
-   "inicio": 68.936,
-   "fim": 69.638
+   "inicio": 56.5008,
+   "fim": 57.0385
   },
   {
    "cena": "receba",
    "i": 25,
    "texto": "para",
-   "inicio": 69.638,
-   "fim": 70.151
+   "inicio": 57.2538,
+   "fim": 57.5992
   },
   {
    "cena": "receba",
    "i": 26,
    "texto": "que",
-   "inicio": 70.151,
-   "fim": 70.151
+   "inicio": 57.5992,
+   "fim": 57.6377
   },
   {
    "cena": "receba",
    "i": 27,
    "texto": "o",
-   "inicio": 70.151,
-   "fim": 70.235
+   "inicio": 57.6208,
+   "fim": 57.66
   },
   {
    "cena": "receba",
    "i": 28,
    "texto": "meu",
-   "inicio": 70.235,
-   "fim": 70.399
+   "inicio": 57.66,
+   "fim": 57.78
   },
   {
    "cena": "receba",
    "i": 29,
    "texto": "e",
-   "inicio": 70.399,
-   "fim": 70.48
+   "inicio": 57.78,
+   "fim": 57.9262
   },
   {
    "cena": "receba",
    "i": 30,
    "texto": "o",
-   "inicio": 70.48,
-   "fim": 70.585
+   "inicio": 57.9262,
+   "fim": 58.0323
   },
   {
    "cena": "receba",
    "i": 31,
    "texto": "vosso",
-   "inicio": 70.585,
-   "fim": 70.915
+   "inicio": 58.0323,
+   "fim": 58.3608
   },
   {
    "cena": "receba",
    "i": 32,
    "texto": "sacrifício",
-   "inicio": 70.915,
-   "fim": 71.715
+   "inicio": 58.3608,
+   "fim": 58.9008
   },
   {
    "cena": "receba",
    "i": 33,
    "texto": "seja",
-   "inicio": 71.715,
-   "fim": 72.026
+   "inicio": 58.9008,
+   "fim": 59.0838
   },
   {
    "cena": "receba",
    "i": 34,
    "texto": "aceito”?",
-   "inicio": 72.026,
-   "fim": 72.858
+   "inicio": 59.0838,
+   "fim": 59.4538
   },
   {
    "cena": "receba",
    "i": 35,
    "texto": "Percebeu",
-   "inicio": 73.253,
-   "fim": 73.879
+   "inicio": 59.7692,
+   "fim": 60.2623
   },
   {
    "cena": "receba",
    "i": 36,
    "texto": "que",
-   "inicio": 73.879,
-   "fim": 74.023
+   "inicio": 60.2623,
+   "fim": 60.38
   },
   {
    "cena": "receba",
    "i": 37,
    "texto": "ele",
-   "inicio": 74.023,
-   "fim": 74.197
+   "inicio": 60.38,
+   "fim": 60.5215
   },
   {
    "cena": "receba",
    "i": 38,
    "texto": "fala",
-   "inicio": 74.197,
-   "fim": 74.503
+   "inicio": 60.5215,
+   "fim": 60.7708
   },
   {
    "cena": "receba",
    "i": 39,
    "texto": "o",
-   "inicio": 74.503,
-   "fim": 74.59
+   "inicio": 60.7708,
+   "fim": 60.8415
   },
   {
    "cena": "receba",
    "i": 40,
    "texto": "meu",
-   "inicio": 74.59,
-   "fim": 74.754
+   "inicio": 60.8415,
+   "fim": 60.9746
   },
   {
    "cena": "receba",
    "i": 41,
    "texto": "e",
-   "inicio": 74.754,
-   "fim": 74.835
+   "inicio": 60.9746,
+   "fim": 61.0408
   },
   {
    "cena": "receba",
    "i": 42,
    "texto": "o",
-   "inicio": 74.835,
-   "fim": 74.935
+   "inicio": 61.0408,
+   "fim": 61.1238
   },
   {
    "cena": "receba",
    "i": 43,
    "texto": "VOSSO?",
-   "inicio": 74.935,
-   "fim": 75.74
+   "inicio": 61.1238,
+   "fim": 61.6538
   },
   {
    "cena": "receba",
    "i": 44,
    "texto": "Quer",
-   "inicio": 76.135,
-   "fim": 76.387
+   "inicio": 61.9615,
+   "fim": 62.0885
   },
   {
    "cena": "receba",
    "i": 45,
    "texto": "dizer",
-   "inicio": 76.387,
-   "fim": 76.757
+   "inicio": 62.0885,
+   "fim": 62.1446
   },
   {
    "cena": "receba",
    "i": 46,
    "texto": "que",
-   "inicio": 76.757,
-   "fim": 76.927
+   "inicio": 62.1446,
+   "fim": 62.1831
   },
   {
    "cena": "receba",
    "i": 47,
    "texto": "você",
-   "inicio": 76.927,
-   "fim": 77.285
+   "inicio": 62.1708,
+   "fim": 62.4038
   },
   {
    "cena": "receba",
    "i": 48,
    "texto": "não",
-   "inicio": 77.285,
-   "fim": 77.46
+   "inicio": 62.4038,
+   "fim": 62.5246
   },
   {
    "cena": "receba",
    "i": 49,
    "texto": "está",
-   "inicio": 77.46,
-   "fim": 77.762
+   "inicio": 62.5246,
+   "fim": 62.7331
   },
   {
    "cena": "receba",
    "i": 50,
    "texto": "ali",
-   "inicio": 77.762,
-   "fim": 77.989
+   "inicio": 62.7331,
+   "fim": 62.8754
   },
   {
    "cena": "receba",
    "i": 51,
    "texto": "assistindo:",
-   "inicio": 77.989,
-   "fim": 79.129
+   "inicio": 62.8754,
+   "fim": 63.6615
   },
   {
    "cena": "receba",
    "i": 52,
    "texto": "você",
-   "inicio": 79.129,
-   "fim": 79.478
+   "inicio": 63.8692,
+   "fim": 64.0277
   },
   {
    "cena": "receba",
    "i": 53,
    "texto": "está",
-   "inicio": 79.478,
-   "fim": 79.781
+   "inicio": 64.0277,
+   "fim": 64.2092
   },
   {
    "cena": "receba",
    "i": 54,
    "texto": "oferecendo",
-   "inicio": 79.781,
-   "fim": 80.582
+   "inicio": 64.2092,
+   "fim": 64.7938
   },
   {
    "cena": "receba",
    "i": 55,
    "texto": "junto",
-   "inicio": 80.582,
-   "fim": 80.933
+   "inicio": 64.7938,
+   "fim": 65.04
   },
   {
    "cena": "receba",
    "i": 56,
    "texto": "com",
-   "inicio": 80.933,
-   "fim": 81.114
+   "inicio": 65.04,
+   "fim": 65.16
   },
   {
    "cena": "receba",
    "i": 57,
    "texto": "ele.",
-   "inicio": 81.114,
-   "fim": 81.609
+   "inicio": 65.16,
+   "fim": 65.6077
   },
   {
    "cena": "receba",
    "i": 58,
    "texto": "Por",
-   "inicio": 81.609,
-   "fim": 81.837
+   "inicio": 65.9231,
+   "fim": 66.0885
   },
   {
    "cena": "receba",
    "i": 59,
    "texto": "isso",
-   "inicio": 81.837,
-   "fim": 82.067
+   "inicio": 66.0885,
+   "fim": 66.2554
   },
   {
    "cena": "receba",
    "i": 60,
    "texto": "a",
-   "inicio": 82.067,
-   "fim": 82.192
+   "inicio": 66.2554,
+   "fim": 66.3462
   },
   {
    "cena": "receba",
    "i": 61,
    "texto": "gente",
-   "inicio": 82.192,
-   "fim": 82.588
+   "inicio": 66.3462,
+   "fim": 66.6331
   },
   {
    "cena": "receba",
    "i": 62,
    "texto": "fica",
-   "inicio": 82.588,
-   "fim": 82.943
+   "inicio": 66.6331,
+   "fim": 66.8908
   },
   {
    "cena": "receba",
    "i": 63,
    "texto": "de",
-   "inicio": 82.943,
-   "fim": 83.072
+   "inicio": 66.8908,
+   "fim": 66.9846
   },
   {
    "cena": "receba",
    "i": 64,
    "texto": "pé",
-   "inicio": 83.072,
-   "fim": 83.261
+   "inicio": 67.1385,
+   "fim": 67.2723
   },
   {
    "cena": "receba",
    "i": 65,
    "texto": "e",
-   "inicio": 83.261,
-   "fim": 83.367
+   "inicio": 67.2723,
+   "fim": 67.3477
   },
   {
    "cena": "receba",
    "i": 66,
    "texto": "responde,",
-   "inicio": 83.367,
-   "fim": 84.176
+   "inicio": 67.3477,
+   "fim": 67.7892
   },
   {
    "cena": "receba",
    "i": 67,
    "texto": "com",
-   "inicio": 84.176,
-   "fim": 84.446
+   "inicio": 67.7892,
+   "fim": 67.9138
   },
   {
    "cena": "receba",
    "i": 68,
    "texto": "vontade:",
-   "inicio": 84.446,
-   "fim": 85.313
+   "inicio": 67.9138,
+   "fim": 68.3615
   },
   {
    "cena": "receba",
    "i": 69,
    "texto": "“Receba",
-   "inicio": 85.708,
-   "fim": 86.321
+   "inicio": 68.6846,
+   "fim": 69.1562
   },
   {
    "cena": "receba",
    "i": 70,
    "texto": "o",
-   "inicio": 86.321,
-   "fim": 86.408
+   "inicio": 69.1562,
+   "fim": 69.2162
   },
   {
    "cena": "receba",
    "i": 71,
    "texto": "Senhor",
-   "inicio": 86.408,
-   "fim": 86.843
+   "inicio": 69.2162,
+   "fim": 69.5162
   },
   {
    "cena": "receba",
    "i": 72,
    "texto": "por",
-   "inicio": 86.843,
-   "fim": 87.049
+   "inicio": 69.5162,
+   "fim": 69.6308
   },
   {
    "cena": "receba",
    "i": 73,
    "texto": "tuas",
-   "inicio": 87.049,
-   "fim": 87.349
+   "inicio": 69.6308,
+   "fim": 69.8654
   },
   {
    "cena": "receba",
    "i": 74,
    "texto": "mãos",
-   "inicio": 87.349,
-   "fim": 87.628
+   "inicio": 69.8654,
+   "fim": 70.0992
   },
   {
    "cena": "receba",
    "i": 75,
    "texto": "este",
-   "inicio": 87.628,
-   "fim": 87.912
+   "inicio": 70.0992,
+   "fim": 70.24
   },
   {
    "cena": "receba",
    "i": 76,
    "texto": "sacrifício,",
-   "inicio": 87.912,
-   "fim": 88.925
+   "inicio": 70.24,
+   "fim": 71.0769
   },
   {
    "cena": "receba",
    "i": 77,
    "texto": "para",
-   "inicio": 88.925,
-   "fim": 89.211
+   "inicio": 71.4,
+   "fim": 71.5792
   },
   {
    "cena": "receba",
    "i": 78,
    "texto": "glória",
-   "inicio": 89.211,
-   "fim": 89.611
+   "inicio": 71.5792,
+   "fim": 71.8923
   },
   {
    "cena": "receba",
    "i": 79,
    "texto": "do",
-   "inicio": 89.611,
-   "fim": 89.752
+   "inicio": 71.8923,
+   "fim": 71.98
   },
   {
    "cena": "receba",
    "i": 80,
    "texto": "seu",
-   "inicio": 89.752,
-   "fim": 89.969
+   "inicio": 71.98,
+   "fim": 72.1162
   },
   {
    "cena": "receba",
    "i": 81,
    "texto": "nome,",
-   "inicio": 89.969,
-   "fim": 90.468
+   "inicio": 72.1162,
+   "fim": 72.5538
   },
   {
    "cena": "receba",
    "i": 82,
    "texto": "para",
-   "inicio": 90.468,
-   "fim": 90.752
+   "inicio": 72.8154,
+   "fim": 73.1162
   },
   {
    "cena": "receba",
    "i": 83,
    "texto": "nosso",
-   "inicio": 90.752,
-   "fim": 91.03
+   "inicio": 73.1162,
+   "fim": 73.3931
   },
   {
    "cena": "receba",
    "i": 84,
    "texto": "bem",
-   "inicio": 91.03,
-   "fim": 91.23
+   "inicio": 73.3931,
+   "fim": 73.5354
   },
   {
    "cena": "receba",
    "i": 85,
    "texto": "e",
-   "inicio": 91.23,
-   "fim": 91.384
+   "inicio": 73.5354,
+   "fim": 73.64
   },
   {
    "cena": "receba",
    "i": 86,
    "texto": "de",
-   "inicio": 91.384,
-   "fim": 91.507
+   "inicio": 73.64,
+   "fim": 73.7231
   },
   {
    "cena": "receba",
    "i": 87,
    "texto": "toda",
-   "inicio": 91.507,
-   "fim": 91.8
+   "inicio": 73.9231,
+   "fim": 74.1769
   },
   {
    "cena": "receba",
    "i": 88,
    "texto": "a",
-   "inicio": 91.8,
-   "fim": 91.908
+   "inicio": 74.1769,
+   "fim": 74.2538
   },
   {
    "cena": "receba",
    "i": 89,
    "texto": "sua",
-   "inicio": 91.908,
-   "fim": 92.16
+   "inicio": 74.2538,
+   "fim": 74.45
   },
   {
    "cena": "receba",
    "i": 90,
    "texto": "santa",
-   "inicio": 92.16,
-   "fim": 92.534
+   "inicio": 74.45,
+   "fim": 74.9415
   },
   {
    "cena": "receba",
    "i": 91,
    "texto": "Igreja.”",
-   "inicio": 92.534,
-   "fim": 93.405
+   "inicio": 74.9415,
+   "fim": 75.3385
   },
   {
    "cena": "receba",
    "i": 92,
    "texto": "E",
-   "inicio": 93.842,
-   "fim": 93.948
+   "inicio": 75.6692,
+   "fim": 75.7077
   },
   {
    "cena": "receba",
    "i": 93,
-   "texto": "se",
-   "inicio": 93.948,
-   "fim": 94.113
+   "texto": "você",
+   "inicio": 75.7031,
+   "fim": 75.9238
   },
   {
    "cena": "receba",
    "i": 94,
-   "texto": "você",
-   "inicio": 94.113,
-   "fim": 94.456
+   "texto": "era",
+   "inicio": 75.9238,
+   "fim": 76.0385
   },
   {
    "cena": "receba",
    "i": 95,
-   "texto": "era",
-   "inicio": 94.456,
-   "fim": 94.665
+   "texto": "do",
+   "inicio": 76.0385,
+   "fim": 76.1308
   },
   {
    "cena": "receba",
    "i": 96,
-   "texto": "do",
-   "inicio": 94.665,
-   "fim": 94.801
+   "texto": "time",
+   "inicio": 76.1308,
+   "fim": 76.3392
   },
   {
    "cena": "receba",
    "i": 97,
-   "texto": "time",
-   "inicio": 94.801,
-   "fim": 95.088
+   "texto": "do",
+   "inicio": 76.3392,
+   "fim": 76.4715
   },
   {
    "cena": "receba",
    "i": 98,
-   "texto": "do",
-   "inicio": 95.088,
-   "fim": 95.239
+   "texto": "“hum,",
+   "inicio": 76.4715,
+   "fim": 77.0846
   },
   {
    "cena": "receba",
    "i": 99,
-   "texto": "“hum,",
-   "inicio": 95.239,
-   "fim": 95.854
+   "texto": "hum,",
+   "inicio": 77.2538,
+   "fim": 77.5846
   },
   {
    "cena": "receba",
    "i": 100,
    "texto": "hum,",
-   "inicio": 95.854,
-   "fim": 96.356
+   "inicio": 77.7385,
+   "fim": 78.0692
   },
   {
    "cena": "receba",
    "i": 101,
-   "texto": "hum,",
-   "inicio": 96.356,
-   "fim": 96.857
+   "texto": "santa",
+   "inicio": 78.2615,
+   "fim": 78.5123
   },
   {
    "cena": "receba",
    "i": 102,
-   "texto": "santa",
-   "inicio": 96.857,
-   "fim": 97.237
+   "texto": "Igreja”,",
+   "inicio": 78.5123,
+   "fim": 78.9923
   },
   {
    "cena": "receba",
    "i": 103,
-   "texto": "Igreja”,",
-   "inicio": 97.237,
-   "fim": 97.98
+   "texto": "agora",
+   "inicio": 79.3154,
+   "fim": 79.5562
   },
   {
    "cena": "receba",
    "i": 104,
-   "texto": "agora",
-   "inicio": 97.98,
-   "fim": 98.377
+   "texto": "já",
+   "inicio": 79.5562,
+   "fim": 79.6877
   },
   {
    "cena": "receba",
    "i": 105,
-   "texto": "já",
-   "inicio": 98.377,
-   "fim": 98.594
+   "texto": "sabe",
+   "inicio": 79.6877,
+   "fim": 79.83
   },
   {
    "cena": "receba",
    "i": 106,
-   "texto": "sabe",
-   "inicio": 98.594,
-   "fim": 98.948
+   "texto": "a",
+   "inicio": 79.83,
+   "fim": 79.8946
   },
   {
    "cena": "receba",
    "i": 107,
-   "texto": "a",
-   "inicio": 98.948,
-   "fim": 99.055
-  },
-  {
-   "cena": "receba",
-   "i": 108,
    "texto": "letra.",
-   "inicio": 99.055,
-   "fim": 99.435
+   "inicio": 79.8946,
+   "fim": 80.1308
   },
   {
    "cena": "maos",
    "i": 0,
    "texto": "O",
-   "inicio": 100.043,
-   "fim": 100.126
+   "inicio": 80.4462,
+   "fim": 80.5015
   },
   {
    "cena": "maos",
    "i": 1,
    "texto": "sexto",
-   "inicio": 100.126,
-   "fim": 100.483
+   "inicio": 80.5015,
+   "fim": 80.9162
   },
   {
    "cena": "maos",
    "i": 2,
    "texto": "dá",
-   "inicio": 100.483,
-   "fim": 100.675
+   "inicio": 80.9162,
+   "fim": 81.1385
   },
   {
    "cena": "maos",
    "i": 3,
    "texto": "discussão",
-   "inicio": 100.675,
-   "fim": 101.288
+   "inicio": 81.1385,
+   "fim": 81.5223
   },
   {
    "cena": "maos",
    "i": 4,
    "texto": "até",
-   "inicio": 101.288,
-   "fim": 101.551
+   "inicio": 81.5223,
+   "fim": 81.6585
   },
   {
    "cena": "maos",
    "i": 5,
    "texto": "na",
-   "inicio": 101.551,
-   "fim": 101.701
+   "inicio": 81.6585,
+   "fim": 81.7592
   },
   {
    "cena": "maos",
    "i": 6,
    "texto": "porta",
-   "inicio": 101.701,
-   "fim": 102.098
+   "inicio": 81.7592,
+   "fim": 81.9715
   },
   {
    "cena": "maos",
    "i": 7,
    "texto": "da",
-   "inicio": 102.098,
-   "fim": 102.252
+   "inicio": 81.9715,
+   "fim": 82.0215
   },
   {
    "cena": "maos",
    "i": 8,
    "texto": "igreja:",
-   "inicio": 102.252,
-   "fim": 103.047
+   "inicio": 82.0215,
+   "fim": 82.6077
   },
   {
    "cena": "maos",
    "i": 9,
    "texto": "no",
-   "inicio": 103.047,
-   "fim": 103.177
+   "inicio": 82.9231,
+   "fim": 83.0138
   },
   {
    "cena": "maos",
    "i": 10,
    "texto": "Pai-nosso,",
-   "inicio": 103.177,
-   "fim": 103.911
+   "inicio": 83.0138,
+   "fim": 83.6538
   },
   {
    "cena": "maos",
    "i": 11,
    "texto": "levanta",
-   "inicio": 103.911,
-   "fim": 104.408
+   "inicio": 83.8615,
+   "fim": 84.2523
   },
   {
    "cena": "maos",
    "i": 12,
    "texto": "as",
-   "inicio": 104.408,
-   "fim": 104.606
+   "inicio": 84.2523,
+   "fim": 84.4385
   },
   {
    "cena": "maos",
    "i": 13,
    "texto": "mãos",
-   "inicio": 104.606,
-   "fim": 104.881
+   "inicio": 84.4385,
+   "fim": 84.6538
   },
   {
    "cena": "maos",
    "i": 14,
    "texto": "ou",
-   "inicio": 104.881,
-   "fim": 105.045
+   "inicio": 84.6538,
+   "fim": 84.7777
   },
   {
    "cena": "maos",
    "i": 15,
    "texto": "não",
-   "inicio": 105.045,
-   "fim": 105.243
+   "inicio": 84.7777,
+   "fim": 84.9269
   },
   {
    "cena": "maos",
    "i": 16,
    "texto": "levanta?",
-   "inicio": 105.243,
-   "fim": 106.2
+   "inicio": 84.9269,
+   "fim": 85.2615
   },
   {
    "cena": "maos",
    "i": 17,
    "texto": "Pense",
-   "inicio": 106.595,
-   "fim": 107.011
+   "inicio": 85.5923,
+   "fim": 85.6977
   },
   {
    "cena": "maos",
    "i": 18,
    "texto": "rápido:",
-   "inicio": 107.011,
-   "fim": 107.837
+   "inicio": 85.6977,
+   "fim": 86.0385
   },
   {
    "cena": "maos",
    "i": 19,
    "texto": "três,",
-   "inicio": 107.837,
-   "fim": 108.463
+   "inicio": 86.2385,
+   "fim": 86.7154
   },
   {
    "cena": "maos",
    "i": 20,
    "texto": "dois,",
-   "inicio": 108.463,
-   "fim": 108.995
+   "inicio": 87.0385,
+   "fim": 87.5154
   },
   {
    "cena": "maos",
    "i": 21,
    "texto": "um...",
-   "inicio": 108.995,
-   "fim": 109.572
+   "inicio": 87.7923,
+   "fim": 88.0846
   },
   {
    "cena": "maos",
    "i": 22,
    "texto": "Depende!",
-   "inicio": 109.967,
-   "fim": 110.975
+   "inicio": 88.4077,
+   "fim": 89.1154
   },
   {
    "cena": "maos",
    "i": 23,
    "texto": "Deixa",
-   "inicio": 110.975,
-   "fim": 111.3
+   "inicio": 89.3,
+   "fim": 89.3969
   },
   {
    "cena": "maos",
    "i": 24,
    "texto": "eu",
-   "inicio": 111.3,
-   "fim": 111.426
+   "inicio": 89.3969,
+   "fim": 89.4354
   },
   {
    "cena": "maos",
    "i": 25,
    "texto": "te",
-   "inicio": 111.426,
-   "fim": 111.578
+   "inicio": 89.4123,
+   "fim": 89.4508
   },
   {
    "cena": "maos",
    "i": 26,
    "texto": "explicar.",
-   "inicio": 111.578,
-   "fim": 112.445
+   "inicio": 89.4354,
+   "fim": 89.8846
   },
   {
    "cena": "maos",
    "i": 27,
    "texto": "O",
-   "inicio": 112.445,
-   "fim": 112.528
+   "inicio": 90.2,
+   "fim": 90.2708
   },
   {
    "cena": "maos",
    "i": 28,
    "texto": "Missal",
-   "inicio": 112.528,
-   "fim": 112.913
+   "inicio": 90.2708,
+   "fim": 90.7769
   },
   {
    "cena": "maos",
    "i": 29,
    "texto": "manda",
-   "inicio": 112.913,
-   "fim": 113.244
+   "inicio": 90.7769,
+   "fim": 91.0638
   },
   {
    "cena": "maos",
    "i": 30,
    "texto": "o",
-   "inicio": 113.244,
-   "fim": 113.341
+   "inicio": 91.0638,
+   "fim": 91.1462
   },
   {
    "cena": "maos",
    "i": 31,
    "texto": "PADRE",
-   "inicio": 113.341,
-   "fim": 113.787
+   "inicio": 91.2923,
+   "fim": 91.8554
   },
   {
    "cena": "maos",
    "i": 32,
    "texto": "rezar",
-   "inicio": 113.787,
-   "fim": 114.2
+   "inicio": 91.8554,
+   "fim": 92.2323
   },
   {
    "cena": "maos",
    "i": 33,
    "texto": "de",
-   "inicio": 114.2,
-   "fim": 114.317
+   "inicio": 92.2323,
+   "fim": 92.2992
   },
   {
    "cena": "maos",
    "i": 34,
    "texto": "mãos",
-   "inicio": 114.317,
-   "fim": 114.602
+   "inicio": 92.2992,
+   "fim": 92.4792
   },
   {
    "cena": "maos",
    "i": 35,
    "texto": "estendidas.",
-   "inicio": 114.602,
-   "fim": 115.384
+   "inicio": 92.4792,
+   "fim": 93.0385
   },
   {
    "cena": "maos",
    "i": 36,
    "texto": "Para",
-   "inicio": 115.779,
-   "fim": 116.059
+   "inicio": 93.2385,
+   "fim": 93.2885
   },
   {
    "cena": "maos",
    "i": 37,
    "texto": "o",
-   "inicio": 116.059,
-   "fim": 116.144
+   "inicio": 93.2885,
+   "fim": 93.3277
   },
   {
    "cena": "maos",
    "i": 38,
    "texto": "povo,",
-   "inicio": 116.144,
-   "fim": 116.689
+   "inicio": 93.3277,
+   "fim": 93.7308
   },
   {
    "cena": "maos",
    "i": 39,
    "texto": "ele",
-   "inicio": 116.689,
-   "fim": 116.857
+   "inicio": 94.0538,
+   "fim": 94.1808
   },
   {
    "cena": "maos",
    "i": 40,
    "texto": "não",
-   "inicio": 116.857,
-   "fim": 117.044
+   "inicio": 94.1808,
+   "fim": 94.3223
   },
   {
    "cena": "maos",
    "i": 41,
    "texto": "diz",
-   "inicio": 117.044,
-   "fim": 117.329
+   "inicio": 94.3223,
+   "fim": 94.5362
   },
   {
    "cena": "maos",
    "i": 42,
    "texto": "nada:",
-   "inicio": 117.329,
-   "fim": 117.984
+   "inicio": 94.5362,
+   "fim": 95.0008
   },
   {
    "cena": "maos",
    "i": 43,
    "texto": "nem",
-   "inicio": 117.984,
-   "fim": 118.254
+   "inicio": 95.0008,
+   "fim": 95.19
   },
   {
    "cena": "maos",
    "i": 44,
    "texto": "manda,",
-   "inicio": 118.254,
-   "fim": 118.84
+   "inicio": 95.19,
+   "fim": 95.5415
   },
   {
    "cena": "maos",
    "i": 45,
    "texto": "nem",
-   "inicio": 118.84,
-   "fim": 119.119
+   "inicio": 95.5415,
+   "fim": 95.6862
   },
   {
    "cena": "maos",
    "i": 46,
    "texto": "proíbe.",
-   "inicio": 119.119,
-   "fim": 119.595
+   "inicio": 95.6862,
+   "fim": 96.0462
   },
   {
    "cena": "maos",
    "i": 47,
    "texto": "Então",
-   "inicio": 119.99,
-   "fim": 120.367
+   "inicio": 96.3692,
+   "fim": 96.6523
   },
   {
    "cena": "maos",
    "i": 48,
    "texto": "siga",
-   "inicio": 120.367,
-   "fim": 120.681
+   "inicio": 96.6523,
+   "fim": 97.0138
   },
   {
    "cena": "maos",
    "i": 49,
    "texto": "o",
-   "inicio": 120.681,
-   "fim": 120.764
+   "inicio": 97.0138,
+   "fim": 97.0692
   },
   {
    "cena": "maos",
    "i": 50,
    "texto": "padre",
-   "inicio": 120.764,
-   "fim": 121.132
+   "inicio": 97.0692,
+   "fim": 97.3669
   },
   {
    "cena": "maos",
    "i": 51,
    "texto": "da",
-   "inicio": 121.132,
-   "fim": 121.292
+   "inicio": 97.3669,
+   "fim": 97.4731
   },
   {
    "cena": "maos",
    "i": 52,
    "texto": "sua",
-   "inicio": 121.292,
-   "fim": 121.546
+   "inicio": 97.4731,
+   "fim": 97.5885
   },
   {
    "cena": "maos",
    "i": 53,
    "texto": "paróquia:",
-   "inicio": 121.546,
-   "fim": 122.44
+   "inicio": 97.5885,
+   "fim": 98.1692
   },
   {
    "cena": "maos",
    "i": 54,
    "texto": "se",
-   "inicio": 122.44,
-   "fim": 122.583
+   "inicio": 98.4538,
+   "fim": 98.5538
   },
   {
    "cena": "maos",
    "i": 55,
    "texto": "ele",
-   "inicio": 122.583,
-   "fim": 122.757
+   "inicio": 98.5538,
+   "fim": 98.6469
   },
   {
    "cena": "maos",
    "i": 56,
    "texto": "convidar,",
-   "inicio": 122.757,
-   "fim": 123.66
+   "inicio": 98.6469,
+   "fim": 99.2046
   },
   {
    "cena": "maos",
    "i": 57,
    "texto": "levante",
-   "inicio": 123.66,
-   "fim": 124.204
+   "inicio": 99.2046,
+   "fim": 99.4392
   },
   {
    "cena": "maos",
    "i": 58,
    "texto": "as",
-   "inicio": 124.204,
-   "fim": 124.402
+   "inicio": 99.4392,
+   "fim": 99.5177
   },
   {
    "cena": "maos",
    "i": 59,
    "texto": "mãos;",
-   "inicio": 124.402,
-   "fim": 125.046
+   "inicio": 99.5177,
+   "fim": 99.9692
   },
   {
    "cena": "maos",
    "i": 60,
    "texto": "se",
-   "inicio": 125.046,
-   "fim": 125.2
+   "inicio": 100.1231,
+   "fim": 100.2123
   },
   {
    "cena": "maos",
    "i": 61,
    "texto": "não",
-   "inicio": 125.2,
-   "fim": 125.378
+   "inicio": 100.2123,
+   "fim": 100.3038
   },
   {
    "cena": "maos",
    "i": 62,
    "texto": "convidar,",
-   "inicio": 125.378,
-   "fim": 126.28
+   "inicio": 100.3038,
+   "fim": 100.8846
   },
   {
    "cena": "maos",
    "i": 63,
    "texto": "mãos",
-   "inicio": 126.28,
-   "fim": 126.594
+   "inicio": 101.1154,
+   "fim": 101.38
   },
   {
    "cena": "maos",
    "i": 64,
    "texto": "juntas",
-   "inicio": 126.594,
-   "fim": 127.018
+   "inicio": 101.38,
+   "fim": 101.8254
   },
   {
    "cena": "maos",
    "i": 65,
    "texto": "e",
-   "inicio": 127.018,
-   "fim": 127.099
+   "inicio": 101.8254,
+   "fim": 101.8846
   },
   {
    "cena": "maos",
    "i": 66,
    "texto": "o",
-   "inicio": 127.099,
-   "fim": 127.186
+   "inicio": 101.8846,
+   "fim": 101.9485
   },
   {
    "cena": "maos",
    "i": 67,
    "texto": "coração",
-   "inicio": 127.186,
-   "fim": 127.759
+   "inicio": 101.9485,
+   "fim": 102.3646
   },
   {
    "cena": "maos",
    "i": 68,
    "texto": "no",
-   "inicio": 127.759,
-   "fim": 127.889
+   "inicio": 102.3646,
+   "fim": 102.4592
   },
   {
    "cena": "maos",
    "i": 69,
    "texto": "Pai.",
-   "inicio": 127.889,
-   "fim": 128.154
+   "inicio": 102.4592,
+   "fim": 102.7769
   },
   {
    "cena": "maos",
    "i": 70,
    "texto": "E",
-   "inicio": 128.591,
-   "fim": 128.684
+   "inicio": 103.1077,
+   "fim": 103.2477
   },
   {
    "cena": "maos",
    "i": 71,
    "texto": "nada",
-   "inicio": 128.684,
-   "fim": 128.97
+   "inicio": 103.2477,
+   "fim": 103.4762
   },
   {
    "cena": "maos",
    "i": 72,
    "texto": "de",
-   "inicio": 128.97,
-   "fim": 129.086
+   "inicio": 103.4762,
+   "fim": 103.5669
   },
   {
    "cena": "maos",
    "i": 73,
    "texto": "olhar",
-   "inicio": 129.086,
-   "fim": 129.454
+   "inicio": 103.5669,
+   "fim": 103.8546
   },
   {
    "cena": "maos",
    "i": 74,
    "texto": "torto",
-   "inicio": 129.454,
-   "fim": 129.833
+   "inicio": 103.8546,
+   "fim": 104.1492
   },
   {
    "cena": "maos",
    "i": 75,
    "texto": "para",
-   "inicio": 129.833,
-   "fim": 130.115
+   "inicio": 104.1492,
+   "fim": 104.2762
   },
   {
    "cena": "maos",
    "i": 76,
    "texto": "quem",
-   "inicio": 130.115,
-   "fim": 130.43
+   "inicio": 104.2762,
+   "fim": 104.3977
   },
   {
    "cena": "maos",
    "i": 77,
    "texto": "faz",
-   "inicio": 130.43,
-   "fim": 130.73
+   "inicio": 104.3977,
+   "fim": 104.5685
   },
   {
    "cena": "maos",
    "i": 78,
    "texto": "diferente,",
-   "inicio": 130.73,
-   "fim": 131.67
+   "inicio": 104.5685,
+   "fim": 105.0215
   },
   {
    "cena": "maos",
    "i": 79,
    "texto": "combinado?",
-   "inicio": 131.67,
-   "fim": 132.474
+   "inicio": 105.0215,
+   "fim": 105.3846
   },
   {
    "cena": "amem",
    "i": 0,
    "texto": "E",
-   "inicio": 133.024,
-   "fim": 133.128
+   "inicio": 105.7,
+   "fim": 105.7415
   },
   {
    "cena": "amem",
    "i": 1,
    "texto": "chegamos",
-   "inicio": 133.128,
-   "fim": 133.661
+   "inicio": 105.7415,
+   "fim": 106.0185
   },
   {
    "cena": "amem",
    "i": 2,
    "texto": "ao",
-   "inicio": 133.661,
-   "fim": 133.806
+   "inicio": 106.0185,
+   "fim": 106.1154
   },
   {
    "cena": "amem",
    "i": 3,
    "texto": "sétimo,",
-   "inicio": 133.806,
-   "fim": 134.544
+   "inicio": 106.1154,
+   "fim": 106.5846
   },
   {
    "cena": "amem",
    "i": 4,
    "texto": "que",
-   "inicio": 134.544,
-   "fim": 134.688
+   "inicio": 106.7462,
+   "fim": 106.7969
   },
   {
    "cena": "amem",
    "i": 5,
    "texto": "eu",
-   "inicio": 134.688,
-   "fim": 134.823
+   "inicio": 106.7969,
+   "fim": 106.8354
   },
   {
    "cena": "amem",
    "i": 6,
    "texto": "te",
-   "inicio": 134.823,
-   "fim": 134.991
+   "inicio": 106.83,
+   "fim": 106.9077
   },
   {
    "cena": "amem",
    "i": 7,
    "texto": "prometi",
-   "inicio": 134.991,
-   "fim": 135.564
+   "inicio": 106.9077,
+   "fim": 107.1823
   },
   {
    "cena": "amem",
    "i": 8,
    "texto": "lá",
-   "inicio": 135.564,
-   "fim": 135.739
+   "inicio": 107.1823,
+   "fim": 107.2638
   },
   {
    "cena": "amem",
    "i": 9,
    "texto": "no",
-   "inicio": 135.739,
-   "fim": 135.859
+   "inicio": 107.2638,
+   "fim": 107.3254
   },
   {
    "cena": "amem",
    "i": 10,
    "texto": "início:",
-   "inicio": 135.859,
-   "fim": 136.628
+   "inicio": 107.3254,
+   "fim": 107.8385
   },
   {
    "cena": "amem",
    "i": 11,
    "texto": "a",
-   "inicio": 136.628,
-   "fim": 136.733
+   "inicio": 108.0923,
+   "fim": 108.1746
   },
   {
    "cena": "amem",
    "i": 12,
    "texto": "palavra",
-   "inicio": 136.733,
-   "fim": 137.3
+   "inicio": 108.1746,
+   "fim": 108.6692
   },
   {
    "cena": "amem",
    "i": 13,
    "texto": "que",
-   "inicio": 137.3,
-   "fim": 137.465
+   "inicio": 108.6692,
+   "fim": 108.7577
   },
   {
    "cena": "amem",
    "i": 14,
    "texto": "você",
-   "inicio": 137.465,
-   "fim": 137.824
+   "inicio": 108.7577,
+   "fim": 108.9931
   },
   {
    "cena": "amem",
    "i": 15,
    "texto": "não",
-   "inicio": 137.824,
-   "fim": 138.011
+   "inicio": 108.9931,
+   "fim": 109.1246
   },
   {
    "cena": "amem",
    "i": 16,
    "texto": "deve",
-   "inicio": 138.011,
-   "fim": 138.281
+   "inicio": 109.1246,
+   "fim": 109.3369
   },
   {
    "cena": "amem",
    "i": 17,
    "texto": "dizer.",
-   "inicio": 138.281,
-   "fim": 138.687
+   "inicio": 109.3369,
+   "fim": 109.7308
   },
   {
    "cena": "amem",
    "i": 18,
    "texto": "Quando",
-   "inicio": 139.095,
-   "fim": 139.54
+   "inicio": 110.0538,
+   "fim": 110.1308
   },
   {
    "cena": "amem",
    "i": 19,
    "texto": "acaba",
-   "inicio": 139.54,
-   "fim": 139.985
+   "inicio": 110.1308,
+   "fim": 110.3892
   },
   {
    "cena": "amem",
    "i": 20,
    "texto": "o",
-   "inicio": 139.985,
-   "fim": 140.069
+   "inicio": 110.3892,
+   "fim": 110.4492
   },
   {
    "cena": "amem",
    "i": 21,
    "texto": "Pai-nosso,",
-   "inicio": 140.069,
-   "fim": 140.8
+   "inicio": 110.4492,
+   "fim": 110.9538
   },
   {
    "cena": "amem",
    "i": 22,
    "texto": "qual",
-   "inicio": 140.8,
-   "fim": 141.134
+   "inicio": 111.1846,
+   "fim": 111.4
   },
   {
    "cena": "amem",
    "i": 23,
    "texto": "é",
-   "inicio": 141.134,
-   "fim": 141.227
+   "inicio": 111.4,
+   "fim": 111.4531
   },
   {
    "cena": "amem",
    "i": 24,
    "texto": "a",
-   "inicio": 141.227,
-   "fim": 141.335
+   "inicio": 111.4531,
+   "fim": 111.5046
   },
   {
    "cena": "amem",
    "i": 25,
    "texto": "palavra",
-   "inicio": 141.335,
-   "fim": 141.904
+   "inicio": 111.5046,
+   "fim": 111.7062
   },
   {
    "cena": "amem",
    "i": 26,
    "texto": "que",
-   "inicio": 141.904,
-   "fim": 142.073
+   "inicio": 111.7062,
+   "fim": 111.7569
   },
   {
    "cena": "amem",
    "i": 27,
    "texto": "vem",
-   "inicio": 142.073,
-   "fim": 142.367
+   "inicio": 111.7569,
+   "fim": 111.8462
   },
   {
    "cena": "amem",
    "i": 28,
    "texto": "na",
-   "inicio": 142.367,
-   "fim": 142.504
+   "inicio": 111.8462,
+   "fim": 111.9246
   },
   {
    "cena": "amem",
    "i": 29,
    "texto": "ponta",
-   "inicio": 142.504,
-   "fim": 142.879
+   "inicio": 111.9246,
+   "fim": 112.0715
   },
   {
    "cena": "amem",
    "i": 30,
    "texto": "da",
-   "inicio": 142.879,
-   "fim": 143.044
+   "inicio": 112.0715,
+   "fim": 112.1662
   },
   {
    "cena": "amem",
    "i": 31,
    "texto": "língua?",
-   "inicio": 143.044,
-   "fim": 143.914
+   "inicio": 112.1662,
+   "fim": 112.6
   },
   {
    "cena": "amem",
    "i": 32,
    "texto": "Amém!",
-   "inicio": 143.914,
-   "fim": 144.846
+   "inicio": 112.9154,
+   "fim": 113.2385
   },
   {
    "cena": "amem",
    "i": 33,
    "texto": "Mas",
-   "inicio": 145.241,
-   "fim": 145.488
+   "inicio": 113.5615,
+   "fim": 113.7585
   },
   {
    "cena": "amem",
    "i": 34,
    "texto": "no",
-   "inicio": 145.488,
-   "fim": 145.601
+   "inicio": 113.7585,
+   "fim": 113.8615
   },
   {
    "cena": "amem",
    "i": 35,
    "texto": "Pai-nosso",
-   "inicio": 145.601,
-   "fim": 146.087
+   "inicio": 113.8615,
+   "fim": 114.33
   },
   {
    "cena": "amem",
    "i": 36,
    "texto": "da",
-   "inicio": 146.087,
-   "fim": 146.25
+   "inicio": 114.33,
+   "fim": 114.4485
   },
   {
    "cena": "amem",
    "i": 37,
    "texto": "missa",
-   "inicio": 146.25,
-   "fim": 146.549
+   "inicio": 114.4485,
+   "fim": 114.6792
   },
   {
    "cena": "amem",
    "i": 38,
    "texto": "a",
-   "inicio": 146.549,
-   "fim": 146.66
+   "inicio": 114.6792,
+   "fim": 114.75
   },
   {
    "cena": "amem",
    "i": 39,
    "texto": "gente",
-   "inicio": 146.66,
-   "fim": 147.052
+   "inicio": 114.75,
+   "fim": 115.0515
   },
   {
    "cena": "amem",
    "i": 40,
    "texto": "NÃO",
-   "inicio": 147.052,
-   "fim": 147.348
+   "inicio": 115.0515,
+   "fim": 115.28
   },
   {
    "cena": "amem",
    "i": 41,
    "texto": "diz",
-   "inicio": 147.348,
-   "fim": 147.609
+   "inicio": 115.28,
+   "fim": 115.4508
   },
   {
    "cena": "amem",
    "i": 42,
    "texto": "Amém.",
-   "inicio": 147.609,
-   "fim": 148.028
+   "inicio": 115.4508,
+   "fim": 115.7077
   },
   {
    "cena": "amem",
    "i": 43,
    "texto": "E",
-   "inicio": 148.423,
-   "fim": 148.527
+   "inicio": 116.0231,
+   "fim": 116.0615
   },
   {
    "cena": "amem",
    "i": 44,
    "texto": "sabe",
-   "inicio": 148.527,
-   "fim": 148.844
+   "inicio": 116.0477,
+   "fim": 116.1662
   },
   {
    "cena": "amem",
    "i": 45,
    "texto": "por",
-   "inicio": 148.844,
-   "fim": 149.056
+   "inicio": 116.1662,
+   "fim": 116.2723
   },
   {
    "cena": "amem",
    "i": 46,
    "texto": "quê?",
-   "inicio": 149.056,
-   "fim": 149.683
+   "inicio": 116.2723,
+   "fim": 116.6154
   },
   {
    "cena": "amem",
    "i": 47,
    "texto": "Porque",
-   "inicio": 149.683,
-   "fim": 150.118
+   "inicio": 116.9077,
+   "fim": 117.0531
   },
   {
    "cena": "amem",
    "i": 48,
    "texto": "a",
-   "inicio": 150.118,
-   "fim": 150.22
+   "inicio": 117.0531,
+   "fim": 117.1162
   },
   {
    "cena": "amem",
    "i": 49,
    "texto": "oração",
-   "inicio": 150.22,
-   "fim": 150.705
+   "inicio": 117.1162,
+   "fim": 117.4054
   },
   {
    "cena": "amem",
    "i": 50,
    "texto": "ainda",
-   "inicio": 150.705,
-   "fim": 151.119
+   "inicio": 117.4054,
+   "fim": 117.6462
   },
   {
    "cena": "amem",
    "i": 51,
    "texto": "não",
-   "inicio": 151.119,
-   "fim": 151.294
+   "inicio": 117.6462,
+   "fim": 117.6846
   },
   {
    "cena": "amem",
    "i": 52,
    "texto": "acabou.",
-   "inicio": 151.294,
-   "fim": 152.144
+   "inicio": 117.6838,
+   "fim": 118.2231
   },
   {
    "cena": "amem",
    "i": 53,
    "texto": "O",
-   "inicio": 152.144,
-   "fim": 152.227
+   "inicio": 118.5,
+   "fim": 118.5538
   },
   {
    "cena": "amem",
    "i": 54,
    "texto": "padre",
-   "inicio": 152.227,
-   "fim": 152.595
+   "inicio": 118.5538,
+   "fim": 118.78
   },
   {
    "cena": "amem",
    "i": 55,
    "texto": "continua,",
-   "inicio": 152.595,
-   "fim": 153.463
+   "inicio": 118.78,
+   "fim": 119.1538
   },
   {
    "cena": "amem",
    "i": 56,
    "texto": "sozinho:",
-   "inicio": 153.463,
-   "fim": 154.347
+   "inicio": 119.1538,
+   "fim": 119.6462
   },
   {
    "cena": "amem",
    "i": 57,
    "texto": "“Livrai-nos",
-   "inicio": 154.347,
-   "fim": 155.121
+   "inicio": 119.9385,
+   "fim": 120.5162
   },
   {
    "cena": "amem",
    "i": 58,
    "texto": "de",
-   "inicio": 155.121,
-   "fim": 155.238
+   "inicio": 120.5162,
+   "fim": 120.6177
   },
   {
    "cena": "amem",
    "i": 59,
    "texto": "todos",
-   "inicio": 155.238,
-   "fim": 155.592
+   "inicio": 120.6177,
+   "fim": 120.9269
   },
   {
    "cena": "amem",
    "i": 60,
    "texto": "os",
-   "inicio": 155.592,
-   "fim": 155.766
+   "inicio": 120.9269,
+   "fim": 121.0869
   },
   {
    "cena": "amem",
    "i": 61,
    "texto": "males,",
-   "inicio": 155.766,
-   "fim": 156.328
+   "inicio": 121.0869,
+   "fim": 121.4177
   },
   {
    "cena": "amem",
    "i": 62,
    "texto": "ó",
-   "inicio": 156.328,
-   "fim": 156.441
+   "inicio": 121.4177,
+   "fim": 121.5023
   },
   {
    "cena": "amem",
    "i": 63,
    "texto": "Pai”,",
-   "inicio": 156.441,
-   "fim": 156.926
+   "inicio": 121.5023,
+   "fim": 121.7077
   },
   {
    "cena": "amem",
    "i": 64,
    "texto": "e",
-   "inicio": 157.373,
-   "fim": 157.476
+   "inicio": 122.0231,
+   "fim": 122.0623
   },
   {
    "cena": "amem",
    "i": 65,
    "texto": "quem",
-   "inicio": 157.476,
-   "fim": 157.794
+   "inicio": 122.0623,
+   "fim": 122.1915
   },
   {
    "cena": "amem",
    "i": 66,
    "texto": "termina",
-   "inicio": 157.794,
-   "fim": 158.246
+   "inicio": 122.1915,
+   "fim": 122.4885
   },
   {
    "cena": "amem",
    "i": 67,
    "texto": "é",
-   "inicio": 158.246,
-   "fim": 158.339
+   "inicio": 122.4885,
+   "fim": 122.5554
   },
   {
    "cena": "amem",
    "i": 68,
    "texto": "o",
-   "inicio": 158.339,
-   "fim": 158.425
+   "inicio": 122.5554,
+   "fim": 122.6185
   },
   {
    "cena": "amem",
    "i": 69,
    "texto": "povo,",
-   "inicio": 158.425,
-   "fim": 158.97
+   "inicio": 122.6185,
+   "fim": 123.0846
   },
   {
    "cena": "amem",
    "i": 70,
    "texto": "todo",
-   "inicio": 158.97,
-   "fim": 159.259
+   "inicio": 123.2462,
+   "fim": 123.3715
   },
   {
    "cena": "amem",
    "i": 71,
    "texto": "mundo",
-   "inicio": 159.259,
-   "fim": 159.609
+   "inicio": 123.3715,
+   "fim": 123.5077
   },
   {
    "cena": "amem",
    "i": 72,
    "texto": "junto:",
-   "inicio": 159.609,
-   "fim": 160.386
+   "inicio": 123.5077,
+   "fim": 123.9
   },
   {
    "cena": "amem",
    "i": 73,
    "texto": "“Vosso",
-   "inicio": 160.386,
-   "fim": 160.832
+   "inicio": 124.2077,
+   "fim": 124.9354
   },
   {
    "cena": "amem",
    "i": 74,
    "texto": "é",
-   "inicio": 160.832,
-   "fim": 160.936
+   "inicio": 124.9354,
+   "fim": 125.0638
   },
   {
    "cena": "amem",
    "i": 75,
    "texto": "o",
-   "inicio": 160.936,
-   "fim": 161.021
+   "inicio": 125.0638,
+   "fim": 125.1546
   },
   {
    "cena": "amem",
    "i": 76,
    "texto": "reino,",
-   "inicio": 161.021,
-   "fim": 161.581
+   "inicio": 125.1546,
+   "fim": 125.6538
   },
   {
    "cena": "amem",
    "i": 77,
    "texto": "o",
-   "inicio": 161.581,
-   "fim": 161.665
+   "inicio": 125.7846,
+   "fim": 125.8238
   },
   {
    "cena": "amem",
    "i": 78,
    "texto": "poder",
-   "inicio": 161.665,
-   "fim": 162.044
+   "inicio": 125.8238,
+   "fim": 126.0154
   },
   {
    "cena": "amem",
    "i": 79,
    "texto": "e",
-   "inicio": 162.044,
-   "fim": 162.12
+   "inicio": 126.0154,
+   "fim": 126.0538
   },
   {
    "cena": "amem",
    "i": 80,
    "texto": "a",
-   "inicio": 162.12,
-   "fim": 162.242
+   "inicio": 126.0492,
+   "fim": 126.1054
   },
   {
    "cena": "amem",
    "i": 81,
    "texto": "glória",
-   "inicio": 162.242,
-   "fim": 162.643
+   "inicio": 126.1054,
+   "fim": 126.2892
   },
   {
    "cena": "amem",
    "i": 82,
    "texto": "para",
-   "inicio": 162.643,
-   "fim": 162.931
+   "inicio": 126.2892,
+   "fim": 126.4208
   },
   {
    "cena": "amem",
    "i": 83,
    "texto": "sempre”.",
-   "inicio": 162.931,
-   "fim": 163.737
+   "inicio": 126.4208,
+   "fim": 126.7846
   },
   {
    "cena": "amem",
    "i": 84,
    "texto": "Agora,",
-   "inicio": 164.132,
-   "fim": 164.751
+   "inicio": 127.1,
+   "fim": 127.4946
   },
   {
    "cena": "amem",
    "i": 85,
    "texto": "rezando",
-   "inicio": 164.751,
-   "fim": 165.29
+   "inicio": 127.4946,
+   "fim": 127.7292
   },
   {
    "cena": "amem",
    "i": 86,
    "texto": "em",
-   "inicio": 165.29,
-   "fim": 165.53
+   "inicio": 127.7292,
+   "fim": 127.7985
   },
   {
    "cena": "amem",
    "i": 87,
    "texto": "casa,",
-   "inicio": 165.53,
-   "fim": 166.113
+   "inicio": 127.7985,
+   "fim": 128.1754
   },
   {
    "cena": "amem",
    "i": 88,
    "texto": "aí",
-   "inicio": 166.113,
-   "fim": 166.329
+   "inicio": 128.1754,
+   "fim": 128.3538
   },
   {
    "cena": "amem",
    "i": 89,
    "texto": "sim,",
-   "inicio": 166.329,
-   "fim": 166.918
+   "inicio": 128.3538,
+   "fim": 128.8038
   },
   {
    "cena": "amem",
    "i": 90,
    "texto": "você",
-   "inicio": 166.918,
-   "fim": 167.275
+   "inicio": 128.8038,
+   "fim": 129.02
   },
   {
    "cena": "amem",
    "i": 91,
    "texto": "termina",
-   "inicio": 167.275,
-   "fim": 167.736
+   "inicio": 129.02,
+   "fim": 129.27
   },
   {
    "cena": "amem",
    "i": 92,
    "texto": "com",
-   "inicio": 167.736,
-   "fim": 167.917
+   "inicio": 129.27,
+   "fim": 129.3492
   },
   {
    "cena": "amem",
    "i": 93,
    "texto": "o",
-   "inicio": 167.917,
-   "fim": 168.059
+   "inicio": 129.3492,
+   "fim": 129.3985
   },
   {
    "cena": "amem",
    "i": 94,
    "texto": "Amém.",
-   "inicio": 168.059,
-   "fim": 168.563
+   "inicio": 129.3985,
+   "fim": 129.6692
   },
   {
    "cena": "fecho",
    "i": 0,
    "texto": "Viu",
-   "inicio": 169.173,
-   "fim": 169.408
+   "inicio": 129.9923,
+   "fim": 130.3538
   },
   {
    "cena": "fecho",
    "i": 1,
    "texto": "como",
-   "inicio": 169.408,
-   "fim": 169.69
+   "inicio": 130.5615,
+   "fim": 130.7923
   },
   {
    "cena": "fecho",
    "i": 2,
    "texto": "tudo",
-   "inicio": 169.69,
-   "fim": 169.971
+   "inicio": 130.9923,
+   "fim": 131.3646
   },
   {
    "cena": "fecho",
    "i": 3,
    "texto": "muda",
-   "inicio": 169.971,
-   "fim": 170.244
+   "inicio": 131.3646,
+   "fim": 131.54
   },
   {
    "cena": "fecho",
    "i": 4,
    "texto": "quando",
-   "inicio": 170.244,
-   "fim": 170.692
+   "inicio": 131.54,
+   "fim": 131.7762
   },
   {
    "cena": "fecho",
    "i": 5,
    "texto": "a",
-   "inicio": 170.692,
-   "fim": 170.827
+   "inicio": 131.7762,
+   "fim": 131.8623
   },
   {
    "cena": "fecho",
    "i": 6,
    "texto": "gente",
-   "inicio": 170.827,
-   "fim": 171.221
+   "inicio": 131.8623,
+   "fim": 132.0515
   },
   {
    "cena": "fecho",
    "i": 7,
    "texto": "sabe",
-   "inicio": 171.221,
-   "fim": 171.542
+   "inicio": 132.0515,
+   "fim": 132.2438
   },
   {
    "cena": "fecho",
    "i": 8,
    "texto": "por",
-   "inicio": 171.542,
-   "fim": 171.752
+   "inicio": 132.2438,
+   "fim": 132.4169
   },
   {
    "cena": "fecho",
    "i": 9,
    "texto": "que",
-   "inicio": 171.752,
-   "fim": 171.928
+   "inicio": 132.4169,
+   "fim": 132.5546
   },
   {
    "cena": "fecho",
    "i": 10,
    "texto": "está",
-   "inicio": 171.928,
-   "fim": 172.246
+   "inicio": 132.5546,
+   "fim": 132.7338
   },
   {
    "cena": "fecho",
    "i": 11,
    "texto": "fazendo?",
-   "inicio": 172.246,
-   "fim": 173.317
+   "inicio": 132.7338,
+   "fim": 133.2154
   },
   {
    "cena": "fecho",
    "i": 12,
    "texto": "Então",
-   "inicio": 173.317,
-   "fim": 173.685
+   "inicio": 133.5385,
+   "fim": 133.6962
   },
   {
    "cena": "fecho",
    "i": 13,
    "texto": "me",
-   "inicio": 173.685,
-   "fim": 173.795
+   "inicio": 133.6962,
+   "fim": 133.7485
   },
   {
    "cena": "fecho",
    "i": 14,
    "texto": "conta",
-   "inicio": 173.795,
-   "fim": 174.178
+   "inicio": 133.7485,
+   "fim": 133.9146
   },
   {
    "cena": "fecho",
    "i": 15,
    "texto": "aqui",
-   "inicio": 174.178,
-   "fim": 174.486
+   "inicio": 133.9146,
+   "fim": 134.0369
   },
   {
    "cena": "fecho",
    "i": 16,
    "texto": "nos",
-   "inicio": 174.486,
-   "fim": 174.7
+   "inicio": 134.0369,
+   "fim": 134.0915
   },
   {
    "cena": "fecho",
    "i": 17,
    "texto": "comentários:",
-   "inicio": 174.7,
-   "fim": 175.803
+   "inicio": 134.0915,
+   "fim": 134.7385
   },
   {
    "cena": "fecho",
    "i": 18,
    "texto": "qual",
-   "inicio": 175.803,
-   "fim": 176.148
+   "inicio": 135.0231,
+   "fim": 135.2846
   },
   {
    "cena": "fecho",
    "i": 19,
    "texto": "desses",
-   "inicio": 176.148,
-   "fim": 176.514
+   "inicio": 135.2846,
+   "fim": 135.5331
   },
   {
    "cena": "fecho",
    "i": 20,
    "texto": "você",
-   "inicio": 176.514,
-   "fim": 176.869
+   "inicio": 135.5331,
+   "fim": 135.7423
   },
   {
    "cena": "fecho",
    "i": 21,
    "texto": "não",
-   "inicio": 176.869,
-   "fim": 177.055
+   "inicio": 135.7423,
+   "fim": 135.8692
   },
   {
    "cena": "fecho",
    "i": 22,
    "texto": "sabia?",
-   "inicio": 177.055,
-   "fim": 177.898
+   "inicio": 135.8692,
+   "fim": 136.2231
   },
   {
    "cena": "fecho",
    "i": 23,
    "texto": "E",
-   "inicio": 178.293,
-   "fim": 178.387
+   "inicio": 136.5385,
+   "fim": 136.5977
   },
   {
    "cena": "fecho",
    "i": 24,
    "texto": "manda",
-   "inicio": 178.387,
-   "fim": 178.724
+   "inicio": 136.5977,
+   "fim": 136.7969
   },
   {
    "cena": "fecho",
    "i": 25,
    "texto": "para",
-   "inicio": 178.724,
-   "fim": 179.011
+   "inicio": 136.7969,
+   "fim": 136.9431
   },
   {
    "cena": "fecho",
    "i": 26,
    "texto": "quem",
-   "inicio": 179.011,
-   "fim": 179.321
+   "inicio": 136.9431,
+   "fim": 137.1754
   },
   {
    "cena": "fecho",
    "i": 27,
    "texto": "senta",
-   "inicio": 179.321,
-   "fim": 179.722
+   "inicio": 137.1754,
+   "fim": 137.3323
   },
   {
    "cena": "fecho",
    "i": 28,
    "texto": "do",
-   "inicio": 179.722,
-   "fim": 179.859
+   "inicio": 137.3323,
+   "fim": 137.4392
   },
   {
    "cena": "fecho",
    "i": 29,
    "texto": "seu",
-   "inicio": 179.859,
-   "fim": 180.079
+   "inicio": 137.4392,
+   "fim": 137.6108
   },
   {
    "cena": "fecho",
    "i": 30,
    "texto": "lado",
-   "inicio": 180.079,
-   "fim": 180.355
+   "inicio": 137.6108,
+   "fim": 137.8246
   },
   {
    "cena": "fecho",
    "i": 31,
    "texto": "na",
-   "inicio": 180.355,
-   "fim": 180.501
+   "inicio": 137.8246,
+   "fim": 137.9223
   },
   {
    "cena": "fecho",
    "i": 32,
    "texto": "missa.",
-   "inicio": 180.501,
-   "fim": 180.824
+   "inicio": 137.9223,
+   "fim": 138.2615
   },
   {
    "cena": "fecho",
    "i": 33,
    "texto": "E",
-   "inicio": 181.261,
-   "fim": 181.367
+   "inicio": 138.5769,
+   "fim": 138.6354
   },
   {
    "cena": "fecho",
    "i": 34,
    "texto": "foi",
-   "inicio": 181.367,
-   "fim": 181.591
+   "inicio": 138.6354,
+   "fim": 138.7246
   },
   {
    "cena": "fecho",
    "i": 35,
    "texto": "assim",
-   "inicio": 181.591,
-   "fim": 181.974
+   "inicio": 138.7246,
+   "fim": 138.89
   },
   {
    "cena": "fecho",
    "i": 36,
    "texto": "que",
-   "inicio": 181.974,
-   "fim": 182.119
+   "inicio": 138.89,
+   "fim": 138.9392
   },
   {
    "cena": "fecho",
    "i": 37,
    "texto": "eu",
-   "inicio": 182.119,
-   "fim": 182.249
+   "inicio": 138.9392,
+   "fim": 139.0208
   },
   {
    "cena": "fecho",
    "i": 38,
    "texto": "aprendi.",
-   "inicio": 182.249,
-   "fim": 183.13
+   "inicio": 139.0208,
+   "fim": 139.5154
   },
   {
    "cena": "fecho",
    "i": 39,
    "texto": "E",
-   "inicio": 183.13,
-   "fim": 183.211
+   "inicio": 139.7462,
+   "fim": 139.8154
   },
   {
    "cena": "fecho",
    "i": 40,
    "texto": "agora",
-   "inicio": 183.211,
-   "fim": 183.621
+   "inicio": 139.8154,
+   "fim": 140.2154
   },
   {
    "cena": "fecho",
    "i": 41,
    "texto": "você",
-   "inicio": 183.621,
-   "fim": 183.979
+   "inicio": 140.3385,
+   "fim": 140.6792
   },
   {
    "cena": "fecho",
    "i": 42,
    "texto": "também.",
-   "inicio": 183.979,
-   "fim": 184.626
+   "inicio": 140.6792,
+   "fim": 140.9615
   }
- ]
+ ],
+ "ausentes": []
 }

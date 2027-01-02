@@ -124,7 +124,8 @@
   },
   "legenda": "docs/ep09-legenda-instagram.md",
   "audio": {
-   "narracao-pedro-bruta.m4a": "Ep. 07 (Parte 1) - Narração (gravação original do Pedro, 28-12).m4a"
+   "narracao-pedro-bruta.m4a": "Ep. 07 (Parte 1) - Narração (gravação original do Pedro, 28-12).m4a",
+   "narracao-0101-bruta.m4a": "Ep. 07 (Parte 1) - Narração (gravação original do Gustavo, 01-01).m4a"
   }
  },
  "ep10": {
@@ -137,7 +138,8 @@
   },
   "legenda": "docs/ep10-legenda-instagram.md",
   "audio": {
-   "narracao-pedro-bruta.m4a": "Ep. 07 (Parte 2) - Narração (gravação original do Pedro, 28-12).m4a"
+   "narracao-pedro-bruta.m4a": "Ep. 07 (Parte 2) - Narração (gravação original do Pedro, 28-12).m4a",
+   "narracao-0101-bruta.m4a": "Ep. 07 (Parte 2) - Narração (gravação original do Gustavo, 01-01).m4a"
   }
  }
 }

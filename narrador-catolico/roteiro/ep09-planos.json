@@ -57,7 +57,8 @@
    "id": "v09-genuflexao",
    "cena": "joelho",
    "palavra": "Com o corpo",
-   "deslocamento": -3
+   "deslocamento": -3,
+   "trecho": 0.9
   },
   {
    "id": "v03-joelho-direito",
@@ -75,7 +76,7 @@
   {
    "id": "p12-adoracao",
    "cena": "joelho",
-   "palavra": "E sabe por",
+   "palavra": "Sabe por que",
    "deslocamento": -3,
    "camera": {
     "de": {
@@ -99,8 +100,22 @@
    "deslocamento": -3
   },
   {
+   "id": "p11-venia-parada",
+   "cena": "inclinacao",
+   "camera": {
+    "de": {
+     "z": 1.0
+    },
+    "para": {
+     "z": 1.1
+    }
+   }
+  },
+  {
    "id": "p11-venia-inclina",
-   "cena": "inclinacao"
+   "cena": "inclinacao",
+   "palavra": "que é quando",
+   "deslocamento": -3
   },
   {
    "id": "v16-jesus-inv",
@@ -112,7 +127,8 @@
    "id": "v17-espia",
    "cena": "inclinacao",
    "palavra": "Repara no próximo",
-   "deslocamento": -3
+   "deslocamento": -3,
+   "trecho": 0.6
   },
   {
    "id": "v18-credo",
@@ -170,13 +186,15 @@
    "id": "v25-peito-inv",
    "cena": "sinal",
    "palavra": "No peito: e",
-   "deslocamento": -3
+   "deslocamento": -3,
+   "trecho": 0.6
   },
   {
    "id": "v26-ombro-esq",
    "cena": "sinal",
    "palavra": "No ombro esquerdo,",
-   "deslocamento": -3
+   "deslocamento": -3,
+   "trecho": 1.4
   },
   {
    "id": "v27-ombro-dir",
@@ -257,7 +275,8 @@
    "id": "v35-bordao-padre",
    "cena": "fecho",
    "palavra": "E foi assim",
-   "deslocamento": -3
+   "deslocamento": -3,
+   "trecho": 0.4
   }
  ]
 }

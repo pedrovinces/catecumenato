@@ -1,0 +1,150 @@
+{
+ "_comentario": "Trilha contínua e sonoplastia do Ep. 07 (Parte 2, ep10), presas às frases da narração do Gustavo (01/01). Sem piada no sacrário, na adoração e na oração do padre.",
+ "base": [
+  "warm playful orchestral score for an animated catholic family movie, pizzicato strings, clarinet, light percussion, harp and soft choir pads, bright storytelling underscore"
+ ],
+ "negativos": [
+  "vocals",
+  "singing",
+  "lyrics",
+  "rap",
+  "heavy drums",
+  "electric guitar",
+  "EDM",
+  "loud",
+  "silence",
+  "ending early",
+  "long pauses"
+ ],
+ "niveis": {
+  "gancho": -13,
+  "palavras": -14,
+  "receba": -14,
+  "maos": -14,
+  "amem": -14,
+  "fecho": -13
+ },
+ "blocos": [
+  {
+   "cena": "gancho",
+   "estilos": [
+    "quiz show tension, ticking pizzicato, curious and fun"
+   ]
+  },
+  {
+   "cena": "gancho",
+   "frase": "Não vale olhar",
+   "estilos": [
+    "mischievous impatience, tiptoe clarinet"
+   ]
+  },
+  {
+   "cena": "gancho",
+   "frase": "Na parte 1",
+   "estilos": [
+    "quick cheerful recap, bright strings"
+   ]
+  },
+  {
+   "cena": "palavras",
+   "estilos": [
+    "gentle prayerful warmth, soft strings"
+   ]
+  },
+  {
+   "cena": "palavras",
+   "frase": "E tem outra",
+   "estilos": [
+    "intimate adoration, quiet harp and soft choir, luminous"
+   ]
+  },
+  {
+   "cena": "palavras",
+   "frase": "Aí você me",
+   "estilos": [
+    "light comic, daydreaming clarinet and pizzicato"
+   ]
+  },
+  {
+   "cena": "receba",
+   "estilos": [
+    "light comic mumbling, bassoon"
+   ]
+  },
+  {
+   "cena": "receba",
+   "frase": "Sabe quando",
+   "estilos": [
+    "solemn and warm, sustained strings, offering"
+   ]
+  },
+  {
+   "cena": "receba",
+   "frase": "E você era",
+   "estilos": [
+    "playful wink, pizzicato"
+   ]
+  },
+  {
+   "cena": "maos",
+   "estilos": [
+    "playful debate, bouncing pizzicato, quiz tension"
+   ]
+  },
+  {
+   "cena": "maos",
+   "frase": "Depende!",
+   "estilos": [
+    "calm explanation, warm strings and harp"
+   ]
+  },
+  {
+   "cena": "maos",
+   "frase": "E nada de",
+   "estilos": [
+    "comic innocent whistle-like flute"
+   ]
+  },
+  {
+   "cena": "amem",
+   "estilos": [
+    "suspense, held note, quiet"
+   ]
+  },
+  {
+   "cena": "amem",
+   "frase": "E sabe por",
+   "estilos": [
+    "reverent prayer, soft organ-like strings, growing"
+   ]
+  },
+  {
+   "cena": "amem",
+   "frase": "e quem termina",
+   "estilos": [
+    "glorious warm swell, soft choir, full and luminous"
+   ]
+  },
+  {
+   "cena": "fecho",
+   "estilos": [
+    "uplifting warm conclusion, continuous to the end"
+   ]
+  },
+  {
+   "cena": "fecho",
+   "frase": "E foi assim",
+   "estilos": [
+    "warm gentle ending, full soft orchestra"
+   ]
+  }
+ ],
+ "foley": {
+  "gancho": "a quiet church interior, a soft shush, hands rubbing together, a woman giggling softly",
+  "palavras": "a quiet church, people praying softly, candle flames, a car park with a distant car alarm",
+  "receba": "a quiet church, a congregation standing up from wooden pews, pews creaking, people responding together, paper leaflet tapping",
+  "maos": "a quiet church, fabric rustling, a priest praying at the altar, a soft whistle",
+  "amem": "a silent church, a single voice echoing, a soft shush, a congregation responding together, rosary beads clicking",
+  "fecho": "a quiet church with candle flames, a woman chuckling softly, fabric rustling"
+ }
+}

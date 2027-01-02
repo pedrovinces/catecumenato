@@ -16,7 +16,8 @@
   "cores": []
  },
  "audio": {
-  "narracao": "audio/ep10/narracao-guia.wav",
+  "narracao": "audio/ep10/narracao-1.3x.wav",
+  "original": "audio/ep10/narracao.wav",
   "guia": "audio/ep10/narracao-guia.wav",
   "voz": "estudio"
  },
@@ -37,7 +38,7 @@
  ],
  "pronuncia": {},
  "notas": [
-  "Montagem de 29/12 sobre a voz-guia (scripts/montagem_ep09.py, a partir do storyboard aprovado). Quando a narração regravada chegar: tratar, apontar audio.narracao para ela e sincronizar (final.sh --ressincronizar)."
+  "Montagem de 29/12 (scripts/montagem_ep09.py, a partir do storyboard aprovado). Narração do Gustavo gravada em 01/01, tratada (voz_estudio.py), sincronizada, refinada e acelerada (ACELERA no script)."
  ],
  "cenas": [
   {
@@ -48,7 +49,7 @@
     "cor": "EP. 07 · PARTE 2",
     "tempo": ""
    },
-   "locucao": "Pense rápido: tem uma palavra que muita gente fala na missa, na hora errada. Qual é? [pausa] Três, dois, um... [pausa] Não vale olhar os comentários! Fica comigo, que no final eu te conto. [pausa] Na parte 1 a gente falou do joelho, da inclinação e do sinal da cruz, e agora vêm os outros quatro momentos da missa.",
+   "locucao": "Pense rápido: tem uma palavra que muita gente fala na missa, na hora errada. Qual é? [pausa] Três, dois, um... [pausa] Não vale olhar nos comentários, hein? Fica comigo, que no final eu te conto. [pausa] Na parte 1 a gente falou do joelho, da inclinação e do sinal da cruz, e agora vêm os outros quatro momentos da missa.",
    "gatilhos": [],
    "textos": [],
    "sfx": [
@@ -56,6 +57,12 @@
      "arquivo": "blip",
      "gatilho": "Pense rápido",
      "volume": -8
+    },
+    {
+     "arquivo": "tique-taque",
+     "gatilho": "Três,",
+     "volume": 2,
+     "saida": 0.3
     }
    ],
    "quadro": [
@@ -199,7 +206,7 @@
     "cor": "5 · RECEBA O SENHOR",
     "tempo": ""
    },
-   "locucao": "O quinto é uma resposta que muita gente fala enrolado, porque não sabe direito a letra. [pausa] Sabe quando o padre diz: “Orai, irmãos e irmãs, para que o meu e o vosso sacrifício seja aceito”? [pausa] Percebeu que ele fala o meu e o VOSSO? [pausa] Quer dizer que você não está ali assistindo: você está oferecendo junto com ele. Por isso a gente fica de pé e responde, com vontade: [pausa] “Receba o Senhor por tuas mãos este sacrifício, para glória do seu nome, para nosso bem e de toda a sua santa Igreja.” [pausa] E se você era do time do “hum, hum, hum, santa Igreja”, agora já sabe a letra.",
+   "locucao": "O quinto é uma resposta que muita gente fala enrolado, porque não sabe direito a letra. [pausa] Sabe quando o padre diz: “Orai, irmãos e irmãs, para que o meu e o vosso sacrifício seja aceito”? [pausa] Percebeu que ele fala o meu e o VOSSO? [pausa] Quer dizer que você não está ali assistindo: você está oferecendo junto com ele. Por isso a gente fica de pé e responde, com vontade: [pausa] “Receba o Senhor por tuas mãos este sacrifício, para glória do seu nome, para nosso bem e de toda a sua santa Igreja.” [pausa] E você era do time do “hum, hum, hum, santa Igreja”, agora já sabe a letra.",
    "gatilhos": [
     {
      "palavra": "O quinto",
@@ -277,7 +284,7 @@
      ],
      "tam": 44,
      "y": 400,
-     "ate": "E se você"
+     "ate": "E você era"
     },
     {
      "tipo": "balao",
@@ -313,6 +320,12 @@
      "arquivo": "moeda-jogo",
      "gatilho": "O sexto",
      "volume": -6
+    },
+    {
+     "arquivo": "tique-taque",
+     "gatilho": "três,",
+     "volume": 2,
+     "saida": 0.3
     }
    ],
    "quadro": [

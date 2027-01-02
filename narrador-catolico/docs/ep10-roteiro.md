@@ -12,7 +12,7 @@ Cada linha é uma respiração. MAIÚSCULAS = ênfase. Fale como quem conversa c
 Pense rápido:
 tem uma palavra que muita gente fala na missa, na hora errada. Qual é?
 Três, dois, um...
-(sorrindo) Não vale olhar os comentários!
+(sorrindo) Não vale olhar nos comentários, hein?
 Fica comigo, que no final eu te conto.
 Na parte 1 a gente falou do joelho, da inclinação e do sinal da cruz,
 e agora vêm os outros quatro momentos da missa.
@@ -41,7 +41,7 @@ Por isso a gente fica de pé e responde, com vontade:
 "Receba o Senhor por tuas mãos este sacrifício,
 para glória do seu nome,
 para nosso bem e de toda a sua santa Igreja."
-(divertido) E se você era do time do "hum, hum, hum, santa Igreja", agora já sabe a letra.
+(divertido) E você era do time do "hum, hum, hum, santa Igreja", agora já sabe a letra.
 
 [6 · AS MÃOS]
 (tom: provocando)

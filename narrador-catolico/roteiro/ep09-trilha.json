@@ -1,0 +1,142 @@
+{
+ "_comentario": "Trilha contínua e sonoplastia do Ep. 07 (Parte 1, ep09), presas às frases da narração do Gustavo (01/01). Sem piada no sacrário e na adoração.",
+ "base": [
+  "warm playful orchestral score for an animated catholic family movie, pizzicato strings, clarinet, light percussion, harp and soft choir pads, bright storytelling underscore"
+ ],
+ "negativos": [
+  "vocals",
+  "singing",
+  "lyrics",
+  "rap",
+  "heavy drums",
+  "electric guitar",
+  "EDM",
+  "loud",
+  "silence",
+  "ending early",
+  "long pauses"
+ ],
+ "niveis": {
+  "gancho": -13,
+  "joelho": -14,
+  "inclinacao": -14,
+  "sinal": -14,
+  "fecho": -13
+ },
+ "blocos": [
+  {
+   "cena": "gancho",
+   "estilos": [
+    "quiz show tension, ticking pizzicato, curious and fun"
+   ]
+  },
+  {
+   "cena": "gancho",
+   "frase": "O direito!",
+   "estilos": [
+    "bright reveal sting, cheerful"
+   ]
+  },
+  {
+   "cena": "gancho",
+   "frase": "Então fica comigo,",
+   "estilos": [
+    "mischievous secret, tiptoe pizzicato and clarinet"
+   ]
+  },
+  {
+   "cena": "joelho",
+   "estilos": [
+    "gentle church warmth, soft strings and harp, step by step"
+   ]
+  },
+  {
+   "cena": "joelho",
+   "frase": "Sabe por que",
+   "estilos": [
+    "reverent adoration, soft choir pad and sustained strings, quiet"
+   ]
+  },
+  {
+   "cena": "joelho",
+   "frase": "Mas com calma,",
+   "estilos": [
+    "comic gym moment, bouncy bassoon and pizzicato"
+   ]
+  },
+  {
+   "cena": "inclinacao",
+   "estilos": [
+    "calm and graceful, flowing strings"
+   ]
+  },
+  {
+   "cena": "inclinacao",
+   "frase": "Repara no próximo",
+   "estilos": [
+    "light comic wink, celesta"
+   ]
+  },
+  {
+   "cena": "inclinacao",
+   "frase": "E a outra",
+   "estilos": [
+    "solemn and reverent, soft choir and strings"
+   ]
+  },
+  {
+   "cena": "inclinacao",
+   "frase": "E no Natal",
+   "estilos": [
+    "christmas night wonder, music box and celesta, warm"
+   ]
+  },
+  {
+   "cena": "sinal",
+   "estilos": [
+    "comic hurry, buzzing fast pizzicato"
+   ]
+  },
+  {
+   "cena": "sinal",
+   "frase": "Então vamos fazer",
+   "estilos": [
+    "calm and serene, one sustained note per gesture, harp"
+   ]
+  },
+  {
+   "cena": "sinal",
+   "frase": "E antes do",
+   "estilos": [
+    "delicate and luminous, harp arpeggios"
+   ]
+  },
+  {
+   "cena": "fecho",
+   "estilos": [
+    "uplifting warm conclusion, cheerful, continuous to the end"
+   ]
+  },
+  {
+   "cena": "fecho",
+   "frase": "E fica de",
+   "estilos": [
+    "mischievous secret returns, tiptoe pizzicato"
+   ]
+  },
+  {
+   "cena": "fecho",
+   "frase": "E foi assim",
+   "estilos": [
+    "warm gentle ending, full soft orchestra"
+   ]
+  }
+ ],
+ "foley": {
+  "gancho": "a quiet church interior, shoes on a stone floor, a knee touching the stone floor, fabric rustling, a soft shush",
+  "joelho": "footsteps on a stone floor in a quiet church, fabric rustling, a knee touching stone, candle flames, a gym with weights clinking and a woman laughing",
+  "inclinacao": "a quiet church, fabric rustling, a congregation murmuring a prayer, pews creaking, christmas night ambience",
+  "sinal": "a mosquito buzzing, a hand swatting, fabric rustling, a quiet church with soft echo, pages of a book",
+  "fecho": "a quiet church, a woman giggling softly, a soft shush, fabric rustling"
+ }
+}
