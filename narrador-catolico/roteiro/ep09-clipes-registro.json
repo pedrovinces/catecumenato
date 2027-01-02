@@ -80,14 +80,14 @@
     "concluido": "2026-12-28 19:10:29"
   },
   "v35-bordao-padre": {
-    "request_id": "01a2bdfb-ad82-7461-b8dc-02df563c1ef8",
+    "request_id": "01a2d42a-9f32-77c1-954e-85761a4ebd7a",
     "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
     "duracao": 5,
-    "prompt": "THE PRIEST is the priest with black glasses and a white and gold chasuble, in the CENTER. The image is the first frame: THE PRIEST looks at the camera, right hand (on the LEFT side of the picture) flat on his chest, left arm hanging down. From 0 s to 2.3 s: THE PRIEST keeps his right hand flat on his chest and speaks warmly to the camera. From 2.3 s to 3.2 s: THE PRIEST moves the same right hand forward from his chest and points at the camera with the index finger, the other fingers curled. From 3.2 s to the end of the clip: THE PRIEST holds the point toward the camera with his right index finger, completely still, smiling. Final pose, held still until the last frame: THE PRIEST pointing at the camera with his right index finger. Throughout the clip: the left arm hangs down and never moves; the embroidery of the chasuble does not change. Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip. High-end 3D animated feature film. Smooth, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
-    "enviado": "2026-12-28 18:48:37",
-    "url": "https://v3b.fal.media/files/b/0ab844c7/X1OBquloVf-QrqStPFOxQ_output.mp4",
+    "prompt": "THE PRIEST is the priest with black glasses and a white and gold chasuble, in the CENTER. The image is the first frame: THE PRIEST looks at the camera, right hand (on the LEFT side of the picture) flat on his chest, left arm hanging down. From 0 s to 2.3 s: THE PRIEST keeps his right hand flat on his chest and smiles warmly at the camera with his lips closed; he does not speak. From 2.3 s to 3.2 s: THE PRIEST moves the same right hand forward from his chest and points at the camera with the index finger, the other fingers curled. From 3.2 s to the end of the clip: THE PRIEST holds the point toward the camera with his right index finger, completely still, smiling. Final pose, held still until the last frame: THE PRIEST pointing at the camera with his right index finger. Throughout the clip: the mouth stays CLOSED for the whole clip, a closed-lip smile: no talking, no lip movement, no open mouth, teeth not visible; only the right arm and hand move; the left arm hangs down and never moves; the embroidery of the chasuble does not change. Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip. High-end 3D animated feature film. Smooth, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
+    "enviado": "2027-01-02 02:11:32",
+    "url": "https://v3b.fal.media/files/b/0ab8d627/V4FNfUI1q3hDkVTELuY0p_output.mp4",
     "arquivo": "assets/video/ep09/v35-bordao-padre.mp4",
-    "concluido": "2026-12-28 18:53:52"
+    "concluido": "2027-01-02 02:14:41"
   },
   "v01-gancho": {
     "request_id": "01a2be02-51f6-7720-9b29-c804929232aa",

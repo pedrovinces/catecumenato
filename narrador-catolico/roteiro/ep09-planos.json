@@ -274,11 +274,11 @@
    "trecho": 2.5
   },
   {
-   "id": "v35-bordao-padre",
+   "id": "v35-bordao-padre-gesto",
    "cena": "fecho",
    "palavra": "E foi assim",
    "deslocamento": -3,
-   "trecho": 0.4
+   "trecho": 0.0
   }
  ]
 }

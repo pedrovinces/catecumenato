@@ -210,13 +210,13 @@
     "concluido": "2026-12-28 19:01:06"
   },
   "w30-bordao-fatima": {
-    "request_id": "01a2be02-c92a-73e3-bcb9-16bde2147846",
+    "request_id": "01a2d42a-9d87-7a03-8fc9-8a0cf97a0e94",
     "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
     "duracao": 5,
-    "prompt": "THE LADY is the lady of about 60 with short wavy brown hair, navy cardigan, red ribbon with a silver medal, in the CENTER, with a brown handbag. The image is the first frame: THE LADY looks at the camera, right hand (on the LEFT side of the picture) flat on her chest, left forearm bent holding the handbag. From 0 s to 2.3 s: THE LADY keeps her right hand flat on her chest and speaks proudly to the camera. From 2.3 s to 3.2 s: THE LADY moves the same right hand forward from her chest and points at the camera with the index finger, the other fingers curled. From 3.2 s to the end of the clip: THE LADY holds the point toward the camera with her right index finger, completely still, smiling, one eyebrow raised. Final pose, held still until the last frame: THE LADY pointing at the camera with her right index finger. Throughout the clip: the left hand and the handbag never move; the red ribbon and the medal stay in place. Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip. High-end 3D animated feature film. Smooth, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
-    "enviado": "2026-12-28 18:56:23",
-    "url": "https://v3b.fal.media/files/b/0ab84502/4e6Bx-8oiCfEjG0d2E72R_output.mp4",
+    "prompt": "THE LADY is the lady of about 60 with short wavy brown hair, navy cardigan, red ribbon with a silver medal, in the CENTER, with a brown handbag. The image is the first frame: THE LADY looks at the camera, right hand (on the LEFT side of the picture) flat on her chest, left forearm bent holding the handbag. From 0 s to 2.3 s: THE LADY keeps her right hand flat on her chest and smiles proudly at the camera with her lips closed; she does not speak. From 2.3 s to 3.2 s: THE LADY moves the same right hand forward from her chest and points at the camera with the index finger, the other fingers curled. From 3.2 s to the end of the clip: THE LADY holds the point toward the camera with her right index finger, completely still, smiling, one eyebrow raised. Final pose, held still until the last frame: THE LADY pointing at the camera with her right index finger. Throughout the clip: the mouth stays CLOSED for the whole clip, a closed-lip smile: no talking, no lip movement, no open mouth, teeth not visible; only the right arm and hand move; the left hand and the handbag never move; the red ribbon and the medal stay in place. Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip. High-end 3D animated feature film. Smooth, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
+    "enviado": "2027-01-02 02:11:32",
+    "url": "https://v3b.fal.media/files/b/0ab8d629/2cCShiInqHVUrhHmmgOy3_output.mp4",
     "arquivo": "assets/video/ep10/w30-bordao-fatima.mp4",
-    "concluido": "2026-12-28 19:01:51"
+    "concluido": "2027-01-02 02:15:06"
   }
 }

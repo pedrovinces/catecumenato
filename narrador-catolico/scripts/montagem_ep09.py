@@ -112,7 +112,7 @@ E1 = [
         "gatilhos": [{"palavra": "E esses foram", "evento": "ok"}]}),
     ("fecho", "v05-segredo", {"chave": "v05-segredo-b", "trecho": 2.5, "textos": [{"conteudo": "PARTE {2}", "palavra": "na parte 2,", "ate": "E foi assim", "y": 400}],
         "quadro": [{"tipo": "segredo", "palavra": "a palavra", "ate": "E foi assim", "y": 1000}]}),
-    ("fecho", "v35-bordao-padre", {"trecho": 0.4, "gatilhos": [CONGELA], "textos": [ASSINATURA], "sfx": [FECHO_SFX]}),
+    ("fecho", "v35-bordao-padre-gesto", {"trecho": 0.0, "gatilhos": [CONGELA], "textos": [ASSINATURA], "sfx": [FECHO_SFX]}),
 ]
 
 E2 = [
@@ -172,7 +172,7 @@ E2 = [
     ("fecho", "p12-adoracao", {"chave": "p12-adoracao-b", "camera": {"de": {"z": 1.0}, "para": {"z": 1.15}}, "gatilhos": [{"palavra": "Viu como", "evento": "ok"}],
         "textos": [{"conteudo": "QUAL VOCÊ\n{NÃO SABIA?}", "palavra": "qual desses", "y": 400}]}),
     ("fecho", "w29-seu-lado", {}),
-    ("fecho", "w30-bordao-fatima", {"trecho": 0.6, "gatilhos": [CONGELA], "textos": [ASSINATURA], "sfx": [FECHO_SFX]}),
+    ("fecho", "w30-bordao-fatima-gesto", {"trecho": 0.93, "gatilhos": [CONGELA], "textos": [ASSINATURA], "sfx": [FECHO_SFX]}),
 ]
 
 CENAS = {

@@ -238,11 +238,11 @@
    "deslocamento": -3
   },
   {
-   "id": "w30-bordao-fatima",
+   "id": "w30-bordao-fatima-gesto",
    "cena": "fecho",
    "palavra": "E foi assim",
    "deslocamento": -3,
-   "trecho": 0.6
+   "trecho": 0.93
   }
  ]
 }
