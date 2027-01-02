@@ -268,5 +268,25 @@
     "url": "https://v3b.fal.media/files/b/0ab844f9/c4BbJsRikEDpc6DNuEPOd_output.mp4",
     "arquivo": "assets/video/ep09/v33-qual-voce.mp4",
     "concluido": "2026-12-28 19:04:10"
+  },
+  "v25b-testa-peito": {
+    "request_id": "01a2d418-b838-72d1-b869-eb08cbe60343",
+    "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+    "duracao": 3,
+    "prompt": "THE GIRL is the young woman with a dark low ponytail and a sage green short-sleeve dress, in the CENTER, facing the camera. The image is the first frame: THE GIRL touches the center of her own forehead with the fingertips of her own right hand; her right elbow is bent and out to the LEFT side of the picture; her left hand is flat on her stomach; eyes closed. From 0 s to 0.4 s: THE GIRL keeps the fingertips of her right hand on the center of her forehead. From 0.4 s to 2.2 s: THE GIRL moves her right hand straight down along the middle of her own body, from the forehead, past the chin, to the center of her chest, in one continuous slow movement, the right elbow lowering close to her right side. From 2.2 s to the end of the clip: THE GIRL rests the open right hand flat on the center of her chest and keeps it still. Final pose, held still until the last frame: THE GIRL with her right hand flat on the center of her chest, exactly as in the final image. Throughout the clip: the left hand stays flat on her stomach the whole time; the right hand is always connected to her right wrist, forearm and elbow; the right hand never stops at the chin or the mouth: it passes by and arrives at the chest; eyes stay closed, head and shoulders still, the dress does not change; five fingers on each hand. Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip. High-end 3D animated feature film. Smooth, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
+    "enviado": "2027-01-02 01:51:59",
+    "url": "https://v3b.fal.media/files/b/0ab8d5a8/wIkDFemCE9p7CuaizgN5q_output.mp4",
+    "arquivo": "assets/video/ep09/v25b-testa-peito.mp4",
+    "concluido": "2027-01-02 01:53:36"
+  },
+  "v31b-polegar-peito": {
+    "request_id": "01a2d41c-97fe-7ed2-bd45-bcc50cf7d5f9",
+    "modelo": "fal-ai/kling-video/v3/pro/image-to-video",
+    "duracao": 3,
+    "prompt": "THE BOY is the teenage boy with messy dark hair, light blue shirt and navy trousers, in the CENTER, seen from the chin to the waist. The image is the first frame: THE BOY's right hand is in front of his chest: the four fingers are curled into the palm and the THUMB points up, fully visible, with the thumb tip resting on the shirt beside the second button; the right forearm comes from the LEFT side of the picture; his chin and smile are at the top. From 0 s to 0.3 s: THE BOY keeps the right thumb tip on the shirt beside the second button. From 0.3 s to 1.3 s: THE BOY slides the right thumb tip straight down on the surface of the shirt, a short vertical stroke of four centimeters; the right fist moves down with it, the right thumb stays pointing up and visible. From 1.3 s to 1.8 s: THE BOY lifts the right thumb tip back up to the middle of that vertical stroke. From 1.8 s to 2.6 s: THE BOY slides the right thumb tip horizontally from LEFT to RIGHT across the middle of that stroke, a short stroke of four centimeters, the right thumb still visible. From 2.6 s to the end of the clip: THE BOY brings the right hand back to the starting position, thumb tip on the shirt beside the second button, and stays still. Final pose, held still until the last frame: THE BOY in the same pose as the first frame: right thumb up and visible, thumb tip on the shirt beside the second button. Throughout the clip: the right hand keeps exactly the same shape for the whole clip, like a rigid piece: only the right wrist and forearm move it; the right thumb stays extended straight up and never bends, never folds into the fist; the shirt is rigid: fabric, collar, placket and every button stay exactly in place, no wrinkles, no folds, no stretching; the thumb stays on top of the shirt, never under it, never hidden by the fist; the four fingers stay curled in the same shape; his chin, mouth and smile stay still; exactly one hand in the frame. Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip. High-end 3D animated feature film. Smooth, expressive character animation with subtle secondary motion (breathing, blinking, cloth and hair). Keep exactly the same characters, faces, proportions, outfits and setting as the image. One continuous shot, no cuts, no text.",
+    "enviado": "2027-01-02 01:56:13",
+    "url": "https://v3b.fal.media/files/b/0ab8d5ce/mLGXjGDTSvu1QdDNMy_t5_output.mp4",
+    "arquivo": "assets/video/ep09/v31b-polegar-peito.mp4",
+    "concluido": "2027-01-02 01:59:55"
   }
 }

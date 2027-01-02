@@ -183,11 +183,10 @@
    "deslocamento": -3
   },
   {
-   "id": "v25-peito-inv",
+   "id": "v25c-testa-peito-rapido",
    "cena": "sinal",
    "palavra": "No peito: e",
-   "deslocamento": -3,
-   "trecho": 0.6
+   "deslocamento": -3
   },
   {
    "id": "v26-ombro-esq",

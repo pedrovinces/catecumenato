@@ -163,8 +163,8 @@ P1 = [
    (2.6, "THE BOY slides the right thumb tip horizontally from LEFT to RIGHT across the middle of that stroke, a short stroke of four centimeters, the right thumb still visible."),
    (3, "THE BOY brings the right hand back to the starting position, thumb tip on the shirt beside the second button, and stays still.")],
   "THE BOY in the same pose as the first frame: right thumb up and visible, thumb tip on the shirt beside the second button",
-  ["the shirt is rigid: fabric, collar, placket and every button stay exactly in place, no wrinkles, no folds, no stretching", "the thumb stays on top of the shirt, never under it, never hidden by the fist", "the four fingers stay curled in the same shape", "his chin, mouth and smile stay still", "exactly one hand in the frame"],
-  fim="g28b-polegar-peito", neg=SEM_LUZ + ", wrinkled shirt, fabric stretching, moving buttons, open shirt, unbuttoned shirt, hand inside shirt, hidden thumb, thumbs up gesture toward the camera, extra fingers, second hand", cfg=0.7,
+  ["the right hand keeps exactly the same shape for the whole clip, like a rigid piece: only the right wrist and forearm move it", "the right thumb stays extended straight up and never bends, never folds into the fist", "the shirt is rigid: fabric, collar, placket and every button stay exactly in place, no wrinkles, no folds, no stretching", "the thumb stays on top of the shirt, never under it, never hidden by the fist", "the four fingers stay curled in the same shape", "his chin, mouth and smile stay still", "exactly one hand in the frame"],
+  fim="g28b-polegar-peito", neg=SEM_LUZ + ", wrinkled shirt, fabric stretching, moving buttons, open shirt, unbuttoned shirt, hand inside shirt, hidden thumb, folded thumb, thumb tucked into the fist, closed fist, thumbs up gesture toward the camera, extra fingers, second hand", cfg=0.7,
   nota="substitui o v31-polegar-peito: polegar à vista, camisa parada; a cruz é desenhada no Remotion atrás do polegar"),
  clipe("v33-qual-voce", 5, "g01-qual-joelho", {"THE BOY": BOY + ", on the LEFT", "THE LADY": LADY + ", in the CENTER behind", "THE GIRL": GIRL + ", on the RIGHT"},
   "THE BOY is bent forward looking down at his knees, right hand on his right knee, left hand on his left knee; THE LADY holds a rosary with both hands at her chest and looks up; THE GIRL has her right hand on her chin",
@@ -172,8 +172,9 @@ P1 = [
   "THE BOY smiling at the camera with his right hand on his right knee; THE LADY smiling at him", ["THE BOY's left hand stays on his left knee", "both hands of THE LADY stay on the rosary", "THE GIRL's right hand stays on her chin"]),
  clipe("v35-bordao-padre", 5, "g35-bordao-padre", {"THE PRIEST": PRI + ", in the CENTER"},
   "THE PRIEST looks at the camera, right hand (on the LEFT side of the picture) flat on his chest, left arm hanging down",
-  [(2.3, "THE PRIEST keeps his right hand flat on his chest and speaks warmly to the camera."), (3.2, "THE PRIEST moves the same right hand forward from his chest and points at the camera with the index finger, the other fingers curled."), (5, "THE PRIEST holds the point toward the camera with his right index finger, completely still, smiling.")],
-  "THE PRIEST pointing at the camera with his right index finger", ["the left arm hangs down and never moves", "the embroidery of the chasuble does not change"], fim="g35b-bordao-padre-aponta", neg="thumbs up, open palm, waving", cfg=0.7),
+  [(2.3, "THE PRIEST keeps his right hand flat on his chest and smiles warmly at the camera with his lips closed; he does not speak."), (3.2, "THE PRIEST moves the same right hand forward from his chest and points at the camera with the index finger, the other fingers curled."), (5, "THE PRIEST holds the point toward the camera with his right index finger, completely still, smiling.")],
+  "THE PRIEST pointing at the camera with his right index finger", ["the mouth stays CLOSED for the whole clip, a closed-lip smile: no talking, no lip movement, no open mouth, teeth not visible", "only the right arm and hand move", "the left arm hangs down and never moves", "the embroidery of the chasuble does not change"], fim="g35b-bordao-padre-aponta", neg="thumbs up, open palm, waving, talking, speaking, open mouth, moving lips, lip sync, teeth, laughing", cfg=0.7,
+  nota="02/01, autor: quem faz o fecho não fala nada, só o movimento das mãos (boca fechada)"),
 ]
 I9 = "../ep09/"
 P2 = [
@@ -264,8 +265,9 @@ P2 = [
   "THE LADY smiling warmly at the camera, arms crossed", ["both arms stay crossed", "the people at the edges stay still"], pessoas="One person in focus and two people partly visible at the edges"),
  clipe("w30-bordao-fatima", 5, I9 + "g18-bordao-fatima", {"THE LADY": LADY + ", in the CENTER, with a brown handbag"},
   "THE LADY looks at the camera, right hand (on the LEFT side of the picture) flat on her chest, left forearm bent holding the handbag",
-  [(2.3, "THE LADY keeps her right hand flat on her chest and speaks proudly to the camera."), (3.2, "THE LADY moves the same right hand forward from her chest and points at the camera with the index finger, the other fingers curled."), (5, "THE LADY holds the point toward the camera with her right index finger, completely still, smiling, one eyebrow raised.")],
-  "THE LADY pointing at the camera with her right index finger", ["the left hand and the handbag never move", "the red ribbon and the medal stay in place"], fim=I9 + "g18b-bordao-fatima-aponta", neg="thumbs up, open palm, waving", cfg=0.7),
+  [(2.3, "THE LADY keeps her right hand flat on her chest and smiles proudly at the camera with her lips closed; she does not speak."), (3.2, "THE LADY moves the same right hand forward from her chest and points at the camera with the index finger, the other fingers curled."), (5, "THE LADY holds the point toward the camera with her right index finger, completely still, smiling, one eyebrow raised.")],
+  "THE LADY pointing at the camera with her right index finger", ["the mouth stays CLOSED for the whole clip, a closed-lip smile: no talking, no lip movement, no open mouth, teeth not visible", "only the right arm and hand move", "the left hand and the handbag never move", "the red ribbon and the medal stay in place"], fim=I9 + "g18b-bordao-fatima-aponta", neg="thumbs up, open palm, waving, talking, speaking, open mouth, moving lips, lip sync, teeth, laughing", cfg=0.7,
+  nota="02/01, autor: quem faz o fecho não fala nada, só o movimento das mãos (boca fechada)"),
 ]
 for cod, L, n in (("ep09", P1, "Parte 1"), ("ep10", P2, "Parte 2")):
     d = {k: base[k] for k in ("modelo", "estilo", "negativo")}

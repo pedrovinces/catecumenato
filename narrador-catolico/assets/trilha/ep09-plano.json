@@ -4,10 +4,10 @@
    "text": "",
    "duration_ms": 4267,
    "positive_styles": [
-    "warm playful orchestral score for an animated catholic family movie, around 100 BPM, pizzicato strings, clarinet, bassoon, flute, harp, celesta, warm string section and soft wordless choir pads, light percussion only in the playful parts, bright storytelling underscore that follows the narration",
+    "upbeat energetic orchestral underscore for an animated catholic family movie, 118 BPM, constant driving rhythm from start to finish: staccato string ostinato, bouncy pizzicato bass, light shaker, hand claps and woodblock, bright clarinet and flute melody, glockenspiel accents, catchy and fast-moving, keeps the viewer's attention, never static, never slow",
     "one clear, memorable main theme that will return throughout the whole piece",
-    "quiz show opening: the main theme as a bright curious pizzicato motif with clarinet",
-    "playful tricky question, light and quick"
+    "energetic quiz show opening: the main theme as a punchy pizzicato and clarinet riff over claps and shaker",
+    "a tricky question, bright and fast"
    ],
    "negative_styles": [
     "vocals",
@@ -25,7 +25,13 @@
     "silence",
     "ending early",
     "long pauses",
-    "abrupt stop"
+    "abrupt stop",
+    "slow tempo",
+    "ambient pad",
+    "static drone",
+    "sparse",
+    "sleepy",
+    "rubato"
    ]
   },
   {
@@ -33,9 +39,9 @@
    "duration_ms": 5633,
    "positive_styles": [
     "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
-    "the music thins to one suspended high string note while a countdown ticks",
-    "then a bright cheerful reveal sting with harp glissando on the answer",
-    "then a playful little question phrase on clarinet"
+    "fast ticking countdown: rapid staccato strings and woodblock ticking on every eighth note, tension rising quickly",
+    "then a big bright reveal hit with cymbal swell and brass-like strings on the answer",
+    "then the riff bounces back, playful"
    ],
    "negative_styles": [
     "vocals",
@@ -53,7 +59,13 @@
     "silence",
     "ending early",
     "long pauses",
-    "abrupt stop"
+    "abrupt stop",
+    "slow tempo",
+    "ambient pad",
+    "static drone",
+    "sparse",
+    "sleepy",
+    "rubato"
    ]
   },
   {
@@ -61,8 +73,8 @@
    "duration_ms": 7667,
    "positive_styles": [
     "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
-    "mischievous secret: tiptoe pizzicato and muted clarinet",
-    "whispering a secret, building curiosity, light and sneaky"
+    "mischievous secret: sneaky staccato pizzicato and muted clarinet at full tempo, finger snaps",
+    "building curiosity, keeps moving forward"
    ],
    "negative_styles": [
     "vocals",
@@ -80,7 +92,13 @@
     "silence",
     "ending early",
     "long pauses",
-    "abrupt stop"
+    "abrupt stop",
+    "slow tempo",
+    "ambient pad",
+    "static drone",
+    "sparse",
+    "sleepy",
+    "rubato"
    ]
   },
   {
@@ -88,8 +106,8 @@
    "duration_ms": 3533,
    "positive_styles": [
     "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
-    "the main theme on warm strings, confident and inviting",
-    "leading us gently into a church"
+    "the main theme on full strings with claps, confident and exciting",
+    "a rising build that launches the next section"
    ],
    "negative_styles": [
     "vocals",
@@ -107,7 +125,13 @@
     "silence",
     "ending early",
     "long pauses",
-    "abrupt stop"
+    "abrupt stop",
+    "slow tempo",
+    "ambient pad",
+    "static drone",
+    "sparse",
+    "sleepy",
+    "rubato"
    ]
   },
   {
@@ -115,8 +139,8 @@
    "duration_ms": 5733,
    "positive_styles": [
     "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
-    "inside a quiet church: calm explanatory underscore",
-    "soft harp arpeggios over warm low strings, walking step by step"
+    "moving and warm: harp arpeggios in steady eighth notes over a soft string ostinato, light shaker",
+    "explaining step by step, keeps a gentle forward pulse"
    ],
    "negative_styles": [
     "vocals",
@@ -134,7 +158,13 @@
     "silence",
     "ending early",
     "long pauses",
-    "abrupt stop"
+    "abrupt stop",
+    "slow tempo",
+    "ambient pad",
+    "static drone",
+    "sparse",
+    "sleepy",
+    "rubato"
    ]
   },
   {
@@ -142,8 +172,8 @@
    "duration_ms": 3133,
    "positive_styles": [
     "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
-    "reverent glow: soft choir pad and celesta",
-    "the tabernacle where Jesus is present, tender and still"
+    "reverent glow: celesta and soft choir pad over a soft harp ostinato that keeps moving",
+    "the tabernacle where Jesus is present, tender"
    ],
    "negative_styles": [
     "vocals",
@@ -161,7 +191,13 @@
     "silence",
     "ending early",
     "long pauses",
-    "abrupt stop"
+    "abrupt stop",
+    "slow tempo",
+    "ambient pad",
+    "static drone",
+    "sparse",
+    "sleepy",
+    "rubato"
    ]
   },
   {
@@ -169,8 +205,7 @@
    "duration_ms": 6633,
    "positive_styles": [
     "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
-    "slow and gentle: one descending harp and string line as someone kneels slowly",
-    "then rising gently as he stands up, unhurried"
+    "graceful and flowing: a descending string line as someone kneels, then rising as he stands, steady pulse underneath"
    ],
    "negative_styles": [
     "vocals",
@@ -188,7 +223,13 @@
     "silence",
     "ending early",
     "long pauses",
-    "abrupt stop"
+    "abrupt stop",
+    "slow tempo",
+    "ambient pad",
+    "static drone",
+    "sparse",
+    "sleepy",
+    "rubato"
    ]
   },
   {
@@ -196,8 +237,8 @@
    "duration_ms": 6467,
    "positive_styles": [
     "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
-    "adoration: quiet sustained strings and soft wordless choir",
-    "deeply reverent, no percussion, very soft"
+    "adoration: warm sustained strings and soft wordless choir over a soft moving harp ostinato",
+    "reverent, no claps, no percussion, but the pulse never stops"
    ],
    "negative_styles": [
     "vocals",
@@ -215,7 +256,13 @@
     "silence",
     "ending early",
     "long pauses",
-    "abrupt stop"
+    "abrupt stop",
+    "slow tempo",
+    "ambient pad",
+    "static drone",
+    "sparse",
+    "sleepy",
+    "rubato"
    ]
   },
   {
@@ -223,8 +270,7 @@
    "duration_ms": 8067,
    "positive_styles": [
     "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
-    "reverent but warm: the main theme on solo cello over soft strings",
-    "a firm, kind instruction"
+    "warm and firm: the main theme on cello with strings, pulse growing a little"
    ],
    "negative_styles": [
     "vocals",
@@ -242,7 +288,13 @@
     "silence",
     "ending early",
     "long pauses",
-    "abrupt stop"
+    "abrupt stop",
+    "slow tempo",
+    "ambient pad",
+    "static drone",
+    "sparse",
+    "sleepy",
+    "rubato"
    ]
   },
   {
@@ -250,8 +302,7 @@
    "duration_ms": 3367,
    "positive_styles": [
     "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
-    "comic gym moment: bouncy bassoon and staccato pizzicato",
-    "a light comic stinger, playful"
+    "comic gym moment: bouncy bassoon and staccato pizzicato, woodblock hits, a funny stinger"
    ],
    "negative_styles": [
     "vocals",
@@ -269,7 +320,13 @@
     "silence",
     "ending early",
     "long pauses",
-    "abrupt stop"
+    "abrupt stop",
+    "slow tempo",
+    "ambient pad",
+    "static drone",
+    "sparse",
+    "sleepy",
+    "rubato"
    ]
   },
   {
@@ -277,9 +334,9 @@
    "duration_ms": 10367,
    "positive_styles": [
     "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
-    "a curious question, then a gentle answer: light flute over pizzicato",
-    "calm church underscore",
-    "then a slow graceful string phrase as someone bows deeply from the waist"
+    "curious and lively: flute melody over bouncy pizzicato and light claps",
+    "a question and a quick clear answer",
+    "then a graceful string phrase as someone bows deeply from the waist"
    ],
    "negative_styles": [
     "vocals",
@@ -297,7 +354,13 @@
     "silence",
     "ending early",
     "long pauses",
-    "abrupt stop"
+    "abrupt stop",
+    "slow tempo",
+    "ambient pad",
+    "static drone",
+    "sparse",
+    "sleepy",
+    "rubato"
    ]
   },
   {
@@ -305,9 +368,8 @@
    "duration_ms": 9267,
    "positive_styles": [
     "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
-    "a little secret: delicate celesta and harp",
-    "a soft reverent hush on the holy name of Jesus",
-    "then a short playful wink on clarinet"
+    "a little secret: sparkling celesta and harp over a light ticking pulse",
+    "a soft reverent hush on the holy name of Jesus, then a playful wink on clarinet"
    ],
    "negative_styles": [
     "vocals",
@@ -325,7 +387,13 @@
     "silence",
     "ending early",
     "long pauses",
-    "abrupt stop"
+    "abrupt stop",
+    "slow tempo",
+    "ambient pad",
+    "static drone",
+    "sparse",
+    "sleepy",
+    "rubato"
    ]
   },
   {
@@ -333,8 +401,8 @@
    "duration_ms": 5967,
    "positive_styles": [
     "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
-    "solemn prayer of the Creed: soft choir and sustained strings",
-    "the whole church bowing together, reverent"
+    "solemn prayer of the Creed: soft choir and strings over a slow steady harp pulse",
+    "the whole church bowing together, reverent, no percussion"
    ],
    "negative_styles": [
     "vocals",
@@ -352,7 +420,13 @@
     "silence",
     "ending early",
     "long pauses",
-    "abrupt stop"
+    "abrupt stop",
+    "slow tempo",
+    "ambient pad",
+    "static drone",
+    "sparse",
+    "sleepy",
+    "rubato"
    ]
   },
   {
@@ -360,8 +434,7 @@
    "duration_ms": 3267,
    "positive_styles": [
     "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
-    "awe and tenderness: God became man",
-    "warm swelling strings, the main theme slowly and softly"
+    "awe and joy: God became man, warm swelling strings, the main theme broad and moving"
    ],
    "negative_styles": [
     "vocals",
@@ -379,7 +452,13 @@
     "silence",
     "ending early",
     "long pauses",
-    "abrupt stop"
+    "abrupt stop",
+    "slow tempo",
+    "ambient pad",
+    "static drone",
+    "sparse",
+    "sleepy",
+    "rubato"
    ]
   },
   {
@@ -387,8 +466,8 @@
    "duration_ms": 4600,
    "positive_styles": [
     "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
-    "christmas night wonder: glockenspiel and music box over warm strings",
-    "gentle sleigh-free bells, everyone kneeling, tender"
+    "christmas wonder: glockenspiel and sleigh-like shaker over warm strings at full tempo",
+    "joyful and bright"
    ],
    "negative_styles": [
     "vocals",
@@ -406,7 +485,13 @@
     "silence",
     "ending early",
     "long pauses",
-    "abrupt stop"
+    "abrupt stop",
+    "slow tempo",
+    "ambient pad",
+    "static drone",
+    "sparse",
+    "sleepy",
+    "rubato"
    ]
   },
   {
@@ -414,8 +499,8 @@
    "duration_ms": 3500,
    "positive_styles": [
     "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
-    "friendly question: light pizzicato walking bass",
-    "a little impatient, curious"
+    "energetic and playful: pizzicato bass walking fast, claps",
+    "a friendly challenge"
    ],
    "negative_styles": [
     "vocals",
@@ -433,7 +518,13 @@
     "silence",
     "ending early",
     "long pauses",
-    "abrupt stop"
+    "abrupt stop",
+    "slow tempo",
+    "ambient pad",
+    "static drone",
+    "sparse",
+    "sleepy",
+    "rubato"
    ]
   },
   {
@@ -441,8 +532,8 @@
    "duration_ms": 5700,
    "positive_styles": [
     "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
-    "comic hurry: fast buzzing string tremolo and frantic pizzicato",
-    "someone swatting a mosquito, funny and quick"
+    "comic hurry: very fast buzzing string tremolo and frantic pizzicato, woodblock",
+    "someone swatting a mosquito, funny and fast"
    ],
    "negative_styles": [
     "vocals",
@@ -460,7 +551,13 @@
     "silence",
     "ending early",
     "long pauses",
-    "abrupt stop"
+    "abrupt stop",
+    "slow tempo",
+    "ambient pad",
+    "static drone",
+    "sparse",
+    "sleepy",
+    "rubato"
    ]
   },
   {
@@ -468,9 +565,8 @@
    "duration_ms": 11833,
    "positive_styles": [
     "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
-    "calm and serene: slow harp and soft strings",
-    "one gentle chord for each part of the sign of the cross: forehead, chest, left shoulder, right shoulder",
-    "peaceful and unhurried"
+    "calm but flowing: harp and soft strings in steady eighth notes, a gentle chord on each gesture: forehead, chest, left shoulder, right shoulder",
+    "serene and clear, the pulse keeps going"
    ],
    "negative_styles": [
     "vocals",
@@ -488,7 +584,13 @@
     "silence",
     "ending early",
     "long pauses",
-    "abrupt stop"
+    "abrupt stop",
+    "slow tempo",
+    "ambient pad",
+    "static drone",
+    "sparse",
+    "sleepy",
+    "rubato"
    ]
   },
   {
@@ -496,8 +598,7 @@
    "duration_ms": 7433,
    "positive_styles": [
     "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
-    "delicate and luminous: soft harp arpeggios and celesta",
-    "three small gentle steps, one for each little cross"
+    "delicate and quick: harp arpeggios and celesta, three light steps, one for each little cross"
    ],
    "negative_styles": [
     "vocals",
@@ -515,7 +616,13 @@
     "silence",
     "ending early",
     "long pauses",
-    "abrupt stop"
+    "abrupt stop",
+    "slow tempo",
+    "ambient pad",
+    "static drone",
+    "sparse",
+    "sleepy",
+    "rubato"
    ]
   },
   {
@@ -523,8 +630,7 @@
    "duration_ms": 5333,
    "positive_styles": [
     "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
-    "warm heartfelt swell: the main theme on full soft strings",
-    "the Word of God dwelling in the heart"
+    "warm heartfelt build: the main theme on full strings with a soft rhythmic pulse, rising"
    ],
    "negative_styles": [
     "vocals",
@@ -542,7 +648,13 @@
     "silence",
     "ending early",
     "long pauses",
-    "abrupt stop"
+    "abrupt stop",
+    "slow tempo",
+    "ambient pad",
+    "static drone",
+    "sparse",
+    "sleepy",
+    "rubato"
    ]
   },
   {
@@ -550,8 +662,8 @@
    "duration_ms": 6033,
    "positive_styles": [
     "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
-    "friendly and cheerful: the main theme returns on clarinet and strings",
-    "inviting the viewer to comment"
+    "cheerful and energetic: the main theme returns full, claps and shaker",
+    "inviting the viewer to comment, upbeat"
    ],
    "negative_styles": [
     "vocals",
@@ -569,7 +681,13 @@
     "silence",
     "ending early",
     "long pauses",
-    "abrupt stop"
+    "abrupt stop",
+    "slow tempo",
+    "ambient pad",
+    "static drone",
+    "sparse",
+    "sleepy",
+    "rubato"
    ]
   },
   {
@@ -577,8 +695,7 @@
    "duration_ms": 5400,
    "positive_styles": [
     "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
-    "mischievous secret returns: tiptoe pizzicato and muted clarinet",
-    "a playful cliffhanger"
+    "mischievous cliffhanger: sneaky pizzicato and muted clarinet, snaps, tension"
    ],
    "negative_styles": [
     "vocals",
@@ -596,7 +713,13 @@
     "silence",
     "ending early",
     "long pauses",
-    "abrupt stop"
+    "abrupt stop",
+    "slow tempo",
+    "ambient pad",
+    "static drone",
+    "sparse",
+    "sleepy",
+    "rubato"
    ]
   },
   {
@@ -604,7 +727,7 @@
    "duration_ms": 8000,
    "positive_styles": [
     "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
-    "warm gentle ending: full soft orchestra on the main theme",
+    "warm triumphant ending: full orchestra on the main theme with claps",
     "a final warm held chord that keeps ringing to the end"
    ],
    "negative_styles": [
@@ -623,7 +746,13 @@
     "silence",
     "ending early",
     "long pauses",
-    "abrupt stop"
+    "abrupt stop",
+    "slow tempo",
+    "ambient pad",
+    "static drone",
+    "sparse",
+    "sleepy",
+    "rubato"
    ]
   }
  ]

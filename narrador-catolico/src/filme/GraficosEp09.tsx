@@ -311,6 +311,13 @@ const ItemQuadro: React.FC<{ it: Item }> = ({ it }) => {
           <div style={{ position: "absolute", top: 18, fontFamily: LEGENDA, fontWeight: 900, fontSize: 150, lineHeight: 1, color: "#E0241B", WebkitTextStroke: "6px #FFFFFF", paintOrder: "stroke fill", transform: `scale(${interpolate(f - ini - 8, [0, 3, 6], [2, 0.92, 1], clamp)})`, opacity: f >= ini + 8 ? 1 : 0 }}>✕</div>
         </div>
       );
+    case "carimbao":
+      // carimbo grande que bate na tela (ex.: "NÃO" no "Digníssimo, não", autor 02/01)
+      return (
+        <div style={{ position: "absolute", left: 0, right: 0, top: it.y ?? 380, display: "flex", justifyContent: "center", opacity: op }}>
+          <CarimboVermelho texto={it.texto!} d={f - ini} tam={it.tam ?? 190} giro={-10} />
+        </div>
+      );
     case "percurso":
       return <Percurso pontos={it.pontos!} d={f - ini} quadros={it.quadros ?? 24} op={op} />;
     case "ponto":

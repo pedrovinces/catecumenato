@@ -713,7 +713,7 @@
      {
       "de": 0,
       "ate": 2.3,
-      "acao": "THE LADY keeps her right hand flat on her chest and speaks proudly to the camera."
+      "acao": "THE LADY keeps her right hand flat on her chest and smiles proudly at the camera with her lips closed; she does not speak."
      },
      {
       "de": 2.3,
@@ -728,14 +728,17 @@
     ],
     "quadro_final": "THE LADY pointing at the camera with her right index finger",
     "fixo": [
+     "the mouth stays CLOSED for the whole clip, a closed-lip smile: no talking, no lip movement, no open mouth, teeth not visible",
+     "only the right arm and hand move",
      "the left hand and the handbag never move",
      "the red ribbon and the medal stay in place"
     ],
     "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
    },
    "fim": "../ep09/g18b-bordao-fatima-aponta",
-   "negativo_extra": "thumbs up, open palm, waving",
-   "cfg": 0.7
+   "negativo_extra": "thumbs up, open palm, waving, talking, speaking, open mouth, moving lips, lip sync, teeth, laughing",
+   "cfg": 0.7,
+   "nota": "02/01, autor: quem faz o fecho não fala nada, só o movimento das mãos (boca fechada)"
   }
  ]
 }

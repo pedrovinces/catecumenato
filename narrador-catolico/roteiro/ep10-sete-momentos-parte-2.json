@@ -163,6 +163,11 @@
      "volume": -6
     },
     {
+     "arquivo": "carimbo-mesa",
+     "gatilho": "não:",
+     "volume": 2
+    },
+    {
      "arquivo": "sino",
      "gatilho": "é DIVINÍSSIMO!",
      "volume": -6
@@ -203,6 +208,14 @@
      "risco": "Sacramento”.",
      "ate": "Digníssimo,",
      "baixo": true
+    },
+    {
+     "tipo": "carimbao",
+     "texto": "NÃO",
+     "palavra": "não:",
+     "ate": "é DIVINÍSSIMO!",
+     "y": 420,
+     "tam": 160
     },
     {
      "tipo": "frase",

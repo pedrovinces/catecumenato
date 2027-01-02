@@ -93,7 +93,7 @@ E1 = [
         "quadro": [{"tipo": "balao", "texto": "É ASSIM, MEU FILHO!", "palavra": "espantando mosquito.", "cx": 640, "y": 400, "alvo": [560, 600]}]}),
     ("sinal", "v23-juntos", {"quadro": [{"tipo": "certo", "texto": "MÃO DIREITA", "palavra": "Mão direita.", "y": 420}]}),
     ("sinal", "v24-testa-inv", {"quadro": [{"tipo": "ponto", "n": 1, "palavra": "Na testa:", "x": 860, "y": 470}]}),
-    ("sinal", "v25-peito-inv", {"trecho": 0.6, "quadro": [{"tipo": "ponto", "n": 2, "palavra": "No peito:", "x": 760, "y": 1000}]}),
+    ("sinal", "v25c-testa-peito-rapido", { "quadro": [{"tipo": "ponto", "n": 2, "palavra": "No peito:", "x": 760, "y": 1000}]}),
     ("sinal", "v26-ombro-esq", {"trecho": 1.4, "quadro": [{"tipo": "ponto", "n": 3, "palavra": "No ombro", "x": 860, "y": 910}]}),
     ("sinal", "v27-ombro-dir", {"quadro": [{"tipo": "ponto", "n": 4, "palavra": "e depois no direito:", "x": 190, "y": 910}]}),
     ("sinal", "v28-calma", {"textos": [{"conteudo": "COM {CALMA}", "palavra": "com calma?", "ate": "E antes", "y": 400}]}),
@@ -134,8 +134,10 @@ E2 = [
     ("palavras", "w06-falta-nos", {"quadro": [{"tipo": "frase", "linhas": ["perdoai-{NOS}", "as nossas ofensas"], "palavra": "“perdoai-NOS", "y": 410}],
         "sfx": [{"arquivo": "blip", "gatilho": "“perdoai-NOS", "volume": -6}]}),
     ("palavras", "p12-adoracao", {"camera": LENTO, "quadro": [{"tipo": "frase", "linhas": ["...ao santíssimo e", "[digníssimo] Sacramento"], "palavra": "ao santíssimo", "risco": "Sacramento”.", "ate": "Digníssimo,", "baixo": True}]}),
-    ("palavras", "v08-sacrario", {"quadro": [{"tipo": "frase", "linhas": ["...ao santíssimo e", "{DIVINÍSSIMO} Sacramento"], "palavra": "é DIVINÍSSIMO!", "y": 410}],
-        "sfx": [{"arquivo": "sino", "gatilho": "é DIVINÍSSIMO!", "volume": -6}]}),
+    # "Digníssimo, não:": carimbo NÃO grande com batida de carimbo (autor, 02/01); no alto, fora do sacrário
+    ("palavras", "v08-sacrario", {"quadro": [{"tipo": "carimbao", "texto": "NÃO", "palavra": "não:", "ate": "é DIVINÍSSIMO!", "y": 420, "tam": 160},
+        {"tipo": "frase", "linhas": ["...ao santíssimo e", "{DIVINÍSSIMO} Sacramento"], "palavra": "é DIVINÍSSIMO!", "y": 410}],
+        "sfx": [{"arquivo": "carimbo-mesa", "gatilho": "não:", "volume": 2}, {"arquivo": "sino", "gatilho": "é DIVINÍSSIMO!", "volume": -6}]}),
     ("palavras", "w08-deus-entende", {"quadro": [{"tipo": "balao", "texto": "MAS DEUS ENTENDE!", "palavra": "ah, mas Deus", "ate": "O problema", "cx": 400, "y": 400, "alvo": [380, 620]}]}),
     ("palavras", "w09-estacionamento", {"textos": [{"conteudo": "A CABEÇA NO\n{ESTACIONAMENTO}", "palavra": "no estacionamento,", "y": 1490}]}),  # embaixo: fora do balão e do rosto
     ("receba", "w10-hum", {

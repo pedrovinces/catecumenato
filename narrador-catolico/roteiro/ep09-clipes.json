@@ -922,6 +922,8 @@
     ],
     "quadro_final": "THE BOY in the same pose as the first frame: right thumb up and visible, thumb tip on the shirt beside the second button",
     "fixo": [
+     "the right hand keeps exactly the same shape for the whole clip, like a rigid piece: only the right wrist and forearm move it",
+     "the right thumb stays extended straight up and never bends, never folds into the fist",
      "the shirt is rigid: fabric, collar, placket and every button stay exactly in place, no wrinkles, no folds, no stretching",
      "the thumb stays on top of the shirt, never under it, never hidden by the fist",
      "the four fingers stay curled in the same shape",
@@ -931,7 +933,7 @@
     "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
    },
    "fim": "g28b-polegar-peito",
-   "negativo_extra": "glowing cross, light symbol, magic light, sparks, wrinkled shirt, fabric stretching, moving buttons, open shirt, unbuttoned shirt, hand inside shirt, hidden thumb, thumbs up gesture toward the camera, extra fingers, second hand",
+   "negativo_extra": "glowing cross, light symbol, magic light, sparks, wrinkled shirt, fabric stretching, moving buttons, open shirt, unbuttoned shirt, hand inside shirt, hidden thumb, folded thumb, thumb tucked into the fist, closed fist, thumbs up gesture toward the camera, extra fingers, second hand",
    "cfg": 0.7,
    "nota": "substitui o v31-polegar-peito: polegar à vista, camisa parada; a cruz é desenhada no Remotion atrás do polegar"
   },
@@ -985,7 +987,7 @@
      {
       "de": 0,
       "ate": 2.3,
-      "acao": "THE PRIEST keeps his right hand flat on his chest and speaks warmly to the camera."
+      "acao": "THE PRIEST keeps his right hand flat on his chest and smiles warmly at the camera with his lips closed; he does not speak."
      },
      {
       "de": 2.3,
@@ -1000,14 +1002,17 @@
     ],
     "quadro_final": "THE PRIEST pointing at the camera with his right index finger",
     "fixo": [
+     "the mouth stays CLOSED for the whole clip, a closed-lip smile: no talking, no lip movement, no open mouth, teeth not visible",
+     "only the right arm and hand move",
      "the left arm hangs down and never moves",
      "the embroidery of the chasuble does not change"
     ],
     "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
    },
    "fim": "g35b-bordao-padre-aponta",
-   "negativo_extra": "thumbs up, open palm, waving",
-   "cfg": 0.7
+   "negativo_extra": "thumbs up, open palm, waving, talking, speaking, open mouth, moving lips, lip sync, teeth, laughing",
+   "cfg": 0.7,
+   "nota": "02/01, autor: quem faz o fecho não fala nada, só o movimento das mãos (boca fechada)"
   }
  ]
 }
