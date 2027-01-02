@@ -57,7 +57,7 @@ E1 = [
         "textos": [{"conteudo": "{7 MOMENTOS}\nDA MISSA", "palavra": "sete momentos", "ate": "São duas partes", "y": 400}],
         "quadro": [{"tipo": "segredo", "palavra": "uma palavra", "ate": "São duas partes", "y": 1000}]}),
     ("gancho", "g22-palavra", {"camera": LENTO, "quadro": [{"tipo": "lista", "palavra": "São duas partes", "titulo": "PARTE 1",
-        "itens": [["O JOELHO", "nesta"], ["A INCLINAÇÃO", "começa"], ["O SINAL DA CRUZ", "pelos três"]]}]}),
+        "itens": [["O JOELHO", "nesta"], ["A INCLINAÇÃO", "começar"], ["O SINAL DA CRUZ", "pelos três"]]}]}),
     ("joelho", "v07-em-pe", {
         "gatilhos": [{"palavra": "Esse gesto", "evento": "conta"}],
         "textos": [{"conteudo": "{GENUFLEXÃO}", "palavra": "genuflexão,", "ate": "que é aquele", "y": 400}],

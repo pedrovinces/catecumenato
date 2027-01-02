@@ -535,3 +535,5 @@ O Playwright está em `devDependencies`. Scripts de uso único da sessão na nuv
   `assets/voz/referencia-gustavo-ep06.mp3`; o fal cobra ~US$ 0,02 por TRECHO enviado, mesmo curto). Ele decidiu REGRAVAR TUDO: as
   gravações atuais não valem para a montagem. Texto novo nos roteiros e no storyboard (66 cenas): saiu a Ave-Maria, entrou
   "santíssimo e DIVINÍSSIMO Sacramento" (parte 2, cenas 7 e 8, com clipes já prontos: ep08/p12-adoracao e v08-sacrario).
+- REGRAVAÇÃO de 01/01: o próprio GUSTAVO gravou as duas partes (confirmado pelo autor em 02/01: "A voz é o Gustavo! Ele que
+  gravou"). Entra tratada (voz_estudio), SEM conversão de voz; parte 1 acelerada 1,15x e parte 2 1,3x (ritmos diferentes de leitura).

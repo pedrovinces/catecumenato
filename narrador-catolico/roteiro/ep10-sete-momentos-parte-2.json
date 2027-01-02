@@ -19,7 +19,9 @@
   "narracao": "audio/ep10/narracao-1.3x.wav",
   "original": "audio/ep10/narracao.wav",
   "guia": "audio/ep10/narracao-guia.wav",
-  "voz": "estudio"
+  "voz": "estudio",
+  "trilha": "trilha/ep10-cenas.wav",
+  "trilhaNivel": -8
  },
  "legenda": {
   "destaque": "exata",
@@ -63,6 +65,11 @@
      "gatilho": "Três,",
      "volume": 2,
      "saida": 0.3
+    },
+    {
+     "arquivo": "foley-ep10-gancho",
+     "inicio": 0,
+     "volume": -4
     }
    ],
    "quadro": [
@@ -135,6 +142,11 @@
      "arquivo": "sino",
      "gatilho": "é DIVINÍSSIMO!",
      "volume": -6
+    },
+    {
+     "arquivo": "foley-ep10-palavras",
+     "inicio": 0,
+     "volume": -4
     }
    ],
    "quadro": [
@@ -219,6 +231,11 @@
      "arquivo": "moeda-jogo",
      "gatilho": "O quinto",
      "volume": -6
+    },
+    {
+     "arquivo": "foley-ep10-receba",
+     "inicio": 0,
+     "volume": -4
     }
    ],
    "quadro": [
@@ -326,6 +343,11 @@
      "gatilho": "três,",
      "volume": 2,
      "saida": 0.3
+    },
+    {
+     "arquivo": "foley-ep10-maos",
+     "inicio": 0,
+     "volume": -4
     }
    ],
    "quadro": [
@@ -397,6 +419,11 @@
      "arquivo": "moeda-jogo",
      "gatilho": "E chegamos",
      "volume": -6
+    },
+    {
+     "arquivo": "foley-ep10-amem",
+     "inicio": 0,
+     "volume": -4
     }
    ],
    "quadro": [
@@ -482,6 +509,11 @@
      "volume": 0,
      "ancora": "fim",
      "deslocamento": 3
+    },
+    {
+     "arquivo": "foley-ep10-fecho",
+     "inicio": 0,
+     "volume": -4
     }
    ],
    "quadro": [

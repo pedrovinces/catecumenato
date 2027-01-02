@@ -2,7 +2,8 @@
 """Sonoplastia por cena gerada a partir do vídeo (MMAudio v2 no fal.ai; padrão aprovado no ep. 3 parte 1, 30/11).
 
 Uso: python3 -I scripts/foley_ia.py <cod> [--refazer cena]
-Lê roteiro/<cod>-trilha.json, campo "foley": {cena: "descrição em inglês dos sons da cena"}, e o vídeo mudo
+Lê roteiro/<cod>-trilha.json, campo "foley": {cena: "descrição em inglês dos sons da cena"} ou, por trecho,
+{cena: [[null, "sons do começo"], ["frase da narração", "sons a partir daí"], ...]} (Ep. 07, 02/01), e o vídeo mudo
 out/<cod>-video-mudo.mp4 (renderizado, ou a imagem do vídeo final). Para cada cena (até 30 s por pedido; cena maior
 é dividida), grava assets/sfx/foley-<cod>-<cena>.wav já com o silêncio dos congelamentos (trilhaMuda) e
 acrescenta ao roteiro o efeito {"arquivo": "foley-<cod>-<cena>", "inicio": 0, "volume": -4} e o nome em
@@ -12,10 +13,12 @@ import base64
 import json
 import os
 import pathlib
+import re
 import subprocess
 import sys
 import tempfile
 import time
+import unicodedata
 
 import numpy as np
 import requests
@@ -50,6 +53,22 @@ def gerar(video: pathlib.Path, prompt: str, dur: float) -> np.ndarray:
     return x.astype(np.float64) / 32768.0
 
 
+def norm(s: str) -> str:
+    return re.sub(r"[^a-z ]", "", unicodedata.normalize("NFD", s.lower()).encode("ascii", "ignore").decode()).strip()
+
+
+def tempo_rel(cena: dict, frase: str | None) -> float:
+    """Segundos desde o início da cena até a primeira ocorrência da frase na locução."""
+    if not frase:
+        return 0.0
+    ws = [norm(w["texto"]) for w in cena["palavras"]]
+    alvo = norm(frase).split()
+    for i in range(len(ws)):
+        if ws[i : i + len(alvo)] == alvo:
+            return cena["palavras"][i]["inicio"] / 30
+    sys.exit(f"frase não achada na cena {cena['id']}: {frase!r}")
+
+
 def main():
     cod = sys.argv[1]
     refazer = set(sys.argv[sys.argv.index("--refazer") + 1 :]) if "--refazer" in sys.argv else set()
@@ -61,15 +80,31 @@ def main():
         if dest.exists() and c["id"] not in refazer:
             continue
         ini, d = c["inicio"] / 30, c["duracao"] / 30
-        partes = int(np.ceil(d / 29.5))
-        pedaco = d / partes
-        sons = []
-        with tempfile.TemporaryDirectory() as tmp:
+        desc = cfg["foley"][c["id"]]
+        # texto único para a cena toda, ou lista de trechos [frase|null, texto]: cada trecho vai da frase até o próximo
+        trechos = [[None, desc]] if isinstance(desc, str) else desc
+        inicios = [tempo_rel(c, f) for f, _ in trechos]
+        if inicios != sorted(inicios) or inicios[0] != 0:
+            sys.exit(f"cena {c['id']}: trechos fora de ordem ou sem começar no início da cena ({inicios})")
+        pedidos = []  # (início relativo, duração, texto)
+        for (a, (_, txt)), b in zip(zip(inicios, trechos), inicios[1:] + [d]):
+            partes = int(np.ceil((b - a) / 29.5))
             for k in range(partes):
+                pedidos.append((a + k * (b - a) / partes, (b - a) / partes, txt))
+        x = np.zeros((int(d * SR), 2))
+        with tempfile.TemporaryDirectory() as tmp:
+            for k, (a, dd, txt) in enumerate(pedidos):
                 seg = pathlib.Path(tmp) / f"s{k}.mp4"
-                subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{ini + k * pedaco:.3f}", "-t", f"{pedaco:.3f}", "-i", str(video), "-vf", "scale=360:640", "-c:v", "libx264", "-crf", "30", "-an", str(seg)], check=True)
-                sons.append(gerar(seg, cfg["foley"][c["id"]], pedaco)[: int(pedaco * SR)])
-        x = np.concatenate(sons)[: int(d * SR)]
+                subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{ini + a:.3f}", "-t", f"{dd:.3f}", "-i", str(video), "-vf", "scale=360:640", "-c:v", "libx264", "-crf", "30", "-an", str(seg)], check=True)
+                y = gerar(seg, txt, max(1.0, dd))[: int(dd * SR)]
+                fd = min(len(y) // 2, int(0.08 * SR))  # emenda suave entre trechos
+                if fd:
+                    y[:fd] *= np.linspace(0, 1, fd)[:, None]
+                    y[-fd:] *= np.linspace(1, 0, fd)[:, None]
+                i0 = int(a * SR)
+                y = y[: len(x) - i0]
+                x[i0 : i0 + len(y)] += y
+                print(f"  {c['id']} {a:5.1f}+{dd:4.1f} s: {txt[:70]}")
         f = min(len(x) // 2, int(0.15 * SR))
         r = np.linspace(0, 1, f)[:, None]
         x[:f] *= r

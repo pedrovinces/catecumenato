@@ -1,0 +1,656 @@
+{
+ "chunks": [
+  {
+   "text": "",
+   "duration_ms": 4633,
+   "positive_styles": [
+    "warm playful orchestral score for an animated catholic family movie, around 100 BPM, pizzicato strings, clarinet, bassoon, flute, harp, celesta, warm string section and soft wordless choir pads, light percussion only in the playful parts, bright storytelling underscore that follows the narration",
+    "one clear, memorable main theme that will return throughout the whole piece",
+    "quiz show opening: the main theme as a bright curious pizzicato motif with clarinet",
+    "a tricky question, light and quick"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "spoken words",
+    "rap",
+    "heavy drums",
+    "drum kit",
+    "electric guitar",
+    "synth",
+    "EDM",
+    "epic trailer",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses",
+    "abrupt stop"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 5333,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "the music thins to one suspended high string note while a countdown ticks",
+    "then mischievous tiptoe clarinet, teasing, keeping a secret"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "spoken words",
+    "rap",
+    "heavy drums",
+    "drum kit",
+    "electric guitar",
+    "synth",
+    "EDM",
+    "epic trailer",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses",
+    "abrupt stop"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 5900,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "quick cheerful recap: bright strings moving forward",
+    "three light accents, one for each thing remembered",
+    "then a confident lead-in to what comes next"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "spoken words",
+    "rap",
+    "heavy drums",
+    "drum kit",
+    "electric guitar",
+    "synth",
+    "EDM",
+    "epic trailer",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses",
+    "abrupt stop"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 6967,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "gentle prayerful warmth: soft strings and harp",
+    "a friendly question during the Lord's Prayer"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "spoken words",
+    "rap",
+    "heavy drums",
+    "drum kit",
+    "electric guitar",
+    "synth",
+    "EDM",
+    "epic trailer",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses",
+    "abrupt stop"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 4167,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "light playful correction: pizzicato and flute",
+    "a small missing piece, kind and funny"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "spoken words",
+    "rap",
+    "heavy drums",
+    "drum kit",
+    "electric guitar",
+    "synth",
+    "EDM",
+    "epic trailer",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses",
+    "abrupt stop"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 7233,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "eucharistic adoration: quiet harp and soft wordless choir",
+    "luminous and reverent, very soft"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "spoken words",
+    "rap",
+    "heavy drums",
+    "drum kit",
+    "electric guitar",
+    "synth",
+    "EDM",
+    "epic trailer",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses",
+    "abrupt stop"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 6933,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "reverent emphasis: a gentle swell on strings",
+    "God himself present, majestic but soft"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "spoken words",
+    "rap",
+    "heavy drums",
+    "drum kit",
+    "electric guitar",
+    "synth",
+    "EDM",
+    "epic trailer",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses",
+    "abrupt stop"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 4133,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "friendly conversation: light woodwinds",
+    "warm and understanding"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "spoken words",
+    "rap",
+    "heavy drums",
+    "drum kit",
+    "electric guitar",
+    "synth",
+    "EDM",
+    "epic trailer",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses",
+    "abrupt stop"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 5333,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "comic daydream: wandering clarinet and pizzicato",
+    "absent-minded, the mind drifting away to a car park"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "spoken words",
+    "rap",
+    "heavy drums",
+    "drum kit",
+    "electric guitar",
+    "synth",
+    "EDM",
+    "epic trailer",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses",
+    "abrupt stop"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 4433,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "comic mumbling: bassoon unsure of the tune",
+    "playful and light"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "spoken words",
+    "rap",
+    "heavy drums",
+    "drum kit",
+    "electric guitar",
+    "synth",
+    "EDM",
+    "epic trailer",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses",
+    "abrupt stop"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 7767,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "solemn and warm: sustained strings",
+    "the priest inviting the people to pray at the altar"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "spoken words",
+    "rap",
+    "heavy drums",
+    "drum kit",
+    "electric guitar",
+    "synth",
+    "EDM",
+    "epic trailer",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses",
+    "abrupt stop"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 6733,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "rising conviction: strings building gently",
+    "everyone standing up together"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "spoken words",
+    "rap",
+    "heavy drums",
+    "drum kit",
+    "electric guitar",
+    "synth",
+    "EDM",
+    "epic trailer",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses",
+    "abrupt stop"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 6967,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "the whole congregation responding together: warm hymn-like strings and soft wordless choir pad",
+    "united, heartfelt"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "spoken words",
+    "rap",
+    "heavy drums",
+    "drum kit",
+    "electric guitar",
+    "synth",
+    "EDM",
+    "epic trailer",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses",
+    "abrupt stop"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 4967,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "playful wink: pizzicato",
+    "a light comic button"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "spoken words",
+    "rap",
+    "heavy drums",
+    "drum kit",
+    "electric guitar",
+    "synth",
+    "EDM",
+    "epic trailer",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses",
+    "abrupt stop"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 8267,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "playful debate: bouncing pizzicato, back and forth",
+    "a friendly argument at the church door",
+    "then the music thins to one suspended high string note while a countdown ticks"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "spoken words",
+    "rap",
+    "heavy drums",
+    "drum kit",
+    "electric guitar",
+    "synth",
+    "EDM",
+    "epic trailer",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses",
+    "abrupt stop"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 7967,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "calm clear explanation: warm strings and harp",
+    "kind and wise"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "spoken words",
+    "rap",
+    "heavy drums",
+    "drum kit",
+    "electric guitar",
+    "synth",
+    "EDM",
+    "epic trailer",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses",
+    "abrupt stop"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 9500,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "peaceful and open: the main theme gently on strings",
+    "hands raised or joined in prayer, the heart with the Father",
+    "then a short innocent flute whistle, comic"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "spoken words",
+    "rap",
+    "heavy drums",
+    "drum kit",
+    "electric guitar",
+    "synth",
+    "EDM",
+    "epic trailer",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses",
+    "abrupt stop"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 4667,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "suspense and anticipation: held low strings and soft celesta",
+    "the promised secret is coming"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "spoken words",
+    "rap",
+    "heavy drums",
+    "drum kit",
+    "electric guitar",
+    "synth",
+    "EDM",
+    "epic trailer",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses",
+    "abrupt stop"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 5967,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "teasing question: pizzicato building quickly",
+    "then a sudden soft stop, quiet suspense"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "spoken words",
+    "rap",
+    "heavy drums",
+    "drum kit",
+    "electric guitar",
+    "synth",
+    "EDM",
+    "epic trailer",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses",
+    "abrupt stop"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 6000,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "reverent prayer of the priest at the altar: soft organ-like sustained strings",
+    "calm and holy"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "spoken words",
+    "rap",
+    "heavy drums",
+    "drum kit",
+    "electric guitar",
+    "synth",
+    "EDM",
+    "epic trailer",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses",
+    "abrupt stop"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 5067,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "glorious warm swell: soft wordless choir and full strings",
+    "the congregation praising together"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "spoken words",
+    "rap",
+    "heavy drums",
+    "drum kit",
+    "electric guitar",
+    "synth",
+    "EDM",
+    "epic trailer",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses",
+    "abrupt stop"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 3067,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "intimate and homely: harp and soft strings",
+    "tender and simple"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "spoken words",
+    "rap",
+    "heavy drums",
+    "drum kit",
+    "electric guitar",
+    "synth",
+    "EDM",
+    "epic trailer",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses",
+    "abrupt stop"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 8900,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "friendly and cheerful: the main theme returns on clarinet and strings",
+    "inviting to comment and to share with a friend"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "spoken words",
+    "rap",
+    "heavy drums",
+    "drum kit",
+    "electric guitar",
+    "synth",
+    "EDM",
+    "epic trailer",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses",
+    "abrupt stop"
+   ]
+  },
+  {
+   "text": "",
+   "duration_ms": 7700,
+   "positive_styles": [
+    "continuing the same piece: same main theme, same instrumentation, seamless transition from the previous section, no pause",
+    "warm gentle ending: full soft orchestra on the main theme",
+    "a final warm held chord that keeps ringing to the end"
+   ],
+   "negative_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "spoken words",
+    "rap",
+    "heavy drums",
+    "drum kit",
+    "electric guitar",
+    "synth",
+    "EDM",
+    "epic trailer",
+    "loud",
+    "silence",
+    "ending early",
+    "long pauses",
+    "abrupt stop"
+   ]
+  }
+ ]
+}

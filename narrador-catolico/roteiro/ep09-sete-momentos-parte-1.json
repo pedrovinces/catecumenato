@@ -19,7 +19,9 @@
   "narracao": "audio/ep09/narracao-1.15x.wav",
   "original": "audio/ep09/narracao.wav",
   "guia": "audio/ep09/narracao-guia.wav",
-  "voz": "estudio"
+  "voz": "estudio",
+  "trilha": "trilha/ep09-cenas.wav",
+  "trilhaNivel": -8
  },
  "legenda": {
   "destaque": "exata",
@@ -69,6 +71,11 @@
      "gatilho": "O direito!",
      "volume": -6,
      "ocorrencia": 2
+    },
+    {
+     "arquivo": "foley-ep09-gancho",
+     "inicio": 0,
+     "volume": -4
     }
    ],
    "quadro": [
@@ -138,7 +145,7 @@
       ],
       [
        "A INCLINAÇÃO",
-       "começa"
+       "começar"
       ],
       [
        "O SINAL DA CRUZ",
@@ -174,6 +181,11 @@
      "arquivo": "claque-curta",
      "gatilho": "não é agachamento",
      "volume": -8
+    },
+    {
+     "arquivo": "foley-ep09-joelho",
+     "inicio": 0,
+     "volume": -4
     }
    ],
    "quadro": [
@@ -264,6 +276,11 @@
      "arquivo": "sino",
      "gatilho": "de JESUS.",
      "volume": -8
+    },
+    {
+     "arquivo": "foley-ep09-inclinacao",
+     "inicio": 0,
+     "volume": -4
     }
    ],
    "quadro": [
@@ -340,6 +357,11 @@
      "arquivo": "moeda-jogo",
      "gatilho": "O terceiro",
      "volume": -6
+    },
+    {
+     "arquivo": "foley-ep09-sinal",
+     "inicio": 0,
+     "volume": -4
     }
    ],
    "quadro": [
@@ -478,6 +500,11 @@
      "volume": 0,
      "ancora": "fim",
      "deslocamento": 3
+    },
+    {
+     "arquivo": "foley-ep09-fecho",
+     "inicio": 0,
+     "volume": -4
     }
    ],
    "quadro": [

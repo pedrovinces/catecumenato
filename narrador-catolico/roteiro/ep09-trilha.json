@@ -1,25 +1,30 @@
 {
- "_comentario": "Trilha contínua e sonoplastia do Ep. 07 (Parte 1, ep09), presas às frases da narração do Gustavo (01/01). Sem piada no sacrário e na adoração.",
+ "_comentario": "Trilha contínua e sonoplastia do Ep. 07 (Parte 1, ep09), presas às frases da gravação do Gustavo (01/01). Uma peça só, com o mesmo tema do começo ao fim; o clima muda nas frases. Sem brincadeira na música no sacrário, na adoração e no Creio. Sonoplastia por trecho (um pedido por plano).",
  "base": [
-  "warm playful orchestral score for an animated catholic family movie, pizzicato strings, clarinet, light percussion, harp and soft choir pads, bright storytelling underscore"
+  "warm playful orchestral score for an animated catholic family movie, around 100 BPM, pizzicato strings, clarinet, bassoon, flute, harp, celesta, warm string section and soft wordless choir pads, light percussion only in the playful parts, bright storytelling underscore that follows the narration"
  ],
  "negativos": [
   "vocals",
   "singing",
   "lyrics",
+  "spoken words",
   "rap",
   "heavy drums",
+  "drum kit",
   "electric guitar",
+  "synth",
   "EDM",
+  "epic trailer",
   "loud",
   "silence",
   "ending early",
-  "long pauses"
+  "long pauses",
+  "abrupt stop"
  ],
  "niveis": {
   "gancho": -13,
-  "joelho": -14,
-  "inclinacao": -14,
+  "joelho": -15,
+  "inclinacao": -15,
   "sinal": -14,
   "fecho": -13
  },
@@ -27,116 +32,305 @@
   {
    "cena": "gancho",
    "estilos": [
-    "quiz show tension, ticking pizzicato, curious and fun"
+    "quiz show opening: the main theme as a bright curious pizzicato motif with clarinet",
+    "playful tricky question, light and quick"
    ]
   },
   {
    "cena": "gancho",
-   "frase": "O direito!",
+   "frase": "Três, dois,",
    "estilos": [
-    "bright reveal sting, cheerful"
+    "the music thins to one suspended high string note while a countdown ticks",
+    "then a bright cheerful reveal sting with harp glissando on the answer",
+    "then a playful little question phrase on clarinet"
    ]
   },
   {
    "cena": "gancho",
    "frase": "Então fica comigo,",
    "estilos": [
-    "mischievous secret, tiptoe pizzicato and clarinet"
+    "mischievous secret: tiptoe pizzicato and muted clarinet",
+    "whispering a secret, building curiosity, light and sneaky"
+   ]
+  },
+  {
+   "cena": "gancho",
+   "frase": "São duas partes,",
+   "estilos": [
+    "the main theme on warm strings, confident and inviting",
+    "leading us gently into a church"
    ]
   },
   {
    "cena": "joelho",
    "estilos": [
-    "gentle church warmth, soft strings and harp, step by step"
+    "inside a quiet church: calm explanatory underscore",
+    "soft harp arpeggios over warm low strings, walking step by step"
+   ]
+  },
+  {
+   "cena": "joelho",
+   "frase": "que é aquele",
+   "estilos": [
+    "reverent glow: soft choir pad and celesta",
+    "the tabernacle where Jesus is present, tender and still"
+   ]
+  },
+  {
+   "cena": "joelho",
+   "frase": "Com o corpo",
+   "estilos": [
+    "slow and gentle: one descending harp and string line as someone kneels slowly",
+    "then rising gently as he stands up, unhurried"
    ]
   },
   {
    "cena": "joelho",
    "frase": "Sabe por que",
    "estilos": [
-    "reverent adoration, soft choir pad and sustained strings, quiet"
+    "adoration: quiet sustained strings and soft wordless choir",
+    "deeply reverent, no percussion, very soft"
+   ]
+  },
+  {
+   "cena": "joelho",
+   "frase": "É por isso",
+   "estilos": [
+    "reverent but warm: the main theme on solo cello over soft strings",
+    "a firm, kind instruction"
    ]
   },
   {
    "cena": "joelho",
    "frase": "Mas com calma,",
    "estilos": [
-    "comic gym moment, bouncy bassoon and pizzicato"
+    "comic gym moment: bouncy bassoon and staccato pizzicato",
+    "a light comic stinger, playful"
    ]
   },
   {
    "cena": "inclinacao",
    "estilos": [
-    "calm and graceful, flowing strings"
+    "a curious question, then a gentle answer: light flute over pizzicato",
+    "calm church underscore",
+    "then a slow graceful string phrase as someone bows deeply from the waist"
    ]
   },
   {
    "cena": "inclinacao",
-   "frase": "Repara no próximo",
+   "frase": "E tem duas",
    "estilos": [
-    "light comic wink, celesta"
+    "a little secret: delicate celesta and harp",
+    "a soft reverent hush on the holy name of Jesus",
+    "then a short playful wink on clarinet"
    ]
   },
   {
    "cena": "inclinacao",
    "frase": "E a outra",
    "estilos": [
-    "solemn and reverent, soft choir and strings"
+    "solemn prayer of the Creed: soft choir and sustained strings",
+    "the whole church bowing together, reverent"
+   ]
+  },
+  {
+   "cena": "inclinacao",
+   "frase": "porque ali",
+   "estilos": [
+    "awe and tenderness: God became man",
+    "warm swelling strings, the main theme slowly and softly"
    ]
   },
   {
    "cena": "inclinacao",
    "frase": "E no Natal",
    "estilos": [
-    "christmas night wonder, music box and celesta, warm"
+    "christmas night wonder: glockenspiel and music box over warm strings",
+    "gentle sleigh-free bells, everyone kneeling, tender"
    ]
   },
   {
    "cena": "sinal",
    "estilos": [
-    "comic hurry, buzzing fast pizzicato"
+    "friendly question: light pizzicato walking bass",
+    "a little impatient, curious"
+   ]
+  },
+  {
+   "cena": "sinal",
+   "frase": "Mas me diz",
+   "estilos": [
+    "comic hurry: fast buzzing string tremolo and frantic pizzicato",
+    "someone swatting a mosquito, funny and quick"
    ]
   },
   {
    "cena": "sinal",
    "frase": "Então vamos fazer",
    "estilos": [
-    "calm and serene, one sustained note per gesture, harp"
+    "calm and serene: slow harp and soft strings",
+    "one gentle chord for each part of the sign of the cross: forehead, chest, left shoulder, right shoulder",
+    "peaceful and unhurried"
    ]
   },
   {
    "cena": "sinal",
    "frase": "E antes do",
    "estilos": [
-    "delicate and luminous, harp arpeggios"
+    "delicate and luminous: soft harp arpeggios and celesta",
+    "three small gentle steps, one for each little cross"
+   ]
+  },
+  {
+   "cena": "sinal",
+   "frase": "entre na",
+   "estilos": [
+    "warm heartfelt swell: the main theme on full soft strings",
+    "the Word of God dwelling in the heart"
    ]
   },
   {
    "cena": "fecho",
    "estilos": [
-    "uplifting warm conclusion, cheerful, continuous to the end"
+    "friendly and cheerful: the main theme returns on clarinet and strings",
+    "inviting the viewer to comment"
    ]
   },
   {
    "cena": "fecho",
    "frase": "E fica de",
    "estilos": [
-    "mischievous secret returns, tiptoe pizzicato"
+    "mischievous secret returns: tiptoe pizzicato and muted clarinet",
+    "a playful cliffhanger"
    ]
   },
   {
    "cena": "fecho",
    "frase": "E foi assim",
    "estilos": [
-    "warm gentle ending, full soft orchestra"
+    "warm gentle ending: full soft orchestra on the main theme",
+    "a final warm held chord that keeps ringing to the end"
    ]
   }
  ],
  "foley": {
-  "gancho": "a quiet church interior, shoes on a stone floor, a knee touching the stone floor, fabric rustling, a soft shush",
-  "joelho": "footsteps on a stone floor in a quiet church, fabric rustling, a knee touching stone, candle flames, a gym with weights clinking and a woman laughing",
-  "inclinacao": "a quiet church, fabric rustling, a congregation murmuring a prayer, pews creaking, christmas night ambience",
-  "sinal": "a mosquito buzzing, a hand swatting, fabric rustling, a quiet church with soft echo, pages of a book",
-  "fecho": "a quiet church, a woman giggling softly, a soft shush, fabric rustling"
+  "gancho": [
+   [
+    null,
+    "quiet church interior with soft echo, children shifting on their feet, clothes rustling, an older woman's shoes on a stone floor"
+   ],
+   [
+    "Três, dois,",
+    "quiet church, a knee slowly bending, trousers fabric rustling"
+   ],
+   [
+    "O direito! Até",
+    "a sneaker stepping forward, a knee touching a stone floor with a soft thud, fabric rustling"
+   ],
+   [
+    "E aí, acertou?",
+    "an older woman holding her hand on her chest, rosary beads and a medal clinking, handbag leather creaking"
+   ],
+   [
+    "Então fica comigo,",
+    "quiet church, a soft shushing breath, children shuffling their feet, rosary beads clinking"
+   ],
+   [
+    "São duas partes,",
+    "quiet church ambience with soft echo, light footsteps on a stone floor, a wooden pew creaking"
+   ]
+  ],
+  "joelho": [
+   [
+    null,
+    "a boy walking slowly on a stone church floor, sneakers squeaking softly, then stopping, quiet church ambience"
+   ],
+   [
+    "que é aquele",
+    "a very quiet church, a candle flame flickering, the soft hum of a large empty nave"
+   ],
+   [
+    "Com o corpo",
+    "a boy slowly kneeling, trousers fabric rustling, a knee touching a stone floor with a soft thud, then standing up slowly"
+   ],
+   [
+    "Sabe por que",
+    "a quiet chapel, candles flickering, two children kneeling on a wooden kneeler, the kneeler creaking softly"
+   ],
+   [
+    "É por isso",
+    "a quiet church, a boy looking around, clothes rustling, distant soft footsteps"
+   ],
+   [
+    "Mas com calma,",
+    "a gym: metal weights clanking, a boy squatting, sneakers squeaking on a rubber floor, an older woman slapping her own forehead"
+   ]
+  ],
+  "inclinacao": [
+   [
+    null,
+    "a quiet church, a girl standing in a wooden pew, dress fabric rustling, a pew creaking"
+   ],
+   [
+    "que é quando",
+    "a girl bowing deeply from the waist, dress fabric rustling softly"
+   ],
+   [
+    "E tem duas",
+    "a quiet church during mass, a boy bowing his head, people in wooden pews, soft rustle of clothes, a distant cough"
+   ],
+   [
+    "E a outra",
+    "a large church full of people bowing together, a wave of clothes rustling, wooden pews creaking"
+   ],
+   [
+    "porque ali",
+    "a quiet church, soft rustle of clothes, candles flickering"
+   ],
+   [
+    "E no Natal",
+    "christmas night mass, many people kneeling together on wooden kneelers, kneelers creaking, soft rustle of coats"
+   ]
+  ],
+  "sinal": [
+   [
+    null,
+    "a quiet church, a boy raising his hand, a mosquito buzzing around his head"
+   ],
+   [
+    "Porque tem",
+    "a mosquito buzzing, quick hand swats whooshing through the air, an older woman's bracelet and rosary beads clinking"
+   ],
+   [
+    "Então vamos fazer",
+    "a quiet church, a girl making a slow sign of the cross, her hand softly touching forehead, chest and shoulders, sleeve fabric rustling each time"
+   ],
+   [
+    "Viu como",
+    "a quiet church, a girl lowering her hand, soft fabric rustle"
+   ],
+   [
+    "E antes do",
+    "a boy tracing small crosses with his thumb on his forehead, lips and chest, soft touches of skin and shirt fabric, quiet church"
+   ],
+   [
+    "entre na",
+    "an open book on a wooden ambo, a page turning softly, quiet church with soft echo"
+   ]
+  ],
+  "fecho": [
+   [
+    null,
+    "a quiet church, a boy, a girl and an older woman leaning in, clothes rustling, shoes on a stone floor"
+   ],
+   [
+    "E fica de",
+    "a quiet church, a soft shushing breath, rosary beads clinking, children shuffling"
+   ],
+   [
+    "E foi assim",
+    "a quiet church, a priest's vestments rustling as he places a hand on his chest and then points forward"
+   ]
+  ]
  }
 }
