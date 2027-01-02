@@ -45,7 +45,9 @@
     "g35b-bordao-padre-aponta": "MAHfBwJ7eSI",
     "g29a-joelho-em-pe": "MAHfChwgXbE",
     "g25a-convida": "MAHfCiz8ss8",
-    "g09a-mosquito-so": "MAHfBF0rKwo"
+    "g09a-mosquito-so": "MAHfBF0rKwo",
+    "g28b-polegar-peito": "MAHfcQNZNfc",
+    "g24b-testa-frente": "MAHfcerV-LM"
   },
   "reusos": [
     "ep06/p10-genuflexao",
@@ -62,5 +64,6 @@
     "closes": "a mão é SEMPRE a do próprio personagem (autor, 28/12): pedir ombro, cotovelo e mão no quadro (\"continuous V shape\"); a 1a versão dos closes da testa tinha a mão entrando de fora e foi trocada",
     "pares para clipe": "g30 (de pé) → g06 (inclinados); g35 → g35b e g18 → g18b (mão no peito → aponta); g20 → g21 → ep06/p10 (genuflexão)"
   },
-  "design_trabalho_2": "DAHfCrMpU34"
+  "design_trabalho_2": "DAHfCrMpU34",
+  "_novas_02_01": "g28b (polegar à vista no peito) e g24b (menina de frente, pontas dos dedos na testa): páginas 3 e 4 do design DAHfCrMpU34, pedidas pelo autor em 02/01 para refazer os clipes v31 e v25."
 }

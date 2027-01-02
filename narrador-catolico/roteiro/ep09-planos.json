@@ -242,22 +242,25 @@
    "deslocamento": -3
   },
   {
-   "id": "p16-ambao",
+   "id": "v29-polegar-testa",
    "cena": "sinal",
+   "chave": "v29-polegar-testa-b",
    "palavra": "entre na cabeça,",
+   "deslocamento": -3
+  },
+  {
+   "id": "v30-polegar-boca",
+   "cena": "sinal",
+   "palavra": "saia pela boca",
    "deslocamento": -3,
-   "camera": {
-    "de": {
-     "z": 1.324,
-     "x": 86,
-     "y": 356
-    },
-    "para": {
-     "z": 1.471,
-     "x": 95,
-     "y": 395
-    }
-   }
+   "chave": "v30-polegar-boca-b"
+  },
+  {
+   "id": "v31-polegar-peito",
+   "cena": "sinal",
+   "palavra": "more no",
+   "deslocamento": -3,
+   "chave": "v31-polegar-peito-b"
   },
   {
    "id": "v33-qual-voce",

@@ -1,7 +1,7 @@
 {
- "_comentario": "Trilha contínua e sonoplastia do Ep. 07 (Parte 1, ep09), presas às frases da gravação do Gustavo (01/01). Uma peça só, com o mesmo tema do começo ao fim; o clima muda nas frases. Sem brincadeira na música no sacrário, na adoração e no Creio. Sonoplastia por trecho (um pedido por plano).",
+ "_comentario": "Trilha contínua e sonoplastia do Ep. 07 (Parte 1, ep09). 02/01: o autor achou a 1ª trilha 'muito parada', deixando o vídeo lento; pediu algo dinâmico que prenda a atenção (gostou da trilha da parte 2). Pulso rítmico constante do começo ao fim; nos trechos reverentes o pulso fica suave (harpa e cordas em ostinato), mas não para. Sem brincadeira na música no sacrário, na adoração e no Creio.",
  "base": [
-  "warm playful orchestral score for an animated catholic family movie, around 100 BPM, pizzicato strings, clarinet, bassoon, flute, harp, celesta, warm string section and soft wordless choir pads, light percussion only in the playful parts, bright storytelling underscore that follows the narration"
+  "upbeat energetic orchestral underscore for an animated catholic family movie, 118 BPM, constant driving rhythm from start to finish: staccato string ostinato, bouncy pizzicato bass, light shaker, hand claps and woodblock, bright clarinet and flute melody, glockenspiel accents, catchy and fast-moving, keeps the viewer's attention, never static, never slow"
  ],
  "negativos": [
   "vocals",
@@ -19,7 +19,13 @@
   "silence",
   "ending early",
   "long pauses",
-  "abrupt stop"
+  "abrupt stop",
+  "slow tempo",
+  "ambient pad",
+  "static drone",
+  "sparse",
+  "sleepy",
+  "rubato"
  ],
  "niveis": {
   "gancho": -13,
@@ -32,183 +38,174 @@
   {
    "cena": "gancho",
    "estilos": [
-    "quiz show opening: the main theme as a bright curious pizzicato motif with clarinet",
-    "playful tricky question, light and quick"
+    "energetic quiz show opening: the main theme as a punchy pizzicato and clarinet riff over claps and shaker",
+    "a tricky question, bright and fast"
    ]
   },
   {
    "cena": "gancho",
    "frase": "Três, dois,",
    "estilos": [
-    "the music thins to one suspended high string note while a countdown ticks",
-    "then a bright cheerful reveal sting with harp glissando on the answer",
-    "then a playful little question phrase on clarinet"
+    "fast ticking countdown: rapid staccato strings and woodblock ticking on every eighth note, tension rising quickly",
+    "then a big bright reveal hit with cymbal swell and brass-like strings on the answer",
+    "then the riff bounces back, playful"
    ]
   },
   {
    "cena": "gancho",
    "frase": "Então fica comigo,",
    "estilos": [
-    "mischievous secret: tiptoe pizzicato and muted clarinet",
-    "whispering a secret, building curiosity, light and sneaky"
+    "mischievous secret: sneaky staccato pizzicato and muted clarinet at full tempo, finger snaps",
+    "building curiosity, keeps moving forward"
    ]
   },
   {
    "cena": "gancho",
    "frase": "São duas partes,",
    "estilos": [
-    "the main theme on warm strings, confident and inviting",
-    "leading us gently into a church"
+    "the main theme on full strings with claps, confident and exciting",
+    "a rising build that launches the next section"
    ]
   },
   {
    "cena": "joelho",
    "estilos": [
-    "inside a quiet church: calm explanatory underscore",
-    "soft harp arpeggios over warm low strings, walking step by step"
+    "moving and warm: harp arpeggios in steady eighth notes over a soft string ostinato, light shaker",
+    "explaining step by step, keeps a gentle forward pulse"
    ]
   },
   {
    "cena": "joelho",
    "frase": "que é aquele",
    "estilos": [
-    "reverent glow: soft choir pad and celesta",
-    "the tabernacle where Jesus is present, tender and still"
+    "reverent glow: celesta and soft choir pad over a soft harp ostinato that keeps moving",
+    "the tabernacle where Jesus is present, tender"
    ]
   },
   {
    "cena": "joelho",
    "frase": "Com o corpo",
    "estilos": [
-    "slow and gentle: one descending harp and string line as someone kneels slowly",
-    "then rising gently as he stands up, unhurried"
+    "graceful and flowing: a descending string line as someone kneels, then rising as he stands, steady pulse underneath"
    ]
   },
   {
    "cena": "joelho",
    "frase": "Sabe por que",
    "estilos": [
-    "adoration: quiet sustained strings and soft wordless choir",
-    "deeply reverent, no percussion, very soft"
+    "adoration: warm sustained strings and soft wordless choir over a soft moving harp ostinato",
+    "reverent, no claps, no percussion, but the pulse never stops"
    ]
   },
   {
    "cena": "joelho",
    "frase": "É por isso",
    "estilos": [
-    "reverent but warm: the main theme on solo cello over soft strings",
-    "a firm, kind instruction"
+    "warm and firm: the main theme on cello with strings, pulse growing a little"
    ]
   },
   {
    "cena": "joelho",
    "frase": "Mas com calma,",
    "estilos": [
-    "comic gym moment: bouncy bassoon and staccato pizzicato",
-    "a light comic stinger, playful"
+    "comic gym moment: bouncy bassoon and staccato pizzicato, woodblock hits, a funny stinger"
    ]
   },
   {
    "cena": "inclinacao",
    "estilos": [
-    "a curious question, then a gentle answer: light flute over pizzicato",
-    "calm church underscore",
-    "then a slow graceful string phrase as someone bows deeply from the waist"
+    "curious and lively: flute melody over bouncy pizzicato and light claps",
+    "a question and a quick clear answer",
+    "then a graceful string phrase as someone bows deeply from the waist"
    ]
   },
   {
    "cena": "inclinacao",
    "frase": "E tem duas",
    "estilos": [
-    "a little secret: delicate celesta and harp",
-    "a soft reverent hush on the holy name of Jesus",
-    "then a short playful wink on clarinet"
+    "a little secret: sparkling celesta and harp over a light ticking pulse",
+    "a soft reverent hush on the holy name of Jesus, then a playful wink on clarinet"
    ]
   },
   {
    "cena": "inclinacao",
    "frase": "E a outra",
    "estilos": [
-    "solemn prayer of the Creed: soft choir and sustained strings",
-    "the whole church bowing together, reverent"
+    "solemn prayer of the Creed: soft choir and strings over a slow steady harp pulse",
+    "the whole church bowing together, reverent, no percussion"
    ]
   },
   {
    "cena": "inclinacao",
    "frase": "porque ali",
    "estilos": [
-    "awe and tenderness: God became man",
-    "warm swelling strings, the main theme slowly and softly"
+    "awe and joy: God became man, warm swelling strings, the main theme broad and moving"
    ]
   },
   {
    "cena": "inclinacao",
    "frase": "E no Natal",
    "estilos": [
-    "christmas night wonder: glockenspiel and music box over warm strings",
-    "gentle sleigh-free bells, everyone kneeling, tender"
+    "christmas wonder: glockenspiel and sleigh-like shaker over warm strings at full tempo",
+    "joyful and bright"
    ]
   },
   {
    "cena": "sinal",
    "estilos": [
-    "friendly question: light pizzicato walking bass",
-    "a little impatient, curious"
+    "energetic and playful: pizzicato bass walking fast, claps",
+    "a friendly challenge"
    ]
   },
   {
    "cena": "sinal",
    "frase": "Mas me diz",
    "estilos": [
-    "comic hurry: fast buzzing string tremolo and frantic pizzicato",
-    "someone swatting a mosquito, funny and quick"
+    "comic hurry: very fast buzzing string tremolo and frantic pizzicato, woodblock",
+    "someone swatting a mosquito, funny and fast"
    ]
   },
   {
    "cena": "sinal",
    "frase": "Então vamos fazer",
    "estilos": [
-    "calm and serene: slow harp and soft strings",
-    "one gentle chord for each part of the sign of the cross: forehead, chest, left shoulder, right shoulder",
-    "peaceful and unhurried"
+    "calm but flowing: harp and soft strings in steady eighth notes, a gentle chord on each gesture: forehead, chest, left shoulder, right shoulder",
+    "serene and clear, the pulse keeps going"
    ]
   },
   {
    "cena": "sinal",
    "frase": "E antes do",
    "estilos": [
-    "delicate and luminous: soft harp arpeggios and celesta",
-    "three small gentle steps, one for each little cross"
+    "delicate and quick: harp arpeggios and celesta, three light steps, one for each little cross"
    ]
   },
   {
    "cena": "sinal",
    "frase": "entre na",
    "estilos": [
-    "warm heartfelt swell: the main theme on full soft strings",
-    "the Word of God dwelling in the heart"
+    "warm heartfelt build: the main theme on full strings with a soft rhythmic pulse, rising"
    ]
   },
   {
    "cena": "fecho",
    "estilos": [
-    "friendly and cheerful: the main theme returns on clarinet and strings",
-    "inviting the viewer to comment"
+    "cheerful and energetic: the main theme returns full, claps and shaker",
+    "inviting the viewer to comment, upbeat"
    ]
   },
   {
    "cena": "fecho",
    "frase": "E fica de",
    "estilos": [
-    "mischievous secret returns: tiptoe pizzicato and muted clarinet",
-    "a playful cliffhanger"
+    "mischievous cliffhanger: sneaky pizzicato and muted clarinet, snaps, tension"
    ]
   },
   {
    "cena": "fecho",
    "frase": "E foi assim",
    "estilos": [
-    "warm gentle ending: full soft orchestra on the main theme",
+    "warm triumphant ending: full orchestra on the main theme with claps",
     "a final warm held chord that keeps ringing to the end"
    ]
   }

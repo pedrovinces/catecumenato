@@ -5,7 +5,7 @@
 // as três cruzinhas desenhadas pelo polegar (primeiro o risco vertical, depois o horizontal) e o AMÉM riscado.
 // O contador "MOMENTOS: n/7" sobe com o evento "conta" de cada momento. Coordenadas em px do quadro 1080 x 1920.
 import React from "react";
-import { interpolate } from "remotion";
+import { Easing, interpolate } from "remotion";
 import { fitText } from "@remotion/layout-utils";
 import { LEGENDA, SERIFA } from "../lib/fontes";
 import { pop } from "../lib/anim";
@@ -42,6 +42,8 @@ type Item = {
   caminho?: string;
   ocorrencia?: number;
   ateOcorrencia?: number;
+  pontos?: [number, number][];
+  quadros?: number;
 };
 
 // ---------------- contador ----------------
@@ -179,6 +181,46 @@ const Tracos: React.FC<{ x: number; y0: number; y1: number; hy: number; hx0: num
   );
 };
 
+// ---------------- percurso do sinal da cruz (seta que percorre testa, peito, ombro esquerdo, ombro direito) ----------------
+
+const Percurso: React.FC<{ pontos: [number, number][]; d: number; quadros: number; op: number }> = ({ pontos, d, quadros, op }) => {
+  const seg = pontos.slice(1).map((p, k) => Math.hypot(p[0] - pontos[k][0], p[1] - pontos[k][1]));
+  const total = seg.reduce((a, b) => a + b, 0);
+  let resta = total * interpolate(d, [0, quadros], [0, 1], { ...clamp, easing: Easing.inOut(Easing.quad) });
+  const caminho: [number, number][] = [pontos[0]];
+  let alcancados = 1;
+  for (let k = 0; k < seg.length && resta > 0; k++) {
+    const t = Math.min(1, resta / seg[k]);
+    const [a, b] = [pontos[k], pontos[k + 1]];
+    caminho.push([a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t]);
+    if (t >= 1) alcancados++;
+    resta -= seg[k];
+  }
+  const ponta = caminho[caminho.length - 1];
+  const ant = caminho.length > 1 ? caminho[caminho.length - 2] : pontos[0];
+  const ang = Math.atan2(ponta[1] - ant[1], ponta[0] - ant[0]);
+  const seta = (r: number) => [
+    [ponta[0] + Math.cos(ang) * r, ponta[1] + Math.sin(ang) * r],
+    [ponta[0] + Math.cos(ang + 2.5) * r, ponta[1] + Math.sin(ang + 2.5) * r],
+    [ponta[0] + Math.cos(ang - 2.5) * r, ponta[1] + Math.sin(ang - 2.5) * r],
+  ].map((q) => q.join(",")).join(" ");
+  const pts = caminho.map((q) => q.join(",")).join(" ");
+  return (
+    <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0, opacity: op }}>
+      <polyline points={pts} fill="none" stroke="#FFFFFF" strokeWidth={22} strokeLinecap="round" strokeLinejoin="round" opacity={0.9} />
+      <polyline points={pts} fill="none" stroke="#F2B233" strokeWidth={12} strokeLinecap="round" strokeLinejoin="round" />
+      {caminho.length > 1 && <polygon points={seta(40)} fill="#FFFFFF" />}
+      {caminho.length > 1 && <polygon points={seta(30)} fill="#F2B233" />}
+      {pontos.slice(0, alcancados).map((q, k) => (
+        <g key={k}>
+          <circle cx={q[0]} cy={q[1]} r={30} fill="#F2B233" stroke="#FFFFFF" strokeWidth={5} />
+          <text x={q[0]} y={q[1] + 13} textAnchor="middle" fontFamily={LEGENDA} fontWeight={900} fontSize={36} fill="#1A1424">{k + 1}</text>
+        </g>
+      ))}
+    </svg>
+  );
+};
+
 // ---------------- itens do roteiro ----------------
 
 const ItemQuadro: React.FC<{ it: Item }> = ({ it }) => {
@@ -205,7 +247,12 @@ const ItemQuadro: React.FC<{ it: Item }> = ({ it }) => {
       const tam = Math.min(74, ...linhas.map((l) => fitText({ text: l.replace(/[{}]/g, ""), withinWidth: 820, fontFamily: SERIFA, fontWeight: "700", letterSpacing: "0.06em" }).fontSize));
       return (
         <>
-          <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: (it.y ?? 400) + linhas.length * tam * 1.2 + 120, background: "linear-gradient(rgba(10,7,5,0.55), rgba(10,7,5,0))", opacity: op }} />
+          {(it.y ?? 400) > 900 ? (
+            // título embaixo (fora do rosto e do balão): véu só atrás das linhas
+            <div style={{ position: "absolute", left: 0, right: 0, top: (it.y ?? 400) - 50, height: linhas.length * tam * 1.2 + 100, background: "linear-gradient(rgba(10,7,5,0), rgba(10,7,5,0.5) 30%, rgba(10,7,5,0.5) 70%, rgba(10,7,5,0))", opacity: op }} />
+          ) : (
+            <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: (it.y ?? 400) + linhas.length * tam * 1.2 + 120, background: "linear-gradient(rgba(10,7,5,0.55), rgba(10,7,5,0))", opacity: op }} />
+          )}
           <div style={{ position: "absolute", left: 60, right: 60, top: it.y ?? 400, textAlign: "center", opacity: op, transform: `scale(${e})` }}>
             {linhas.map((l, k) => (
               <div key={k} style={{ fontFamily: SERIFA, fontWeight: 700, fontSize: tam, letterSpacing: "0.06em", lineHeight: 1.14, color: CREME, ...CONTORNO, textShadow: "0 4px 22px rgba(0,0,0,0.6)", whiteSpace: "nowrap" }}>
@@ -264,6 +311,8 @@ const ItemQuadro: React.FC<{ it: Item }> = ({ it }) => {
           <div style={{ position: "absolute", top: 18, fontFamily: LEGENDA, fontWeight: 900, fontSize: 150, lineHeight: 1, color: "#E0241B", WebkitTextStroke: "6px #FFFFFF", paintOrder: "stroke fill", transform: `scale(${interpolate(f - ini - 8, [0, 3, 6], [2, 0.92, 1], clamp)})`, opacity: f >= ini + 8 ? 1 : 0 }}>✕</div>
         </div>
       );
+    case "percurso":
+      return <Percurso pontos={it.pontos!} d={f - ini} quadros={it.quadros ?? 24} op={op} />;
     case "ponto":
       return (
         <div style={{ position: "absolute", left: (it.x ?? 540) - 48, top: (it.y ?? 400) - 48, width: 96, height: 96, borderRadius: 48, background: OURO, border: "5px solid #FFFFFF", boxShadow: "0 0 30px rgba(255,200,80,0.8)", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: LEGENDA, fontWeight: 900, fontSize: 58, color: "#1A1424", transform: `scale(${e})`, opacity: op }}>{it.n}</div>

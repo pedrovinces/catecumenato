@@ -844,6 +844,98 @@
    "cfg": 0.7
   },
   {
+   "id": "v25b-testa-peito",
+   "duracao": 3,
+   "imagem": "g24b-testa-frente",
+   "direcao": {
+    "personagens": {
+     "THE GIRL": "the young woman with a dark low ponytail and a sage green short-sleeve dress, in the CENTER, facing the camera"
+    },
+    "quadro_inicial": "THE GIRL touches the center of her own forehead with the fingertips of her own right hand; her right elbow is bent and out to the LEFT side of the picture; her left hand is flat on her stomach; eyes closed",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 0.4,
+      "acao": "THE GIRL keeps the fingertips of her right hand on the center of her forehead."
+     },
+     {
+      "de": 0.4,
+      "ate": 2.2,
+      "acao": "THE GIRL moves her right hand straight down along the middle of her own body, from the forehead, past the chin, to the center of her chest, in one continuous slow movement, the right elbow lowering close to her right side."
+     },
+     {
+      "de": 2.2,
+      "ate": 3,
+      "acao": "THE GIRL rests the open right hand flat on the center of her chest and keeps it still."
+     }
+    ],
+    "quadro_final": "THE GIRL with her right hand flat on the center of her chest, exactly as in the final image",
+    "fixo": [
+     "the left hand stays flat on her stomach the whole time",
+     "the right hand is always connected to her right wrist, forearm and elbow",
+     "the right hand never stops at the chin or the mouth: it passes by and arrives at the chest",
+     "eyes stay closed, head and shoulders still, the dress does not change",
+     "five fingers on each hand"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   },
+   "fim": "g25-peito",
+   "negativo_extra": "second person's hand, hand entering from outside the frame, disembodied hand, hand stopping at the chin, hand on the mouth, hand on the throat, extra arm, third hand, facepalm",
+   "cfg": 0.7,
+   "nota": "substitui o v25-peito-inv: testa para peito com imagem inicial e final"
+  },
+  {
+   "id": "v31b-polegar-peito",
+   "duracao": 3,
+   "imagem": "g28b-polegar-peito",
+   "direcao": {
+    "personagens": {
+     "THE BOY": "the teenage boy with messy dark hair, light blue shirt and navy trousers, in the CENTER, seen from the chin to the waist"
+    },
+    "quadro_inicial": "THE BOY's right hand is in front of his chest: the four fingers are curled into the palm and the THUMB points up, fully visible, with the thumb tip resting on the shirt beside the second button; the right forearm comes from the LEFT side of the picture; his chin and smile are at the top",
+    "batidas": [
+     {
+      "de": 0,
+      "ate": 0.3,
+      "acao": "THE BOY keeps the right thumb tip on the shirt beside the second button."
+     },
+     {
+      "de": 0.3,
+      "ate": 1.3,
+      "acao": "THE BOY slides the right thumb tip straight down on the surface of the shirt, a short vertical stroke of four centimeters; the right fist moves down with it, the right thumb stays pointing up and visible."
+     },
+     {
+      "de": 1.3,
+      "ate": 1.8,
+      "acao": "THE BOY lifts the right thumb tip back up to the middle of that vertical stroke."
+     },
+     {
+      "de": 1.8,
+      "ate": 2.6,
+      "acao": "THE BOY slides the right thumb tip horizontally from LEFT to RIGHT across the middle of that stroke, a short stroke of four centimeters, the right thumb still visible."
+     },
+     {
+      "de": 2.6,
+      "ate": 3,
+      "acao": "THE BOY brings the right hand back to the starting position, thumb tip on the shirt beside the second button, and stays still."
+     }
+    ],
+    "quadro_final": "THE BOY in the same pose as the first frame: right thumb up and visible, thumb tip on the shirt beside the second button",
+    "fixo": [
+     "the shirt is rigid: fabric, collar, placket and every button stay exactly in place, no wrinkles, no folds, no stretching",
+     "the thumb stays on top of the shirt, never under it, never hidden by the fist",
+     "the four fingers stay curled in the same shape",
+     "his chin, mouth and smile stay still",
+     "exactly one hand in the frame"
+    ],
+    "camera": "Static, locked-off camera: no zoom, no pan, no tilt, no cut; the framing stays identical to the image for the whole clip"
+   },
+   "fim": "g28b-polegar-peito",
+   "negativo_extra": "glowing cross, light symbol, magic light, sparks, wrinkled shirt, fabric stretching, moving buttons, open shirt, unbuttoned shirt, hand inside shirt, hidden thumb, thumbs up gesture toward the camera, extra fingers, second hand",
+   "cfg": 0.7,
+   "nota": "substitui o v31-polegar-peito: polegar à vista, camisa parada; a cruz é desenhada no Remotion atrás do polegar"
+  },
+  {
    "id": "v33-qual-voce",
    "duracao": 5,
    "imagem": "g01-qual-joelho",

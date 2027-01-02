@@ -108,6 +108,30 @@
      "texto": "{7 MOMENTOS}\nDA MISSA · PARTE 2",
      "palavra": "e agora vêm",
      "y": 400
+    },
+    {
+     "tipo": "percurso",
+     "palavra": "do sinal da",
+     "ate": "e agora vêm",
+     "quadros": 18,
+     "pontos": [
+      [
+       540,
+       590
+      ],
+      [
+       540,
+       1170
+      ],
+      [
+       800,
+       990
+      ],
+      [
+       330,
+       990
+      ]
+     ]
     }
    ]
   },
@@ -206,7 +230,7 @@
      "tipo": "titulo",
      "texto": "A CABEÇA NO\n{ESTACIONAMENTO}",
      "palavra": "no estacionamento,",
-     "y": 400
+     "y": 1490
     }
    ]
   },
@@ -307,11 +331,11 @@
      "tipo": "balao",
      "texto": "TÁ NO FOLHETO!",
      "palavra": "agora já sabe",
-     "cx": 640,
-     "y": 400,
+     "cx": 800,
+     "y": 880,
      "alvo": [
       600,
-      640
+      660
      ]
     }
    ]

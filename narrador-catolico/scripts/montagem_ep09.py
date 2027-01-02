@@ -102,8 +102,11 @@ E1 = [
     # (a cruzinha da testa entra pela lista "quadro" logo abaixo)
     ("sinal", "v30-polegar-boca", {"quadro": [{"tipo": "cruz", "caminho": "boca", "palavra": "na boca"}]}),
     ("sinal", "v31-polegar-peito", {"quadro": [{"tipo": "cruz", "caminho": "peito", "palavra": "e no peito.", "ate": "entre na cabeça,"}]}),
-    ("sinal", "p16-ambao", {"palavra_plano": "entre na cabeça,", "camera": close(0.1, 0.02, 0.68, 0.9), "quadro": [{"tipo": "frase", "linhas": ["ENTRE NA {CABEÇA}", "SAIA PELA {BOCA}", "MORE NO {CORAÇÃO}"],
-        "palavras": ["entre na cabeça,", "saia pela boca", "more no"], "y": 410}]}),
+    # "entre na cabeça, saia pela boca e more no coração": os três closes do gesto de novo, cada um na sua palavra (autor, 02/01)
+    ("sinal", "v29-polegar-testa", {"chave": "v29-polegar-testa-b", "palavra_plano": "entre na cabeça,",
+        "quadro": [{"tipo": "cruz", "caminho": "testa", "palavra": "entre na cabeça,", "ate": "saia pela boca"}, {"tipo": "cruz", "caminho": "boca", "palavra": "saia pela boca", "ate": "more no"},
+                   {"tipo": "cruz", "caminho": "peito", "palavra": "more no"}],
+        "extra": [("saia pela boca", "v30-polegar-boca", {"chave": "v30-polegar-boca-b"}), ("more no", "v31-polegar-peito", {"chave": "v31-polegar-peito-b"})]}),
     ("fecho", "v33-qual-voce", {"quadro": [{"tipo": "lista", "palavra": "E esses foram", "titulo": "PARTE 1", "fundo": False, "ok": True,
         "itens": [["O JOELHO", "E esses"], ["A INCLINAÇÃO", "três primeiros"], ["O SINAL DA CRUZ", "momentos."]], "ate": "Me conta"}],
         "gatilhos": [{"palavra": "E esses foram", "evento": "ok"}]}),
@@ -121,6 +124,8 @@ E2 = [
     ("gancho", "w03-inquieta", {"quadro": [{"tipo": "balao", "texto": "VOU CONTAR, HEIN...", "palavra": "Fica comigo,", "cx": 640, "y": 400, "alvo": [560, 620]}]}),
     ("gancho", "v03-joelho-direito", {"chave": "rec-joelho", "trecho": 1.6, "extra": [("da inclinação", "v16-jesus-inv", {"chave": "rec-inclina", "trecho": 2.0}),
         ("do sinal da", "v28-calma", {"chave": "rec-sinal"}), ("e agora vêm", "g22-palavra", {"camera": LENTO})],
+        # a cena do sinal da cruz é curta: a seta mostra o caminho inteiro da mão (autor, 02/01)
+        "quadro": [{"tipo": "percurso", "palavra": "do sinal da", "ate": "e agora vêm", "quadros": 18, "pontos": [[540, 590], [540, 1170], [800, 990], [330, 990]]}],
         "textos": [{"conteudo": "{7 MOMENTOS}\nDA MISSA · PARTE 2", "palavra": "e agora vêm", "y": 400}]}),
     ("palavras", "w05-pai-nosso", {
         "gatilhos": [{"palavra": "O quarto", "evento": "conta"}],
@@ -132,7 +137,7 @@ E2 = [
     ("palavras", "v08-sacrario", {"quadro": [{"tipo": "frase", "linhas": ["...ao santíssimo e", "{DIVINÍSSIMO} Sacramento"], "palavra": "é DIVINÍSSIMO!", "y": 410}],
         "sfx": [{"arquivo": "sino", "gatilho": "é DIVINÍSSIMO!", "volume": -6}]}),
     ("palavras", "w08-deus-entende", {"quadro": [{"tipo": "balao", "texto": "MAS DEUS ENTENDE!", "palavra": "ah, mas Deus", "ate": "O problema", "cx": 400, "y": 400, "alvo": [380, 620]}]}),
-    ("palavras", "w09-estacionamento", {"textos": [{"conteudo": "A CABEÇA NO\n{ESTACIONAMENTO}", "palavra": "no estacionamento,", "y": 400}]}),
+    ("palavras", "w09-estacionamento", {"textos": [{"conteudo": "A CABEÇA NO\n{ESTACIONAMENTO}", "palavra": "no estacionamento,", "y": 1490}]}),  # embaixo: fora do balão e do rosto
     ("receba", "w10-hum", {
         "gatilhos": [{"palavra": "O quinto", "evento": "conta"}],
         "sfx": [{"arquivo": "moeda-jogo", "gatilho": "O quinto", "volume": -6}],
@@ -143,7 +148,7 @@ E2 = [
         "textos": [{"conteudo": "VOCÊ ESTÁ {OFERECENDO}", "palavra": "você está oferecendo", "ate": "“Receba", "y": 400}]}),
     ("receba", "w13-responde", {"quadro": [{"tipo": "frase", "linhas": ["Receba o Senhor por tuas mãos", "este sacrifício,", "para glória do seu nome,", "para nosso bem", "e de toda a sua santa Igreja."],
         "palavras": ["“Receba o Senhor", "este sacrifício,", "para glória", "para nosso bem", "e de toda"], "tam": 44, "y": 400}]}),
-    ("receba", "w15-folheto", {"quadro": [{"tipo": "balao", "texto": "TÁ NO FOLHETO!", "palavra": "agora já sabe", "cx": 640, "y": 400, "alvo": [600, 640]}]}),
+    ("receba", "w15-folheto", {"quadro": [{"tipo": "balao", "texto": "TÁ NO FOLHETO!", "palavra": "agora já sabe", "cx": 800, "y": 880, "alvo": [600, 660]}]}),
     ("maos", "w16-maos", {
         "gatilhos": [{"palavra": "O sexto", "evento": "conta"}],
         "sfx": [{"arquivo": "moeda-jogo", "gatilho": "O sexto", "volume": -6}],

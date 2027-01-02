@@ -450,18 +450,21 @@
      "ate": "entre na cabeça,"
     },
     {
-     "tipo": "frase",
-     "linhas": [
-      "ENTRE NA {CABEÇA}",
-      "SAIA PELA {BOCA}",
-      "MORE NO {CORAÇÃO}"
-     ],
-     "palavras": [
-      "entre na cabeça,",
-      "saia pela boca",
-      "more no"
-     ],
-     "y": 410
+     "tipo": "cruz",
+     "caminho": "testa",
+     "palavra": "entre na cabeça,",
+     "ate": "saia pela boca"
+    },
+    {
+     "tipo": "cruz",
+     "caminho": "boca",
+     "palavra": "saia pela boca",
+     "ate": "more no"
+    },
+    {
+     "tipo": "cruz",
+     "caminho": "peito",
+     "palavra": "more no"
     }
    ]
   },
